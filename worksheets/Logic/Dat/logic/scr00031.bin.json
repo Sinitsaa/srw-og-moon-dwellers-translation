@@ -551,26 +551,26 @@
   {
    "id": 6,
    "pool": "B",
-   "en": "1. Defeat Debudedabide.",
+   "en": "1. Сбить Дебудедабиде.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Defeat Debudedabide."
   },
   {
    "id": 7,
    "pool": "B",
-   "en": "1. Ally ship downed.",
+   "en": "1. Сбит наш носитель.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Ally ship downed."
   },
   {
    "id": 8,
    "pool": "B",
-   "en": "- Defeat Debudedabide within #0 turns.",
+   "en": "- К концу хода #0 сбить Дебудедабиде.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Defeat Debudedabide within #0 turns."
   },
   {
    "id": 9,
@@ -596,23 +596,23 @@
   {
    "id": 12,
    "pool": "B",
-   "en": "",
+   "en": "Восст. HP",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 13,
    "pool": "B",
-   "en": "",
+   "en": "Мораль+",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 14,
    "pool": "B",
-   "en": "",
+   "en": "Восст. EN",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 15,
@@ -701,18 +701,18 @@
   {
    "id": 27,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 28,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

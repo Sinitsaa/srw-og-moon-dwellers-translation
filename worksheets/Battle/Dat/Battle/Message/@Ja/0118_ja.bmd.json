@@ -15,7 +15,7 @@
    "speakers": [
     118
    ],
-   "en": "Do not stand in my way...!",
+   "en": "Не стой у меня на пути!..",
    "refs": [
     {
      "line": 0,
@@ -56,7 +56,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Do not stand in my way...!"
   },
   {
    "id": 1,
@@ -65,7 +65,7 @@
    "speakers": [
     118
    ],
-   "en": "You cannot.../　stop this Throne Unit...!",
+   "en": "Вам.../　не остановить эту Тронную машину!..",
    "refs": [
     {
      "line": 1,
@@ -160,7 +160,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You cannot.../　stop this Throne Unit...!"
   },
   {
    "id": 2,
@@ -169,7 +169,7 @@
    "speakers": [
     118
    ],
-   "en": "I will not surrender the Throne Unit...!",
+   "en": "Тронную машину я не отдам!..",
    "refs": [
     {
      "line": 2,
@@ -192,7 +192,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I will not surrender the Throne Unit...!"
   },
   {
    "id": 3,
@@ -201,7 +201,7 @@
    "speakers": [
     118
    ],
-   "en": "Make haste, Granteed.../　Become my sword, for now...!",
+   "en": "Вперёд, Грантид.../　Стань же сейчас моим мечом!..",
    "refs": [
     {
      "line": 3,
@@ -224,7 +224,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Make haste, Granteed.../　Become my sword, for now...!"
   },
   {
    "id": 4,
@@ -233,7 +233,7 @@
    "speakers": [
     118
    ],
-   "en": "Now!",
+   "en": "Итак!",
    "refs": [
     {
      "line": 4,
@@ -256,7 +256,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Now!"
   },
   {
    "id": 5,
@@ -265,7 +265,7 @@
    "speakers": [
     118
    ],
-   "en": "Finger Cleave!",
+   "en": "Пальцевый разруб!",
    "refs": [
     {
      "line": 5,
@@ -306,7 +306,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Finger Cleave!"
   },
   {
    "id": 6,
@@ -315,7 +315,7 @@
    "speakers": [
     118
    ],
-   "en": "One more strike!",
+   "en": "Ещё удар!",
    "refs": [
     {
      "line": 8,
@@ -410,7 +410,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "One more strike!"
   },
   {
    "id": 7,
@@ -419,7 +419,7 @@
    "speakers": [
     118
    ],
-   "en": "Go!",
+   "en": "Вперёд!",
    "refs": [
     {
      "line": 10,
@@ -460,7 +460,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Go!"
   },
   {
    "id": 8,
@@ -469,7 +469,7 @@
    "speakers": [
     118
    ],
-   "en": "All who bar the way of Granteed and me.../　Sink into the darkness of Voda...!",
+   "en": "Всякий, кто преградит путь мне и Грантиду.../　канет во тьму Воды!..",
    "refs": [
     {
      "line": 11,
@@ -492,7 +492,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All who bar the way of Granteed and me.../　Sink into the darkness of Voda...!"
   },
   {
    "id": 9,
@@ -501,7 +501,7 @@
    "speakers": [
     112
    ],
-   "en": "D-Dad...?",
+   "en": "О-отец?..",
    "refs": [
     {
      "line": 12,
@@ -542,7 +542,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "D-Dad...?"
   },
   {
    "id": 10,
@@ -551,7 +551,7 @@
    "speakers": [
     118
    ],
-   "en": "I cannot... fall yet...!",
+   "en": "Я ещё... не могу пасть!..",
    "refs": [
     {
      "line": 13,
@@ -574,7 +574,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I cannot... fall yet...!"
   },
   {
    "id": 11,
@@ -583,7 +583,7 @@
    "speakers": [
     112
    ],
-   "en": "Fall...? Dad?!",
+   "en": "Пасть говоришь?.. Отец?!",
    "refs": [
     {
      "line": 14,
@@ -606,7 +606,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Fall...? Dad?!"
   },
   {
    "id": 12,
@@ -615,7 +615,7 @@
    "speakers": [
     118
    ],
-   "en": "Touya... Watch your father's battle to the very end...",
+   "en": "Тоя... Смотри на битву отца до самого конца...",
    "refs": [
     {
      "line": 15,
@@ -638,7 +638,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Touya... Watch your father's battle to the very end..."
   },
   {
    "id": 13,
@@ -647,7 +647,7 @@
    "speakers": [
     112
    ],
-   "en": "Dad, this is crazy!",
+   "en": "Отец, это безумие!",
    "refs": [
     {
      "line": 16,
@@ -670,7 +670,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Dad, this is crazy!"
   },
   {
    "id": 14,
@@ -679,7 +679,7 @@
    "speakers": [
     112
    ],
-   "en": "H-Here it comes! Waaah!",
+   "en": "Л-летит! Уааа!",
    "refs": [
     {
      "line": 17,
@@ -702,7 +702,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "H-Here it comes! Waaah!"
   },
   {
    "id": 15,
@@ -711,7 +711,7 @@
    "speakers": [
     118
    ],
-   "en": "Do not close your eyes, Touya!/　Watch this battle... your father's battle, closely!",
+   "en": "Не закрывай глаза, Тоя!/　Смотри на эту битву... на битву отца!",
    "refs": [
     {
      "line": 18,
@@ -734,7 +734,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Do not close your eyes, Touya!/　Watch this battle... your father's battle, closely!"
   },
   {
    "id": 16,
@@ -743,7 +743,7 @@
    "speakers": [
     112
    ],
-   "en": "Dad, we can't take any more!",
+   "en": "Отец, ты больше не выдержишь!",
    "refs": [
     {
      "line": 19,
@@ -766,7 +766,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Dad, we can't take any more!"
   },
   {
    "id": 17,
@@ -775,7 +775,7 @@
    "speakers": [
     118
    ],
-   "en": "Never mind me... Watch a knight's battle in silence!",
+   "en": "Не обращай внимания.../　Смотри молча, как бьётся рыцарь!",
    "refs": [
     {
      "line": 20,
@@ -798,7 +798,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Never mind me... Watch a knight's battle in silence!"
   },
   {
    "id": 18,
@@ -807,7 +807,7 @@
    "speakers": [
     112
    ],
-   "en": "D-Dad, why...",
+   "en": "О-отец, почему...",
    "refs": [
     {
      "line": 21,
@@ -830,7 +830,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "D-Dad, why..."
   },
   {
    "id": 19,
@@ -839,7 +839,7 @@
    "speakers": [
     118
    ],
-   "en": "Kill, or be killed./　That is what battle is...",
+   "en": "Не ударишь ты — ударят тебя./　Такова битва...",
    "refs": [
     {
      "line": 22,
@@ -862,7 +862,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Kill, or be killed./　That is what battle is..."
   },
   {
    "id": 20,
@@ -871,7 +871,7 @@
    "speakers": [
     118
    ],
-   "en": "Remember this, Touya./　You must never let a chance to strike back slip by...",
+   "en": "Запомни, Тоя./　Никогда не упускай случая нанести ответный удар...",
    "refs": [
     {
      "line": 23,
@@ -894,7 +894,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Remember this, Touya./　You must never let a chance to strike back slip by..."
   },
   {
    "id": 21,
@@ -903,7 +903,7 @@
    "speakers": [
     112
    ],
-   "en": "Dad...",
+   "en": "Отец...",
    "refs": [
     {
      "line": 24,
@@ -944,7 +944,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Dad..."
   },
   {
    "id": 22,
@@ -953,7 +953,7 @@
    "speakers": [
     118
    ],
-   "en": "So-Des.../　I will not be struck down here by the likes of you.",
+   "en": "Со-Дес.../　Не тебе меня здесь сразить.",
    "refs": [
     {
      "line": 25,
@@ -976,7 +976,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "So-Des.../　I will not be struck down here by the likes of you."
   },
   {
    "id": 23,
@@ -985,7 +985,7 @@
    "speakers": [
     112
    ],
-   "en": "So-Des...?",
+   "en": "Со-Дес?..",
    "refs": [
     {
      "line": 26,
@@ -1008,7 +1008,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "So-Des...?"
   },
   {
    "id": 24,
@@ -1017,7 +1017,7 @@
    "speakers": [
     112
    ],
-   "en": "What's with that guy?!",
+   "en": "Да кто он такой?!",
    "refs": [
     {
      "line": 27,
@@ -1040,7 +1040,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What's with that guy?!"
   },
   {
    "id": 25,
@@ -1049,7 +1049,7 @@
    "speakers": [
     118
    ],
-   "en": "There is no time to explain now!",
+   "en": "Сейчас нет времени объяснять!",
    "refs": [
     {
      "line": 28,
@@ -1072,7 +1072,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "There is no time to explain now!"
   },
   {
    "id": 26,
@@ -1081,7 +1081,7 @@
    "speakers": [
     118
    ],
-   "en": "Wretch, begone!",
+   "en": "Сгинь, негодяй!",
    "refs": [
     {
      "line": 29,
@@ -1104,7 +1104,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Wretch, begone!"
   },
   {
    "id": 27,
@@ -1113,7 +1113,7 @@
    "speakers": [
     118
    ],
-   "en": "Fiend!",
+   "en": "Мерзавец!",
    "refs": [
     {
      "line": 30,
@@ -1136,7 +1136,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Fiend!"
   },
   {
    "id": 28,
@@ -1145,7 +1145,7 @@
    "speakers": [
     118
    ],
-   "en": "If you stand in my way...!",
+   "en": "Если встанешь у меня на пути!..",
    "refs": [
     {
      "line": 31,
@@ -1168,7 +1168,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If you stand in my way...!"
   },
   {
    "id": 29,
@@ -1177,7 +1177,7 @@
    "speakers": [
     118
    ],
-   "en": "You still come, even before this Throne Unit...",
+   "en": "И всё же идёшь на Тронную машину...",
    "refs": [
     {
      "line": 32,
@@ -1200,7 +1200,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You still come, even before this Throne Unit..."
   },
   {
    "id": 30,
@@ -1209,7 +1209,7 @@
    "speakers": [
     118
    ],
-   "en": "I... have something I must do...!",
+   "en": "Я... должен кое-что сделать!..",
    "refs": [
     {
      "line": 33,
@@ -1232,7 +1232,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I... have something I must do...!"
   },
   {
    "id": 31,
@@ -1241,7 +1241,7 @@
    "speakers": [
     118
    ],
-   "en": "I-I have failed...!!",
+   "en": "П-проклятье!..",
    "refs": [
     {
      "line": 34,
@@ -1264,7 +1264,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I-I have failed...!!"
   },
   {
    "id": 32,
@@ -1273,7 +1273,7 @@
    "speakers": [
     118
    ],
-   "en": "I-I cannot let the Throne Unit take any more damage...!",
+   "en": "Н-нельзя, чтобы Тронная машина/　пострадала ещё сильнее!..",
    "refs": [
     {
      "line": 35,
@@ -1296,7 +1296,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I-I cannot let the Throne Unit take any more damage...!"
   },
   {
    "id": 33,
@@ -1305,7 +1305,7 @@
    "speakers": [
     118
    ],
-   "en": "I cannot let it end yet...!",
+   "en": "Ещё рано заканчивать!..",
    "refs": [
     {
      "line": 36,
@@ -1328,7 +1328,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I cannot let it end yet...!"
   },
   {
    "id": 34,
@@ -1337,7 +1337,7 @@
    "speakers": [
     118
    ],
-   "en": "Even if I am drained of all my strength, I...!",
+   "en": "Пусть даже силы иссякнут, я!..",
    "refs": [
     {
      "line": 37,
@@ -1360,7 +1360,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Even if I am drained of all my strength, I...!"
   },
   {
    "id": 35,
@@ -1369,7 +1369,7 @@
    "speakers": [
     118
    ],
-   "en": "...You've improved, Al-Van.",
+   "en": "...Ты стал сильнее, Ал-Ван.",
    "refs": [
     {
      "line": 38,
@@ -1428,7 +1428,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...You've improved, Al-Van."
   },
   {
    "id": 36,
@@ -1437,7 +1437,7 @@
    "speakers": [
     118
    ],
-   "en": "A-A blunder! Touya, are you all right?!",
+   "en": "П-просчёт! Тоя, ты цел?!",
    "refs": [
     {
      "line": 39,
@@ -1460,7 +1460,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A-A blunder! Touya, are you all right?!"
   },
   {
    "id": 37,
@@ -1469,7 +1469,7 @@
    "speakers": [
     112
    ],
-   "en": "Ugh... Uuugh...!",
+   "en": "У... у-у!..",
    "refs": [
     {
      "line": 40,
@@ -1492,7 +1492,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ugh... Uuugh...!"
   },
   {
    "id": 38,
@@ -1501,7 +1501,7 @@
    "speakers": [
     118
    ],
-   "en": "I-I cannot be brought down...!/　Fureim, grant me your power...!",
+   "en": "М-мне нельзя пасть!../　Фьюрейм, даруй мне силу!..",
    "refs": [
     {
      "line": 41,
@@ -1524,7 +1524,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I-I cannot be brought down...!/　Fureim, grant me your power...!"
   },
   {
    "id": 39,
@@ -1533,7 +1533,7 @@
    "speakers": [
     112
    ],
-   "en": "Dad, we've gotta get out of here!",
+   "en": "Отец, надо бежать!",
    "refs": [
     {
      "line": 42,
@@ -1556,7 +1556,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Dad, we've gotta get out of here!"
   },
   {
    "id": 40,
@@ -1565,7 +1565,7 @@
    "speakers": [
     112
    ],
-   "en": "A-Are we done for?! Dad!!",
+   "en": "Н-нас собьют?! Отец!",
    "refs": [
     {
      "line": 43,
@@ -1588,7 +1588,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A-Are we done for?! Dad!!"
   },
   {
    "id": 41,
@@ -1597,7 +1597,7 @@
    "speakers": [
     118
    ],
-   "en": "Kh, ugh, So-Des, curse you...!",
+   "en": "Кх, у-ух, Со-Дес, будь ты проклят!..",
    "refs": [
     {
      "line": 44,
@@ -1620,7 +1620,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Kh, ugh, So-Des, curse you...!"
   },
   {
    "id": 42,
@@ -1629,7 +1629,7 @@
    "speakers": [
     118
    ],
-   "en": "Agent... I will let you go no further...!",
+   "en": "Лазутчик... Дальше я тебя не пущу!..",
    "refs": [
     {
      "line": 45,
@@ -1670,7 +1670,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Agent... I will let you go no further...!"
   },
   {
    "id": 43,
@@ -1679,7 +1679,7 @@
    "speakers": [
     118
    ],
-   "en": "Kh, to think I couldn't dodge that...",
+   "en": "Кх, не увернуться от такого...",
    "refs": [
     {
      "line": 47,
@@ -1702,7 +1702,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Kh, to think I couldn't dodge that..."
   },
   {
    "id": 44,
@@ -1711,7 +1711,7 @@
    "speakers": [
     118
    ],
-   "en": "Things never go as one wishes...",
+   "en": "Всё идёт не так, как хотелось бы...",
    "refs": [
     {
      "line": 48,
@@ -1734,7 +1734,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Things never go as one wishes..."
   },
   {
    "id": 45,
@@ -1743,7 +1743,7 @@
    "speakers": [
     118
    ],
-   "en": "I cannot stop here...!",
+   "en": "Здесь мне нельзя останавливаться!..",
    "refs": [
     {
      "line": 49,
@@ -1766,7 +1766,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I cannot stop here...!"
   },
   {
    "id": 46,
@@ -1775,7 +1775,7 @@
    "speakers": [
     112
    ],
-   "en": "Dad, a-are you okay?!",
+   "en": "Отец, т-ты цел?!",
    "refs": [
     {
      "line": 51,
@@ -1798,7 +1798,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Dad, a-are you okay?!"
   },
   {
    "id": 47,
@@ -1807,7 +1807,7 @@
    "speakers": [
     118
    ],
-   "en": "Do not worry... I will not fall.",
+   "en": "Не тревожься... Меня не одолеть.",
    "refs": [
     {
      "line": 52,
@@ -1830,7 +1830,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Do not worry... I will not fall."
   },
   {
    "id": 48,
@@ -1839,7 +1839,7 @@
    "speakers": [
     118
    ],
-   "en": "Are you unharmed, Touya...?!",
+   "en": "Ты цел, Тоя?!..",
    "refs": [
     {
      "line": 53,
@@ -1862,7 +1862,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Are you unharmed, Touya...?!"
   },
   {
    "id": 49,
@@ -1871,7 +1871,7 @@
    "speakers": [
     112
    ],
-   "en": "Y-Yeah... I'm fine, but...",
+   "en": "Д-да... у меня всё в порядке, но...",
    "refs": [
     {
      "line": 54,
@@ -1894,7 +1894,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Y-Yeah... I'm fine, but..."
   },
   {
    "id": 50,
@@ -1903,7 +1903,7 @@
    "speakers": [
     112
    ],
-   "en": "D-Did they get us?! Dad!!",
+   "en": "Т-тебя подбили?! Отец!",
    "refs": [
     {
      "line": 55,
@@ -1926,7 +1926,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "D-Did they get us?! Dad!!"
   },
   {
    "id": 51,
@@ -1935,7 +1935,7 @@
    "speakers": [
     118
    ],
-   "en": "Calm yourself, Touya... I will protect you...!",
+   "en": "Не паникуй, Тоя... Я тебя защищу!..",
    "refs": [
     {
      "line": 56,
@@ -1958,7 +1958,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Calm yourself, Touya... I will protect you...!"
   },
   {
    "id": 52,
@@ -1967,7 +1967,7 @@
    "speakers": [
     118
    ],
-   "en": "Do you mean to toy with me...?!",
+   "en": "Решил поиграть со мной?!..",
    "refs": [
     {
      "line": 57,
@@ -1990,7 +1990,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Do you mean to toy with me...?!"
   },
   {
    "id": 53,
@@ -1999,7 +1999,7 @@
    "speakers": [
     118
    ],
-   "en": "Kh, Agent...! My son is here too./　I cannot let you go any further...!",
+   "en": "Кх, лазутчик!.. Здесь мой сын,/　дальше я тебя не пущу!..",
    "refs": [
     {
      "line": 58,
@@ -2022,7 +2022,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Kh, Agent...! My son is here too./　I cannot let you go any further...!"
   },
   {
    "id": 54,
@@ -2031,7 +2031,7 @@
    "speakers": [
     112
    ],
-   "en": "D-Dad...",
+   "en": "О-отец...",
    "refs": [
     {
      "line": 59,
@@ -2054,7 +2054,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "D-Dad..."
   },
   {
    "id": 55,
@@ -2063,7 +2063,7 @@
    "speakers": [
     118
    ],
-   "en": "I could not evade it completely...!",
+   "en": "Не увернулся полностью!..",
    "refs": [
     {
      "line": 60,
@@ -2104,7 +2104,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I could not evade it completely...!"
   },
   {
    "id": 56,
@@ -2113,7 +2113,7 @@
    "speakers": [
     118
    ],
-   "en": "My reaction speed is dropping...!",
+   "en": "Скорость реакции падает!..",
    "refs": [
     {
      "line": 61,
@@ -2136,7 +2136,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "My reaction speed is dropping...!"
   },
   {
    "id": 57,
@@ -2145,7 +2145,7 @@
    "speakers": [
     118
    ],
-   "en": "Kh, ugh...!",
+   "en": "Кх, у-у!..",
    "refs": [
     {
      "line": 62,
@@ -2168,7 +2168,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Kh, ugh...!"
   },
   {
    "id": 58,
@@ -2177,7 +2177,7 @@
    "speakers": [
     118
    ],
-   "en": "Such attacks will not work on the Throne Unit.",
+   "en": "На Тронную машину такие атаки не действуют.",
    "refs": [
     {
      "line": 64,
@@ -2200,7 +2200,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Such attacks will not work on the Throne Unit."
   },
   {
    "id": 59,
@@ -2209,7 +2209,7 @@
    "speakers": [
     112
    ],
-   "en": "What the heck is a Throne Unit...?",
+   "en": "Тронная машина... что это вообще...",
    "refs": [
     {
      "line": 65,
@@ -2232,7 +2232,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What the heck is a Throne Unit...?"
   },
   {
    "id": 60,
@@ -2241,7 +2241,7 @@
    "speakers": [
     118
    ],
-   "en": "It hit me... How disgraceful...",
+   "en": "Всё-таки попали... Какой позор...",
    "refs": [
     {
      "line": 66,
@@ -2264,7 +2264,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It hit me... How disgraceful..."
   },
   {
    "id": 61,
@@ -2273,7 +2273,7 @@
    "speakers": [
     112
    ],
-   "en": "W-We got hit?! Dad!",
+   "en": "П-попали?! Отец!",
    "refs": [
     {
      "line": 68,
@@ -2296,7 +2296,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "W-We got hit?! Dad!"
   },
   {
    "id": 62,
@@ -2305,7 +2305,7 @@
    "speakers": [
     118
    ],
-   "en": "Do not worry.../　Granteed will not fall to this much.",
+   "en": "Не волнуйся.../　От такого Грантид не падёт.",
    "refs": [
     {
      "line": 69,
@@ -2328,7 +2328,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Do not worry.../　Granteed will not fall to this much."
   },
   {
    "id": 63,
@@ -2337,7 +2337,7 @@
    "speakers": [
     118
    ],
-   "en": "To think an Agent could land a blow on me...",
+   "en": "Чтобы лазутчик сумел по мне попасть...",
    "refs": [
     {
      "line": 70,
@@ -2378,7 +2378,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "To think an Agent could land a blow on me..."
   },
   {
    "id": 64,
@@ -2387,7 +2387,7 @@
    "speakers": [
     118
    ],
-   "en": "It will not hit...",
+   "en": "Не попадёшь...",
    "refs": [
     {
      "line": 72,
@@ -2446,7 +2446,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It will not hit..."
   },
   {
    "id": 65,
@@ -2455,7 +2455,7 @@
    "speakers": [
     118
    ],
-   "en": "Even as I am now... I can manage this much...",
+   "en": "Даже в нынешнем состоянии... на это я способен...",
    "refs": [
     {
      "line": 73,
@@ -2478,7 +2478,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Even as I am now... I can manage this much..."
   },
   {
    "id": 66,
@@ -2487,7 +2487,7 @@
    "speakers": [
     118
    ],
-   "en": "I will not allow it...!",
+   "en": "Не позволю!..",
    "refs": [
     {
      "line": 74,
@@ -2528,7 +2528,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I will not allow it...!"
   },
   {
    "id": 67,
@@ -2537,7 +2537,7 @@
    "speakers": [
     112
    ],
-   "en": "Whoa!?",
+   "en": "Уааа?!",
    "refs": [
     {
      "line": 75,
@@ -2560,7 +2560,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Whoa!?"
   },
   {
    "id": 68,
@@ -2569,7 +2569,7 @@
    "speakers": [
     118
    ],
-   "en": "It's all right, Touya. It will not hit us.",
+   "en": "Всё хорошо, Тоя. В нас не попадут.",
    "refs": [
     {
      "line": 76,
@@ -2592,7 +2592,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It's all right, Touya. It will not hit us."
   },
   {
    "id": 69,
@@ -2601,7 +2601,7 @@
    "speakers": [
     118
    ],
-   "en": "It is useless, Agent...",
+   "en": "Бесполезно, лазутчик...",
    "refs": [
     {
      "line": 77,
@@ -2678,7 +2678,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It is useless, Agent..."
   },
   {
    "id": 70,
@@ -2687,7 +2687,7 @@
    "speakers": [
     118
    ],
-   "en": "Dodged it. Touya, are you unharmed?",
+   "en": "Увернулись. Тоя, ты цел?",
    "refs": [
     {
      "line": 80,
@@ -2710,7 +2710,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Dodged it. Touya, are you unharmed?"
   },
   {
    "id": 71,
@@ -2719,7 +2719,7 @@
    "speakers": [
     112
    ],
-   "en": "Y-Yeah...",
+   "en": "Д-да...",
    "refs": [
     {
      "line": 81,
@@ -2742,7 +2742,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Y-Yeah..."
   },
   {
    "id": 72,
@@ -2751,7 +2751,7 @@
    "speakers": [
     118
    ],
-   "en": "Remember this, Touya./　In battle, you must read your opponent's next move.",
+   "en": "Запомни, Тоя./　В бою нужно предугадывать следующий ход врага.",
    "refs": [
     {
      "line": 82,
@@ -2774,7 +2774,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Remember this, Touya./　In battle, you must read your opponent's next move."
   },
   {
    "id": 73,
@@ -2783,7 +2783,7 @@
    "speakers": [
     118
    ],
-   "en": "That attack will not work...",
+   "en": "Эта атака не пройдёт...",
    "refs": [
     {
      "line": 87,
@@ -2824,7 +2824,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That attack will not work..."
   },
   {
    "id": 74,
@@ -2833,7 +2833,7 @@
    "speakers": [
     118
    ],
-   "en": "Futile...",
+   "en": "Тщетно...",
    "refs": [
     {
      "line": 88,
@@ -2874,7 +2874,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Futile..."
   },
   {
    "id": 75,
@@ -2883,7 +2883,7 @@
    "speakers": [
     118
    ],
-   "en": "Kh, at this rate...!",
+   "en": "Кх, так дело не пойдёт!..",
    "refs": [
     {
      "line": 93,
@@ -2924,7 +2924,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Kh, at this rate...!"
   },
   {
    "id": 76,
@@ -2933,7 +2933,7 @@
    "speakers": [
     118
    ],
-   "en": "They've seen through our range...!",
+   "en": "Разгадали нашу дальность!..",
    "refs": [
     {
      "line": 94,
@@ -2956,7 +2956,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "They've seen through our range...!"
   },
   {
    "id": 77,
@@ -2965,7 +2965,7 @@
    "speakers": [
     118
    ],
-   "en": "Let me lend a hand...!",
+   "en": "Я помогу!..",
    "refs": [
     {
      "line": 96,
@@ -2988,7 +2988,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Let me lend a hand...!"
   },
   {
    "id": 78,
@@ -2997,7 +2997,7 @@
    "speakers": [
     118
    ],
-   "en": "Leave this to me...!",
+   "en": "Предоставь это мне!..",
    "refs": [
     {
      "line": 97,
@@ -3020,7 +3020,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Leave this to me...!"
   },
   {
    "id": 79,
@@ -3029,7 +3029,7 @@
    "speakers": [
     118
    ],
-   "en": "Take this blow!",
+   "en": "Прими удар!",
    "refs": [
     {
      "line": 103,
@@ -3106,7 +3106,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take this blow!"
   },
   {
    "id": 80,
@@ -3115,7 +3115,7 @@
    "speakers": [
     118
    ],
-   "en": "Take this!",
+   "en": "Вот тебе!",
    "refs": [
     {
      "line": 104,
@@ -3192,7 +3192,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take this!"
   },
   {
    "id": 81,
@@ -3201,7 +3201,7 @@
    "speakers": [
     118
    ],
-   "en": "There!",
+   "en": "Вот ты где!",
    "refs": [
     {
      "line": 107,
@@ -3224,7 +3224,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "There!"
   },
   {
    "id": 82,
@@ -3233,7 +3233,7 @@
    "speakers": [
     118
    ],
-   "en": "Orgone Blaster!",
+   "en": "Оргонный бластер!",
    "refs": [
     {
      "line": 108,
@@ -3274,7 +3274,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Orgone Blaster!"
   },
   {
    "id": 83,
@@ -3283,7 +3283,7 @@
    "speakers": [
     118
    ],
-   "en": "With the Orgone Blaster...",
+   "en": "Оргонным бластером...",
    "refs": [
     {
      "line": 110,
@@ -3306,7 +3306,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "With the Orgone Blaster..."
   },
   {
    "id": 84,
@@ -3315,7 +3315,7 @@
    "speakers": [
     118
    ],
-   "en": "With Finger Cleave...!",
+   "en": "Пальцевым разрубом!..",
    "refs": [
     {
      "line": 113,
@@ -3356,7 +3356,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "With Finger Cleave...!"
   },
   {
    "id": 85,
@@ -3365,7 +3365,7 @@
    "speakers": [
     118
    ],
-   "en": "Here I go...!",
+   "en": "Иду!..",
    "refs": [
     {
      "line": 115,
@@ -3406,7 +3406,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Here I go...!"
   },
   {
    "id": 86,
@@ -3415,7 +3415,7 @@
    "speakers": [
     118
    ],
-   "en": "Hah!",
+   "en": "Ха!",
    "refs": [
     {
      "line": 117,
@@ -3456,7 +3456,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hah!"
   },
   {
    "id": 87,
@@ -3465,7 +3465,7 @@
    "speakers": [
     118
    ],
-   "en": "Right through!",
+   "en": "Насквозь!",
    "refs": [
     {
      "line": 124,
@@ -3488,7 +3488,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Right through!"
   }
  ]
 }

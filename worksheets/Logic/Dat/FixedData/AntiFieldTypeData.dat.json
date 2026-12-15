@@ -81,10 +81,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Nullify",
+   "en": "Отмена",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 2,
@@ -103,10 +102,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Pierce",
+   "en": "Пробой",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 3,
@@ -125,10 +123,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Weaken",
+   "en": "Ослабление",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   }
  ],
  "inline_strings": []

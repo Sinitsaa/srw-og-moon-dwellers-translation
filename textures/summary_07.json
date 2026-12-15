@@ -29,39 +29,39 @@
   {
    "x": 5,
    "y": 6,
-   "text": "● There are 3 {o|weapon types}:"
+   "text": "● Есть 3 {o|категории оружия}:"
   },
   {
    "x": 28,
    "y": 44,
-   "text": "{G|Normal Attack Weapons} {i:n}"
+   "text": "{G|Оружие обычной атаки} {i:n}"
   },
   {
    "x": 28,
    "y": 70,
-   "text": "• Mainly used in Normal Attacks. They damage 1 machine in the target unit.",
+   "text": "• В основном для обычной атаки. Наносит урон 1 машине в отряде цели.",
    "h": 48
   },
   {
    "x": 28,
    "y": 122,
-   "text": "{G|ALL Attack Weapons} {i:all}"
+   "text": "{G|Оружие атаки по всем} {i:all}"
   },
   {
    "x": 28,
    "y": 148,
-   "text": "• Mainly used in ALL Attacks. They damage 1 target unit. If the target is a Twin Unit, both machines take damage at once.",
+   "text": "• В основном для атаки по всем. Бьёт по 1 отряду цели; если это пара, урон получают сразу обе машины.",
    "h": 72
   },
   {
    "x": 28,
    "y": 226,
-   "text": "{G|MAP Weapons} {i:map}"
+   "text": "{G|MAP-оружие} {i:map}"
   },
   {
    "x": 28,
    "y": 252,
-   "text": "• MAP Weapons damage every unit in their attack area, allies included. MAP Weapons with Friend/Foe ID hit only enemy units.",
+   "text": "• Наносит урон всем отрядам в области атаки, включая союзников. MAP-оружие с режимом «Свой/чужой» бьёт только по врагам.",
    "h": 72
   }
  ]

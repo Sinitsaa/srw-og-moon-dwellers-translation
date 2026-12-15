@@ -23,19 +23,19 @@
   {
    "x": 5,
    "y": 6,
-   "text": "● The {o|\"Suspend Save\"} general command saves your progress on the map.",
+   "text": "● Общая команда {o|«Быстрое сохранение»} сохраняет ход игры на карте.",
    "h": 50
   },
   {
    "x": 5,
    "y": 70,
-   "text": "● Choosing {o|\"CONTINUE\"} on the title screen returns you to the state saved with {o|\"Suspend Save\"}.",
+   "text": "● Пункт {o|«ПРОДОЛЖИТЬ»} на титульном экране возвращает к состоянию, записанному {o|«Быстрым сохранением»}.",
    "h": 50
   },
   {
    "x": 5,
    "y": 132,
-   "text": "● Press {i:combo} at the same time to soft reset. If you keep holding {i:start}, the title screen is skipped and the title's {o|\"CONTINUE\"} command runs automatically. This is called {o|Quick Continue}.",
+   "text": "● Одновременное нажатие {i:combo} выполняет программный сброс. Если удерживать {i:start}, титульный экран пропускается и автоматически выбирается {o|«ПРОДОЛЖИТЬ»}. Это {o|быстрое продолжение}.",
    "h": 80
   }
  ]

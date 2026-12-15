@@ -15,7 +15,7 @@
    "speakers": [
     22
    ],
-   "en": "I'll control you, Endlich Geist!",
+   "en": "Я возьму тебя под контроль, Эндлих Гайст!",
    "refs": [
     {
      "line": 0,
@@ -92,7 +92,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll control you, Endlich Geist!"
   },
   {
    "id": 1,
@@ -101,7 +101,7 @@
    "speakers": [
     22
    ],
-   "en": "I... will live!",
+   "en": "Я... буду жить!",
    "refs": [
     {
      "line": 1,
@@ -178,7 +178,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I... will live!"
   },
   {
    "id": 2,
@@ -187,7 +187,7 @@
    "speakers": [
     22
    ],
-   "en": "Obey me, Endlich Geist!",
+   "en": "Подчинись мне, Эндлих Гайст!",
    "refs": [
     {
      "line": 2,
@@ -246,7 +246,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obey me, Endlich Geist!"
   },
   {
    "id": 3,
@@ -255,7 +255,7 @@
    "speakers": [
     22
    ],
-   "en": "I'll overcome this cursed fate!",
+   "en": "Я преодолею проклятую судьбу!",
    "refs": [
     {
      "line": 3,
@@ -332,7 +332,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll overcome this cursed fate!"
   },
   {
    "id": 4,
@@ -341,7 +341,7 @@
    "speakers": [
     22
    ],
-   "en": "I'll eliminate anything that stands in my way!",
+   "en": "Я устраню всё, что встанет на моём пути!",
    "refs": [
     {
      "line": 4,
@@ -400,7 +400,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll eliminate anything that stands in my way!"
   },
   {
    "id": 5,
@@ -409,7 +409,7 @@
    "speakers": [
     22
    ],
-   "en": "XN-L.../　I have no intention of sitting and waiting to die!",
+   "en": "XN-L.../　Я не собираюсь покорно ждать смерти!",
    "refs": [
     {
      "line": 5,
@@ -432,7 +432,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "XN-L.../　I have no intention of sitting and waiting to die!"
   },
   {
    "id": 6,
@@ -441,7 +441,7 @@
    "speakers": [
     22
    ],
-   "en": "I'm the one who has to erase you!",
+   "en": "Я должен уничтожить вас!",
    "refs": [
     {
      "line": 6,
@@ -464,7 +464,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'm the one who has to erase you!"
   },
   {
    "id": 7,
@@ -473,7 +473,7 @@
    "speakers": [
     22
    ],
-   "en": "You won't escape!",
+   "en": "Не уйдёшь!",
    "refs": [
     {
      "line": 7,
@@ -496,7 +496,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You won't escape!"
   },
   {
    "id": 8,
@@ -505,7 +505,7 @@
    "speakers": [
     22
    ],
-   "en": "You're still in my range!",
+   "en": "Ты ещё в зоне моего огня!",
    "refs": [
     {
      "line": 8,
@@ -528,7 +528,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You're still in my range!"
   },
   {
    "id": 9,
@@ -537,7 +537,7 @@
    "speakers": [
     22
    ],
-   "en": "You're not getting away!",
+   "en": "Не дам тебе ускользнуть!",
    "refs": [
     {
      "line": 9,
@@ -560,7 +560,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You're not getting away!"
   },
   {
    "id": 10,
@@ -569,7 +569,7 @@
    "speakers": [
     22
    ],
-   "en": "Ngh, the Endlich Geist...!!",
+   "en": "Гх, Эндлих Гайст!..",
    "refs": [
     {
      "line": 10,
@@ -592,7 +592,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh, the Endlich Geist...!!"
   },
   {
    "id": 11,
@@ -601,7 +601,7 @@
    "speakers": [
     22
    ],
-   "en": "I'll change my fate with my own hands!",
+   "en": "Я изменю судьбу собственными руками!",
    "refs": [
     {
      "line": 11,
@@ -624,7 +624,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll change my fate with my own hands!"
   },
   {
    "id": 12,
@@ -633,7 +633,7 @@
    "speakers": [
     22
    ],
-   "en": "I have no intention of ending here!",
+   "en": "Я не собираюсь закончить всё здесь!",
    "refs": [
     {
      "line": 12,
@@ -656,7 +656,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have no intention of ending here!"
   },
   {
    "id": 13,
@@ -665,7 +665,7 @@
    "speakers": [
     22
    ],
-   "en": "What's wrong, Endlich Geist!/　Turn this around!",
+   "en": "Что с тобой, Эндлих Гайст?!/　Переломи ход боя!",
    "refs": [
     {
      "line": 13,
@@ -688,7 +688,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What's wrong, Endlich Geist!/　Turn this around!"
   },
   {
    "id": 14,
@@ -697,7 +697,7 @@
    "speakers": [
     22
    ],
-   "en": "I will live...! By wiping you out!",
+   "en": "Я буду жить!.. Уничтожив вас!",
    "refs": [
     {
      "line": 14,
@@ -720,7 +720,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I will live...! By wiping you out!"
   },
   {
    "id": 15,
@@ -729,7 +729,7 @@
    "speakers": [
     22
    ],
-   "en": "No abnormalities in the Fau Kern... I can control it.",
+   "en": "Фау Керн в норме... Я могу им управлять.",
    "refs": [
     {
      "line": 15,
@@ -752,7 +752,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "No abnormalities in the Fau Kern... I can control it."
   },
   {
    "id": 16,
@@ -761,7 +761,7 @@
    "speakers": [
     22
    ],
-   "en": "...I can't afford to waste time.",
+   "en": "...Нельзя терять время.",
    "refs": [
     {
      "line": 16,
@@ -784,7 +784,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...I can't afford to waste time."
   },
   {
    "id": 17,
@@ -793,7 +793,7 @@
    "speakers": [
     22
    ],
-   "en": "That won't reach my life.",
+   "en": "Этим ты меня не убьёшь.",
    "refs": [
     {
      "line": 17,
@@ -816,7 +816,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That won't reach my life."
   },
   {
    "id": 18,
@@ -825,7 +825,7 @@
    "speakers": [
     22
    ],
-   "en": "...Everything has an end./　XN-L, you're no exception.",
+   "en": "...Всему приходит конец./　XN-L, ты не исключение.",
    "refs": [
     {
      "line": 18,
@@ -848,7 +848,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...Everything has an end./　XN-L, you're no exception."
   },
   {
    "id": 19,
@@ -857,7 +857,7 @@
    "speakers": [
     22
    ],
-   "en": "Come at me... I'll erase you all.",
+   "en": "Нападайте на меня... Я уничтожу вас всех.",
    "refs": [
     {
      "line": 19,
@@ -880,7 +880,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Come at me... I'll erase you all."
   },
   {
    "id": 20,
@@ -889,7 +889,7 @@
    "speakers": [
     22
    ],
-   "en": "Tch, I never meant to activate them...!",
+   "en": "Тц, я не собирался их активировать!..",
    "refs": [
     {
      "line": 20,
@@ -912,7 +912,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Tch, I never meant to activate them...!"
   },
   {
    "id": 21,
@@ -921,7 +921,7 @@
    "speakers": [
     22
    ],
-   "en": "A wound like this can be repaired in no time.",
+   "en": "Такую рану можно быстро залечить.",
    "refs": [
     {
      "line": 21,
@@ -962,7 +962,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A wound like this can be repaired in no time."
   },
   {
    "id": 22,
@@ -971,7 +971,7 @@
    "speakers": [
     22
    ],
-   "en": "You think that'll stop the Endlich Geist?",
+   "en": "Хочешь этим остановить Эндлих Гайст?",
    "refs": [
     {
      "line": 22,
@@ -1012,7 +1012,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You think that'll stop the Endlich Geist?"
   },
   {
    "id": 23,
@@ -1021,7 +1021,7 @@
    "speakers": [
     22
    ],
-   "en": "Hmph, feeble.",
+   "en": "Хм, слабо.",
    "refs": [
     {
      "line": 23,
@@ -1062,7 +1062,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Hmph, feeble."
   },
   {
    "id": 24,
@@ -1071,7 +1071,7 @@
    "speakers": [
     22
    ],
-   "en": "My life is not something you can control.",
+   "en": "Тебе не дано распоряжаться моей жизнью.",
    "refs": [
     {
      "line": 24,
@@ -1094,7 +1094,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "My life is not something you can control."
   },
   {
    "id": 25,
@@ -1103,7 +1103,7 @@
    "speakers": [
     22
    ],
-   "en": "That's right, I'm your enemy.",
+   "en": "Верно, я ваш враг.",
    "refs": [
     {
      "line": 25,
@@ -1126,7 +1126,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That's right, I'm your enemy."
   },
   {
    "id": 26,
@@ -1135,7 +1135,7 @@
    "speakers": [
     22
    ],
-   "en": "Don't think you can use me.",
+   "en": "Не думайте, что сможете мной воспользоваться.",
    "refs": [
     {
      "line": 26,
@@ -1158,7 +1158,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't think you can use me."
   },
   {
    "id": 27,
@@ -1167,7 +1167,7 @@
    "speakers": [
     22
    ],
-   "en": "Where are you aiming?",
+   "en": "Куда ты целишься?",
    "refs": [
     {
      "line": 27,
@@ -1208,7 +1208,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Where are you aiming?"
   },
   {
    "id": 28,
@@ -1217,7 +1217,7 @@
    "speakers": [
     22
    ],
-   "en": "These wings aren't just for show!",
+   "en": "Эти крылья не для красоты!",
    "refs": [
     {
      "line": 28,
@@ -1240,7 +1240,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "These wings aren't just for show!"
   },
   {
    "id": 29,
@@ -1249,7 +1249,7 @@
    "speakers": [
     22
    ],
-   "en": "You can't destroy anything!",
+   "en": "Тебе ничего не уничтожить!",
    "refs": [
     {
      "line": 29,
@@ -1290,7 +1290,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You can't destroy anything!"
   },
   {
    "id": 30,
@@ -1299,7 +1299,7 @@
    "speakers": [
     22
    ],
-   "en": "Even if malice swarms me...!",
+   "en": "Пусть дурные мысли и слетаются на меня!..",
    "refs": [
     {
      "line": 30,
@@ -1322,7 +1322,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Even if malice swarms me...!"
   },
   {
    "id": 31,
@@ -1331,7 +1331,7 @@
    "speakers": [
     22
    ],
-   "en": "You can't catch the Endlich Geist.",
+   "en": "Вам не поймать Эндлих Гайст.",
    "refs": [
     {
      "line": 31,
@@ -1372,7 +1372,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You can't catch the Endlich Geist."
   },
   {
    "id": 32,
@@ -1381,7 +1381,7 @@
    "speakers": [
     22
    ],
-   "en": "You mean to cling to the Endlich Geist?",
+   "en": "Хотите вцепиться в мой Эндлих Гайст?",
    "refs": [
     {
      "line": 33,
@@ -1404,7 +1404,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You mean to cling to the Endlich Geist?"
   },
   {
    "id": 33,
@@ -1413,7 +1413,7 @@
    "speakers": [
     22
    ],
-   "en": "Useless!",
+   "en": "Бесполезно!",
    "refs": [
     {
      "line": 37,
@@ -1472,7 +1472,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Useless!"
   },
   {
    "id": 34,
@@ -1481,7 +1481,7 @@
    "speakers": [
     22
    ],
-   "en": "Tch, I'll have to reposition.",
+   "en": "Тц, придётся сменить позицию.",
    "refs": [
     {
      "line": 42,
@@ -1540,7 +1540,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Tch, I'll have to reposition."
   },
   {
    "id": 35,
@@ -1549,7 +1549,7 @@
    "speakers": [
     22
    ],
-   "en": "If it's to eliminate the enemy!",
+   "en": "Ради уничтожения врага — что угодно!",
    "refs": [
     {
      "line": 45,
@@ -1572,7 +1572,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If it's to eliminate the enemy!"
   },
   {
    "id": 36,
@@ -1581,7 +1581,7 @@
    "speakers": [
     22
    ],
-   "en": "To think I'd end up fighting alongside you...!",
+   "en": "Кто бы мог подумать, что буду сражаться с вами бок о/　бок!..",
    "refs": [
     {
      "line": 46,
@@ -1604,7 +1604,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "To think I'd end up fighting alongside you...!"
   },
   {
    "id": 37,
@@ -1613,7 +1613,7 @@
    "speakers": [
     22
    ],
-   "en": "Arieil, leave the rest to me!",
+   "en": "Ариэль, остальное оставь мне!",
    "refs": [
     {
      "line": 47,
@@ -1636,7 +1636,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Arieil, leave the rest to me!"
   },
   {
    "id": 38,
@@ -1645,7 +1645,7 @@
    "speakers": [
     22
    ],
-   "en": "Amala, so you're here...!",
+   "en": "Амара, не думал увидеть тебя здесь!..",
    "refs": [
     {
      "line": 48,
@@ -1668,7 +1668,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Amala, so you're here...!"
   },
   {
    "id": 39,
@@ -1677,7 +1677,7 @@
    "speakers": [
     22
    ],
-   "en": "I have no intention of laying a hand on you...!",
+   "en": "Тебя я трогать не собираюсь!..",
    "refs": [
     {
      "line": 49,
@@ -1700,7 +1700,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have no intention of laying a hand on you...!"
   },
   {
    "id": 40,
@@ -1709,7 +1709,7 @@
    "speakers": [
     22
    ],
-   "en": "I can't let our numbers be cut down!",
+   "en": "Нельзя позволить им сократить наши ряды!",
    "refs": [
     {
      "line": 50,
@@ -1732,7 +1732,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't let our numbers be cut down!"
   },
   {
    "id": 41,
@@ -1741,7 +1741,7 @@
    "speakers": [
     22
    ],
-   "en": "It can't be helped. It's to break this deadlock!",
+   "en": "Ничего не поделаешь, надо вырваться из этого/　положения!",
    "refs": [
     {
      "line": 51,
@@ -1764,7 +1764,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It can't be helped. It's to break this deadlock!"
   },
   {
    "id": 42,
@@ -1773,7 +1773,7 @@
    "speakers": [
     22
    ],
-   "en": "Fall back, Arieil!",
+   "en": "Назад, Ариэль!",
    "refs": [
     {
      "line": 52,
@@ -1796,7 +1796,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Fall back, Arieil!"
   },
   {
    "id": 43,
@@ -1805,7 +1805,7 @@
    "speakers": [
     22
    ],
-   "en": "Don't think you can escape my eyes!",
+   "en": "Не думай, что скроешься от моих глаз!",
    "refs": [
     {
      "line": 62,
@@ -1828,7 +1828,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't think you can escape my eyes!"
   },
   {
    "id": 44,
@@ -1837,7 +1837,7 @@
    "speakers": [
     22
    ],
-   "en": "Got you!",
+   "en": "Попался!",
    "refs": [
     {
      "line": 67,
@@ -1896,7 +1896,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Got you!"
   },
   {
    "id": 45,
@@ -1905,7 +1905,7 @@
    "speakers": [
     22
    ],
-   "en": "Take this!",
+   "en": "Получай же!",
    "refs": [
     {
      "line": 68,
@@ -1964,7 +1964,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take this!"
   },
   {
    "id": 46,
@@ -1973,7 +1973,7 @@
    "speakers": [
     22
    ],
-   "en": "Take this!",
+   "en": "Получай!",
    "refs": [
     {
      "line": 71,
@@ -1996,7 +1996,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take this!"
   },
   {
    "id": 47,
@@ -2005,7 +2005,7 @@
    "speakers": [
     22
    ],
-   "en": "Extend!",
+   "en": "Удлинись!",
    "refs": [
     {
      "line": 72,
@@ -2028,7 +2028,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Extend!"
   },
   {
    "id": 48,
@@ -2037,7 +2037,7 @@
    "speakers": [
     22
    ],
-   "en": "I'll crush you!!",
+   "en": "Раздавлю!",
    "refs": [
     {
      "line": 73,
@@ -2060,7 +2060,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll crush you!!"
   },
   {
    "id": 49,
@@ -2069,7 +2069,7 @@
    "speakers": [
     22
    ],
-   "en": "Take this!",
+   "en": "Держи!",
    "refs": [
     {
      "line": 74,
@@ -2092,7 +2092,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take this!"
   },
   {
    "id": 50,
@@ -2101,7 +2101,7 @@
    "speakers": [
     22
    ],
-   "en": "Red Horn!",
+   "en": "Красный рог!",
    "refs": [
     {
      "line": 75,
@@ -2124,7 +2124,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Red Horn!"
   },
   {
    "id": 51,
@@ -2133,7 +2133,7 @@
    "speakers": [
     22
    ],
-   "en": "Now, Endlich's lightning!",
+   "en": "А теперь — молния Эндлиха!",
    "refs": [
     {
      "line": 77,
@@ -2156,7 +2156,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Now, Endlich's lightning!"
   },
   {
    "id": 52,
@@ -2165,7 +2165,7 @@
    "speakers": [
     22
    ],
-   "en": "Big Lightning!!",
+   "en": "Большая молния!",
    "refs": [
     {
      "line": 79,
@@ -2188,7 +2188,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Big Lightning!!"
   },
   {
    "id": 53,
@@ -2197,7 +2197,7 @@
    "speakers": [
     22
    ],
-   "en": "Uncanny Ultimatum Arms!",
+   "en": "Зловещие руки ультиматума!",
    "refs": [
     {
      "line": 80,
@@ -2220,7 +2220,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Uncanny Ultimatum Arms!"
   },
   {
    "id": 54,
@@ -2229,7 +2229,7 @@
    "speakers": [
     22
    ],
-   "en": "Here I come!",
+   "en": "Вперёд!",
    "refs": [
     {
      "line": 81,
@@ -2252,7 +2252,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Here I come!"
   },
   {
    "id": 55,
@@ -2261,7 +2261,7 @@
    "speakers": [
     22
    ],
-   "en": "Got you!",
+   "en": "Попался!",
    "refs": [
     {
      "line": 82,
@@ -2284,7 +2284,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Got you!"
   },
   {
    "id": 56,
@@ -2293,7 +2293,7 @@
    "speakers": [
     22
    ],
-   "en": "Struggle! Go on, struggle!",
+   "en": "Барахтайся! Барахтайся сколько хочешь!",
    "refs": [
     {
      "line": 83,
@@ -2316,7 +2316,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Struggle! Go on, struggle!"
   },
   {
    "id": 57,
@@ -2325,7 +2325,7 @@
    "speakers": [
     22
    ],
-   "en": "Now, your lifespan...",
+   "en": "А теперь твоей жизни...",
    "refs": [
     {
      "line": 84,
@@ -2348,7 +2348,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Now, your lifespan..."
   },
   {
    "id": 58,
@@ -2357,7 +2357,7 @@
    "speakers": [
     22
    ],
-   "en": "I'll end it!",
+   "en": "Я положу конец!",
    "refs": [
     {
      "line": 85,
@@ -2380,7 +2380,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll end it!"
   },
   {
    "id": 59,
@@ -2389,7 +2389,7 @@
    "speakers": [
     22
    ],
-   "en": "Take this!!",
+   "en": "Получай!",
    "refs": [
     {
      "line": 86,
@@ -2412,7 +2412,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take this!!"
   },
   {
    "id": 60,
@@ -2421,7 +2421,7 @@
    "speakers": [
     22
    ],
-   "en": "I see it, I can see it...!",
+   "en": "Вижу, вижу!..",
    "refs": [
     {
      "line": 87,
@@ -2444,7 +2444,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I see it, I can see it...!"
   },
   {
    "id": 61,
@@ -2453,7 +2453,7 @@
    "speakers": [
     22
    ],
-   "en": "Your fate!",
+   "en": "Твою судьбу!",
    "refs": [
     {
      "line": 88,
@@ -2476,7 +2476,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your fate!"
   },
   {
    "id": 62,
@@ -2485,7 +2485,7 @@
    "speakers": [
     22
    ],
-   "en": "Crisis Ray!",
+   "en": "Кризисный луч!",
    "refs": [
     {
      "line": 89,
@@ -2508,7 +2508,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Crisis Ray!"
   },
   {
    "id": 63,
@@ -2517,7 +2517,7 @@
    "speakers": [
     22
    ],
-   "en": "Pierce!!",
+   "en": "Пронзи!",
    "refs": [
     {
      "line": 90,
@@ -2540,7 +2540,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Pierce!!"
   }
  ]
 }

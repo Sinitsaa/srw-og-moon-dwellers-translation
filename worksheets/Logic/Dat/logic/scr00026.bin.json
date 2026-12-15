@@ -628,34 +628,34 @@
   {
    "id": 17,
    "pool": "B",
-   "en": "1. Reduce the Raftclans to #0 HP or less.",
+   "en": "1. Снизить HP Рафтклэнса до #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Reduce the Raftclans to #0 HP or less."
   },
   {
    "id": 18,
    "pool": "B",
-   "en": "1. Ally ship downed.",
+   "en": "1. Сбит наш носитель.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Ally ship downed."
   },
   {
    "id": 19,
    "pool": "B",
-   "en": "2. Calvina is shot down.",
+   "en": "2. Потеря Кальвины.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "2. Calvina is shot down."
   },
   {
    "id": 20,
    "pool": "B",
-   "en": "- Destroy all Lamaris and Lamaris Kaana within #1 turns.",
+   "en": "- К концу хода #1 уничтожить все Ламарис и Ламарис Каана.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Destroy all Lamaris and Lamaris Kaana within #1 turns."
   },
   {
    "id": 21,
@@ -912,18 +912,18 @@
   {
    "id": 57,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 58,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

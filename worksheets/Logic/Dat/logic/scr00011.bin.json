@@ -684,26 +684,26 @@
   {
    "id": 25,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 26,
    "pool": "B",
-   "en": "1. Ally ship downed.",
+   "en": "1. Сбит наш корабль.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Ally ship downed."
   },
   {
    "id": 27,
    "pool": "B",
-   "en": "- Shoot down #1+ enemies in #0 turns.",
+   "en": "- К концу хода #0 сбить не менее #1 врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Shoot down #1+ enemies in #0 turns."
   },
   {
    "id": 28,
@@ -729,10 +729,10 @@
   {
    "id": 31,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 32,
@@ -744,18 +744,18 @@
   {
    "id": 33,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 34,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

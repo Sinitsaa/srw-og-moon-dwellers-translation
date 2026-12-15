@@ -558,42 +558,42 @@
   {
    "id": 7,
    "pool": "B",
-   "en": "1. Turn #0 begins.",
+   "en": "1. Начало хода #0.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Turn #0 begins."
   },
   {
    "id": 8,
    "pool": "B",
-   "en": "2. Shoot down #1+ enemies.",
+   "en": "2. Сбить не менее #1 врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Shoot down #1+ enemies."
   },
   {
    "id": 9,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 10,
    "pool": "B",
-   "en": "2. Viletta or Ing is shot down.",
+   "en": "2. Потеря Виллетты или Инга.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Viletta or Ing is shot down."
   },
   {
    "id": 11,
    "pool": "B",
-   "en": "- Have the Valk Ben fight Viletta and Ing within #2 turns.",
+   "en": "- К концу хода #2 Виллетта и Инг должны сразиться с Вальк Бен.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Have the Valk Ben fight Viletta and Ing within #2 turns."
   },
   {
    "id": 12,
@@ -654,18 +654,18 @@
   {
    "id": 20,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 21,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

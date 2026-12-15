@@ -15,7 +15,7 @@
    "speakers": [
     135
    ],
-   "en": "All hands, give it everything you've got!!",
+   "en": "Всем проявить доблесть в бою!",
    "refs": [
     {
      "line": 0,
@@ -164,7 +164,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "All hands, give it everything you've got!!"
   },
   {
    "id": 1,
@@ -173,7 +173,7 @@
    "speakers": [
     135
    ],
-   "en": "Destroy the enemy units ahead!",
+   "en": "Уничтожить вражеские машины впереди!",
    "refs": [
     {
      "line": 1,
@@ -250,7 +250,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Destroy the enemy units ahead!"
   },
   {
    "id": 2,
@@ -259,7 +259,7 @@
    "speakers": [
     135
    ],
-   "en": "Destroy the Zovorg mobile weapons!",
+   "en": "Уничтожить мобильное оружие Зоворга!",
    "refs": [
     {
      "line": 2,
@@ -282,7 +282,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Destroy the Zovorg mobile weapons!"
   },
   {
    "id": 3,
@@ -291,7 +291,7 @@
    "speakers": [
     135
    ],
-   "en": "Target, the Zovorg mobile weapons!",
+   "en": "Цель — мобильное оружие Зоворга!",
    "refs": [
     {
      "line": 3,
@@ -314,7 +314,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Target, the Zovorg mobile weapons!"
   },
   {
    "id": 4,
@@ -323,7 +323,7 @@
    "speakers": [
     135
    ],
-   "en": "Don't let the enemy's new model get close!",
+   "en": "Не подпускайте новую машину противника!",
    "refs": [
     {
      "line": 4,
@@ -346,7 +346,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't let the enemy's new model get close!"
   },
   {
    "id": 5,
@@ -355,7 +355,7 @@
    "speakers": [
     135
    ],
-   "en": "A-Abandon ship!!",
+   "en": "П-покидаем корабль!",
    "refs": [
     {
      "line": 5,
@@ -378,7 +378,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "A-Abandon ship!!"
   },
   {
    "id": 6,
@@ -387,7 +387,7 @@
    "speakers": [
     135
    ],
-   "en": "All hands, evacuaaate!!",
+   "en": "Всем немедленно покинуть корабль!!!",
    "refs": [
     {
      "line": 6,
@@ -410,7 +410,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "All hands, evacuaaate!!"
   },
   {
    "id": 7,
@@ -419,7 +419,7 @@
    "speakers": [
     135
    ],
-   "en": "Everyone, get out!",
+   "en": "Всем эвакуироваться!",
    "refs": [
     {
      "line": 7,
@@ -442,7 +442,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Everyone, get out!"
   },
   {
    "id": 8,
@@ -451,7 +451,7 @@
    "speakers": [
     135
    ],
-   "en": "Return fire as much as possible!!",
+   "en": "Вести ответный огонь, пока возможно!",
    "refs": [
     {
      "line": 8,
@@ -474,7 +474,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Return fire as much as possible!!"
   },
   {
    "id": 9,
@@ -483,7 +483,7 @@
    "speakers": [
     135
    ],
-   "en": "Ugh! Th-This is bad! Recall our escorts!!",
+   "en": "Ух! П-плохо дело! Верните машины охранения!",
    "refs": [
     {
      "line": 9,
@@ -506,7 +506,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ugh! Th-This is bad! Recall our escorts!!"
   },
   {
    "id": 10,
@@ -515,7 +515,7 @@
    "speakers": [
     135
    ],
-   "en": "If the Zovorg keep concentrating fire on us...!",
+   "en": "Если машины Зоворга так сосредоточат на нас огонь!..",
    "refs": [
     {
      "line": 10,
@@ -556,7 +556,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If the Zovorg keep concentrating fire on us...!"
   },
   {
    "id": 11,
@@ -565,7 +565,7 @@
    "speakers": [
     135
    ],
-   "en": "Our ship alone can't keep up with that mobility!",
+   "en": "Одному нашему кораблю не справиться с такой/　манёвренностью!",
    "refs": [
     {
      "line": 12,
@@ -606,7 +606,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Our ship alone can't keep up with that mobility!"
   },
   {
    "id": 12,
@@ -615,7 +615,7 @@
    "speakers": [
     135
    ],
-   "en": "Th-This is bad! If that new model keeps targeting us...!",
+   "en": "П-плохо! Если эта новая машина продолжит нас/　атаковать!..",
    "refs": [
     {
      "line": 14,
@@ -638,7 +638,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Th-This is bad! If that new model keeps targeting us...!"
   },
   {
    "id": 13,
@@ -647,7 +647,7 @@
    "speakers": [
     135
    ],
-   "en": "Hmph, you think that's enough to sink this ship?",
+   "en": "Хм, думаешь потопить наш корабль этим?",
    "refs": [
     {
      "line": 15,
@@ -670,7 +670,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Hmph, you think that's enough to sink this ship?"
   },
   {
    "id": 14,
@@ -679,7 +679,7 @@
    "speakers": [
     135
    ],
-   "en": "Don't flinch! We won't sink that easily!",
+   "en": "Не робеть! Нас так просто не потопить!",
    "refs": [
     {
      "line": 16,
@@ -702,7 +702,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't flinch! We won't sink that easily!"
   },
   {
    "id": 15,
@@ -711,7 +711,7 @@
    "speakers": [
     135
    ],
-   "en": "A direct hit!? Report where we were hit!",
+   "en": "Прямое попадание?! Доложить, куда попали!",
    "refs": [
     {
      "line": 17,
@@ -734,7 +734,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "A direct hit!? Report where we were hit!"
   },
   {
    "id": 16,
@@ -743,7 +743,7 @@
    "speakers": [
     135
    ],
-   "en": "Push back the Zovorg units!",
+   "en": "Оттесните машины Зоворга!",
    "refs": [
     {
      "line": 18,
@@ -784,7 +784,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Push back the Zovorg units!"
   },
   {
    "id": 17,
@@ -793,7 +793,7 @@
    "speakers": [
     135
    ],
-   "en": "Take evasive action and return fire!",
+   "en": "Уклоняясь — контратаковать!",
    "refs": [
     {
      "line": 20,
@@ -816,7 +816,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take evasive action and return fire!"
   },
   {
    "id": 18,
@@ -825,7 +825,7 @@
    "speakers": [
     135
    ],
-   "en": "Never mind that, focus on the attack!",
+   "en": "Неважно, сосредоточьтесь на атаке!",
    "refs": [
     {
      "line": 21,
@@ -866,7 +866,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Never mind that, focus on the attack!"
   },
   {
    "id": 19,
@@ -875,7 +875,7 @@
    "speakers": [
     135
    ],
-   "en": "All batteries, keep the enemy at bay!",
+   "en": "Всем орудиям — не подпускать врага!",
    "refs": [
     {
      "line": 22,
@@ -898,7 +898,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "All batteries, keep the enemy at bay!"
   },
   {
    "id": 20,
@@ -907,7 +907,7 @@
    "speakers": [
     135
    ],
-   "en": "Some damage is acceptable!/　Eliminate the Zovorg units!",
+   "en": "Небольшие повреждения неважны! Уничтожьте машины/　Зоворга!",
    "refs": [
     {
      "line": 23,
@@ -948,7 +948,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Some damage is acceptable!/　Eliminate the Zovorg units!"
   },
   {
    "id": 21,
@@ -957,7 +957,7 @@
    "speakers": [
     135
    ],
-   "en": "Hmph, how do you miss a target this big!",
+   "en": "Хм, как можно промахнуться по такой огромной/　мишени!",
    "refs": [
     {
      "line": 25,
@@ -998,7 +998,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hmph, how do you miss a target this big!"
   },
   {
    "id": 22,
@@ -1007,7 +1007,7 @@
    "speakers": [
     135
    ],
-   "en": "All right, counterattack!",
+   "en": "Хорошо, переходим в контратаку!",
    "refs": [
     {
      "line": 27,
@@ -1030,7 +1030,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All right, counterattack!"
   },
   {
    "id": 23,
@@ -1039,7 +1039,7 @@
    "speakers": [
     135
    ],
-   "en": "Attacks like that won't work.",
+   "en": "Такая атака не подействует.",
    "refs": [
     {
      "line": 29,
@@ -1098,7 +1098,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Attacks like that won't work."
   },
   {
    "id": 24,
@@ -1107,7 +1107,7 @@
    "speakers": [
     135
    ],
-   "en": "Good, the barrier's holding.",
+   "en": "Хорошо, барьер работает.",
    "refs": [
     {
      "line": 30,
@@ -1130,7 +1130,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Good, the barrier's holding."
   },
   {
    "id": 25,
@@ -1139,7 +1139,7 @@
    "speakers": [
     135
    ],
-   "en": "Hurry up and reload!",
+   "en": "Поторопите расчёты с перезарядкой!",
    "refs": [
     {
      "line": 33,
@@ -1180,7 +1180,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Hurry up and reload!"
   },
   {
    "id": 26,
@@ -1189,7 +1189,7 @@
    "speakers": [
     135
    ],
-   "en": "Where did that attack come from!?",
+   "en": "Откуда они атаковали?!",
    "refs": [
     {
      "line": 34,
@@ -1212,7 +1212,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Where did that attack come from!?"
   },
   {
    "id": 27,
@@ -1221,7 +1221,7 @@
    "speakers": [
     135
    ],
-   "en": "Supporting friendly units!",
+   "en": "Прикрываем союзные машины!",
    "refs": [
     {
      "line": 36,
@@ -1244,7 +1244,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Supporting friendly units!"
   },
   {
    "id": 28,
@@ -1253,7 +1253,7 @@
    "speakers": [
     135
    ],
-   "en": "We'll use this ship as a shield!",
+   "en": "Прикроем их нашим кораблём!",
    "refs": [
     {
      "line": 37,
@@ -1276,7 +1276,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "We'll use this ship as a shield!"
   },
   {
    "id": 29,
@@ -1285,7 +1285,7 @@
    "speakers": [
     135
    ],
-   "en": "AA Machine Gun, open fire!",
+   "en": "Зенитные пулемёты — огонь!",
    "refs": [
     {
      "line": 48,
@@ -1308,7 +1308,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "AA Machine Gun, open fire!"
   },
   {
    "id": 30,
@@ -1317,7 +1317,7 @@
    "speakers": [
     135
    ],
-   "en": "Lay down a barrage ahead of the ship!",
+   "en": "Создать заградительный огонь перед кораблём!",
    "refs": [
     {
      "line": 49,
@@ -1340,7 +1340,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Lay down a barrage ahead of the ship!"
   },
   {
    "id": 31,
@@ -1349,7 +1349,7 @@
    "speakers": [
     135
    ],
-   "en": "Missiles, fire!",
+   "en": "Ракеты, огонь!",
    "refs": [
     {
      "line": 50,
@@ -1372,7 +1372,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Missiles, fire!"
   },
   {
    "id": 32,
@@ -1381,7 +1381,7 @@
    "speakers": [
     135
    ],
-   "en": "Anti-Ship Missiles, fire!",
+   "en": "Противокорабельные ракеты, огонь!",
    "refs": [
     {
      "line": 51,
@@ -1404,7 +1404,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Anti-Ship Missiles, fire!"
   },
   {
    "id": 33,
@@ -1413,7 +1413,7 @@
    "speakers": [
     135
    ],
-   "en": "Main Cannon No. 1, fire!!",
+   "en": "Первое главное орудие, огонь!",
    "refs": [
     {
      "line": 52,
@@ -1436,7 +1436,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Main Cannon No. 1, fire!!"
   },
   {
    "id": 34,
@@ -1445,7 +1445,7 @@
    "speakers": [
     135
    ],
-   "en": "Main Cannon No. 1, ready! Fire!",
+   "en": "Первое главное орудие, к бою! Огонь!",
    "refs": [
     {
      "line": 53,
@@ -1468,7 +1468,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Main Cannon No. 1, ready! Fire!"
   },
   {
    "id": 35,
@@ -1477,7 +1477,7 @@
    "speakers": [
     135
    ],
-   "en": "Purge the beam gunboats, then all ships, full salvo!",
+   "en": "Отстыковать лучевые канонерки! Всем кораблям —/　залп!",
    "refs": [
     {
      "line": 54,
@@ -1500,7 +1500,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Purge the beam gunboats, then all ships, full salvo!"
   },
   {
    "id": 36,
@@ -1509,7 +1509,7 @@
    "speakers": [
     135
    ],
-   "en": "Disrupt the enemy units ahead!",
+   "en": "Сбейте с толку вражеские машины впереди!",
    "refs": [
     {
      "line": 55,
@@ -1550,7 +1550,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Disrupt the enemy units ahead!"
   }
  ]
 }

@@ -600,34 +600,34 @@
   {
    "id": 13,
    "pool": "B",
-   "en": "1. Defeat Raftclans Karokuala.",
+   "en": "1. Сбить Рафтклэнс Карокуала.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Defeat Raftclans Karokuala."
   },
   {
    "id": 14,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 15,
    "pool": "B",
-   "en": "2. Touya is shot down.",
+   "en": "2. Потеря Тои.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "2. Touya is shot down."
   },
   {
    "id": 16,
    "pool": "B",
-   "en": "- Defeat Raftclans Karokuala within #0 turns.",
+   "en": "- К концу хода #0 сбить Рафтклэнс Карокуала.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Defeat Raftclans Karokuala within #0 turns."
   },
   {
    "id": 17,
@@ -730,16 +730,16 @@
   {
    "id": 31,
    "pool": "B",
-   "en": "",
+   "en": "Восст. EN",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 32,
    "pool": "B",
-   "en": "",
+   "en": "Мораль+",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 33,
@@ -870,10 +870,10 @@
   {
    "id": 51,
    "pool": "B",
-   "en": "1. Defeat Zee-Gadin.",
+   "en": "1. Сбить Зи-Гадин.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Defeat Zee-Gadin."
   },
   {
    "id": 52,
@@ -1046,16 +1046,16 @@
   {
    "id": 76,
    "pool": "B",
-   "en": "",
+   "en": "Восст. EN",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 77,
    "pool": "B",
-   "en": "",
+   "en": "Мораль+",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 78,
@@ -1067,16 +1067,16 @@
   {
    "id": 79,
    "pool": "B",
-   "en": "",
+   "en": "Восст. EN",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 80,
    "pool": "B",
-   "en": "",
+   "en": "Мораль+",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 81,
@@ -1116,16 +1116,16 @@
   {
    "id": 86,
    "pool": "B",
-   "en": "",
+   "en": "Восст. EN",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 87,
    "pool": "B",
-   "en": "",
+   "en": "Мораль+",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 88,
@@ -1256,10 +1256,10 @@
   {
    "id": 106,
    "pool": "B",
-   "en": "Obtained Replace Weapon: Energy Drain +.@Obtained Replace Weapon: Spirit Drain.",
+   "en": "Получено сменное оружие: «Энергодрейн +».@Получено сменное оружие: «Дрейн духа».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained Replace Weapon: Energy Drain +.@Obtained Replace Weapon: Spirit Drain."
   },
   {
    "id": 107,
@@ -1334,18 +1334,18 @@
   {
    "id": 117,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 118,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

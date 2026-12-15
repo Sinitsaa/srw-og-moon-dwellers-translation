@@ -23,40 +23,40 @@
   {
    "x": 5,
    "y": 6,
-   "text": "● A unit is made up of 1 or 2 machines. A unit of 2 machines is called a {o|Twin Unit}, and a unit of 1 a {o|Single Unit}.",
+   "text": "● Отряд — это 1 или 2 машины. Отряд из 2 машин называется {o|парой}, из одной — {o|одиночкой}.",
    "h": 50
   },
   {
    "x": 5,
    "y": 70,
-   "text": "● On the map, the {o|\"Join\"} unit command forms a Twin Unit and {o|\"Disband\"} forms Single Units. To join, the units must be adjacent within the 8 surrounding squares.",
+   "text": "● На карте команда отряда {o|«Сбор»} создаёт пару, а {o|«Роспуск»} разделяет её на одиночки. Для сбора отряды должны стоять рядом, в одной из 8 соседних клеток.",
    "w": 740,
    "h": 100
   },
   {
    "x": 5,
    "y": 178,
-   "text": "● Battleships can't form Twin Units."
+   "text": "● Корабли не могут входить в пару."
   },
   {
    "x": 45,
    "y": 216,
-   "text": "{y|Twin Unit Advantages}"
+   "text": "{y|Преимущества пары}"
   },
   {
    "x": 28,
    "y": 250,
-   "text": "• Ability effects combine the Abilities equipped on both machines, and both machines get them."
+   "text": "• Способности обеих машин объединяются, и их эффект получают обе машины."
   },
   {
    "x": 28,
    "y": 275,
-   "text": "• Twin Spirit Commands become available."
+   "text": "• Доступны команды духа пары."
   },
   {
    "x": 28,
    "y": 300,
-   "text": "• Both machines can attack, so you can deal more damage to enemies in a single battle.",
+   "text": "• Атакуют обе машины, поэтому за один бой можно нанести больше урона.",
    "h": 50
   }
  ]

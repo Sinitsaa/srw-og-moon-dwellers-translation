@@ -20,8 +20,11 @@ are not rebuilt. A no-op build therefore produces no output files.
 Usage:
   build.py [--work WORK] [--out OUT] [--only Logic,Common,EBOOT] [--check-only] [--no-eboot]
 
-Always applied: GENERATED files (proportional font) and the EBOOT renderer
-patch (tools/eboot_patch.py), unless --no-eboot.
+Always applied: GENERATED files (proportional font), texture repaints
+(textures/*.json), window titles (wbp_titles.py + wbp_words.py), phase
+banners (phase_text.py), animated words (ANIM_WORDS, anim_text.py) and the
+EBOOT renderer patch (tools/eboot_patch.py), unless --no-eboot.  The title
+logo (title_logo.py) is not applied: the Japanese logo is kept for now.
 """
 import glob
 import json
@@ -29,6 +32,8 @@ import os
 import shutil
 import subprocess
 import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import workdir as _workdir  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
@@ -37,7 +42,7 @@ sys.path.insert(0, HERE)
 import psarc  # noqa: E402
 
 REPO = os.path.dirname(HERE)
-DEFAULT_WORK = os.path.join(os.path.expanduser("~"), "srwmd-work")
+DEFAULT_WORK = _workdir.WORK
 PY = sys.executable
 
 TOOL_FOR_FORMAT = {
@@ -48,7 +53,21 @@ ARCHIVES = ["Logic", "Common", "General2d", "General3d", "Battle"]
 GENERATED = [
     # proportional Latin glyphs: ink moved to the cell's left edge, fitted advances
     ("Common", "Dat/Font/font.bin", ["fttf.py", "proportional", "{orig}", "{dst}"]),
+    # map battle pop-ups (HIT/MISS/counter, barriers, debuffs): DXT5 texture in the particle bank
+    ("General3d", "Dat/Particle/MapFontEffect/@Ja/edp4990_ja.edp", ["edp_text.py", "{orig}", "{dst}"]),
 ]
+# Whole-picture animated words (tools/anim_text.py MODE WORD ORIG DST).
+ANIM_WORDS = [
+    ("Common", "Dat/Title/Menu/Dds/game_title_menu_font_start.dds", "title", "НАЧАТЬ"),
+    ("Common", "Dat/Title/Menu/Dds/game_title_menu_font_load.dds", "title", "ЗАГРУЗИТЬ"),
+    ("Common", "Dat/Title/Menu/Dds/game_title_menu_font_continue.dds", "title", "ПРОДОЛЖИТЬ"),
+    ("Common", "Dat/Title/Menu/Dds/game_title_menu_font_library.dds", "title", "БИБЛИОТЕКА"),
+    ("Common", "Dat/Title/Menu/Dds/game_title_menu_font_pressanybutton.dds", "title", "НАЖМИТЕ ЛЮБУЮ КНОПКУ"),
+    ("General2d", "Dat/Battle/MapEventAnime/GameOver/Dds/game_over.dds", "gameover", "КОНЕЦ ИГРЫ"),
+    ("General2d", "Dat/Battle/MapEventAnime/NowLoading/Dds/now_loading.dds", "loading", "ЗАГРУЗКА"),
+]
+WIN = "Dat/Window/WindowToolData/"
+PHASE = "Dat/Battle/MapEventAnime/PhaseChange/"
 
 
 def run(args):
@@ -130,6 +149,46 @@ def build(work, out, only=None, check_only=False, no_eboot=False, scene_titles=T
     # Generated files: built from pristine game data by our tools, never
     # stored in the repo.
     generated = list(GENERATED)
+    prepared = {}   # (archive, inner) -> intermediate file used instead of the pristine one
+    gen_tmp = os.path.join(out, "gen")
+    def ext(archive, inner):
+        ensure_extracted(work, archive, [inner])
+        return os.path.join(work, "ext", archive, *inner.rstrip("/").split("/"))
+    def dst_of(archive, inner):
+        p = os.path.join(tree, archive, *inner.split("/"))
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        return p
+    if not only or "General2d" in only:
+        # Window titles: Cyrillic letters into tex_06 + letter records of both
+        # sprite banks (wbp_titles.py), then words rebuilt from pieces
+        # (wbp_words.py); textures/tex_06.json is painted over the result below.
+        os.makedirs(gen_tmp, exist_ok=True)
+        t6 = WIN + "Texture/tex_06.dds"
+        a = [os.path.join(gen_tmp, n) for n in ("tex06_a.dds", "main_a.wbp", "free_a.wbp", "tex06_b.dds")]
+        run([os.path.join(HERE, "wbp_titles.py"), ext("General2d", t6), a[0],
+             ext("General2d", WIN + "windowdataMain.wbp"), a[1],
+             ext("General2d", WIN + "windowdataFreeBattle.wbp"), a[2]])
+        run([os.path.join(HERE, "wbp_words.py"), a[0], a[3],
+             a[1], dst_of("General2d", WIN + "windowdataMain.wbp"),
+             a[2], dst_of("General2d", WIN + "windowdataFreeBattle.wbp")])
+        prepared[("General2d", t6)] = a[3]
+        touched.setdefault("General2d", []).extend([WIN + "windowdataMain.wbp", WIN + "windowdataFreeBattle.wbp"])
+        print("generated window titles (tex_06 + 2 sprite banks)")
+        # Phase banners: Cyrillic cells + every *.bn2 animation re-laid out.
+        bn2_src = ext("General2d", PHASE + "Bn2/")
+        bn2_dst = os.path.join(tree, "General2d", *(PHASE + "Bn2").split("/"))
+        run([os.path.join(HERE, "phase_text.py"), ext("General2d", PHASE + "Dds/PhaseChange_OGMI.dds"),
+             dst_of("General2d", PHASE + "Dds/PhaseChange_OGMI.dds"), bn2_src, bn2_dst])
+        touched["General2d"].append(PHASE + "Dds/PhaseChange_OGMI.dds")
+        for f in sorted(os.listdir(bn2_dst)):
+            touched["General2d"].append(PHASE + "Bn2/" + f)
+        print("generated phase banners")
+    for archive, inner, mode, word in ANIM_WORDS:
+        if only and archive not in only:
+            continue
+        run([os.path.join(HERE, "anim_text.py"), mode, word, ext(archive, inner), dst_of(archive, inner)])
+        touched.setdefault(archive, []).append(inner)
+        print("generated %s/%s" % (archive, inner))
     # Texture repaints: every textures/*.json names its texture as
     # "<Archive>/<path inside the archive>".
     for spec in sorted(glob.glob(os.path.join(REPO, "textures", "*.json"))):
@@ -143,6 +202,7 @@ def build(work, out, only=None, check_only=False, no_eboot=False, scene_titles=T
         dst = os.path.join(tree, archive, *inner.split("/"))
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         ensure_extracted(work, archive, [inner])
+        orig = prepared.get((archive, inner), orig)
         run([os.path.join(HERE, args[0])] + [a.format(orig=orig, dst=dst) for a in args[1:]])
         touched.setdefault(archive, []).append(inner)
         print("generated %s/%s" % (archive, inner))

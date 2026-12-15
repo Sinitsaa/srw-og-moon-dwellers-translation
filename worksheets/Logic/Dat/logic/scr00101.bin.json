@@ -642,18 +642,18 @@
   {
    "id": 19,
    "pool": "B",
-   "en": "Obtained the R-Blade Custom.@Obtained the Armorlion.",
+   "en": "Получена машина: Арблейд Кастом.@Получена машина: Армарион.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained the R-Blade Custom.@Obtained the Armorlion."
   },
   {
    "id": 20,
    "pool": "B",
-   "en": "Obtained the MP Huckebein Mk-II.",
+   "en": "Получена машина: Серийный Хюккебайн Mk-II.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained the MP Huckebein Mk-II."
   },
   {
    "id": 21,
@@ -693,42 +693,42 @@
   {
    "id": 26,
    "pool": "B",
-   "en": "Obtained the MP Huckebein Mk-II.",
+   "en": "Получена машина: Серийный Хюккебайн Mk-II.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Obtained the MP Huckebein Mk-II."
   },
   {
    "id": 27,
    "pool": "B",
-   "en": "Obtained part: Booster.@Obtained part: Propellant Tank.@Obtained part: Cartridge.",
+   "en": "Получена деталь: «Ускоритель».@Получена деталь: «Топливный бак».@Получена деталь: «Картридж».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained part: Booster.@Obtained part: Propellant Tank.@Obtained part: Cartridge."
   },
   {
    "id": 28,
    "pool": "B",
-   "en": "Obtained part: A-Adapter.",
+   "en": "Получена деталь: «A-адаптер».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained part: A-Adapter."
   },
   {
    "id": 29,
    "pool": "B",
-   "en": "Obtained weapon: HG Revolver.@Obtained weapon: Energy Taker.@Obtained weapon: Repair Module.",
+   "en": "Получено сменное оружие: «HG-револьвер».@Получено сменное оружие: «Похититель энергии».@Получено сменное оружие: «Ремонтный модуль».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained weapon: HG Revolver.@Obtained weapon: Energy Taker.@Obtained weapon: Repair Module."
   },
   {
    "id": 30,
    "pool": "B",
-   "en": "Obtained weapon: Resupply Module.",
+   "en": "Сменное оружие: «Модуль снабжения».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained weapon: Resupply Module."
   }
  ]
 }

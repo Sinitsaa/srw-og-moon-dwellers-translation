@@ -1,142 +1,172 @@
-# Super Robot Wars OG: The Moon Dwellers: English Translation (PS3, BLJS10335)
+# Super Robot Wars OG: The Moon Dwellers — русский перевод (PS3, BLJS10335)
 
-An English translation patch for *Super Robot Taisen OG: The Moon Dwellers* (PlayStation 3, Japan, BLJS10335).
-It is played in the [RPCS3](https://rpcs3.net) emulator.
+Русский перевод японской *Super Robot Taisen OG: The Moon Dwellers* (PlayStation 3, BLJS10335) для эмулятора
+[RPCS3](https://rpcs3.net). Переведены сюжет, боевые реплики, интерфейс, энциклопедии, обучение и надписи на
+картинках (заголовки окон, значки, баннеры фаз, всплывающие надписи боя).
 
-The patch follows our *2nd Super Robot Wars OG* translation, so the two games read the same. Names and terms come
-from the *Super Robot Wars OG: Original Generations* PS2 fan patch and our 2nd OG picks. The game's text renderer is
-patched to use a proportional font, so English reads like English.
+> **Версия 1.0.** В игре проверены первые 14 этапов — это оба стартовых маршрута (наземный и космический).
+> Дальше перевод полный, но ещё не пройден вживую: возможны неточности и строки, которые не влезают в окно.
 
-> **Status: beta.** All 77,271 translatable strings have English.
->
-> **How it was translated:** with Claude (Anthropic), scene by scene, with the speaker names, the glossary, the style
-> guide and each line's pixel budget. Every line was then checked automatically: control codes kept, line widths
-> respected, glossary names used.
->
-> **No human edit pass has been done yet.** Expect some stiff or slightly-off lines, and some Japanese left in
-> pictures (see [Known issues](#known-issues)). Bug reports are welcome.
+## Содержание
 
-## What you need
+1. [Установка](#установка)
+2. [Редактирование перевода](#редактирование-перевода)
+3. [Как прислать исправления](#как-прислать-исправления)
+4. [Что переведено и известные проблемы](#что-переведено-и-известные-проблемы)
+5. [Авторы](#авторы)
 
-- **Your own copy of the game**, unpacked into a folder (not an ISO file). This repo contains no game data: the
-  installer builds the patch from your copy.
-- **RPCS3**, with the PS3 firmware installed and the game booting in Japanese.
-- **Windows 10 or 11.**
-- **Python 3.10 or newer** from [python.org](https://www.python.org/downloads/). Tick **Add python.exe to PATH** in
-  the Python installer.
-- About **13 GB** of free disk space for the installer's work folder.
+## Установка
 
-Real PS3 hardware and the PS4 version are not supported.
+### Что нужно
 
-## Installing
+- **Своя копия игры** BLJS10335, распакованная в папку (не ISO). В репозитории нет данных игры: установщик
+  собирает перевод из вашей копии.
+- **RPCS3** с установленной прошивкой PS3; японская версия игры должна запускаться.
+- **Windows 10 или 11** (для надписей на картинках нужны стандартные шрифты Windows).
+- **Python 3.10 или новее** с [python.org](https://www.python.org/downloads/). В установщике Python отметьте
+  **Add python.exe to PATH**.
+- Около **13 ГБ** свободного места для рабочей папки установщика.
 
-1. **Download the patch.** On this page click **Code → Download ZIP**, and unzip it anywhere.
-2. **Make sure the game is unpacked.** RPCS3 should list it from a folder like `RPCS3\dev_hdd0\disc\BLJS10335\`,
-   with `PS3_GAME` inside. If you only have an ISO, open it with [7-Zip](https://www.7-zip.org/) and extract
-   everything into that folder. 7-Zip may report a "Headers Error" on this disc; that is harmless. Then boot the game
-   once in RPCS3 and let it install its data.
-3. **Double-click `Install.bat`.** It finds RPCS3 and the game by itself (or asks where they are), and offers to
-   install the two Python packages it needs. The first run takes about 20 minutes. When it says **Done**, start the
-   game in RPCS3: it is in English.
+Настоящая PS3 и версия для PS4 не поддерживаются.
 
-On the game's install prompt, **Cross** confirms. In the game's own menus, **Circle** confirms.
+### Шаги
 
-What the installer does:
+1. **Скачайте перевод.** На этой странице: **Code → Download ZIP**, распакуйте в любую папку.
+2. **Проверьте, что игра распакована.** RPCS3 должен видеть её из папки вида `RPCS3\dev_hdd0\disc\BLJS10335\`
+   с `PS3_GAME` внутри. Если у вас только ISO, откройте его [7-Zip](https://www.7-zip.org/) и распакуйте всё в такую
+   папку (сообщение 7-Zip «Headers Error» на этом диске безвредно). Запустите игру один раз и дайте ей установить данные.
+3. **Закройте RPCS3 и дважды щёлкните `Install.bat`.** Он сам найдёт RPCS3 и игру (или спросит, где они) и предложит
+   доустановить нужные пакеты Python (pycryptodome, Pillow, numpy). Первый запуск занимает около 20 минут.
+   Когда появится **Готово / Done**, запускайте игру в RPCS3.
 
-1. Checks that your files are the original Japanese release and backs them up in a work folder (`srwmd-work` in your
-   user folder).
-2. Decrypts the game's EBOOT with your own RPCS3 and firmware.
-3. Unpacks the game archives and builds the English files.
-4. Copies them into your game, with the file dates the game checks on every boot.
+В окне установки данных игры подтверждение — **крестик**, в меню самой игры — **кружок**.
 
-Your game is changed only in the last step, and the backup lets you undo it.
+Что делает установщик:
 
-### Updating
+1. Проверяет, что файлы игры оригинальные японские, и сохраняет их копию в рабочую папку (`srwmd-work` в папке
+   пользователя).
+2. Расшифровывает EBOOT игры вашим RPCS3 и прошивкой.
+3. Распаковывает архивы игры и собирает русские файлы: текст, шрифт с кириллицей, надписи на картинках.
+4. Копирует их в игру с датами файлов, которые игра проверяет при каждом запуске.
 
-Download the new version, unzip it, and double-click `Install.bat` again. It reuses the work folder.
+Игра меняется только на последнем шаге, а копия оригиналов позволяет всё вернуть.
 
-### Uninstalling
+### Обновление
 
-Double-click `Uninstall.bat`. It puts every original file back from the backup. You can then delete `srwmd-work`.
+Скачайте новую версию, распакуйте и снова запустите `Install.bat` (при закрытом RPCS3). Рабочая папка
+используется повторно, второй раз установка идёт быстрее.
 
-### Options
+### Удаление
 
-```bash
+Дважды щёлкните `Uninstall.bat` — он вернёт все оригинальные файлы. После этого папку `srwmd-work` можно удалить.
+
+### Параметры
+
+```bat
 python install.py --rpcs3 "D:\Emulators\RPCS3" --game "D:\Games\BLJS10335" --work "D:\srwmd-work"
 ```
 
-- `--rpcs3`: the folder that holds `rpcs3.exe`
-- `--game`: the folder that holds `PS3_GAME`
-- `--work`: where the backup and build files go
-- `--uninstall`: restore the original files
+- `--rpcs3` — папка с `rpcs3.exe`;
+- `--game` — папка, в которой лежит `PS3_GAME`;
+- `--work` — куда класть копию оригиналов и сборку (путь не длиннее 80 символов);
+- `--uninstall` — вернуть оригинальные файлы.
 
-### Troubleshooting
+Рабочую папку можно также указать одной строкой в файле `work_path.txt` в корне перевода.
 
-- **"is not the original file from the Japanese release"**: another patch was applied, or the dump differs. Restore
-  the original files (or dump the disc again) and run the installer again.
-- **"ModuleNotFoundError: No module named 'Crypto'"** (or **'PIL'**): download the patch again. Copies from before
-  this fix could not find Python packages that pip had installed for your user account only. If the error still
-  comes up, open a Command Prompt with **Run as administrator**, run `py -m pip install pycryptodome pillow`, and
-  then run `Install.bat` again.
-- **"RPCS3 could not decrypt the EBOOT"**: install the PS3 firmware in RPCS3 (**File → Install Firmware**) and check
-  that the game boots.
-- **The game says its data is corrupted (「ゲームデータが壊れています」)**: run `Install.bat` again. If that does not
-  help, run `python tools\deploy.py install "%USERPROFILE%\srwmd-work\build" --reinstall`, boot the game, and let it
-  reinstall its data.
+### Если что-то пошло не так
 
-## Design choices
+- **«is not the original file from the Japanese release»** — к игре уже применён другой патч или дамп отличается.
+  Верните оригинальные файлы (или сделайте дамп заново) и запустите установщик ещё раз. Если раньше уже ставился
+  этот перевод с другой рабочей папкой, укажите её через `--work` или `work_path.txt`.
+- **«No module named 'Crypto'»** (или **'PIL'**, **'numpy'**) — откройте командную строку и выполните
+  `py -m pip install --upgrade pycryptodome pillow numpy`, затем снова `Install.bat`.
+- **«RPCS3 could not decrypt the EBOOT»** — установите прошивку PS3 в RPCS3 (**File → Install Firmware**) и
+  проверьте, что игра запускается.
+- **Игра пишет, что данные повреждены (「ゲームデータが壊れています」)** — снова запустите `Install.bat`. Если не
+  помогло: `python tools\deploy.py install "%USERPROFILE%\srwmd-work\build" --reinstall`, затем запустите игру и
+  дайте ей переустановить данные.
 
-- **An independent translation.** It reuses no text from other Moon Dwellers projects. The official Bandai Namco Asia
-  English release (PS4) was not used as a source. Every file format was worked out from the game; see [`docs/`](docs/).
-- **Names: our 2nd OG picks and the OGs patch first**, then the Akurasu wiki, then our own proposals for the many
-  characters new to OG. These include the Fury from SRW J (Touya, Calvina, Al-Van), Gadisword, Endless Frontier
-  (Haken, Aschen) and the Compati Hero cast. Every name has one English form: [`glossary/md_names.tsv`](glossary/md_names.tsv).
-- **Spelling and naming conventions:**
-  - Short vowels and umlauts, as in OGs: Kyosuke, Ryusei, Lüne, Sänger, Rätsel. The font had no ä or ü, so we drew them.
-  - "Custom" and "Type" instead of Kai and Shiki.
-  - OGs Spirit Command names.
-- **Dialogue style:**
-  - No honorifics, except "Rishu-sensei". Ranks are written in full.
-  - No quote marks on spoken lines; thoughts go in (parentheses).
-  - Fury titles are rendered as Lord or Lady.
-  - The full rules are in [`docs/style-guide.md`](docs/style-guide.md).
-- **A proportional font.** The game draws Latin letters in fixed 32-pixel boxes. The patch makes the six FTTF text
-  routines use the developers' own proportional mode: 14 instructions in the EBOOT, at the calls to a localisation
-  hook that the Japanese build leaves switched off. See [`docs/eboot-renderer.md`](docs/eboot-renderer.md).
-- **Fitting English into Japanese-sized boxes.** The game never wraps text. Every line is measured in pixels: 832 px
-  per line for story dialogue, 800 px for battle quotes, and each menu label against its own field.
+## Редактирование перевода
 
-## Known issues
+Весь текст лежит в `worksheets/` — по JSON-файлу на каждый файл игры. Русский текст хранится в поле `en`, английский
+текст патча, который он заменил, — в `en_orig`. Японский оригинал в репозиторий не входит: установщик берёт его из
+вашей копии игры при первом запуске, поэтому **сначала один раз установите перевод**.
 
-- **No human edit pass yet.** Some lines read stiffly. Some names new to OG are our proposals and may change.
-- **Pictures:** stage title cards, battle HUD labels, map badges and the tutorial pages are repainted in English. The
-  screenshots inside the tutorial pages still show the Japanese interface, and logos stay as they are. Not every
-  repainted picture has been seen in game yet.
-- **Not yet confirmed in game:** a few long names in the dictionary list and weapon list.
-  These are listed in `translations/fit_waivers.json`.
-- **Only the prologue and the start of Stage 1 have been played in RPCS3.** Routes, endings and the library are
-  checked only by the tools so far.
+### Мастерская перевода (рекомендуется)
 
-## Reporting problems
+В папке `editor` — редактор с таблицей JP / EN / RU, проверкой ширины по шрифту игры, предпросмотром строки
+игровыми буквами, глоссарием, картой миссий и кнопкой «Собрать и установить».
 
-Open an issue with a screenshot (F12 in RPCS3) and roughly where you were (the scenario number and what was
-happening). For text problems, quote the line.
+1. Один раз запустите `editor\INSTALL-DEPS.cmd` (поставит PySide6 и остальные пакеты).
+2. Запускайте `editor\START.cmd`.
+3. Найдите строку: по сюжету (вкладка «По сюжету» или карта миссий), по файлу или поиском (Ctrl+Shift+F).
+4. Исправьте текст в поле RU и сохраните (Ctrl+S). Ошибки ширины и тегов подсвечиваются сразу.
+5. Закройте RPCS3 и нажмите **Ctrl+B** («Собрать и установить»): мастерская соберёт только изменённые файлы и
+   поставит их в игру. Проверьте результат в игре.
 
-## For contributors
+Подробно — в [`editor/README_RU.md`](editor/README_RU.md).
 
-- `worksheets/` holds the translation: one JSON per game file, with the Japanese, the English and each string's budget.
-  Edit `en`, then run `python tools\fitcheck.py` and `python install.py`.
-- `tools/` holds the Python tools; each script explains its usage at the top.
-- `KNOWLEDGE-BASE.md` collects what we learned across the OG translation projects.
+### Правила
 
-## Credits
+- Имена и термины — только из [`glossary/ru/names.tsv`](glossary/ru/names.tsv); новые термины добавляйте туда же.
+- Стиль, типографика и знаки препинания — [`docs/style-guide.md`](docs/style-guide.md).
+- Записи с `"keep": true` не переводятся: это служебные ключи, их перевод ломает игру.
+- Теги (`<C=...>`, `<W=..>`, `%d`, `%s`) сохраняются как есть, в том же порядке. Перенос строки: `@` в сценах,
+  `/` + идеографический пробел в боевых репликах (мастерская ставит их сама по Enter).
 
-- Translation project: evilgouki, with tools and the translation by Claude (Anthropic).
-- Naming follows the *OG: Original Generations* PS2 fan translation and our 2nd OG patch, checked against the Akurasu
-  SRW wiki.
-- *Super Robot Wars* belongs to Bandai Namco Entertainment. This is an unofficial fan project. Please buy the game.
+### Проверка без мастерской
 
-## Licence
+```bat
+python tools\ru_sheet.py check
+python tools\ru_punct.py check
+```
 
-The installer, tools and documentation are under the [MIT licence](LICENSE). The game and its contents are not ours and
-are not included.
+Первая команда проверяет ширину строк, теги и символы, которых нет в шрифте; вторая — знаки в конце фраз
+(`!..`, `?..`, `?!..`). После правок надписей на картинках (`textures/*.json`, `tools/*_text.py`) запустите
+`Install.bat`: мастерская картинки не пересобирает.
+
+## Как прислать исправления
+
+Исправления принимаются запросами на слияние (pull request) в этот репозиторий. Проще всего через
+[GitHub Desktop](https://desktop.github.com/):
+
+1. Войдите на GitHub, откройте этот репозиторий и нажмите **Fork** — у вас появится своя копия.
+2. В GitHub Desktop: **File → Clone repository**, выберите свой форк и папку на диске.
+3. Создайте ветку для правок: **Branch → New branch** (например, `fix-stage15`).
+4. Отредактируйте перевод в мастерской, установите и проверьте в игре.
+5. Перед отправкой выполните проверки из раздела выше — они должны пройти без ошибок.
+6. В GitHub Desktop отметьте изменённые файлы, напишите краткое описание (что и где исправлено) и нажмите
+   **Commit**, затем **Push origin**.
+7. Нажмите **Create Pull Request** (или на странице форка **Contribute → Open pull request**). В описании укажите
+   этап или сцену, что было не так и что исправлено; по возможности приложите скриншоты из игры (F12 в RPCS3).
+
+В запрос попадают только файлы перевода и инструментов. Не добавляйте в него файлы игры, `work_path.txt`,
+`editor/settings.json`, `editor/state` и `editor/backups` — они уже исключены через `.gitignore`.
+
+Нашли ошибку, но не хотите править сами — откройте **Issue** со скриншотом и описанием, где это было (номер этапа и
+что происходило). Для текста процитируйте строку.
+
+## Что переведено и известные проблемы
+
+- Переведены сюжетные сцены всех маршрутов, боевые реплики, сообщения и условия этапов, меню и окна, энциклопедии,
+  Q&A, архивы, обучение, трофеи; шрифт игры дополнен кириллицей; надписи на картинках перерисованы.
+- **Проверено в игре: первые 14 этапов**, включающие оба стартовых маршрута. Остальное проверено только
+  инструментами (ширина строк, теги, глоссарий).
+- Логотип на титульном экране оставлен японским.
+- Не переведены отладочные строки EBOOT (их игрок не видит), скриншоты японского интерфейса внутри страниц
+  обучения и названия музыки (оставлены как в английском патче).
+- Некоторые короткие подписи плотно прилегают к краям своих окон; если что-то не влезает — сообщите.
+
+## Авторы
+
+- **Английский перевод, установщик и основа инструментов:** evilgouki — проект
+  [dragoonant/srw-og-moon-dwellers-translation](https://github.com/dragoonant/srw-og-moon-dwellers-translation).
+  Этот перевод основан на нём: шрифт, установщик, форматы файлов и английский текст как справочный.
+- **Русский перевод сделан с помощью ИИ** по японскому оригиналу, с единым глоссарием и правилами стиля, и
+  выверяется в игре. На сегодняшний день проверены только первые 14 этапов, включающие оба стартовых маршрута игры.
+- *Super Robot Wars* принадлежит Bandai Namco Entertainment. Это неофициальный фанатский проект. Покупайте игру.
+
+## Лицензия
+
+Установщик, инструменты и документация распространяются по [лицензии MIT](LICENSE). Игра и её содержимое не
+принадлежат авторам перевода и в репозиторий не входят.

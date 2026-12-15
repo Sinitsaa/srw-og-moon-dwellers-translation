@@ -600,26 +600,26 @@
   {
    "id": 13,
    "pool": "B",
-   "en": "1. Shoot down #0+ Donna Lumpys.",
+   "en": "1. Сбить не менее #0 машин «Донна Люмпи».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Shoot down #0+ Donna Lumpys."
   },
   {
    "id": 14,
    "pool": "B",
-   "en": "1. Any ally except a Mass-Production Huckebein Mk-II is destroyed.",
+   "en": "1. Потеря любой союзной машины, кроме Серийного Хюккебайна Mk-II.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Any ally except a Mass-Production Huckebein Mk-II is destroyed."
   },
   {
    "id": 15,
    "pool": "B",
-   "en": "- Clear the map with both MP Huckebein Mk-IIs surviving.",
+   "en": "- Пройти карту, сохранив оба Серийных Хюккебайна Mk-II.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Clear the map with both MP Huckebein Mk-IIs surviving."
   },
   {
    "id": 16,
@@ -722,9 +722,9 @@
   {
    "id": 30,
    "pool": "B",
-   "en": "",
+   "en": "Восст. EN",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 31,
@@ -764,10 +764,10 @@
   {
    "id": 36,
    "pool": "B",
-   "en": "1. Reduce Raftclans Aurun's HP to #1 or less.",
+   "en": "1. Снизить HP Рафтклэнс Аурун до #1 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Reduce Raftclans Aurun's HP to #1 or less."
   },
   {
    "id": 37,
@@ -863,10 +863,10 @@
   {
    "id": 50,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

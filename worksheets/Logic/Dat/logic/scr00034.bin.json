@@ -628,10 +628,10 @@
   {
    "id": 17,
    "pool": "B",
-   "en": "Obtained Replace Weapon: Blade Railgun L.@Obtained Replace Weapon: MTDM Shooter.@Obtained Replace Weapon: Graviton Launcher.",
+   "en": "Получено сменное оружие: «Клинок-рельсотрон L».@Получено сменное оружие: «MTDM-шутер».@Получено сменное оружие: «Гравитонная пусковая».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained Replace Weapon: Blade Railgun L.@Obtained Replace Weapon: MTDM Shooter.@Obtained Replace Weapon: Graviton Launcher."
   },
   {
    "id": 18,
@@ -692,58 +692,58 @@
   {
    "id": 26,
    "pool": "B",
-   "en": "1. Arieil and Endlich Geist battle 3 times.",
+   "en": "1. Провести 3 боя между Ариэль и Эндлих Гайст.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Arieil and Endlich Geist battle 3 times."
   },
   {
    "id": 27,
    "pool": "B",
-   "en": "2. Turn #0 begins.",
+   "en": "2. Начало хода #0.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "2. Turn #0 begins."
   },
   {
    "id": 28,
    "pool": "B",
-   "en": "1. Arieil is defeated.",
+   "en": "1. Потеря Ариэль.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Arieil is defeated."
   },
   {
    "id": 29,
    "pool": "B",
-   "en": "2. Endlich Geist is defeated.",
+   "en": "2. Сбит Эндлих Гайст.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Endlich Geist is defeated."
   },
   {
    "id": 30,
    "pool": "B",
-   "en": "3. Ally ship downed.",
+   "en": "3. Сбит наш носитель.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "3. Ally ship downed."
   },
   {
    "id": 31,
    "pool": "B",
-   "en": "- Defeat all Lamaris by player phase of turn #1.",
+   "en": "- К концу фазы игрока хода #1 уничтожить все Ламарис.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Defeat all Lamaris by player phase of turn #1."
   },
   {
    "id": 32,
    "pool": "B",
-   "en": "Obtained Replace Weapon \"Free Electron Cannon\".",
+   "en": "Получено сменное оружие: «Пушка свободных электронов».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Obtained Replace Weapon \"Free Electron Cannon\"."
   },
   {
    "id": 33,
@@ -811,18 +811,18 @@
   {
    "id": 42,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 43,
    "pool": "B",
-   "en": "1. Ally ship downed.",
+   "en": "1. Сбит наш носитель.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Ally ship downed."
   },
   {
    "id": 44,
@@ -862,18 +862,18 @@
   {
    "id": 49,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 50,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

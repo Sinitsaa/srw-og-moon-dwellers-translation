@@ -558,34 +558,33 @@
   {
    "id": 7,
    "pool": "B",
-   "en": "1. Turn #0 begins.",
+   "en": "1. Начало хода #0.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Turn #0 begins."
   },
   {
    "id": 8,
    "pool": "B",
-   "en": "1. Destroy Kurogane.",
+   "en": "1. Потеря «Курогане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Destroy Kurogane."
   },
   {
    "id": 9,
    "pool": "B",
-   "en": "2. Rätsel is shot down.",
+   "en": "2. Потеря Рэтцеля.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Rätsel is shot down."
   },
   {
    "id": 10,
    "pool": "B",
    "en": "- ???",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 11,
@@ -639,42 +638,42 @@
   {
    "id": 18,
    "pool": "B",
-   "en": "1. Get the Kurogane to the target point by turn #0's player phase.",
+   "en": "1. К концу фазы игрока хода #0 довести «Курогане» до указанной точки.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Get the Kurogane to the target point by turn #0's player phase."
   },
   {
    "id": 19,
    "pool": "B",
-   "en": "1. Destroy Kurogane.",
+   "en": "1. Потеря «Курогане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Destroy Kurogane."
   },
   {
    "id": 20,
    "pool": "B",
-   "en": "2. Rätsel is shot down.",
+   "en": "2. Потеря Рэтцеля.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "2. Rätsel is shot down."
   },
   {
    "id": 21,
    "pool": "B",
-   "en": "3. The victory conditions are not met.",
+   "en": "3. Условия победы не выполнены.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "3. The victory conditions are not met."
   },
   {
    "id": 22,
    "pool": "B",
-   "en": "- Achieve victory within #2 turns.",
+   "en": "- Победить к концу хода #2.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Achieve victory within #2 turns."
   },
   {
    "id": 23,
@@ -721,26 +720,26 @@
   {
    "id": 29,
    "pool": "B",
-   "en": "1. Reduce Debudedabide to #1 HP or less.",
+   "en": "1. HP Дебудедабиде — не выше #1.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Reduce Debudedabide to #1 HP or less."
   },
   {
    "id": 30,
    "pool": "B",
-   "en": "2. Turn #0 begins.",
+   "en": "2. Начало хода #0.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Turn #0 begins."
   },
   {
    "id": 31,
    "pool": "B",
-   "en": "1. Any ally unit is destroyed.",
+   "en": "1. Потеря любой союзной машины.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Any ally unit is destroyed."
   },
   {
    "id": 32,
@@ -787,18 +786,18 @@
   {
    "id": 38,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 39,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

@@ -17,41 +17,41 @@
   {
    "x": 5,
    "y": 6,
-   "text": "● {o|Will} ranges from 50 to 150. At the start of a stage, each unit's Will normally starts at 100 when it is placed on the map.",
+   "text": "● {o|Мораль} бывает от 50 до 150. В начале этапа мораль отряда при появлении на карте обычно равна 100.",
    "h": 50
   },
   {
    "x": 5,
    "y": 68,
-   "text": "● Will rises or falls when taking part in battle, or when enemy or allied machines are shot down. The amount varies by pilot.",
+   "text": "● Мораль растёт или падает при участии в бою и когда сбивают вражеские или союзные машины. Величина зависит от пилота.",
    "h": 50
   },
   {
    "x": 5,
    "y": 130,
-   "text": "● Some weapons can't be used until Will reaches a certain level. Stronger weapons tend to need more Will.",
+   "text": "● Некоторое оружие нельзя применять, пока мораль не достигнет нужного уровня. Чем сильнее оружие, тем больше морали оно обычно требует.",
    "h": 50
   },
   {
    "x": 5,
    "y": 190,
-   "text": "● Some machine Special Abilities and pilot Special Skills don't take effect until Will reaches a certain level.",
+   "text": "● Некоторые свойства машин и навыки пилотов начинают действовать только при определённой морали.",
    "h": 50
   },
   {
    "x": 5,
    "y": 252,
-   "text": "● The higher the Will, the more damage you deal and the less you take."
+   "text": "● Чем выше мораль, тем больше наносимый урон и меньше получаемый."
   },
   {
    "x": 45,
    "y": 293,
-   "text": "{y|Special Skill \"Will Limit Break\"}"
+   "text": "{y|Навык «Предел морали+»}"
   },
   {
    "x": 45,
    "y": 324,
-   "text": "Pilots with the Special Skill {o|\"Will Limit Break\"} have a Will cap of 170.",
+   "text": "У пилотов с навыком {o|«Предел морали+»} максимальная мораль — 170.",
    "h": 50
   }
  ]

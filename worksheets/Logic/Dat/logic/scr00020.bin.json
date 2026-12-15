@@ -544,34 +544,34 @@
   {
    "id": 5,
    "pool": "B",
-   "en": "1. Reduce Raig-Geios's HP to #0 or less.",
+   "en": "1. Снизить HP Райг-Гейоса до #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Reduce Raig-Geios's HP to #0 or less."
   },
   {
    "id": 6,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 7,
    "pool": "B",
-   "en": "- Shoot down Geios-Grude.",
+   "en": "- Сбить Гейос-Груд.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Shoot down Geios-Grude."
   },
   {
    "id": 8,
    "pool": "B",
-   "en": "  Note: The Geios-Grude retreats at #1 HP or less.",
+   "en": "Гейос-Груд отступит при HP #1 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "  Note: The Geios-Grude retreats at #1 HP or less."
   },
   {
    "id": 9,
@@ -688,18 +688,18 @@
   {
    "id": 25,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 26,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

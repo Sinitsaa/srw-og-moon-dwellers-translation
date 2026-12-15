@@ -97,10 +97,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Anti-Beam Field",
+   "en": "Антилучевое поле",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 2,
@@ -119,10 +118,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Reduces beam damage by 1200 if EN is 10 or more (except barrier-piercing weapons).",
+   "en": "При EN 10+ снижает урон от лучей на 1200 (кроме пробивающего барьер оружия).",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 3,
@@ -142,10 +140,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Energy Field",
+   "en": "Энергополе",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 4,
@@ -165,10 +162,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Reduces damage from all attacks by 1500 if EN is 15 or more and Will is 120 or more\n(except barrier-piercing weapons).",
+   "en": "При EN 15+ и морали 120+ снижает урон от всех атак на 1500\n(кроме пробивающего барьер оружия).",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 5,
@@ -188,10 +184,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "G Wall",
+   "en": "G-стена",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 6,
@@ -211,10 +206,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Nullifies any attack dealing 800 damage or less if EN is 5 or more and Will is 120 or more\n(except barrier-piercing weapons).",
+   "en": "При EN 5+ и морали 120+ отменяет атаки с уроном до 800\n(кроме пробивающего барьер оружия).",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 7,
@@ -234,10 +228,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "G Territory",
+   "en": "G-территория",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 8,
@@ -257,10 +250,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Nullifies any attack dealing 1800 damage or less if EN is 15 or more and Will is 120 or more\n(except barrier-piercing weapons).",
+   "en": "При EN 15+ и морали 120+ отменяет атаки с уроном до 1800\n(кроме пробивающего барьер оружия).",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 9,
@@ -280,10 +272,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Passive Bit",
+   "en": "Пассивный бит",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 10,
@@ -302,10 +293,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Reduces beam damage by 1100 if EN is 5 or more (except barrier-piercing weapons).",
+   "en": "При EN 5+ снижает урон от лучей на 1100 (кроме пробивающего барьер оружия).",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 11,
@@ -325,10 +315,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "TE Sphere",
+   "en": "TE-сфера",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 12,
@@ -349,10 +338,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Reduces damage from all attacks by 1500 if EN is 5 or more and Will is 120 or more\n(except barrier-piercing weapons).",
+   "en": "При EN 5+ и морали 120+ снижает урон от всех атак на 1500\n(кроме пробивающего барьер оружия).",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 13,
@@ -372,10 +360,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Beam Coat",
+   "en": "Лучевое покрытие",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 14,
@@ -394,10 +381,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Reduces beam damage by 900 if EN is 5 or more (except barrier-piercing weapons).",
+   "en": "При EN 5+ снижает урон от лучей на 900 (кроме пробивающего барьер оружия).",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 15,
@@ -417,10 +403,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Beam Absorption",
+   "en": "Поглощение лучей",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 16,
@@ -439,10 +424,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Beam attacks heal HP equal to the damage they would deal (except barrier-piercing weapons).",
+   "en": "Лучи лечат HP на величину урона (кроме пробивающего барьер оружия).",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 17,
@@ -462,10 +446,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "TK Field",
+   "en": "ТК-поле",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 18,
@@ -485,10 +468,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Nullifies any attack dealing damage up to the pilot's Telekinesis level x 200\nif EN is 5 or more and Will is 110 or more (except barrier-piercing weapons).",
+   "en": "Отменяет атаки с уроном до (ур. «Телекинеза» пилота × 200)\nпри EN 5+ и морали 110+ (кроме пробивающего барьер оружия).",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 19,
@@ -508,10 +490,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "TK Field S",
+   "en": "ТК-поле S",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 20,
@@ -531,10 +512,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Nullifies any attack dealing damage up to the pilot's Telekinesis level x 250\nif EN is 5 or more and Will is 110 or more (except barrier-piercing weapons).",
+   "en": "Отменяет атаки с уроном до (ур. «Телекинеза» пилота × 250)\nпри EN 5+ и морали 110+ (кроме пробивающего барьер оружия).",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 21,
@@ -554,10 +534,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Distortion Field",
+   "en": "Искажающее поле",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 22,
@@ -577,10 +556,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Halves all damage if EN is 10 or more (except barrier-piercing weapons).",
+   "en": "При EN 10+ вдвое снижает урон от всех атак (кроме пробивающего барьер оружия).",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 23,
@@ -599,10 +577,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "HP Recovery (Small)",
+   "en": "Восст. HP (мал.)",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 24,
@@ -623,10 +600,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "HP Recovery",
+   "en": "Восст. HP",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 25,
@@ -647,10 +623,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Restores HP at start of player phase.",
+   "en": "Восстанавливает HP в начале своей фазы.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 26,
@@ -669,10 +644,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "HP Recovery (Medium)",
+   "en": "Восст. HP (средн.)",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 27,
@@ -691,10 +665,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "HP Recovery (Large)",
+   "en": "Восст. HP (больш.)",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 28,
@@ -713,10 +686,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "EN Recovery (Small)",
+   "en": "Восст. EN (мал.)",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 29,
@@ -737,10 +709,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "EN Recovery",
+   "en": "Восст. EN",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 30,
@@ -761,10 +732,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Restores EN at start of player phase.",
+   "en": "Восстанавливает EN в начале своей фазы.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 31,
@@ -783,10 +753,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "EN Recovery (Medium)",
+   "en": "Восст. EN (средн.)",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 32,
@@ -805,10 +774,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "EN Recovery (Large)",
+   "en": "Восст. EN (больш.)",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 33,
@@ -828,10 +796,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "System LIOH",
+   "en": "Система LIOH",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 34,
@@ -850,10 +817,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Main pilot's Melee, Accuracy and Skill +20 if Will is 130 or more.",
+   "en": "При морали 130+ БЛЖ, ТЧН и НВК основного пилота +20.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 35,
@@ -873,10 +839,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "ODE System",
+   "en": "Система ODE",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 36,
@@ -895,10 +860,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At the start of player phase, the Will of every pilot in an ODE System unit on the map is set to the highest Will among them. Also raises final hit and evasion rates by (ODE System units on map) + (turns elapsed) x 2.",
+   "en": "В начале своей фазы мораль всех пилотов машин с «Системой ODE» на карте становится равна наибольшему из них. Итоговые точность и уклонение растут на (число машин с ODE на карте) + (прошедшие ходы) × 2.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 37,
@@ -918,10 +882,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Jammer",
+   "en": "Глушилка",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 38,
@@ -940,10 +903,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Nullifies missile attacks 50% of the time.",
+   "en": "С шансом 50% отменяет ракетные атаки.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 39,
@@ -963,10 +925,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Afterimage",
+   "en": "Двойник",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 40,
@@ -985,10 +946,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "50% chance to evade attacks if the pilot's Will is 130 or more.",
+   "en": "При морали пилота 130+ уклоняется от атак с шансом 50%.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 41,
@@ -1008,10 +968,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Pilot Block",
+   "en": "Блок пилота",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 42,
@@ -1030,10 +989,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Blocks all P special effects.",
+   "en": "Защищает от всех эффектов типа П.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 43,
@@ -1053,10 +1011,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Robot Block",
+   "en": "Блок робота",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 44,
@@ -1075,10 +1032,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Blocks all R special effects.",
+   "en": "Защищает от всех эффектов типа Р.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 45,
@@ -1098,10 +1054,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Full Block",
+   "en": "Полный блок",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 46,
@@ -1120,10 +1075,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Blocks all special effects.",
+   "en": "Защита от всех эффектов.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 47,
@@ -1143,10 +1097,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Use Enhancement Parts",
+   "en": "Применить детали",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 48,
@@ -1165,10 +1118,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Can use an adjacent unit's equipped parts (those usable via command).",
+   "en": "Может использовать детали соседней машины (применяемые командой).",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 49,
@@ -1188,10 +1140,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gan Eden's Protection",
+   "en": "Защита Ган Эдена",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 50,
@@ -1210,10 +1161,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "When attacked, reduces final damage by 100 x the number of servant units on the map.",
+   "en": "При атаке итоговый урон снижается на 100 × число машин-слуг на карте.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 51,
@@ -1233,10 +1183,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Passio",
+   "en": "Пассио",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 52,
@@ -1255,10 +1204,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At start of player phase, lowers Will of all enemy pilots on the map by 2.",
+   "en": "В начале своей фазы мораль всех вражеских пилотов на карте -2.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 53,
@@ -1278,10 +1226,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Pinpoint Bombing",
+   "en": "Точечная бомбардировка",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 54,
@@ -1300,10 +1247,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At start of player phase, deals damage equal to 50% of current HP to 4 random enemy units on the map.",
+   "en": "В начале своей фазы 4 случайных врага на карте получают урон в 50% текущего HP.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 55,
@@ -1323,10 +1269,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dark Domain",
+   "en": "Тёмные владения",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 56,
@@ -1345,10 +1290,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At end of player phase, enemies in the 8 adjacent squares lose 30 EN.",
+   "en": "В конце своей фазы враги на 8 соседних клетках теряют 30 EN.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 57,
@@ -1368,10 +1312,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Wrath",
+   "en": "Ярость",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 58,
@@ -1390,10 +1333,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At start of player phase, uses Awaken if HP is 60% or less.",
+   "en": "В начале своей фазы при HP 60% и ниже применяет «Пробуждение».",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 59,
@@ -1413,10 +1355,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Energy Absorption",
+   "en": "Поглощение энергии",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 60,
@@ -1435,10 +1376,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Restores EN equal to 1% of damage taken.",
+   "en": "Восстанавливает EN на 1% полученного урона.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 61,
@@ -1458,10 +1398,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Mahakala",
+   "en": "Махакала",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 62,
@@ -1480,10 +1419,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At 130 Will or more, the unit can change into the Neo Granzon.",
+   "en": "При морали 130+ машина может превратиться в Нео Гранзон.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 63,
@@ -1503,10 +1441,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Watchful Eye",
+   "en": "Бдительное око",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 64,
@@ -1525,10 +1462,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Uses Bullseye when HP falls to 10% or less, and at start of player phase if HP is 10% or less.",
+   "en": "Применяет «Меткость», когда HP падает до 10% и ниже, и в начале своей фазы при HP 10% и ниже.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 65,
@@ -1548,10 +1484,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ally Spirit (Temp)",
+   "en": "Дух союзников (врем.)",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 66,
@@ -1570,10 +1505,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At start of player phase, uses Inspire on all specified units (TBD) on the map.",
+   "en": "В начале своей фазы применяет «Отклик» ко всем заданным машинам (не определено) на карте.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 67,
@@ -1593,10 +1527,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ally Recovery (Temp)",
+   "en": "Лечение союзников (врем.)",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 68,
@@ -1615,10 +1548,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At start of player phase, restores 30% of max HP to all specified units (TBD) on the map.",
+   "en": "В начале своей фазы восстанавливает 30% макс. HP всем заданным машинам (не определено) на карте.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 69,
@@ -1638,10 +1570,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Presence Spirit (Temp)",
+   "en": "Духовное присутствие (врем.)",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 70,
@@ -1660,10 +1591,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At start of player phase, uses a Spirit Command (TBD) if a specified pilot (TBD) is on the map.",
+   "en": "В начале своей фазы применяет команду духа (не определено), если на карте есть заданный пилот (не определено).",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 71,
@@ -1683,10 +1613,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Servant's Shield",
+   "en": "Щит божьего слуги",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 72,
@@ -1706,10 +1635,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "God's Shield",
+   "en": "Божий щит",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 73,
@@ -1729,10 +1657,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Four Fiends Gaze",
+   "en": "Взор Четырёх Зол",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 74,
@@ -1751,10 +1678,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At start of player phase, lowers Will of enemy pilots within 1-3 squares by 3.",
+   "en": "В начале своей фазы мораль вражеских пилотов в 1–3 клетках -3.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 75,
@@ -1774,10 +1700,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Beast Shield",
+   "en": "Звериный щит",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 76,
@@ -1796,10 +1721,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Halves all damage if EN is 5 or more and Will is 110 or more (except barrier-piercing weapons).",
+   "en": "При EN 5+ и морали 110+ вдвое снижает урон от всех атак (кроме пробивающего барьер оружия).",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 77,
@@ -1819,10 +1743,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Deflect Field",
+   "en": "Отражающее поле",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 78,
@@ -1841,10 +1764,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Reduces damage from all attacks by 1500 (except barrier-piercing weapons).",
+   "en": "Снижает урон от всех атак на 1500 (кроме пробивающего барьер оружия).",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 79,
@@ -1864,10 +1786,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Jamming Function",
+   "en": "Функция глушения",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 80,
@@ -1886,10 +1807,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises final hit and evasion rates by 10.",
+   "en": "Итоговые точность и уклонение +10.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 81,
@@ -1909,10 +1829,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Orgone Cloud",
+   "en": "Оргонное облако",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 82,
@@ -1932,10 +1851,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Reduces damage from all attacks by 1200 if EN is 5 or more and Will is 130 or more\n(except barrier-piercing weapons).",
+   "en": "При EN 5+ и морали 130+ снижает урон от всех атак на 1200\n(кроме пробивающего барьер оружия).",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 83,
@@ -1955,10 +1873,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Orgone Cloud S",
+   "en": "Оргонное облако S",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 84,
@@ -1978,10 +1895,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Reduces damage from all attacks by 1600 if Will is 130 or more (except barrier-piercing weapons).\nAlso ignores movement costs, and uses no EN when moving through the air.",
+   "en": "При морали 130+ снижает урон от всех атак на 1600 (кроме пробивающего барьер оружия).\nКроме того, стоимость хода не учитывается, а полёт не тратит EN.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 85,
@@ -2003,10 +1919,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Orgone Cloud H",
+   "en": "Оргонное облако H",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 86,
@@ -2026,10 +1941,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Reduces damage from all attacks by 2000 (except barrier-piercing weapons).\nAlso ignores movement costs, and uses no EN when moving through the air.",
+   "en": "Снижает урон от всех атак на 2000 (кроме пробивающего барьер оружия).\nКроме того, стоимость хода не учитывается, а полёт не тратит EN.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 87,
@@ -2049,10 +1963,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Reduces damage from all attacks by 1200 if Will is 100 or more (except barrier-piercing weapons).\nAlso ignores movement costs, and uses no EN when moving through the air.",
+   "en": "При морали 100+ снижает урон от всех атак на 1200 (кроме пробивающего барьер оружия).\nКроме того, стоимость хода не учитывается, а полёт не тратит EN.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 88,
@@ -2072,10 +1985,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Larseilam",
+   "en": "Ларсейлам",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 89,
@@ -2094,10 +2006,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At 120 Will or more, has a set chance to evade attacks.",
+   "en": "При морали 120+ иногда уклоняется от атак.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 90,
@@ -2117,10 +2028,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dummy 10",
+   "en": "Пусто 10",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 91,
@@ -2140,10 +2050,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Transform",
+   "en": "Смена формы",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 92,
@@ -2163,10 +2072,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Changes the unit into another form.",
+   "en": "Превращает машину в другую форму.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 93,
@@ -2186,10 +2094,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Combine/Separate",
+   "en": "Слияние/разделение",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 94,
@@ -2208,10 +2115,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Combines several units into a new form, or separates them back into the originals.",
+   "en": "Сливает несколько машин в новую форму или разделяет обратно.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 95,
@@ -2231,10 +2137,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Separation",
+   "en": "Разделение",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 96,
@@ -2254,10 +2159,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Changes the unit into another form. If destroyed in battle while able to separate, it separates\nautomatically instead of being shot down. Once separated, it can't revert on that map.",
+   "en": "Превращает машину в другую форму. Если машину сбивают, а разделение возможно, она\nразделяется сама и не считается сбитой. После разделения вернуть форму на этой карте нельзя.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 97,
@@ -2277,10 +2181,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Replace",
+   "en": "Замена",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 98,
@@ -2300,10 +2203,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Repair Module",
+   "en": "Ремонтный модуль",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 99,
@@ -2322,10 +2224,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Restores HP to units within range.",
+   "en": "Восстанавливает HP отрядам в пределах дальности.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 100,
@@ -2345,10 +2246,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Resupply Module",
+   "en": "Модуль снабжения",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 101,
@@ -2367,10 +2267,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Fully restores EN and ammo of units within range.",
+   "en": "Полностью пополняет EN и боеприпасы машин в пределах дальности.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 102,
@@ -2390,10 +2289,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Shield Equip",
+   "en": "Щит",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 103,
@@ -2412,10 +2310,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Choosing Defend when countering, etc. cuts damage taken by a further 10%.",
+   "en": "При «Защите» (например, при контратаке) урон снижается ещё на 10%.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   }
  ],
  "inline_strings": []

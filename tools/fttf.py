@@ -25,6 +25,7 @@ Commands:
         128) + gap (default 2), space = --space (default 8); digits share the
         widest digit's advance.
 """
+import os
 import struct
 import sys
 import zlib
@@ -286,6 +287,52 @@ def add_umlauts(f, thr=128):
             f.d[o:o + 4] = bytes([0, adv, col, row])
 
 
+# Russian: Cyrillic letters and punctuation drawn by tools/cyr_glyphs.py, one
+# 32x32 cell each in textures/cyrillic.png, in the order of textures/cyrillic.txt.
+CYR_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "textures")
+CYR_GAP = 2     # same rhythm as the Latin letters
+
+
+def cyrillic_cells():
+    """{codepoint: 32x32 RGBA rows} from the atlas, or {} when it is absent."""
+    png = os.path.join(CYR_DIR, "cyrillic.png")
+    txt = os.path.join(CYR_DIR, "cyrillic.txt")
+    if not (os.path.exists(png) and os.path.exists(txt)):
+        return {}
+    from PIL import Image
+    chars = open(txt, encoding="utf-8").read().strip()
+    im = Image.open(png).convert("RGBA")
+    cells = {}
+    for i, ch in enumerate(chars):
+        c = im.crop((32 * i, 0, 32 * i + 32, 32))
+        cells[ord(ch)] = [[c.getpixel((x, y)) for x in range(32)] for y in range(32)]
+    return cells
+
+
+def add_cyrillic(f, gap=CYR_GAP, left=0, thr=128, write=True):
+    """Put each atlas glyph, ink moved to `left`, into a free texture cell with a
+    new glyph entry (advance = ink width + gap). Returns {codepoint: advance}."""
+    adv = {}
+    for cp, img in cyrillic_cells().items():
+        box = ink_box(img, thr)
+        if not box:
+            continue
+        x0, x1 = box
+        adv[cp] = min(left + (x1 - x0 + 1) + gap, f.cell_w)
+        if not write:
+            continue
+        shift = x0 - left
+        img = [[tuple(img[y][x + shift]) if x + shift < 32 else (0, 0, 0, 0) for x in range(32)]
+               for y in range(32)]
+        if f.entry_off(cp) is None:
+            raise ValueError("font has no glyph page for U+%04X" % cp)
+        col, row = free_cell(f)
+        f.write_cell(col, row, img)
+        o = f.entry_off(cp)
+        f.d[o:o + 4] = bytes([0, adv[cp], col, row])
+    return adv
+
+
 def make_proportional(f, gap=2, space=8, left=0, thr=128, write=True):
     """Move each printable-ASCII glyph's ink to `left` px from its cell edge
     and set advance = ink width + gap. Returns {codepoint: advance}. With
@@ -318,10 +365,10 @@ def make_proportional(f, gap=2, space=8, left=0, thr=128, write=True):
         adv[0xE4], adv[0xFC] = adv[0x61], adv[0x75]
         if write:
             add_umlauts(f, thr)
-    digits = [adv[c] for c in range(0x30, 0x3A) if c in adv]
-    for c in range(0x30, 0x3A):
-        if c in adv:
-            adv[c] = max(digits)
+    # Digits used to share the widest digit's advance (Japanese tabular
+    # figures): "1" then trailed a 10 px gap. Russian text sets them
+    # proportionally like the letters (decision 2026-12-10).
+    fix_punctuation(f, adv, gap, write)
     adv[0x20] = space
     for cp, a in adv.items():
         adv[cp] = min(a, f.cell_w)
@@ -329,7 +376,68 @@ def make_proportional(f, gap=2, space=8, left=0, thr=128, write=True):
             f.set_advance(cp, adv[cp])
     if write:
         keep_ideographic_space(f)
+    adv.update(add_cyrillic(f, left=left, thr=thr, write=write))
     return adv
+
+
+def _cell(f, ch):
+    g = f.glyph(ord(ch))
+    return f.read_cell(g[1], g[2]), g
+
+
+def _ink_rows(img, thr=60):
+    rows = [y for y in range(len(img)) if any(p[3] >= thr for p in img[y])]
+    return (rows[0], rows[-1]) if rows else None
+
+
+def fix_punctuation(f, adv, gap, write):
+    """Japanese-style punctuation -> Cyrillic/Latin style.
+    ':' and ';' were centred on the em box with big dots; rebuild them from
+    the '.' dot (and the ',' comma) sitting on the baseline, the upper dot at
+    the x-height of 'x'. '-' was a 16 px wide dash; cut it to a hyphen."""
+    dot, gd = _cell(f, ".")
+    com, gc = _cell(f, ",")
+    xh, _ = _cell(f, "x")
+    dr, xr = _ink_rows(dot), _ink_rows(xh)
+    dbox, cbox = ink_box(dot, 8), ink_box(com, 8)
+    if not (dr and xr and dbox and cbox):
+        return
+    blank = (dot[0][0][0], dot[0][0][1], dot[0][0][2], 0)
+    h, w = len(dot), len(dot[0])
+    up = dr[0] - xr[0]                       # lift for the upper dot
+    def compose(base, base_box):
+        img = [[blank] * w for _ in range(h)]
+        for y in range(h):
+            for x in range(w):
+                p = base[y][x]
+                if p[3]:
+                    img[y][x] = p
+                q = dot[y + up][x - (base_box[0] - dbox[0]) if False else x] if 0 <= y + up < h else blank
+                if 0 <= y + up < h:
+                    q = dot[y + up][x]
+                    if q[3] > img[y][x][3]:
+                        img[y][x] = q
+        return img
+    colon = compose(dot, dbox)
+    semi = compose(com, cbox)
+    for ch, img in ((":", colon), (";", semi)):
+        g = f.glyph(ord(ch))
+        if g and write:
+            f.write_cell(g[1], g[2], img)
+        box = ink_box(img, 128)
+        if box:
+            adv[ord(ch)] = box[1] - box[0] + 1 + gap
+    if 0x28 in adv:                          # '(' had a 3 px gap before the next letter
+        adv[0x28] = max(1, adv[0x28] - 2)
+    hy, gh = _cell(f, "-")
+    hbox = ink_box(hy, 8)
+    if hbox and hbox[1] - hbox[0] > 10:
+        keep = 9
+        img = [[hy[y][x] if x < hbox[0] + keep - 1 else (hy[y][hbox[1]] if x == hbox[0] + keep - 1 else blank)
+                for x in range(w)] for y in range(h)]
+        if write:
+            f.write_cell(gh[1], gh[2], img)
+        adv[0x2D] = keep + gap
 
 
 def remap_target(f, cp):

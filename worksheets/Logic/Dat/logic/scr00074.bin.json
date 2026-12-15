@@ -551,26 +551,26 @@
   {
    "id": 6,
    "pool": "B",
-   "en": "1. Reduce Endlich Geist's HP to #0 or less.",
+   "en": "1. Снизить HP Эндлих Гайст до #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Reduce Endlich Geist's HP to #0 or less."
   },
   {
    "id": 7,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 8,
    "pool": "B",
-   "en": "- Achieve victory within #1 player phases.",
+   "en": "- Победить к концу фазы игрока хода #1.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Achieve victory within #1 player phases."
   },
   {
    "id": 9,
@@ -659,10 +659,10 @@
   {
    "id": 21,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

@@ -544,26 +544,26 @@
   {
    "id": 5,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 6,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 7,
    "pool": "B",
-   "en": "- Defeat all enemies within #0 turns.",
+   "en": "- К концу хода #0 сбить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Defeat all enemies within #0 turns."
   },
   {
    "id": 8,
@@ -589,10 +589,10 @@
   {
    "id": 11,
    "pool": "B",
-   "en": "Obtained unit: R-Blade Custom.@Obtained unit: Armorlion.@Obtained unit: F-32V Schwert Custom.",
+   "en": "Получена машина: Арблейд Кастом.@Получена машина: Армарион.@Получена машина: F-32V Шверт Кай.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained unit: R-Blade Custom.@Obtained unit: Armorlion.@Obtained unit: F-32V Schwert Custom."
   },
   {
    "id": 12,
@@ -632,10 +632,10 @@
   {
    "id": 17,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

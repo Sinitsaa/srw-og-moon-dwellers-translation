@@ -586,34 +586,34 @@
   {
    "id": 11,
    "pool": "B",
-   "en": "1. Destroy all Lamaris and Lamaris Kaana.",
+   "en": "1. Сбить все Ламарис и Ламарис Каана.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Destroy all Lamaris and Lamaris Kaana."
   },
   {
    "id": 12,
    "pool": "B",
-   "en": "1. Hiryu Custom sunk.",
+   "en": "1. Потеря «Хирю Кай».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hiryu Custom sunk."
   },
   {
    "id": 13,
    "pool": "B",
-   "en": "2. Calvina is shot down.",
+   "en": "2. Потеря Кальвины.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Calvina is shot down."
   },
   {
    "id": 14,
    "pool": "B",
-   "en": "- Move the Bellzelute next to the Raftclans Aurun within #0 turns.",
+   "en": "- К концу хода #0 поставить Бельзелют рядом с Рафтклэнс Аурун.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Move the Bellzelute next to the Raftclans Aurun within #0 turns."
   },
   {
    "id": 15,
@@ -905,18 +905,18 @@
   {
    "id": 56,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 57,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

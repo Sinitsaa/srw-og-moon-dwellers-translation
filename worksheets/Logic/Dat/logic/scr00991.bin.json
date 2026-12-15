@@ -551,26 +551,25 @@
   {
    "id": 6,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 7,
    "pool": "B",
-   "en": "1. Hiryu Custom or Hagane is shot down.",
+   "en": "1. Потеря «Хирю Кай» или «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Hiryu Custom or Hagane is shot down."
   },
   {
    "id": 8,
    "pool": "B",
    "en": "- #0, #1.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 9,
@@ -582,26 +581,25 @@
   {
    "id": 10,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 11,
    "pool": "B",
-   "en": "1. Hiryu Custom or Hagane is shot down.",
+   "en": "1. Потеря «Хирю Кай» или «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hiryu Custom or Hagane is shot down."
   },
   {
    "id": 12,
    "pool": "B",
    "en": "- #0, #1.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   }
  ]
 }

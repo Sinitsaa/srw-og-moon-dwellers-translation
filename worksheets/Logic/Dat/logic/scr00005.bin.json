@@ -558,26 +558,26 @@
   {
    "id": 7,
    "pool": "B",
-   "en": "1. Turn #0 begins.",
+   "en": "1. Начало хода #0.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Turn #0 begins."
   },
   {
    "id": 8,
    "pool": "B",
-   "en": "1. Any ally unit is destroyed.",
+   "en": "1. Потеря любой союзной машины.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Any ally unit is destroyed."
   },
   {
    "id": 9,
    "pool": "B",
-   "en": "- Reduce Crystal Dragoon's HP to #1 or less.",
+   "en": "- HP Кристального Драгуна — не выше #1.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Reduce Crystal Dragoon's HP to #1 or less."
   },
   {
    "id": 10,
@@ -673,34 +673,34 @@
   {
    "id": 23,
    "pool": "B",
-   "en": "Obtained Replace part: Type-G Kit (MP Gespenst Mk-II Kai).@Obtained Replace part: Type-C Kit (MP Gespenst Mk-II Kai).",
+   "en": "Получены сменные детали: «Комплект типа G» (Серийный Гешпенст Mk-II Кай).@Получены сменные детали: «Комплект типа C» (Серийный Гешпенст Mk-II Кай).",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained Replace part: Type-G Kit (MP Gespenst Mk-II Kai).@Obtained Replace part: Type-C Kit (MP Gespenst Mk-II Kai)."
   },
   {
    "id": 24,
    "pool": "B",
-   "en": "Obtained unit: Vaisaga.@Obtained unit: Garmraid Blaze.@Obtained unit: F-32V Schwert Custom.",
+   "en": "Получена машина: Вайсага.@Получена машина: Гармрейд Блейз.@Получена машина: F-32V Шверт Кай.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained unit: Vaisaga.@Obtained unit: Garmraid Blaze.@Obtained unit: F-32V Schwert Custom."
   },
   {
    "id": 25,
    "pool": "B",
-   "en": "Obtained funds: 30000.",
+   "en": "Получено денег: 30000.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained funds: 30000."
   },
   {
    "id": 26,
    "pool": "B",
-   "en": "Obtained funds: 40000.",
+   "en": "Получено денег: 40000.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained funds: 40000."
   },
   {
    "id": 27,
@@ -733,10 +733,10 @@
   {
    "id": 31,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   }
  ]
 }

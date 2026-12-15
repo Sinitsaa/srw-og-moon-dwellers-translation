@@ -15,7 +15,7 @@
    "speakers": [
     40
    ],
-   "en": "With this blow!",
+   "en": "Этим ударом!",
    "refs": [
     {
      "line": 0,
@@ -110,7 +110,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "With this blow!"
   },
   {
    "id": 1,
@@ -119,7 +119,7 @@
    "speakers": [
     40
    ],
-   "en": "Can you withstand my strike?",
+   "en": "Сумеешь ли ты выдержать мой удар?",
    "refs": [
     {
      "line": 1,
@@ -160,7 +160,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Can you withstand my strike?"
   },
   {
    "id": 2,
@@ -169,7 +169,7 @@
    "speakers": [
     40
    ],
-   "en": "Stop your pointless struggling!",
+   "en": "Прекрати бесполезное трепыхание!",
    "refs": [
     {
      "line": 2,
@@ -210,7 +210,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Stop your pointless struggling!"
   },
   {
    "id": 3,
@@ -219,7 +219,7 @@
    "speakers": [
     40
    ],
-   "en": "This is as far as you go!",
+   "en": "Здесь твой конец!",
    "refs": [
     {
      "line": 3,
@@ -260,7 +260,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "This is as far as you go!"
   },
   {
    "id": 4,
@@ -269,7 +269,7 @@
    "speakers": [
     40
    ],
-   "en": "Did you think you could escape me?",
+   "en": "Думаешь, уйдёшь от меня?",
    "refs": [
     {
      "line": 4,
@@ -310,7 +310,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Did you think you could escape me?"
   },
   {
    "id": 5,
@@ -319,7 +319,7 @@
    "speakers": [
     40
    ],
-   "en": "Heh... Too slow.",
+   "en": "Хм... медленно.",
    "refs": [
     {
      "line": 5,
@@ -360,7 +360,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Heh... Too slow."
   },
   {
    "id": 6,
@@ -369,7 +369,7 @@
    "speakers": [
     40
    ],
-   "en": "Here I go!",
+   "en": "Вперёд!",
    "refs": [
     {
      "line": 6,
@@ -410,7 +410,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Here I go!"
   },
   {
    "id": 7,
@@ -419,7 +419,7 @@
    "speakers": [
     40
    ],
-   "en": "Sink!",
+   "en": "Погружаюсь!",
    "refs": [
     {
      "line": 7,
@@ -460,7 +460,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sink!"
   },
   {
    "id": 8,
@@ -469,7 +469,7 @@
    "speakers": [
     40
    ],
-   "en": "Your luck just ran out...!",
+   "en": "Тебе не повезло!..",
    "refs": [
     {
      "line": 8,
@@ -510,7 +510,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Your luck just ran out...!"
   },
   {
    "id": 9,
@@ -519,7 +519,7 @@
    "speakers": [
     40
    ],
-   "en": "Out of my way!",
+   "en": "Прочь!",
    "refs": [
     {
      "line": 9,
@@ -542,7 +542,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Out of my way!"
   },
   {
    "id": 10,
@@ -551,7 +551,7 @@
    "speakers": [
     40
    ],
-   "en": "There's nowhere for you to run!",
+   "en": "Тебе некуда бежать!",
    "refs": [
     {
      "line": 10,
@@ -592,7 +592,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "There's nowhere for you to run!"
   },
   {
    "id": 11,
@@ -601,7 +601,7 @@
    "speakers": [
     40
    ],
-   "en": "Are you ready?",
+   "en": "Готов?",
    "refs": [
     {
      "line": 11,
@@ -642,7 +642,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Are you ready?"
   },
   {
    "id": 12,
@@ -651,7 +651,7 @@
    "speakers": [
     40
    ],
-   "en": "Can you read my movements?",
+   "en": "Сумеешь ли ты разгадать мои движения?",
    "refs": [
     {
      "line": 12,
@@ -692,7 +692,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Can you read my movements?"
   },
   {
    "id": 13,
@@ -701,7 +701,7 @@
    "speakers": [
     40
    ],
-   "en": "Vanish from my sight!",
+   "en": "Исчезни с глаз моих!",
    "refs": [
     {
      "line": 13,
@@ -742,7 +742,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Vanish from my sight!"
   },
   {
    "id": 14,
@@ -751,7 +751,7 @@
    "speakers": [
     40
    ],
-   "en": "If you stand in my way, I won't hold back!",
+   "en": "Преградишь путь — пощады не будет!",
    "refs": [
     {
      "line": 14,
@@ -774,7 +774,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If you stand in my way, I won't hold back!"
   },
   {
    "id": 15,
@@ -783,7 +783,7 @@
    "speakers": [
     40
    ],
-   "en": "Go down!",
+   "en": "Падай!",
    "refs": [
     {
      "line": 15,
@@ -842,7 +842,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Go down!"
   },
   {
    "id": 16,
@@ -851,7 +851,7 @@
    "speakers": [
     40
    ],
-   "en": "There!",
+   "en": "Вот ты где!",
    "refs": [
     {
      "line": 16,
@@ -910,7 +910,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "There!"
   },
   {
    "id": 17,
@@ -919,7 +919,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll pierce right through!",
+   "en": "Прямое попадание!",
    "refs": [
     {
      "line": 17,
@@ -978,7 +978,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll pierce right through!"
   },
   {
    "id": 18,
@@ -987,7 +987,7 @@
    "speakers": [
     40
    ],
-   "en": "Let's go, Bilgern!",
+   "en": "Вперёд, Вюргер!",
    "refs": [
     {
      "line": 18,
@@ -1010,7 +1010,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Let's go, Bilgern!"
   },
   {
    "id": 19,
@@ -1019,7 +1019,7 @@
    "speakers": [
     40
    ],
-   "en": "I have you in my sights...!",
+   "en": "Прицел взят!..",
    "refs": [
     {
      "line": 19,
@@ -1060,7 +1060,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I have you in my sights...!"
   },
   {
    "id": 20,
@@ -1069,7 +1069,7 @@
    "speakers": [
     40
    ],
-   "en": "Run, and claim the victory!",
+   "en": "Мчись, чтобы стать победителем!",
    "refs": [
     {
      "line": 24,
@@ -1092,7 +1092,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Run, and claim the victory!"
   },
   {
    "id": 21,
@@ -1101,7 +1101,7 @@
    "speakers": [
     40
    ],
-   "en": "There's only one outcome I want.",
+   "en": "Желанный мне исход — лишь один.",
    "refs": [
     {
      "line": 25,
@@ -1124,7 +1124,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "There's only one outcome I want."
   },
   {
    "id": 22,
@@ -1133,7 +1133,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll corner you... mark my words.",
+   "en": "Я загоню тебя... в угол.",
    "refs": [
     {
      "line": 26,
@@ -1156,7 +1156,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll corner you... mark my words."
   },
   {
    "id": 23,
@@ -1165,7 +1165,7 @@
    "speakers": [
     40
    ],
-   "en": "For my new mission...!/　Go, Giganscudo!",
+   "en": "Ради новой миссии!../　Вперёд, Гиганскудо!",
    "refs": [
     {
      "line": 27,
@@ -1188,7 +1188,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "For my new mission...!/　Go, Giganscudo!"
   },
   {
    "id": 24,
@@ -1197,7 +1197,7 @@
    "speakers": [
     40
    ],
-   "en": "A kin of the revived bird of ill omen.../　Do you really think you can stop me?",
+   "en": "Возрождённая родня Зловещей птицы.../　сможешь ли ты её остановить?",
    "refs": [
     {
      "line": 28,
@@ -1238,7 +1238,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A kin of the revived bird of ill omen.../　Do you really think you can stop me?"
   },
   {
    "id": 25,
@@ -1247,7 +1247,7 @@
    "speakers": [
     40
    ],
-   "en": "Your way of fighting is revolting...!",
+   "en": "Твоя манера боя мне неприятна!..",
    "refs": [
     {
      "line": 30,
@@ -1270,7 +1270,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your way of fighting is revolting...!"
   },
   {
    "id": 26,
@@ -1279,7 +1279,7 @@
    "speakers": [
     40
    ],
-   "en": "I have no intention of indulging your pleasures!",
+   "en": "Потакать твоим удовольствиям я не намерена!",
    "refs": [
     {
      "line": 31,
@@ -1302,7 +1302,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have no intention of indulging your pleasures!"
   },
   {
    "id": 27,
@@ -1311,7 +1311,7 @@
    "speakers": [
     40
    ],
-   "en": "Don't underestimate me, Jua-Mu.",
+   "en": "Не недооценивай меня, Джуа-Му.",
    "refs": [
     {
      "line": 32,
@@ -1334,7 +1334,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't underestimate me, Jua-Mu."
   },
   {
    "id": 28,
@@ -1343,7 +1343,7 @@
    "speakers": [
     40
    ],
-   "en": "Jua-Mu, do you think you're a match for me?",
+   "en": "Джуа-Му, способен ли ты быть мне противником?",
    "refs": [
     {
      "line": 33,
@@ -1366,7 +1366,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Jua-Mu, do you think you're a match for me?"
   },
   {
    "id": 29,
@@ -1375,7 +1375,7 @@
    "speakers": [
     40
    ],
-   "en": "It seems you've thrown away your pride, Jua-Mu.",
+   "en": "Ты, похоже, отбросил гордость, Джуа-Му.",
    "refs": [
     {
      "line": 34,
@@ -1398,7 +1398,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It seems you've thrown away your pride, Jua-Mu."
   },
   {
    "id": 30,
@@ -1407,7 +1407,7 @@
    "speakers": [
     40
    ],
-   "en": "Jua-Mu, obsession alone won't win you this.",
+   "en": "Джуа-Му, одной одержимостью не победить.",
    "refs": [
     {
      "line": 35,
@@ -1430,7 +1430,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Jua-Mu, obsession alone won't win you this."
   },
   {
    "id": 31,
@@ -1439,7 +1439,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll be your opponent, Al-Van Ranks!",
+   "en": "Я буду твоим противником, Ал-Ван Ранкс!",
    "refs": [
     {
      "line": 36,
@@ -1462,7 +1462,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll be your opponent, Al-Van Ranks!"
   },
   {
    "id": 32,
@@ -1471,7 +1471,7 @@
    "speakers": [
     40
    ],
-   "en": "No matter how formidable a Raftclans may be...!",
+   "en": "Каким бы ни был Рафтклэнс!..",
    "refs": [
     {
      "line": 37,
@@ -1512,7 +1512,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "No matter how formidable a Raftclans may be...!"
   },
   {
    "id": 33,
@@ -1521,7 +1521,7 @@
    "speakers": [
     40
    ],
-   "en": "You're not the only one/　confident in your skills, Fu-Ruu.",
+   "en": "В своём мастерстве уверена/　не только ты, Фу-Ру.",
    "refs": [
     {
      "line": 38,
@@ -1544,7 +1544,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You're not the only one/　confident in your skills, Fu-Ruu."
   },
   {
    "id": 34,
@@ -1553,7 +1553,7 @@
    "speakers": [
     40
    ],
-   "en": "Karo-Ran, I won't let things go your way!",
+   "en": "Каро-Ран, по-твоему не будет!",
    "refs": [
     {
      "line": 40,
@@ -1576,7 +1576,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Karo-Ran, I won't let things go your way!"
   },
   {
    "id": 35,
@@ -1585,7 +1585,7 @@
    "speakers": [
     40
    ],
-   "en": "Gu-Landon.../　Your grand cause means nothing to us.",
+   "en": "Гу-Ландон.../　твоя правда нас не касается.",
    "refs": [
     {
      "line": 41,
@@ -1608,7 +1608,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Gu-Landon.../　Your grand cause means nothing to us."
   },
   {
    "id": 36,
@@ -1617,7 +1617,7 @@
    "speakers": [
     40
    ],
-   "en": "You may have what it takes to lead knights,/　but not to rule a people...!",
+   "en": "Ты, может, и годишься вести рыцарей,/　но не править народом!..",
    "refs": [
     {
      "line": 42,
@@ -1640,7 +1640,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You may have what it takes to lead knights,/　but not to rule a people...!"
   },
   {
    "id": 37,
@@ -1649,7 +1649,7 @@
    "speakers": [
     40
    ],
-   "en": "Whatever your goal may be...!",
+   "en": "Какой бы ни была ваша цель!..",
    "refs": [
     {
      "line": 43,
@@ -1672,7 +1672,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Whatever your goal may be...!"
   },
   {
    "id": 38,
@@ -1681,7 +1681,7 @@
    "speakers": [
     40
    ],
-   "en": "Can a Golaikunru mercenary really match me?",
+   "en": "Наёмнику Голайкунру — быть моим противником?",
    "refs": [
     {
      "line": 44,
@@ -1704,7 +1704,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Can a Golaikunru mercenary really match me?"
   },
   {
    "id": 39,
@@ -1713,7 +1713,7 @@
    "speakers": [
     40
    ],
-   "en": "That Raig-Geios... It moves differently.",
+   "en": "Тот Райг-Гейос... двигается иначе.",
    "refs": [
     {
      "line": 45,
@@ -1754,7 +1754,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That Raig-Geios... It moves differently."
   },
   {
    "id": 40,
@@ -1763,7 +1763,7 @@
    "speakers": [
     40
    ],
-   "en": "Iradoya, I won't fall for your bait.",
+   "en": "Ирадоя, на твою приманку я не клюну.",
    "refs": [
     {
      "line": 47,
@@ -1786,7 +1786,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Iradoya, I won't fall for your bait."
   },
   {
    "id": 41,
@@ -1795,7 +1795,7 @@
    "speakers": [
     40
    ],
-   "en": "So he's the fixer...?!",
+   "en": "Значит, он и есть закулисный делец?!..",
    "refs": [
     {
      "line": 48,
@@ -1818,7 +1818,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "So he's the fixer...?!"
   },
   {
    "id": 42,
@@ -1827,7 +1827,7 @@
    "speakers": [
     40
    ],
-   "en": "The Royal Guard... I wonder how skilled they are.",
+   "en": "Гвардия... посмотрим, на что способна?",
    "refs": [
     {
      "line": 49,
@@ -1868,7 +1868,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The Royal Guard... I wonder how skilled they are."
   },
   {
    "id": 43,
@@ -1877,7 +1877,7 @@
    "speakers": [
     40
    ],
-   "en": "Out of my way, Gadisword!",
+   "en": "Прочь, Гадисорд!",
    "refs": [
     {
      "line": 51,
@@ -1918,7 +1918,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Out of my way, Gadisword!"
   },
   {
    "id": 44,
@@ -1927,7 +1927,7 @@
    "speakers": [
     40
    ],
-   "en": "Gadisword's ace... I welcome this fight.",
+   "en": "Ас Гадисорда... этот бой мне по душе.",
    "refs": [
     {
      "line": 53,
@@ -1950,7 +1950,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Gadisword's ace... I welcome this fight."
   },
   {
    "id": 45,
@@ -1959,7 +1959,7 @@
    "speakers": [
     40
    ],
-   "en": "Vort, I won't let you get in our way!",
+   "en": "Ворт, мешать нам не позволю!",
    "refs": [
     {
      "line": 54,
@@ -1982,7 +1982,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Vort, I won't let you get in our way!"
   },
   {
    "id": 46,
@@ -1991,7 +1991,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll stain that machine an even deeper red!",
+   "en": "Я окрашу твою машину ещё краснее!",
    "refs": [
     {
      "line": 55,
@@ -2014,7 +2014,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll stain that machine an even deeper red!"
   },
   {
    "id": 47,
@@ -2023,7 +2023,7 @@
    "speakers": [
     40
    ],
-   "en": "The moment you laid hands on the Cross Gate,/　your fate was sealed!",
+   "en": "Как только ты тронул Крестовые Врата,/　твоя судьба была решена!",
    "refs": [
     {
      "line": 56,
@@ -2046,7 +2046,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The moment you laid hands on the Cross Gate,/　your fate was sealed!"
   },
   {
    "id": 48,
@@ -2055,7 +2055,7 @@
    "speakers": [
     40
    ],
-   "en": "With your death, this battle will come to an end!",
+   "en": "С твоей смертью этот бой закончится!",
    "refs": [
     {
      "line": 57,
@@ -2078,7 +2078,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "With your death, this battle will come to an end!"
   },
   {
    "id": 49,
@@ -2087,7 +2087,7 @@
    "speakers": [
     40
    ],
-   "en": "It seems you're no mere clown...!",
+   "en": "Похоже, он не просто шут!..",
    "refs": [
     {
      "line": 58,
@@ -2128,7 +2128,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It seems you're no mere clown...!"
   },
   {
    "id": 50,
@@ -2137,7 +2137,7 @@
    "speakers": [
     40
    ],
-   "en": "Your looks and your attacks are both in poor taste.",
+   "en": "И облик, и манера атаки — дурновкусие.",
    "refs": [
     {
      "line": 60,
@@ -2160,7 +2160,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your looks and your attacks are both in poor taste."
   },
   {
    "id": 51,
@@ -2169,7 +2169,7 @@
    "speakers": [
     40
    ],
-   "en": "This is no stage for a clown.",
+   "en": "Шутам здесь не место.",
    "refs": [
     {
      "line": 61,
@@ -2192,7 +2192,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "This is no stage for a clown."
   },
   {
    "id": 52,
@@ -2201,7 +2201,7 @@
    "speakers": [
     40
    ],
-   "en": "So you can even control Zovorg machines.",
+   "en": "Управлять даже машинами Зоворга...",
    "refs": [
     {
      "line": 62,
@@ -2224,7 +2224,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "So you can even control Zovorg machines."
   },
   {
    "id": 53,
@@ -2233,7 +2233,7 @@
    "speakers": [
     40
    ],
-   "en": "If it's unmanned, I needn't be choosy about stopping it.",
+   "en": "Раз беспилотник — способ остановки не выбираю.",
    "refs": [
     {
      "line": 63,
@@ -2256,7 +2256,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If it's unmanned, I needn't be choosy about stopping it."
   },
   {
    "id": 54,
@@ -2265,7 +2265,7 @@
    "speakers": [
     40
    ],
-   "en": "Whatever the machine, a puppet is no match for me.",
+   "en": "Какой бы ни была машина —/　марионетка мне не противник.",
    "refs": [
     {
      "line": 64,
@@ -2288,7 +2288,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Whatever the machine, a puppet is no match for me."
   },
   {
    "id": 55,
@@ -2297,7 +2297,7 @@
    "speakers": [
     40
    ],
-   "en": "An evil dragon's fate is to be slain.",
+   "en": "Злого дракона ждёт охота — такова судьба.",
    "refs": [
     {
      "line": 65,
@@ -2320,7 +2320,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "An evil dragon's fate is to be slain."
   },
   {
    "id": 56,
@@ -2329,7 +2329,7 @@
    "speakers": [
     40
    ],
-   "en": "Your name suits your body... and I'll shatter it!",
+   "en": "Имя отражает суть... я разобью это тело!",
    "refs": [
     {
      "line": 66,
@@ -2352,7 +2352,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your name suits your body... and I'll shatter it!"
   },
   {
    "id": 57,
@@ -2361,7 +2361,7 @@
    "speakers": [
     40
    ],
-   "en": "Can those wings of yours keep up with me?",
+   "en": "Догонишь меня на этих крыльях?",
    "refs": [
     {
      "line": 67,
@@ -2384,7 +2384,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Can those wings of yours keep up with me?"
   },
   {
    "id": 58,
@@ -2393,7 +2393,7 @@
    "speakers": [
     40
    ],
-   "en": "Do you have any intention of fighting fair?",
+   "en": "Ты вообще собираешься сражаться честно?",
    "refs": [
     {
      "line": 68,
@@ -2416,7 +2416,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Do you have any intention of fighting fair?"
   },
   {
    "id": 59,
@@ -2425,7 +2425,7 @@
    "speakers": [
     40
    ],
-   "en": "The name knight doesn't suit you.",
+   "en": "Звание рыцаря тебе не к лицу.",
    "refs": [
     {
      "line": 69,
@@ -2448,7 +2448,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The name knight doesn't suit you."
   },
   {
    "id": 60,
@@ -2457,7 +2457,7 @@
    "speakers": [
     40
    ],
-   "en": "In a way, you're an easy opponent to read.",
+   "en": "В каком-то смысле понятный противник.",
    "refs": [
     {
      "line": 70,
@@ -2480,7 +2480,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "In a way, you're an easy opponent to read."
   },
   {
    "id": 61,
@@ -2489,7 +2489,7 @@
    "speakers": [
     40
    ],
-   "en": "Let the jet-black darkness sneer.../　I seek only one outcome!",
+   "en": "Какая бы тьма ни насмехалась.../　желанный мне исход — лишь один!",
    "refs": [
     {
      "line": 71,
@@ -2512,7 +2512,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Let the jet-black darkness sneer.../　I seek only one outcome!"
   },
   {
    "id": 62,
@@ -2521,7 +2521,7 @@
    "speakers": [
     40
    ],
-   "en": "XN-L, whatever you truly are...!",
+   "en": "XN-L, кем бы ты ни был!..",
    "refs": [
     {
      "line": 72,
@@ -2544,7 +2544,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "XN-L, whatever you truly are...!"
   },
   {
    "id": 63,
@@ -2553,7 +2553,7 @@
    "speakers": [
     40
    ],
-   "en": "The one who will have to accept/　the fate of destruction is you, XN-L!",
+   "en": "Принять судьбу гибели предстоит/　тебе, XN-L!",
    "refs": [
     {
      "line": 73,
@@ -2576,7 +2576,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The one who will have to accept/　the fate of destruction is you, XN-L!"
   },
   {
    "id": 64,
@@ -2585,7 +2585,7 @@
    "speakers": [
     40
    ],
-   "en": "I have all the data on that machine...!",
+   "en": "Данные той машины собраны!..",
    "refs": [
     {
      "line": 74,
@@ -2626,7 +2626,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have all the data on that machine...!"
   },
   {
    "id": 65,
@@ -2635,7 +2635,7 @@
    "speakers": [
     40
    ],
-   "en": "Don't think Zovorg mobile weapons/　will work against us forever.",
+   "en": "Не думай, что боевые машины Зоворга/　вечно будут работать.",
    "refs": [
     {
      "line": 75,
@@ -2676,7 +2676,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't think Zovorg mobile weapons/　will work against us forever."
   },
   {
    "id": 66,
@@ -2685,7 +2685,7 @@
    "speakers": [
     40
    ],
-   "en": "I won't waste time on small fry!",
+   "en": "С мелочью я возиться не стану!",
    "refs": [
     {
      "line": 76,
@@ -2744,7 +2744,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't waste time on small fry!"
   },
   {
    "id": 67,
@@ -2753,7 +2753,7 @@
    "speakers": [
     40
    ],
-   "en": "All of you, leave the Earth Sphere!",
+   "en": "Убирайтесь из земной сферы!",
    "refs": [
     {
      "line": 79,
@@ -2776,7 +2776,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "All of you, leave the Earth Sphere!"
   },
   {
    "id": 68,
@@ -2785,7 +2785,7 @@
    "speakers": [
     40
    ],
-   "en": "No matter how many times you interfere...!",
+   "en": "Сколько бы вы ни вмешивались!..",
    "refs": [
     {
      "line": 80,
@@ -2808,7 +2808,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "No matter how many times you interfere...!"
   },
   {
    "id": 69,
@@ -2817,7 +2817,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll put a stop to Golaikunru's schemes.",
+   "en": "Тайные интриги Голайкунру я пресеку.",
    "refs": [
     {
      "line": 82,
@@ -2840,7 +2840,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll put a stop to Golaikunru's schemes."
   },
   {
    "id": 70,
@@ -2849,7 +2849,7 @@
    "speakers": [
     40
    ],
-   "en": "Golaikunru, leave the Earth Sphere!",
+   "en": "Голайкунру, покиньте земную сферу!",
    "refs": [
     {
      "line": 83,
@@ -2872,7 +2872,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Golaikunru, leave the Earth Sphere!"
   },
   {
    "id": 71,
@@ -2881,7 +2881,7 @@
    "speakers": [
     40
    ],
-   "en": "I won't let you lay a hand on those two units.",
+   "en": "Тех двух я тронуть не позволю.",
    "refs": [
     {
      "line": 84,
@@ -2904,7 +2904,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't let you lay a hand on those two units."
   },
   {
    "id": 72,
@@ -2913,7 +2913,7 @@
    "speakers": [
     40
    ],
-   "en": "Raig-Geios... I'll take you down!",
+   "en": "Райг-Гейос... я его добью!",
    "refs": [
     {
      "line": 85,
@@ -2936,7 +2936,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raig-Geios... I'll take you down!"
   },
   {
    "id": 73,
@@ -2945,7 +2945,7 @@
    "speakers": [
     40
    ],
-   "en": "Org-Valu... A worthy opponent.",
+   "en": "Орг-Валью... достойный противник.",
    "refs": [
     {
      "line": 86,
@@ -2968,7 +2968,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Org-Valu... A worthy opponent."
   },
   {
    "id": 74,
@@ -2977,7 +2977,7 @@
    "speakers": [
     40
    ],
-   "en": "A Zeranio-class... I'll sink it!",
+   "en": "Класс «Зеранио»... я его потоплю!",
    "refs": [
     {
      "line": 87,
@@ -3000,7 +3000,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A Zeranio-class... I'll sink it!"
   },
   {
    "id": 75,
@@ -3009,7 +3009,7 @@
    "speakers": [
     40
    ],
-   "en": "Those movements... They're not a Bioroid's, it seems.",
+   "en": "Эти движения... не как у биороида.",
    "refs": [
     {
      "line": 88,
@@ -3032,7 +3032,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Those movements... They're not a Bioroid's, it seems."
   },
   {
    "id": 76,
@@ -3041,7 +3041,7 @@
    "speakers": [
     40
    ],
-   "en": "Don't underestimate Earthlings, Fury.",
+   "en": "Не недооценивайте землян, Фьюри.",
    "refs": [
     {
      "line": 89,
@@ -3064,7 +3064,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't underestimate Earthlings, Fury."
   },
   {
    "id": 77,
@@ -3073,7 +3073,7 @@
    "speakers": [
     40
    ],
-   "en": "Thick Cylinder... Target acquired.",
+   "en": "Сик Силиндер... добью.",
    "refs": [
     {
      "line": 90,
@@ -3114,7 +3114,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Thick Cylinder... Target acquired."
   },
   {
    "id": 78,
@@ -3123,7 +3123,7 @@
    "speakers": [
     40
    ],
-   "en": "Target: Thick Cylinder...!",
+   "en": "Цель — Сик Силиндер!..",
    "refs": [
     {
      "line": 91,
@@ -3164,7 +3164,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target: Thick Cylinder...!"
   },
   {
    "id": 79,
@@ -3173,7 +3173,7 @@
    "speakers": [
     40
    ],
-   "en": "Target, Big Shoulder. Commencing attack.",
+   "en": "Цель — Биг Шолдер. Начинаю атаку.",
    "refs": [
     {
      "line": 94,
@@ -3214,7 +3214,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target, Big Shoulder. Commencing attack."
   },
   {
    "id": 80,
@@ -3223,7 +3223,7 @@
    "speakers": [
     40
    ],
-   "en": "White Horn... I'll shoot you down.",
+   "en": "Уайт Хорн... я его собью.",
    "refs": [
     {
      "line": 96,
@@ -3246,7 +3246,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "White Horn... I'll shoot you down."
   },
   {
    "id": 81,
@@ -3255,7 +3255,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll cut off its lead...!",
+   "en": "Прижму голову!..",
    "refs": [
     {
      "line": 97,
@@ -3314,7 +3314,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll cut off its lead...!"
   },
   {
    "id": 82,
@@ -3323,7 +3323,7 @@
    "speakers": [
     40
    ],
-   "en": "So that's the Commander unit...!",
+   "en": "Это машина командира!..",
    "refs": [
     {
      "line": 98,
@@ -3382,7 +3382,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "So that's the Commander unit...!"
   },
   {
    "id": 83,
@@ -3391,7 +3391,7 @@
    "speakers": [
     40
    ],
-   "en": "Thorn... A worthy opponent.",
+   "en": "Торн... достойный противник.",
    "refs": [
     {
      "line": 99,
@@ -3450,7 +3450,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Thorn... A worthy opponent."
   },
   {
    "id": 84,
@@ -3459,7 +3459,7 @@
    "speakers": [
     40
    ],
-   "en": "If you of Gadisword turn your blades on us...!",
+   "en": "Если вы, Гадисорд, обнажаете клинки!..",
    "refs": [
     {
      "line": 104,
@@ -3482,7 +3482,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If you of Gadisword turn your blades on us...!"
   },
   {
    "id": 85,
@@ -3491,7 +3491,7 @@
    "speakers": [
     40
    ],
-   "en": "For now, I'll bear the humiliation and escape...!",
+   "en": "Сейчас — стерпеть унижение и спастись!..",
    "refs": [
     {
      "line": 105,
@@ -3514,7 +3514,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "For now, I'll bear the humiliation and escape...!"
   },
   {
    "id": 86,
@@ -3523,7 +3523,7 @@
    "speakers": [
     40
    ],
-   "en": "A Cupid is no match for me!",
+   "en": "Купидоном меня не одолеть!",
    "refs": [
     {
      "line": 106,
@@ -3546,7 +3546,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A Cupid is no match for me!"
   },
   {
    "id": 87,
@@ -3555,7 +3555,7 @@
    "speakers": [
     40
    ],
-   "en": "Gasbra... I'll take you down!",
+   "en": "Гасбра... я её добью!",
    "refs": [
     {
      "line": 107,
@@ -3578,7 +3578,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Gasbra... I'll take you down!"
   },
   {
    "id": 88,
@@ -3587,7 +3587,7 @@
    "speakers": [
     40
    ],
-   "en": "Return to the depths of the earth!",
+   "en": "Возвращайся в глубины земли!",
    "refs": [
     {
      "line": 110,
@@ -3628,7 +3628,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Return to the depths of the earth!"
   },
   {
    "id": 89,
@@ -3637,7 +3637,7 @@
    "speakers": [
     40
    ],
-   "en": "Disappear, Lamaris.",
+   "en": "Исчезните, ламарисы.",
    "refs": [
     {
      "line": 113,
@@ -3660,7 +3660,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Disappear, Lamaris."
   },
   {
    "id": 90,
@@ -3669,7 +3669,7 @@
    "speakers": [
     40
    ],
-   "en": "I must eliminate the Lamaris quickly...!",
+   "en": "Надо скорее устранить ламарисов!..",
    "refs": [
     {
      "line": 114,
@@ -3692,7 +3692,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I must eliminate the Lamaris quickly...!"
   },
   {
    "id": 91,
@@ -3701,7 +3701,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll stop the Lamaris here...!",
+   "en": "Задержу ламарисов здесь!..",
    "refs": [
     {
      "line": 115,
@@ -3724,7 +3724,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll stop the Lamaris here...!"
   },
   {
    "id": 92,
@@ -3733,7 +3733,7 @@
    "speakers": [
     40
    ],
-   "en": "The longer this takes,/　the worse things will get...!",
+   "en": "Похоже, чем дольше — тем/　хуже обстановка!..",
    "refs": [
     {
      "line": 116,
@@ -3756,7 +3756,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The longer this takes,/　the worse things will get...!"
   },
   {
    "id": 93,
@@ -3765,7 +3765,7 @@
    "speakers": [
     40
    ],
-   "en": "Target: Lamaris Kaana.",
+   "en": "Цель — Ламарис Карна.",
    "refs": [
     {
      "line": 117,
@@ -3788,7 +3788,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target: Lamaris Kaana."
   },
   {
    "id": 94,
@@ -3797,7 +3797,7 @@
    "speakers": [
     40
    ],
-   "en": "Kaana type or not,/　I'll wipe you out in no time!",
+   "en": "Пусть даже тип Карна —/　сотру его немедленно!",
    "refs": [
     {
      "line": 118,
@@ -3820,7 +3820,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Kaana type or not,/　I'll wipe you out in no time!"
   },
   {
    "id": 95,
@@ -3829,7 +3829,7 @@
    "speakers": [
     40
    ],
-   "en": "I can't let that large Lamaris run free...!",
+   "en": "Нельзя оставлять того крупного ламариса!..",
    "refs": [
     {
      "line": 119,
@@ -3852,7 +3852,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't let that large Lamaris run free...!"
   },
   {
    "id": 96,
@@ -3861,7 +3861,7 @@
    "speakers": [
     40
    ],
-   "en": "Focus all attacks on the Ida type...!",
+   "en": "Сосредоточить огонь на типе Ида!..",
    "refs": [
     {
      "line": 120,
@@ -3884,7 +3884,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Focus all attacks on the Ida type...!"
   },
   {
    "id": 97,
@@ -3893,7 +3893,7 @@
    "speakers": [
     40
    ],
-   "en": "I can't leave the Lamaris Ida alone...!",
+   "en": "Ламарис Ида оставлять нельзя!..",
    "refs": [
     {
      "line": 121,
@@ -3916,7 +3916,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't leave the Lamaris Ida alone...!"
   },
   {
    "id": 98,
@@ -3925,7 +3925,7 @@
    "speakers": [
     40
    ],
-   "en": "Target: Ares Geist...!",
+   "en": "Цель — Арес Гайст!..",
    "refs": [
     {
      "line": 122,
@@ -3948,7 +3948,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target: Ares Geist...!"
   },
   {
    "id": 99,
@@ -3957,7 +3957,7 @@
    "speakers": [
     40
    ],
-   "en": "However much you change, I'll stop you!",
+   "en": "Как бы он ни изменился — я его остановлю!",
    "refs": [
     {
      "line": 123,
@@ -3980,7 +3980,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "However much you change, I'll stop you!"
   },
   {
    "id": 100,
@@ -3989,7 +3989,7 @@
    "speakers": [
     40
    ],
-   "en": "If I can just pin down its movements...!",
+   "en": "Лишь бы сковать его движения, а там!..",
    "refs": [
     {
      "line": 124,
@@ -4012,7 +4012,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If I can just pin down its movements...!"
   },
   {
    "id": 101,
@@ -4021,7 +4021,7 @@
    "speakers": [
     40
    ],
-   "en": "I won't let you become Dark Brain's vessel!",
+   "en": "Сосудом для Дарк Брейна ему не стать!",
    "refs": [
     {
      "line": 125,
@@ -4044,7 +4044,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't let you become Dark Brain's vessel!"
   },
   {
    "id": 102,
@@ -4053,7 +4053,7 @@
    "speakers": [
     40
    ],
-   "en": "Target: Demon...!",
+   "en": "Цель — Демон!..",
    "refs": [
     {
      "line": 126,
@@ -4076,7 +4076,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target: Demon...!"
   },
   {
    "id": 103,
@@ -4085,7 +4085,7 @@
    "speakers": [
     40
    ],
-   "en": "What a tasteless monster...!",
+   "en": "Безвкусное чудище!..",
    "refs": [
     {
      "line": 127,
@@ -4108,7 +4108,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "What a tasteless monster...!"
   },
   {
    "id": 104,
@@ -4117,7 +4117,7 @@
    "speakers": [
     40
    ],
-   "en": "Targeting me was your last mistake.",
+   "en": "Целиться в меня — вот конец твоей удачи.",
    "refs": [
     {
      "line": 128,
@@ -4140,7 +4140,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Targeting me was your last mistake."
   },
   {
    "id": 105,
@@ -4149,7 +4149,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll make you regret.../　ever laying a hand on me!",
+   "en": "Я заставлю тебя пожалеть,/　что ты меня тронул!",
    "refs": [
     {
      "line": 129,
@@ -4172,7 +4172,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll make you regret.../　ever laying a hand on me!"
   },
   {
    "id": 106,
@@ -4181,7 +4181,7 @@
    "speakers": [
     40
    ],
-   "en": "You won't get away.",
+   "en": "Не уйдёшь.",
    "refs": [
     {
      "line": 130,
@@ -4204,7 +4204,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You won't get away."
   },
   {
    "id": 107,
@@ -4213,7 +4213,7 @@
    "speakers": [
     40
    ],
-   "en": "It's too early to let your guard down.",
+   "en": "Расслабляться ещё рано.",
    "refs": [
     {
      "line": 131,
@@ -4236,7 +4236,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "It's too early to let your guard down."
   },
   {
    "id": 108,
@@ -4245,7 +4245,7 @@
    "speakers": [
     40
    ],
-   "en": "Carelessness will be the death of you.",
+   "en": "Беспечность губительна.",
    "refs": [
     {
      "line": 132,
@@ -4268,7 +4268,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Carelessness will be the death of you."
   },
   {
    "id": 109,
@@ -4277,7 +4277,7 @@
    "speakers": [
     40
    ],
-   "en": "It isn't over yet!",
+   "en": "Это ещё не конец!",
    "refs": [
     {
      "line": 133,
@@ -4336,7 +4336,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "It isn't over yet!"
   },
   {
    "id": 110,
@@ -4345,7 +4345,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll be ending this now.",
+   "en": "На этом и закончим.",
    "refs": [
     {
      "line": 134,
@@ -4368,7 +4368,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll be ending this now."
   },
   {
    "id": 111,
@@ -4377,7 +4377,7 @@
    "speakers": [
     40
    ],
-   "en": "I'm not so naive as to miss that opening.",
+   "en": "Я не настолько наивна, чтобы упустить эту брешь.",
    "refs": [
     {
      "line": 135,
@@ -4400,7 +4400,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'm not so naive as to miss that opening."
   },
   {
    "id": 112,
@@ -4409,7 +4409,7 @@
    "speakers": [
     40
    ],
-   "en": "You think I'll let you escape?",
+   "en": "Думаешь, я позволю тебе уйти?",
    "refs": [
     {
      "line": 136,
@@ -4432,7 +4432,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You think I'll let you escape?"
   },
   {
    "id": 113,
@@ -4441,7 +4441,7 @@
    "speakers": [
     40
    ],
-   "en": "H-How could I...!!",
+   "en": "Ч-чтобы меня!..",
    "refs": [
     {
      "line": 137,
@@ -4464,7 +4464,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "H-How could I...!!"
   },
   {
    "id": 114,
@@ -4473,7 +4473,7 @@
    "speakers": [
     40
    ],
-   "en": "Kyaaah!!",
+   "en": "Кяаа!",
    "refs": [
     {
      "line": 138,
@@ -4496,7 +4496,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kyaaah!!"
   },
   {
    "id": 115,
@@ -4505,7 +4505,7 @@
    "speakers": [
     40
    ],
-   "en": "...Ngh!/　To think they'd push me this far...!",
+   "en": "...Кх!/　Загнать меня так далеко!..",
    "refs": [
     {
      "line": 139,
@@ -4528,7 +4528,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "...Ngh!/　To think they'd push me this far...!"
   },
   {
    "id": 116,
@@ -4537,7 +4537,7 @@
    "speakers": [
     40
    ],
-   "en": "I won't forget this humiliation!!",
+   "en": "Это унижение... я не забуду!",
    "refs": [
     {
      "line": 140,
@@ -4560,7 +4560,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I won't forget this humiliation!!"
   },
   {
    "id": 117,
@@ -4569,7 +4569,7 @@
    "speakers": [
     40
    ],
-   "en": "Damn! Where was I hit?!",
+   "en": "Плохо! Повреждения?!",
    "refs": [
     {
      "line": 141,
@@ -4592,7 +4592,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Damn! Where was I hit?!"
   },
   {
    "id": 118,
@@ -4601,7 +4601,7 @@
    "speakers": [
     40
    ],
-   "en": "Too bad. You were/　so close, too...!",
+   "en": "Жаль,/　оставалось совсем чуть-чуть!..",
    "refs": [
     {
      "line": 142,
@@ -4624,7 +4624,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Too bad. You were/　so close, too...!"
   },
   {
    "id": 119,
@@ -4633,7 +4633,7 @@
    "speakers": [
     40
    ],
-   "en": "Heavy damage...! But I can still fight!",
+   "en": "Машина разбита!.. Но я ещё могу сражаться!",
    "refs": [
     {
      "line": 143,
@@ -4656,7 +4656,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Heavy damage...! But I can still fight!"
   },
   {
    "id": 120,
@@ -4665,7 +4665,7 @@
    "speakers": [
     40
    ],
-   "en": "Wounding my pride/　will cost you dearly!",
+   "en": "Плата за раненую гордость/　будет высокой!",
    "refs": [
     {
      "line": 144,
@@ -4688,7 +4688,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Wounding my pride/　will cost you dearly!"
   },
   {
    "id": 121,
@@ -4697,7 +4697,7 @@
    "speakers": [
     40
    ],
-   "en": "Ngh...!/　This is not where I'm meant to die...!",
+   "en": "Кх!../　Здесь не место моей смерти!..",
    "refs": [
     {
      "line": 145,
@@ -4720,7 +4720,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ngh...!/　This is not where I'm meant to die...!"
   },
   {
    "id": 122,
@@ -4729,7 +4729,7 @@
    "speakers": [
     40
    ],
-   "en": "Always stay as cool as ice... I still have options!",
+   "en": "Всегда холодна, как лёд... ходы ещё есть!",
    "refs": [
     {
      "line": 146,
@@ -4752,7 +4752,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Always stay as cool as ice... I still have options!"
   },
   {
    "id": 123,
@@ -4761,7 +4761,7 @@
    "speakers": [
     40
    ],
-   "en": "It's too soon to be sure of victory...!",
+   "en": "Уверенность в победе пока преждевременна!..",
    "refs": [
     {
      "line": 147,
@@ -4784,7 +4784,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It's too soon to be sure of victory...!"
   },
   {
    "id": 124,
@@ -4793,7 +4793,7 @@
    "speakers": [
     40
    ],
-   "en": "To push me this far.../　I'll grant that you're impressive, Fu-Ruu.",
+   "en": "Так загнать меня в угол.../　отдаю должное, Фу-Ру.",
    "refs": [
     {
      "line": 148,
@@ -4816,7 +4816,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "To push me this far.../　I'll grant that you're impressive, Fu-Ruu."
   },
   {
    "id": 125,
@@ -4825,7 +4825,7 @@
    "speakers": [
     40
    ],
-   "en": "B-Backed into a corner by a man like that...!",
+   "en": "Ч-чтобы такой мужчина меня загнал!..",
    "refs": [
     {
      "line": 149,
@@ -4866,7 +4866,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "B-Backed into a corner by a man like that...!"
   },
   {
    "id": 126,
@@ -4875,7 +4875,7 @@
    "speakers": [
     40
    ],
-   "en": "Until I crush your wicked ambitions,/　I cannot fall!",
+   "en": "Пока не разбиты злые амбиции,/　мне нельзя пасть!",
    "refs": [
     {
      "line": 150,
@@ -4916,7 +4916,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Until I crush your wicked ambitions,/　I cannot fall!"
   },
   {
    "id": 127,
@@ -4925,7 +4925,7 @@
    "speakers": [
     40
    ],
-   "en": "I won't lose to a mere puppet!",
+   "en": "Какой-то марионетке я не проиграю!",
    "refs": [
     {
      "line": 152,
@@ -4948,7 +4948,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't lose to a mere puppet!"
   },
   {
    "id": 128,
@@ -4957,7 +4957,7 @@
    "speakers": [
     40
    ],
-   "en": "I can't let them break through here...!",
+   "en": "Здесь прорыва допустить нельзя!..",
    "refs": [
     {
      "line": 153,
@@ -4980,7 +4980,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't let them break through here...!"
   },
   {
    "id": 129,
@@ -4989,7 +4989,7 @@
    "speakers": [
     40
    ],
-   "en": "They've read my patterns?!",
+   "en": "Мою схему разгадали?!",
    "refs": [
     {
      "line": 154,
@@ -5030,7 +5030,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "They've read my patterns?!"
   },
   {
    "id": 130,
@@ -5039,7 +5039,7 @@
    "speakers": [
     40
    ],
-   "en": "Ngh...! You're better than I thought...!",
+   "en": "Кх!.. Похоже, сильнее, чем я думала!..",
    "refs": [
     {
      "line": 155,
@@ -5062,7 +5062,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ngh...! You're better than I thought...!"
   },
   {
    "id": 131,
@@ -5071,7 +5071,7 @@
    "speakers": [
     40
    ],
-   "en": "Not bad. This is getting interesting.",
+   "en": "Неплохо. Благодаря этому стало интереснее.",
    "refs": [
     {
      "line": 156,
@@ -5094,7 +5094,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Not bad. This is getting interesting."
   },
   {
    "id": 132,
@@ -5103,7 +5103,7 @@
    "speakers": [
     40
    ],
-   "en": "Ngh!/　But that attack won't work on me anymore!",
+   "en": "Кх!/　Но эта атака больше не пройдёт!",
    "refs": [
     {
      "line": 157,
@@ -5126,7 +5126,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ngh!/　But that attack won't work on me anymore!"
   },
   {
    "id": 133,
@@ -5135,7 +5135,7 @@
    "speakers": [
     40
    ],
-   "en": "Tch! Head-on?!",
+   "en": "Цс! В лоб?!",
    "refs": [
     {
      "line": 158,
@@ -5158,7 +5158,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Tch! Head-on?!"
   },
   {
    "id": 134,
@@ -5167,7 +5167,7 @@
    "speakers": [
     40
    ],
-   "en": "Heh, you read me well.",
+   "en": "Хм, хорошо прочитано.",
    "refs": [
     {
      "line": 159,
@@ -5190,7 +5190,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Heh, you read me well."
   },
   {
    "id": 135,
@@ -5199,7 +5199,7 @@
    "speakers": [
     40
    ],
-   "en": "I'm not one to back down over this...!",
+   "en": "С такого я не отступлю!..",
    "refs": [
     {
      "line": 160,
@@ -5222,7 +5222,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'm not one to back down over this...!"
   },
   {
    "id": 136,
@@ -5231,7 +5231,7 @@
    "speakers": [
     40
    ],
-   "en": "Damage like this.../　is nothing I can't handle.",
+   "en": "Такие повреждения.../　я с ними справлюсь.",
    "refs": [
     {
      "line": 161,
@@ -5254,7 +5254,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Damage like this.../　is nothing I can't handle."
   },
   {
    "id": 137,
@@ -5263,7 +5263,7 @@
    "speakers": [
     40
    ],
-   "en": "What?! The Siegerlion,/　taking a direct hit...!",
+   "en": "! Зигарлион/　получил прямое попадание!..",
    "refs": [
     {
      "line": 162,
@@ -5286,7 +5286,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "What?! The Siegerlion,/　taking a direct hit...!"
   },
   {
    "id": 138,
@@ -5295,7 +5295,7 @@
    "speakers": [
     40
    ],
-   "en": "That won't be enough to defeat me, Al-Van!",
+   "en": "Так меня не одолеть, Ал-Ван!",
    "refs": [
     {
      "line": 163,
@@ -5318,7 +5318,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That won't be enough to defeat me, Al-Van!"
   },
   {
    "id": 139,
@@ -5327,7 +5327,7 @@
    "speakers": [
     40
    ],
-   "en": "Not bad, Fu-Ruu...!",
+   "en": "Неплохо, Фу-Ру!..",
    "refs": [
     {
      "line": 165,
@@ -5350,7 +5350,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Not bad, Fu-Ruu...!"
   },
   {
    "id": 140,
@@ -5359,7 +5359,7 @@
    "speakers": [
     40
    ],
-   "en": "I won't despair, Gu-Landon...!",
+   "en": "Я не впаду в отчаяние, Гу-Ландон!..",
    "refs": [
     {
      "line": 166,
@@ -5382,7 +5382,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't despair, Gu-Landon...!"
   },
   {
    "id": 141,
@@ -5391,7 +5391,7 @@
    "speakers": [
     40
    ],
-   "en": "I must anticipate Vort's movements...!",
+   "en": "Надо предугадать движения Ворта!..",
    "refs": [
     {
      "line": 167,
@@ -5414,7 +5414,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I must anticipate Vort's movements...!"
   },
   {
    "id": 142,
@@ -5423,7 +5423,7 @@
    "speakers": [
     40
    ],
-   "en": "Don't think this is enough to make me flinch, Reggiane.",
+   "en": "Не думай, что я дрогну от такого, Реджиане.",
    "refs": [
     {
      "line": 168,
@@ -5446,7 +5446,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't think this is enough to make me flinch, Reggiane."
   },
   {
    "id": 143,
@@ -5455,7 +5455,7 @@
    "speakers": [
     40
    ],
-   "en": "I can't let that man have the Cross Gate...!",
+   "en": "Крестовые Врата/　этому человеку отдавать нельзя!..",
    "refs": [
     {
      "line": 169,
@@ -5478,7 +5478,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't let that man have the Cross Gate...!"
   },
   {
    "id": 144,
@@ -5487,7 +5487,7 @@
    "speakers": [
     40
    ],
-   "en": "Debudedabide...! I won't let you go any further!",
+   "en": "Дебудедабиде!.. Больше я не позволю.",
    "refs": [
     {
      "line": 170,
@@ -5510,7 +5510,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Debudedabide...! I won't let you go any further!"
   },
   {
    "id": 145,
@@ -5519,7 +5519,7 @@
    "speakers": [
     40
    ],
-   "en": "That charging power... It's not to be underestimated...!",
+   "en": "Такой таран... недооценивать нельзя!..",
    "refs": [
     {
      "line": 171,
@@ -5542,7 +5542,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That charging power... It's not to be underestimated...!"
   },
   {
    "id": 146,
@@ -5551,7 +5551,7 @@
    "speakers": [
     40
    ],
-   "en": "XN-L, I won't let you go any further!",
+   "en": "XN-L, больше я не позволю!",
    "refs": [
     {
      "line": 172,
@@ -5574,7 +5574,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "XN-L, I won't let you go any further!"
   },
   {
    "id": 147,
@@ -5583,7 +5583,7 @@
    "speakers": [
     40
    ],
-   "en": "I've fought this enemy so many times, and yet...!",
+   "en": "Ведь с этим противником я сражалась не раз!..",
    "refs": [
     {
      "line": 173,
@@ -5606,7 +5606,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I've fought this enemy so many times, and yet...!"
   },
   {
    "id": 148,
@@ -5615,7 +5615,7 @@
    "speakers": [
     40
    ],
-   "en": "As I thought, a Raftclans is not to be taken lightly.",
+   "en": "Всё-таки Рафтклэнс опасен.",
    "refs": [
     {
      "line": 175,
@@ -5638,7 +5638,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "As I thought, a Raftclans is not to be taken lightly."
   },
   {
    "id": 149,
@@ -5647,7 +5647,7 @@
    "speakers": [
     40
    ],
-   "en": "Caught by a Lamaris...?!",
+   "en": "Ламарисы меня поймали!..",
    "refs": [
     {
      "line": 176,
@@ -5670,7 +5670,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Caught by a Lamaris...?!"
   },
   {
    "id": 150,
@@ -5679,7 +5679,7 @@
    "speakers": [
     40
    ],
-   "en": "Ngh, it seems it didn't just sprout wings...!",
+   "en": "Кх, он не просто отрастил крылья!..",
    "refs": [
     {
      "line": 177,
@@ -5702,7 +5702,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh, it seems it didn't just sprout wings...!"
   },
   {
    "id": 151,
@@ -5711,7 +5711,7 @@
    "speakers": [
     40
    ],
-   "en": "To think Ares Geist could catch me...!",
+   "en": "Арес Гайст меня поймал!..",
    "refs": [
     {
      "line": 178,
@@ -5734,7 +5734,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "To think Ares Geist could catch me...!"
   },
   {
    "id": 152,
@@ -5743,7 +5743,7 @@
    "speakers": [
     40
    ],
-   "en": "I can't shake off the Yokijin...!",
+   "en": "Не оторваться от ёкиджина!..",
    "refs": [
     {
      "line": 179,
@@ -5766,7 +5766,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I can't shake off the Yokijin...!"
   },
   {
    "id": 153,
@@ -5775,7 +5775,7 @@
    "speakers": [
     40
    ],
-   "en": "Is that all? How boring.",
+   "en": "Только и всего? Скучный противник.",
    "refs": [
     {
      "line": 180,
@@ -5798,7 +5798,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Is that all? How boring."
   },
   {
    "id": 154,
@@ -5807,7 +5807,7 @@
    "speakers": [
     40
    ],
-   "en": "How unlike me... I got careless.",
+   "en": "Надо же мне... расслабиться.",
    "refs": [
     {
      "line": 181,
@@ -5830,7 +5830,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "How unlike me... I got careless."
   },
   {
    "id": 155,
@@ -5839,7 +5839,7 @@
    "speakers": [
     40
    ],
-   "en": "Always stay cool as ice.../　That is Lord Elzam's teaching.",
+   "en": "Всегда холодна, как лёд.../　так учил господин Эльзам.",
    "refs": [
     {
      "line": 182,
@@ -5880,7 +5880,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Always stay cool as ice.../　That is Lord Elzam's teaching."
   },
   {
    "id": 156,
@@ -5889,7 +5889,7 @@
    "speakers": [
     40
    ],
-   "en": "It seems merely touching me/　is the best you can do.",
+   "en": "Похоже, тебе едва хватает сил меня коснуться.",
    "refs": [
     {
      "line": 183,
@@ -5912,7 +5912,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "It seems merely touching me/　is the best you can do."
   },
   {
    "id": 157,
@@ -5921,7 +5921,7 @@
    "speakers": [
     40
    ],
-   "en": "Ngh, I couldn't fully dodge it...!",
+   "en": "Кх, не увернулась!..",
    "refs": [
     {
      "line": 184,
@@ -5944,7 +5944,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ngh, I couldn't fully dodge it...!"
   },
   {
    "id": 158,
@@ -5953,7 +5953,7 @@
    "speakers": [
     40
    ],
-   "en": "What?! It caught up to me?!",
+   "en": "! Догнал?!",
    "refs": [
     {
      "line": 185,
@@ -5976,7 +5976,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "What?! It caught up to me?!"
   },
   {
    "id": 159,
@@ -5985,7 +5985,7 @@
    "speakers": [
     40
    ],
-   "en": "Not bad. But...!",
+   "en": "Неплохо. Но!..",
    "refs": [
     {
      "line": 186,
@@ -6026,7 +6026,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Not bad. But...!"
   },
   {
    "id": 160,
@@ -6035,7 +6035,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll make up for that mistake right away.",
+   "en": "Ошибку я сразу исправлю.",
    "refs": [
     {
      "line": 187,
@@ -6058,7 +6058,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll make up for that mistake right away."
   },
   {
    "id": 161,
@@ -6067,7 +6067,7 @@
    "speakers": [
     40
    ],
-   "en": "...! To keep up with the Siegerlion's movements...",
+   "en": "! Поймать движения Зигарлиона...",
    "refs": [
     {
      "line": 188,
@@ -6090,7 +6090,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...! To keep up with the Siegerlion's movements..."
   },
   {
    "id": 162,
@@ -6099,7 +6099,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll give you credit for hitting me, Jua-Mu.",
+   "en": "Похвалю тебя за то, что попал в меня, Джуа-Му.",
    "refs": [
     {
      "line": 189,
@@ -6140,7 +6140,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll give you credit for hitting me, Jua-Mu."
   },
   {
    "id": 163,
@@ -6149,7 +6149,7 @@
    "speakers": [
     40
    ],
-   "en": "Are you testing the waters, Al-Van?",
+   "en": "Присматриваешься, Ал-Ван?",
    "refs": [
     {
      "line": 191,
@@ -6172,7 +6172,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Are you testing the waters, Al-Van?"
   },
   {
    "id": 164,
@@ -6181,7 +6181,7 @@
    "speakers": [
     40
    ],
-   "en": "So the title of Knight Commander isn't just for show.",
+   "en": "Звание верховного рыцаря — не для красоты.",
    "refs": [
     {
      "line": 192,
@@ -6204,7 +6204,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "So the title of Knight Commander isn't just for show."
   },
   {
    "id": 165,
@@ -6213,7 +6213,7 @@
    "speakers": [
     40
    ],
-   "en": "It seems you're not all talk, Gomoudokka.",
+   "en": "Не только на словах силён, Гомоудокка.",
    "refs": [
     {
      "line": 193,
@@ -6236,7 +6236,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It seems you're not all talk, Gomoudokka."
   },
   {
    "id": 166,
@@ -6245,7 +6245,7 @@
    "speakers": [
     40
    ],
-   "en": "Is that scythe just for show?",
+   "en": "Эта коса — только с виду грозная?",
    "refs": [
     {
      "line": 194,
@@ -6268,7 +6268,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Is that scythe just for show?"
   },
   {
    "id": 167,
@@ -6277,7 +6277,7 @@
    "speakers": [
     40
    ],
-   "en": "What bizarre tactics...!",
+   "en": "Странные приёмы!..",
    "refs": [
     {
      "line": 195,
@@ -6300,7 +6300,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What bizarre tactics...!"
   },
   {
    "id": 168,
@@ -6309,7 +6309,7 @@
    "speakers": [
     40
    ],
-   "en": "Crystal Dragoon... It's not just for show.",
+   "en": "Кристальный Драгун... не только с виду грозен.",
    "refs": [
     {
      "line": 196,
@@ -6332,7 +6332,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Crystal Dragoon... It's not just for show."
   },
   {
    "id": 169,
@@ -6341,7 +6341,7 @@
    "speakers": [
     40
    ],
-   "en": "Is that all, Skull Knight?",
+   "en": "И это всё, Рыцарь-череп?",
    "refs": [
     {
      "line": 197,
@@ -6364,7 +6364,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Is that all, Skull Knight?"
   },
   {
    "id": 170,
@@ -6373,7 +6373,7 @@
    "speakers": [
     40
    ],
-   "en": "I have to stop XN-L here...!",
+   "en": "Надо задержать XN-L здесь!..",
    "refs": [
     {
      "line": 198,
@@ -6396,7 +6396,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have to stop XN-L here...!"
   },
   {
    "id": 171,
@@ -6405,7 +6405,7 @@
    "speakers": [
     40
    ],
-   "en": "The Thorn's aim is precise...!",
+   "en": "Прицел Торна точен!..",
    "refs": [
     {
      "line": 199,
@@ -6464,7 +6464,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The Thorn's aim is precise...!"
   },
   {
    "id": 172,
@@ -6473,7 +6473,7 @@
    "speakers": [
     40
    ],
-   "en": "I have to dodge that blade's tip!",
+   "en": "Надо увернуться от острия!",
    "refs": [
     {
      "line": 202,
@@ -6550,7 +6550,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have to dodge that blade's tip!"
   },
   {
    "id": 173,
@@ -6559,7 +6559,7 @@
    "speakers": [
     40
    ],
-   "en": "Ngh! It's not just its looks that are strange!",
+   "en": "Кх! Странный не только облик!",
    "refs": [
     {
      "line": 206,
@@ -6582,7 +6582,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh! It's not just its looks that are strange!"
   },
   {
    "id": 174,
@@ -6591,7 +6591,7 @@
    "speakers": [
     40
    ],
-   "en": "I can't afford to struggle against the Lamaris...!",
+   "en": "Ведь нельзя возиться с ламарисами!..",
    "refs": [
     {
      "line": 207,
@@ -6614,7 +6614,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't afford to struggle against the Lamaris...!"
   },
   {
    "id": 175,
@@ -6623,7 +6623,7 @@
    "speakers": [
     40
    ],
-   "en": "I didn't mean to underestimate the Lamaris, but...!",
+   "en": "Я не собиралась недооценивать ламарисов, но!..",
    "refs": [
     {
      "line": 208,
@@ -6664,7 +6664,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I didn't mean to underestimate the Lamaris, but...!"
   },
   {
    "id": 176,
@@ -6673,7 +6673,7 @@
    "speakers": [
     40
    ],
-   "en": "Ares Geist.../　It's moving better than before.",
+   "en": "Арес Гайст.../　двигается лучше, чем раньше.",
    "refs": [
     {
      "line": 210,
@@ -6696,7 +6696,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ares Geist.../　It's moving better than before."
   },
   {
    "id": 177,
@@ -6705,7 +6705,7 @@
    "speakers": [
     40
    ],
-   "en": "Against an enemy that relies only on brute force!",
+   "en": "Тому, кто берёт одной силой!",
    "refs": [
     {
      "line": 211,
@@ -6728,7 +6728,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Against an enemy that relies only on brute force!"
   },
   {
    "id": 178,
@@ -6737,7 +6737,7 @@
    "speakers": [
     40
    ],
-   "en": "You won't hit me.",
+   "en": "Не попадёшь.",
    "refs": [
     {
      "line": 212,
@@ -6760,7 +6760,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You won't hit me."
   },
   {
    "id": 179,
@@ -6769,7 +6769,7 @@
    "speakers": [
     40
    ],
-   "en": "Challenging me with only that much...",
+   "en": "С таким бросать мне вызов...",
    "refs": [
     {
      "line": 213,
@@ -6792,7 +6792,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Challenging me with only that much..."
   },
   {
    "id": 180,
@@ -6801,7 +6801,7 @@
    "speakers": [
     40
    ],
-   "en": "Your aim is sloppy.",
+   "en": "Прицел слабоват.",
    "refs": [
     {
      "line": 214,
@@ -6824,7 +6824,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Your aim is sloppy."
   },
   {
    "id": 181,
@@ -6833,7 +6833,7 @@
    "speakers": [
     40
    ],
-   "en": "Were you really aiming at me?",
+   "en": "Ты правда целился в меня?",
    "refs": [
     {
      "line": 215,
@@ -6856,7 +6856,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Were you really aiming at me?"
   },
   {
    "id": 182,
@@ -6865,7 +6865,7 @@
    "speakers": [
     40
    ],
-   "en": "I'm not one to be taken lightly.",
+   "en": "Я не лёгкий противник.",
    "refs": [
     {
      "line": 216,
@@ -6888,7 +6888,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'm not one to be taken lightly."
   },
   {
    "id": 183,
@@ -6897,7 +6897,7 @@
    "speakers": [
     40
    ],
-   "en": "No need to change my evasion pattern.",
+   "en": "Даже схему уклонения менять не нужно.",
    "refs": [
     {
      "line": 217,
@@ -6920,7 +6920,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "No need to change my evasion pattern."
   },
   {
    "id": 184,
@@ -6929,7 +6929,7 @@
    "speakers": [
     40
    ],
-   "en": "You can't lay a finger on me.",
+   "en": "Тебе меня не коснуться.",
    "refs": [
     {
      "line": 218,
@@ -6952,7 +6952,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You can't lay a finger on me."
   },
   {
    "id": 185,
@@ -6961,7 +6961,7 @@
    "speakers": [
     40
    ],
-   "en": "There's no closing this gap.",
+   "en": "Разрыв не преодолеть.",
    "refs": [
     {
      "line": 219,
@@ -6984,7 +6984,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "There's no closing this gap."
   },
   {
    "id": 186,
@@ -6993,7 +6993,7 @@
    "speakers": [
     40
    ],
-   "en": "Do you even know what the word aim means?",
+   "en": "Ты вообще знаешь слово «целиться»?",
    "refs": [
     {
      "line": 220,
@@ -7034,7 +7034,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Do you even know what the word aim means?"
   },
   {
    "id": 187,
@@ -7043,7 +7043,7 @@
    "speakers": [
     40
    ],
-   "en": "It seems you can't/　keep up with the Siegerlion.",
+   "en": "За Зигарлионом/　тебе, похоже, не угнаться.",
    "refs": [
     {
      "line": 221,
@@ -7066,7 +7066,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "It seems you can't/　keep up with the Siegerlion."
   },
   {
    "id": 188,
@@ -7075,7 +7075,7 @@
    "speakers": [
     40
    ],
-   "en": "This machine is a cut above the Guarlion.",
+   "en": "Эта машина — не чета Гарлиону.",
    "refs": [
     {
      "line": 222,
@@ -7098,7 +7098,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "This machine is a cut above the Guarlion."
   },
   {
    "id": 189,
@@ -7107,7 +7107,7 @@
    "speakers": [
     40
    ],
-   "en": "For the Boxer, that was nothing.",
+   "en": "Для Боксера это пустяк.",
    "refs": [
     {
      "line": 223,
@@ -7184,7 +7184,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "For the Boxer, that was nothing."
   },
   {
    "id": 190,
@@ -7193,7 +7193,7 @@
    "speakers": [
     40
    ],
-   "en": "For the Exbein Gunner, that's only natural.",
+   "en": "Для Эксбайн Ганнера — закономерный итог.",
    "refs": [
     {
      "line": 225,
@@ -7270,7 +7270,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "For the Exbein Gunner, that's only natural."
   },
   {
    "id": 191,
@@ -7279,7 +7279,7 @@
    "speakers": [
     40
    ],
-   "en": "I have no intention of indulging your tastes.",
+   "en": "Потакать твоим прихотям я не намерена.",
    "refs": [
     {
      "line": 227,
@@ -7302,7 +7302,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have no intention of indulging your tastes."
   },
   {
    "id": 192,
@@ -7311,7 +7311,7 @@
    "speakers": [
     40
    ],
-   "en": "Jua-Mu, that is your limit.",
+   "en": "Джуа-Му, это твой предел.",
    "refs": [
     {
      "line": 228,
@@ -7352,7 +7352,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Jua-Mu, that is your limit."
   },
   {
    "id": 193,
@@ -7361,7 +7361,7 @@
    "speakers": [
     40
    ],
-   "en": "I've seen through you, Al-Van.",
+   "en": "Разгадала, Ал-Ван.",
    "refs": [
     {
      "line": 230,
@@ -7384,7 +7384,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I've seen through you, Al-Van."
   },
   {
    "id": 194,
@@ -7393,7 +7393,7 @@
    "speakers": [
     40
    ],
-   "en": "Too slow, Fu-Ruu.",
+   "en": "Медленно, Фу-Ру.",
    "refs": [
     {
      "line": 231,
@@ -7416,7 +7416,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Too slow, Fu-Ruu."
   },
   {
    "id": 195,
@@ -7425,7 +7425,7 @@
    "speakers": [
     40
    ],
-   "en": "Is that all the strength of the leader of the knights?",
+   "en": "Сила того, кто ведёт рыцарей, — только такова?",
    "refs": [
     {
      "line": 232,
@@ -7466,7 +7466,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Is that all the strength of the leader of the knights?"
   },
   {
    "id": 196,
@@ -7475,7 +7475,7 @@
    "speakers": [
     40
    ],
-   "en": "The battlefield isn't your playground, Gomoudokka.",
+   "en": "Поле боя — не твоя игровая площадка, Гомоудокка.",
    "refs": [
     {
      "line": 233,
@@ -7516,7 +7516,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The battlefield isn't your playground, Gomoudokka."
   },
   {
    "id": 197,
@@ -7525,7 +7525,7 @@
    "speakers": [
     40
    ],
-   "en": "I have no intention of backing down either, Vort.",
+   "en": "Мы тоже не намерены отступать, Ворт.",
    "refs": [
     {
      "line": 234,
@@ -7566,7 +7566,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have no intention of backing down either, Vort."
   },
   {
    "id": 198,
@@ -7575,7 +7575,7 @@
    "speakers": [
     40
    ],
-   "en": "A puppet can't catch me.",
+   "en": "Марионетке меня не поймать.",
    "refs": [
     {
      "line": 235,
@@ -7616,7 +7616,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A puppet can't catch me."
   },
   {
    "id": 199,
@@ -7625,7 +7625,7 @@
    "speakers": [
     40
    ],
-   "en": "Go join a circus, Debudedabide.",
+   "en": "Иди-ка в цирк, Дебудедабиде.",
    "refs": [
     {
      "line": 236,
@@ -7666,7 +7666,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Go join a circus, Debudedabide."
   },
   {
    "id": 200,
@@ -7675,7 +7675,7 @@
    "speakers": [
     40
    ],
-   "en": "Too slow, Crystal Dragoon.",
+   "en": "Медленно, Кристальный Драгун.",
    "refs": [
     {
      "line": 237,
@@ -7698,7 +7698,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Too slow, Crystal Dragoon."
   },
   {
    "id": 201,
@@ -7707,7 +7707,7 @@
    "speakers": [
     40
    ],
-   "en": "Are those wings just for show?",
+   "en": "Эти крылья — только для вида?",
    "refs": [
     {
      "line": 238,
@@ -7748,7 +7748,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Are those wings just for show?"
   },
   {
    "id": 202,
@@ -7757,7 +7757,7 @@
    "speakers": [
     40
    ],
-   "en": "I've seen through you, Skull Knight.",
+   "en": "Разгадала, Рыцарь-череп.",
    "refs": [
     {
      "line": 239,
@@ -7780,7 +7780,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I've seen through you, Skull Knight."
   },
   {
    "id": 203,
@@ -7789,7 +7789,7 @@
    "speakers": [
     40
    ],
-   "en": "Targeting me is pointless, XN-L.",
+   "en": "Целиться в меня бесполезно, XN-L.",
    "refs": [
     {
      "line": 240,
@@ -7830,7 +7830,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Targeting me is pointless, XN-L."
   },
   {
    "id": 204,
@@ -7839,7 +7839,7 @@
    "speakers": [
     40
    ],
-   "en": "Just a puppet, after all...",
+   "en": "Всего лишь марионетка...",
    "refs": [
     {
      "line": 241,
@@ -7880,7 +7880,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Just a puppet, after all..."
   },
   {
    "id": 205,
@@ -7889,7 +7889,7 @@
    "speakers": [
     40
    ],
-   "en": "Same old attack patterns.",
+   "en": "Однообразная схема атаки.",
    "refs": [
     {
      "line": 242,
@@ -7930,7 +7930,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Same old attack patterns."
   },
   {
    "id": 206,
@@ -7939,7 +7939,7 @@
    "speakers": [
     40
    ],
-   "en": "It seems it can't handle its own performance...",
+   "en": "Похоже, характеристики тебе не по рукам...",
    "refs": [
     {
      "line": 243,
@@ -7980,7 +7980,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It seems it can't handle its own performance..."
   },
   {
    "id": 207,
@@ -7989,7 +7989,7 @@
    "speakers": [
     40
    ],
-   "en": "If I can keep drawing them in like this...",
+   "en": "Если так и дальше отвлекать их...",
    "refs": [
     {
      "line": 244,
@@ -8030,7 +8030,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If I can keep drawing them in like this..."
   },
   {
    "id": 208,
@@ -8039,7 +8039,7 @@
    "speakers": [
     40
    ],
-   "en": "The Thorn's speed is not to be underestimated.",
+   "en": "Скорость Торна недооценивать нельзя.",
    "refs": [
     {
      "line": 245,
@@ -8152,7 +8152,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The Thorn's speed is not to be underestimated."
   },
   {
    "id": 209,
@@ -8161,7 +8161,7 @@
    "speakers": [
     40
    ],
-   "en": "Even a Raftclans' movements have patterns.",
+   "en": "И у движений Рафтклэнса есть схема.",
    "refs": [
     {
      "line": 248,
@@ -8184,7 +8184,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Even a Raftclans' movements have patterns."
   },
   {
    "id": 210,
@@ -8193,7 +8193,7 @@
    "speakers": [
     40
    ],
-   "en": "Your blade won't reach me!",
+   "en": "Твоё лезвие не достанет!",
    "refs": [
     {
      "line": 249,
@@ -8342,7 +8342,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your blade won't reach me!"
   },
   {
    "id": 211,
@@ -8351,7 +8351,7 @@
    "speakers": [
     40
    ],
-   "en": "I have no interest in playing with spirits.",
+   "en": "Играть с нечистью у меня нет охоты.",
    "refs": [
     {
      "line": 253,
@@ -8392,7 +8392,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have no interest in playing with spirits."
   },
   {
    "id": 212,
@@ -8401,7 +8401,7 @@
    "speakers": [
     40
    ],
-   "en": "I have no interest in frolicking with ghosts.",
+   "en": "Забавляться с призраками у меня нет охоты.",
    "refs": [
     {
      "line": 254,
@@ -8478,7 +8478,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have no interest in frolicking with ghosts."
   },
   {
    "id": 213,
@@ -8487,7 +8487,7 @@
    "speakers": [
     40
    ],
-   "en": "It's gotten bigger, but its movements are sluggish.",
+   "en": "Вырос — и движения стали вялыми.",
    "refs": [
     {
      "line": 256,
@@ -8528,7 +8528,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It's gotten bigger, but its movements are sluggish."
   },
   {
    "id": 214,
@@ -8537,7 +8537,7 @@
    "speakers": [
     40
    ],
-   "en": "Giant or not, it's still just a Lamaris.",
+   "en": "Хоть и разросся — всего лишь ламарис.",
    "refs": [
     {
      "line": 257,
@@ -8578,7 +8578,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Giant or not, it's still just a Lamaris."
   },
   {
    "id": 215,
@@ -8587,7 +8587,7 @@
    "speakers": [
     40
    ],
-   "en": "I can use the combat data/　from my last fight with Ares Geist.",
+   "en": "Пригодились данные/　прежних боёв с Арес Гайстом.",
    "refs": [
     {
      "line": 258,
@@ -8628,7 +8628,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can use the combat data/　from my last fight with Ares Geist."
   },
   {
    "id": 216,
@@ -8637,7 +8637,7 @@
    "speakers": [
     40
    ],
-   "en": "Is that the extent of your skill?",
+   "en": "Это твоя сила?",
    "refs": [
     {
      "line": 259,
@@ -8660,7 +8660,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Is that the extent of your skill?"
   },
   {
    "id": 217,
@@ -8669,7 +8669,7 @@
    "speakers": [
     40
    ],
-   "en": "Heh... Too bad for you.",
+   "en": "Хм... не повезло.",
    "refs": [
     {
      "line": 260,
@@ -8710,7 +8710,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Heh... Too bad for you."
   },
   {
    "id": 218,
@@ -8719,7 +8719,7 @@
    "speakers": [
     40
    ],
-   "en": "Not an opponent worth worrying about.",
+   "en": "Противник не стоит внимания.",
    "refs": [
     {
      "line": 261,
@@ -8742,7 +8742,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Not an opponent worth worrying about."
   },
   {
    "id": 219,
@@ -8751,7 +8751,7 @@
    "speakers": [
     40
    ],
-   "en": "Next time, you'd do better/　to pick another target.",
+   "en": "В следующий раз лучше целься в другого.",
    "refs": [
     {
      "line": 262,
@@ -8792,7 +8792,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Next time, you'd do better/　to pick another target."
   },
   {
    "id": 220,
@@ -8801,7 +8801,7 @@
    "speakers": [
     40
    ],
-   "en": "Do you see the limits/　of your own power now?",
+   "en": "Понял предел своих сил?",
    "refs": [
     {
      "line": 263,
@@ -8824,7 +8824,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Do you see the limits/　of your own power now?"
   },
   {
    "id": 221,
@@ -8833,7 +8833,7 @@
    "speakers": [
     40
    ],
-   "en": "Even weaker than I expected.",
+   "en": "Сила ниже ожидаемой.",
    "refs": [
     {
      "line": 264,
@@ -8856,7 +8856,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Even weaker than I expected."
   },
   {
    "id": 222,
@@ -8865,7 +8865,7 @@
    "speakers": [
     40
    ],
-   "en": "This is a waste of time.",
+   "en": "Так это пустая трата времени.",
    "refs": [
     {
      "line": 265,
@@ -8888,7 +8888,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "This is a waste of time."
   },
   {
    "id": 223,
@@ -8897,7 +8897,7 @@
    "speakers": [
     40
    ],
-   "en": "What's the matter? Don't hold back.",
+   "en": "Что такое? Не стесняйся.",
    "refs": [
     {
      "line": 266,
@@ -8920,7 +8920,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "What's the matter? Don't hold back."
   },
   {
    "id": 224,
@@ -8929,7 +8929,7 @@
    "speakers": [
     40
    ],
-   "en": "Now do you understand/　what the Siegerlion can do?",
+   "en": "Узнал теперь,/　каков Зигарлион?",
    "refs": [
     {
      "line": 268,
@@ -8952,7 +8952,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Now do you understand/　what the Siegerlion can do?"
   },
   {
    "id": 225,
@@ -8961,7 +8961,7 @@
    "speakers": [
     40
    ],
-   "en": "It seems Herluga keeps it close/　for good reason, but...",
+   "en": "Недаром Херлуга держит его/　при себе, но...",
    "refs": [
     {
      "line": 276,
@@ -8984,7 +8984,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It seems Herluga keeps it close/　for good reason, but..."
   },
   {
    "id": 226,
@@ -8993,7 +8993,7 @@
    "speakers": [
     40
    ],
-   "en": "It seems you can't handle/　the Cross Gate's energy, Herluga.",
+   "en": "Похоже, энергия Крестовых Врат/　тебе не по рукам, Херлуга.",
    "refs": [
     {
      "line": 277,
@@ -9016,7 +9016,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It seems you can't handle/　the Cross Gate's energy, Herluga."
   },
   {
    "id": 227,
@@ -9025,7 +9025,7 @@
    "speakers": [
     40
    ],
-   "en": "I wish you'd limit the joke to your looks.",
+   "en": "Шутить уж лучше одним только видом.",
    "refs": [
     {
      "line": 280,
@@ -9048,7 +9048,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I wish you'd limit the joke to your looks."
   },
   {
    "id": 228,
@@ -9057,7 +9057,7 @@
    "speakers": [
     40
    ],
-   "en": "Our world has no need for something like you.",
+   "en": "В нашем мире таким, как ты, нет места.",
    "refs": [
     {
      "line": 283,
@@ -9080,7 +9080,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Our world has no need for something like you."
   },
   {
    "id": 229,
@@ -9089,7 +9089,7 @@
    "speakers": [
     40
    ],
-   "en": "I have to deal with that Lamaris quickly...",
+   "en": "Надо скорее покончить с тем ламарисом...",
    "refs": [
     {
      "line": 298,
@@ -9112,7 +9112,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have to deal with that Lamaris quickly..."
   },
   {
    "id": 230,
@@ -9121,7 +9121,7 @@
    "speakers": [
     40
    ],
-   "en": "Ares Geist... Slow-moving, just as it looks.",
+   "en": "Арес Гайст... как и выглядит, двигается медленно.",
    "refs": [
     {
      "line": 302,
@@ -9144,7 +9144,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ares Geist... Slow-moving, just as it looks."
   },
   {
    "id": 231,
@@ -9153,7 +9153,7 @@
    "speakers": [
     40
    ],
-   "en": "Is that all?",
+   "en": "И это всё?",
    "refs": [
     {
      "line": 305,
@@ -9194,7 +9194,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Is that all?"
   },
   {
    "id": 232,
@@ -9203,7 +9203,7 @@
    "speakers": [
     40
    ],
-   "en": "I can't afford to take a direct hit.",
+   "en": "Получать прямые попадания я не стану.",
    "refs": [
     {
      "line": 306,
@@ -9244,7 +9244,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I can't afford to take a direct hit."
   },
   {
    "id": 233,
@@ -9253,7 +9253,7 @@
    "speakers": [
     40
    ],
-   "en": "There's no need to even dodge that.",
+   "en": "От такого даже уклоняться не нужно.",
    "refs": [
     {
      "line": 307,
@@ -9276,7 +9276,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "There's no need to even dodge that."
   },
   {
    "id": 234,
@@ -9285,7 +9285,7 @@
    "speakers": [
     40
    ],
-   "en": "That won't work on me!",
+   "en": "Не действует!",
    "refs": [
     {
      "line": 309,
@@ -9308,7 +9308,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That won't work on me!"
   },
   {
    "id": 235,
@@ -9317,7 +9317,7 @@
    "speakers": [
     40
    ],
-   "en": "G-Wall, deploy!",
+   "en": "G-стена, развёртывание!",
    "refs": [
     {
      "line": 311,
@@ -9340,7 +9340,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "G-Wall, deploy!"
   },
   {
    "id": 236,
@@ -9349,7 +9349,7 @@
    "speakers": [
     40
    ],
-   "en": "G-Territory, deploy!",
+   "en": "G-территория, развёртывание!",
    "refs": [
     {
      "line": 312,
@@ -9372,7 +9372,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "G-Territory, deploy!"
   },
   {
    "id": 237,
@@ -9381,7 +9381,7 @@
    "speakers": [
     40
    ],
-   "en": "A wasted attack.",
+   "en": "Бесполезная атака.",
    "refs": [
     {
      "line": 313,
@@ -9422,7 +9422,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "A wasted attack."
   },
   {
    "id": 238,
@@ -9431,7 +9431,7 @@
    "speakers": [
     40
    ],
-   "en": "Missiles are pointless.",
+   "en": "Ракеты бессмысленны.",
    "refs": [
     {
      "line": 314,
@@ -9454,7 +9454,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Missiles are pointless."
   },
   {
    "id": 239,
@@ -9463,7 +9463,7 @@
    "speakers": [
     40
    ],
-   "en": "...! I can't counterattack!?",
+   "en": "! Контратака невозможна?!..",
    "refs": [
     {
      "line": 318,
@@ -9504,7 +9504,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "...! I can't counterattack!?"
   },
   {
    "id": 240,
@@ -9513,7 +9513,7 @@
    "speakers": [
     40
    ],
-   "en": "It seems I have no choice/　but to pull back for now...!",
+   "en": "Похоже, остаётся временно отойти!..",
    "refs": [
     {
      "line": 319,
@@ -9536,7 +9536,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "It seems I have no choice/　but to pull back for now...!"
   },
   {
    "id": 241,
@@ -9545,7 +9545,7 @@
    "speakers": [
     40
    ],
-   "en": "Attacking from out of range.../　You know the basics of combat.",
+   "en": "Атака из-за пределов досягаемости.../　основы боя ты знаешь.",
    "refs": [
     {
      "line": 320,
@@ -9568,7 +9568,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Attacking from out of range.../　You know the basics of combat."
   },
   {
    "id": 242,
@@ -9577,7 +9577,7 @@
    "speakers": [
     40
    ],
-   "en": "You're first-rate at running away.",
+   "en": "Удирать умеешь отменно.",
    "refs": [
     {
      "line": 321,
@@ -9600,7 +9600,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You're first-rate at running away."
   },
   {
    "id": 243,
@@ -9609,7 +9609,7 @@
    "speakers": [
     40
    ],
-   "en": "So you've noticed me./　But it's too late.",
+   "en": "Заметил нас. Но уже поздно.",
    "refs": [
     {
      "line": 323,
@@ -9632,7 +9632,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "So you've noticed me./　But it's too late."
   },
   {
    "id": 244,
@@ -9641,7 +9641,7 @@
    "speakers": [
     40
    ],
-   "en": "I won't give you a chance to escape!",
+   "en": "Времени убежать не дам!",
    "refs": [
     {
      "line": 324,
@@ -9664,7 +9664,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I won't give you a chance to escape!"
   },
   {
    "id": 245,
@@ -9673,7 +9673,7 @@
    "speakers": [
     40
    ],
-   "en": "Curse your own bad luck...!",
+   "en": "Сетуй на своё невезение!..",
    "refs": [
     {
      "line": 325,
@@ -9696,7 +9696,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Curse your own bad luck...!"
   },
   {
    "id": 246,
@@ -9705,7 +9705,7 @@
    "speakers": [
     40
    ],
-   "en": "This is just to make sure.",
+   "en": "Это для верности.",
    "refs": [
     {
      "line": 326,
@@ -9728,7 +9728,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "This is just to make sure."
   },
   {
    "id": 247,
@@ -9737,7 +9737,7 @@
    "speakers": [
     40
    ],
-   "en": "A decent bit of suppressing fire, Tasuku.",
+   "en": "Сносное сдерживание, Таску.",
    "refs": [
     {
      "line": 327,
@@ -9760,7 +9760,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "A decent bit of suppressing fire, Tasuku."
   },
   {
    "id": 248,
@@ -9769,7 +9769,7 @@
    "speakers": [
     40
    ],
-   "en": "Your follow-through is sloppy, Tasuku!",
+   "en": "Таску, не довёл до конца!",
    "refs": [
     {
      "line": 328,
@@ -9792,7 +9792,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Your follow-through is sloppy, Tasuku!"
   },
   {
    "id": 249,
@@ -9801,7 +9801,7 @@
    "speakers": [
     40
    ],
-   "en": "Oh, very well.../　I'll lend you a hand, Tasuku.",
+   "en": "Ничего не поделаешь.../　помогу тебе, Таску.",
    "refs": [
     {
      "line": 329,
@@ -9824,7 +9824,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Oh, very well.../　I'll lend you a hand, Tasuku."
   },
   {
    "id": 250,
@@ -9833,7 +9833,7 @@
    "speakers": [
     40
    ],
-   "en": "Wait, Tasuku!/　The enemy can still move!",
+   "en": "Подожди, Таску!/　Противник ещё может двигаться!",
    "refs": [
     {
      "line": 330,
@@ -9856,7 +9856,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Wait, Tasuku!/　The enemy can still move!"
   },
   {
    "id": 251,
@@ -9865,7 +9865,7 @@
    "speakers": [
     40
    ],
-   "en": "Don't get the wrong idea./　I'm not chasing after you.",
+   "en": "Не пойми неправильно./　Я не за тобой гоняюсь.",
    "refs": [
     {
      "line": 331,
@@ -9888,7 +9888,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Don't get the wrong idea./　I'm not chasing after you."
   },
   {
    "id": 252,
@@ -9897,7 +9897,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll cover you, Rio!",
+   "en": "Прикрываю, Рио!",
    "refs": [
     {
      "line": 332,
@@ -9920,7 +9920,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll cover you, Rio!"
   },
   {
    "id": 253,
@@ -9929,7 +9929,7 @@
    "speakers": [
     40
    ],
-   "en": "Kusuha, leave the rest to me.",
+   "en": "Кусуха, дальше предоставь мне.",
    "refs": [
     {
      "line": 333,
@@ -9952,7 +9952,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kusuha, leave the rest to me."
   },
   {
    "id": 254,
@@ -9961,7 +9961,7 @@
    "speakers": [
     40
    ],
-   "en": "Carla, get out of the line of fire!",
+   "en": "Карла, уйди с линии огня!",
    "refs": [
     {
      "line": 334,
@@ -9984,7 +9984,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Carla, get out of the line of fire!"
   },
   {
    "id": 255,
@@ -9993,7 +9993,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll cover you, Bullet!",
+   "en": "Прикрываю, Буллет!",
    "refs": [
     {
      "line": 335,
@@ -10016,7 +10016,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll cover you, Bullet!"
   },
   {
    "id": 256,
@@ -10025,7 +10025,7 @@
    "speakers": [
     40
    ],
-   "en": "Ryoto, leave the rest to me.",
+   "en": "Рёто, дальше предоставь мне.",
    "refs": [
     {
      "line": 336,
@@ -10048,7 +10048,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ryoto, leave the rest to me."
   },
   {
    "id": 257,
@@ -10057,7 +10057,7 @@
    "speakers": [
     40
    ],
-   "en": "Yuuki, you take the enemy up front!",
+   "en": "Юки, займись вражескими машинами впереди!",
    "refs": [
     {
      "line": 337,
@@ -10080,7 +10080,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Yuuki, you take the enemy up front!"
   },
   {
    "id": 258,
@@ -10089,7 +10089,7 @@
    "speakers": [
     40
    ],
-   "en": "Major, I'll cover you!",
+   "en": "Майор, прикрываю!",
    "refs": [
     {
      "line": 338,
@@ -10148,7 +10148,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Major, I'll cover you!"
   },
   {
    "id": 259,
@@ -10157,7 +10157,7 @@
    "speakers": [
     40
    ],
-   "en": "Captain, I'll back you up!",
+   "en": "Капитан, поддерживаю!",
    "refs": [
     {
      "line": 341,
@@ -10198,7 +10198,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Captain, I'll back you up!"
   },
   {
    "id": 260,
@@ -10207,7 +10207,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll cover you, Raidiese!",
+   "en": "Прикрываю, Райдис!",
    "refs": [
     {
      "line": 343,
@@ -10230,7 +10230,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll cover you, Raidiese!"
   },
   {
    "id": 261,
@@ -10239,7 +10239,7 @@
    "speakers": [
     40
    ],
-   "en": "Leave this one to me, Raidiese.",
+   "en": "Здесь предоставь это мне, Райдис.",
    "refs": [
     {
      "line": 344,
@@ -10262,7 +10262,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Leave this one to me, Raidiese."
   },
   {
    "id": 262,
@@ -10271,7 +10271,7 @@
    "speakers": [
     40
    ],
-   "en": "To Dragon 2. Moving to support!",
+   "en": "«Дракону-2». Прикрываю!",
    "refs": [
     {
      "line": 345,
@@ -10294,7 +10294,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "To Dragon 2. Moving to support!"
   },
   {
    "id": 263,
@@ -10303,7 +10303,7 @@
    "speakers": [
     40
    ],
-   "en": "Lieutenant Katina, I'll cover you!",
+   "en": "Лейтенант Катина, прикрываю!",
    "refs": [
     {
      "line": 346,
@@ -10326,7 +10326,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Lieutenant Katina, I'll cover you!"
   },
   {
    "id": 264,
@@ -10335,7 +10335,7 @@
    "speakers": [
     40
    ],
-   "en": "Lieutenant, leave the rest to me!",
+   "en": "Младший лейтенант, дальше я!",
    "refs": [
     {
      "line": 347,
@@ -10358,7 +10358,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Lieutenant, leave the rest to me!"
   },
   {
    "id": 265,
@@ -10367,7 +10367,7 @@
    "speakers": [
     40
    ],
-   "en": "That kid fights just like Tasuku.",
+   "en": "Эта девочка делает то же, что Таску.",
    "refs": [
     {
      "line": 348,
@@ -10390,7 +10390,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That kid fights just like Tasuku."
   },
   {
    "id": 266,
@@ -10399,7 +10399,7 @@
    "speakers": [
     40
    ],
-   "en": "Sleigh, leave the rest to me.",
+   "en": "Слэй, дальше предоставь мне.",
    "refs": [
     {
      "line": 349,
@@ -10422,7 +10422,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sleigh, leave the rest to me."
   },
   {
    "id": 267,
@@ -10431,7 +10431,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll cover you, Sleigh.",
+   "en": "Прикрываю, Слэй.",
    "refs": [
     {
      "line": 350,
@@ -10454,7 +10454,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll cover you, Sleigh."
   },
   {
    "id": 268,
@@ -10463,7 +10463,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll cover you, Masaki.",
+   "en": "Прикрываю, Масаки.",
    "refs": [
     {
      "line": 351,
@@ -10486,7 +10486,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll cover you, Masaki."
   },
   {
    "id": 269,
@@ -10495,7 +10495,7 @@
    "speakers": [
     40
    ],
-   "en": "Lüne, leave the rest to me.",
+   "en": "Рюне, дальше я.",
    "refs": [
     {
      "line": 352,
@@ -10518,7 +10518,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Lüne, leave the rest to me."
   },
   {
    "id": 270,
@@ -10527,7 +10527,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll cover you, Josh.",
+   "en": "Прикрываю, Джош.",
    "refs": [
     {
      "line": 353,
@@ -10550,7 +10550,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll cover you, Josh."
   },
   {
    "id": 271,
@@ -10559,7 +10559,7 @@
    "speakers": [
     40
    ],
-   "en": "Rim, leave the rest to me.",
+   "en": "Рим, дальше предоставь мне.",
    "refs": [
     {
      "line": 354,
@@ -10582,7 +10582,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Rim, leave the rest to me."
   },
   {
    "id": 272,
@@ -10591,7 +10591,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll cover you, Arieil.",
+   "en": "Прикрываю, Ариэль.",
    "refs": [
     {
      "line": 355,
@@ -10614,7 +10614,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll cover you, Arieil."
   },
   {
    "id": 273,
@@ -10623,7 +10623,7 @@
    "speakers": [
     40
    ],
-   "en": "Ing, I'll cover you.",
+   "en": "Инг, прикрываю.",
    "refs": [
     {
      "line": 356,
@@ -10646,7 +10646,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ing, I'll cover you."
   },
   {
    "id": 274,
@@ -10655,7 +10655,7 @@
    "speakers": [
     40
    ],
-   "en": "Ibis, I'll take it from here.",
+   "en": "Ибис, дальше я.",
    "refs": [
     {
      "line": 357,
@@ -10678,7 +10678,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ibis, I'll take it from here."
   },
   {
    "id": 275,
@@ -10687,7 +10687,7 @@
    "speakers": [
     40
    ],
-   "en": "Touya, I'll back you up.",
+   "en": "Тоя, прикрываю.",
    "refs": [
     {
      "line": 358,
@@ -10710,7 +10710,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Touya, I'll back you up."
   },
   {
    "id": 276,
@@ -10719,7 +10719,7 @@
    "speakers": [
     40
    ],
-   "en": "Lieutenant Calvina, I'll take it from here.",
+   "en": "Младший лейтенант Кальвина, дальше я.",
    "refs": [
     {
      "line": 359,
@@ -10742,7 +10742,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Lieutenant Calvina, I'll take it from here."
   },
   {
    "id": 277,
@@ -10751,7 +10751,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll back you up, Akimi.",
+   "en": "Прикрываю, Акими.",
    "refs": [
     {
      "line": 360,
@@ -10774,7 +10774,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll back you up, Akimi."
   },
   {
    "id": 278,
@@ -10783,7 +10783,7 @@
    "speakers": [
     40
    ],
-   "en": "Akemi, leave the rest to me.",
+   "en": "Акеми, дальше предоставь мне.",
    "refs": [
     {
      "line": 361,
@@ -10806,7 +10806,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Akemi, leave the rest to me."
   },
   {
    "id": 279,
@@ -10815,7 +10815,7 @@
    "speakers": [
     95
    ],
-   "en": "Worship your big sister, Deadpan Boobs.",
+   "en": "Преклоняйся перед старшей сестрой,/　Бесстрастная Пышка.",
    "refs": [
     {
      "line": 362,
@@ -10838,7 +10838,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Worship your big sister, Deadpan Boobs."
   },
   {
    "id": 280,
@@ -10847,7 +10847,7 @@
    "speakers": [
     95
    ],
-   "en": "Mind if I spill all your secrets? Red Seaweed.",
+   "en": "Можно, я все твои секреты разболтаю?/　Красная Водоросль.",
    "refs": [
     {
      "line": 363,
@@ -10870,7 +10870,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Mind if I spill all your secrets? Red Seaweed."
   },
   {
    "id": 281,
@@ -10879,7 +10879,7 @@
    "speakers": [
     95
    ],
-   "en": "Mind if I tug on them from both sides?/　Those black panties.",
+   "en": "Можно потянуть с обеих сторон?/　Чёрную Булку.",
    "refs": [
     {
      "line": 364,
@@ -10902,7 +10902,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Mind if I tug on them from both sides?/　Those black panties."
   },
   {
    "id": 282,
@@ -10911,7 +10911,7 @@
    "speakers": [
     95
    ],
-   "en": "Is that all this Bang-Bang Kaiser can do?",
+   "en": "И это всё, на что способен Бах-Бах-Кайзер?",
    "refs": [
     {
      "line": 365,
@@ -10934,7 +10934,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Is that all this Bang-Bang Kaiser can do?"
   },
   {
    "id": 283,
@@ -10943,7 +10943,7 @@
    "speakers": [
     40
    ],
-   "en": "I won't let you have your way!",
+   "en": "По-вашему не будет!",
    "refs": [
     {
      "line": 366,
@@ -10966,7 +10966,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I won't let you have your way!"
   },
   {
    "id": 284,
@@ -10975,7 +10975,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll be your opponent!",
+   "en": "Твой противник — я!",
    "refs": [
     {
      "line": 367,
@@ -10998,7 +10998,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll be your opponent!"
   },
   {
    "id": 285,
@@ -11007,7 +11007,7 @@
    "speakers": [
     40
    ],
-   "en": "It seems you overlooked me!",
+   "en": "Похоже, ты меня проглядел!",
    "refs": [
     {
      "line": 368,
@@ -11030,7 +11030,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "It seems you overlooked me!"
   },
   {
    "id": 286,
@@ -11039,7 +11039,7 @@
    "speakers": [
     40
    ],
-   "en": "Tasuku! Pull back, quickly!",
+   "en": "Таску! Скорее отходи!",
    "refs": [
     {
      "line": 369,
@@ -11062,7 +11062,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Tasuku! Pull back, quickly!"
   },
   {
    "id": 287,
@@ -11071,7 +11071,7 @@
    "speakers": [
     40
    ],
-   "en": "Where are you looking, Tasuku!",
+   "en": "Куда ты смотришь, Таску!",
    "refs": [
     {
      "line": 370,
@@ -11094,7 +11094,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Where are you looking, Tasuku!"
   },
   {
    "id": 288,
@@ -11103,7 +11103,7 @@
    "speakers": [
     40
    ],
-   "en": "Tasuku! Don't get carried away!",
+   "en": "Таску! Не зазнавайся!",
    "refs": [
     {
      "line": 371,
@@ -11126,7 +11126,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Tasuku! Don't get carried away!"
   },
   {
    "id": 289,
@@ -11135,7 +11135,7 @@
    "speakers": [
     40
    ],
-   "en": "Rio, fall back!",
+   "en": "Рио, отойди!",
    "refs": [
     {
      "line": 372,
@@ -11158,7 +11158,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Rio, fall back!"
   },
   {
    "id": 290,
@@ -11167,7 +11167,7 @@
    "speakers": [
     40
    ],
-   "en": "Pull back, Kusuha!",
+   "en": "Отступай, Кусуха!",
    "refs": [
     {
      "line": 373,
@@ -11190,7 +11190,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Pull back, Kusuha!"
   },
   {
    "id": 291,
@@ -11199,7 +11199,7 @@
    "speakers": [
     40
    ],
-   "en": "Carla, don't let your eyes wander!",
+   "en": "Карла, не глазей по сторонам!",
    "refs": [
     {
      "line": 374,
@@ -11222,7 +11222,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Carla, don't let your eyes wander!"
   },
   {
    "id": 292,
@@ -11231,7 +11231,7 @@
    "speakers": [
     40
    ],
-   "en": "Bullet, get clear, quickly!",
+   "en": "Буллет, скорее уходи!",
    "refs": [
     {
      "line": 375,
@@ -11254,7 +11254,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Bullet, get clear, quickly!"
   },
   {
    "id": 293,
@@ -11263,7 +11263,7 @@
    "speakers": [
     40
    ],
-   "en": "Ryoto, withdraw while you can!",
+   "en": "Рёто, отходи, пока можно!",
    "refs": [
     {
      "line": 376,
@@ -11286,7 +11286,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ryoto, withdraw while you can!"
   },
   {
    "id": 294,
@@ -11295,7 +11295,7 @@
    "speakers": [
     40
    ],
-   "en": "Yuuki, I'll buy us time!",
+   "en": "Юки, я выиграю время!",
    "refs": [
     {
      "line": 377,
@@ -11318,7 +11318,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Yuuki, I'll buy us time!"
   },
   {
    "id": 295,
@@ -11327,7 +11327,7 @@
    "speakers": [
     40
    ],
-   "en": "Raidiese...!/　That's not like you.",
+   "en": "Райдис!../　Не похоже на тебя.",
    "refs": [
     {
      "line": 378,
@@ -11350,7 +11350,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raidiese...!/　That's not like you."
   },
   {
    "id": 296,
@@ -11359,7 +11359,7 @@
    "speakers": [
     40
    ],
-   "en": "Lieutenant, fall back while you can!",
+   "en": "Лейтенант, отходите, пока можно!",
    "refs": [
     {
      "line": 379,
@@ -11382,7 +11382,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Lieutenant, fall back while you can!"
   },
   {
    "id": 297,
@@ -11391,7 +11391,7 @@
    "speakers": [
     40
    ],
-   "en": "Lieutenant, withdraw, quickly!",
+   "en": "Младший лейтенант, скорее уходите!",
    "refs": [
     {
      "line": 380,
@@ -11414,7 +11414,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Lieutenant, withdraw, quickly!"
   },
   {
    "id": 298,
@@ -11423,7 +11423,7 @@
    "speakers": [
     40
    ],
-   "en": "Arado, watch your surroundings!",
+   "en": "Арадо, смотри по сторонам!",
    "refs": [
     {
      "line": 381,
@@ -11446,7 +11446,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Arado, watch your surroundings!"
   },
   {
    "id": 299,
@@ -11455,7 +11455,7 @@
    "speakers": [
     40
    ],
-   "en": "Sleigh! Get clear, quickly!",
+   "en": "Слэй! Скорее уходи!",
    "refs": [
     {
      "line": 382,
@@ -11478,7 +11478,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sleigh! Get clear, quickly!"
   },
   {
    "id": 300,
@@ -11487,7 +11487,7 @@
    "speakers": [
     40
    ],
-   "en": "Sleigh, fall back!",
+   "en": "Слэй, отходи!",
    "refs": [
     {
      "line": 383,
@@ -11510,7 +11510,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sleigh, fall back!"
   },
   {
    "id": 301,
@@ -11519,7 +11519,7 @@
    "speakers": [
     40
    ],
-   "en": "Masaki, get clear!",
+   "en": "Масаки, уходи!",
    "refs": [
     {
      "line": 384,
@@ -11542,7 +11542,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Masaki, get clear!"
   },
   {
    "id": 302,
@@ -11551,7 +11551,7 @@
    "speakers": [
     40
    ],
-   "en": "Lüne, get back!",
+   "en": "Рюне, отойди!",
    "refs": [
     {
      "line": 385,
@@ -11574,7 +11574,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Lüne, get back!"
   },
   {
    "id": 303,
@@ -11583,7 +11583,7 @@
    "speakers": [
     40
    ],
-   "en": "Fall back, Josh!",
+   "en": "Отойди, Джош!",
    "refs": [
     {
      "line": 386,
@@ -11606,7 +11606,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Fall back, Josh!"
   },
   {
    "id": 304,
@@ -11615,7 +11615,7 @@
    "speakers": [
     40
    ],
-   "en": "Rim, get clear!",
+   "en": "Рим, уходи!",
    "refs": [
     {
      "line": 387,
@@ -11638,7 +11638,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Rim, get clear!"
   },
   {
    "id": 305,
@@ -11647,7 +11647,7 @@
    "speakers": [
     40
    ],
-   "en": "Arieil, fall back!",
+   "en": "Ариэль, отходи!",
    "refs": [
     {
      "line": 388,
@@ -11670,7 +11670,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Arieil, fall back!"
   },
   {
    "id": 306,
@@ -11679,7 +11679,7 @@
    "speakers": [
     40
    ],
-   "en": "Fall back, Ing!",
+   "en": "Отойди, Инг!",
    "refs": [
     {
      "line": 389,
@@ -11702,7 +11702,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Fall back, Ing!"
   },
   {
    "id": 307,
@@ -11711,7 +11711,7 @@
    "speakers": [
     40
    ],
-   "en": "Ibis, get clear!",
+   "en": "Ибис, уходи!",
    "refs": [
     {
      "line": 390,
@@ -11734,7 +11734,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ibis, get clear!"
   },
   {
    "id": 308,
@@ -11743,7 +11743,7 @@
    "speakers": [
     40
    ],
-   "en": "Withdraw, Touya!",
+   "en": "Уходи, Тоя!",
    "refs": [
     {
      "line": 391,
@@ -11766,7 +11766,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Withdraw, Touya!"
   },
   {
    "id": 309,
@@ -11775,7 +11775,7 @@
    "speakers": [
     40
    ],
-   "en": "Lieutenant Calvina, fall back!",
+   "en": "Младший лейтенант Кальвина, отходите!",
    "refs": [
     {
      "line": 392,
@@ -11798,7 +11798,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Lieutenant Calvina, fall back!"
   },
   {
    "id": 310,
@@ -11807,7 +11807,7 @@
    "speakers": [
     40
    ],
-   "en": "Akimi, fall back!",
+   "en": "Акими, здесь отойди!",
    "refs": [
     {
      "line": 393,
@@ -11830,7 +11830,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Akimi, fall back!"
   },
   {
    "id": 311,
@@ -11839,7 +11839,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll buy you time, Akemi!",
+   "en": "Я выиграю время, Акеми!",
    "refs": [
     {
      "line": 394,
@@ -11862,7 +11862,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll buy you time, Akemi!"
   },
   {
    "id": 312,
@@ -11871,7 +11871,7 @@
    "speakers": [
     95
    ],
-   "en": "You owe me one, 17.",
+   "en": "Запишу на твой счёт, Семнадцатая.",
    "refs": [
     {
      "line": 395,
@@ -11894,7 +11894,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You owe me one, 17."
   },
   {
    "id": 313,
@@ -11903,7 +11903,7 @@
    "speakers": [
     40
    ],
-   "en": "Heh heh.../　What a convenient formation!",
+   "en": "Хм-хм.../　Как раз подходящее построение!",
    "refs": [
     {
      "line": 396,
@@ -11944,7 +11944,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Heh heh.../　What a convenient formation!"
   },
   {
    "id": 314,
@@ -11953,7 +11953,7 @@
    "speakers": [
     40
    ],
-   "en": "Share the same fate, all of you!",
+   "en": "Разделите одну участь на всех!",
    "refs": [
     {
      "line": 397,
@@ -11994,7 +11994,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Share the same fate, all of you!"
   },
   {
    "id": 315,
@@ -12003,7 +12003,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll break that formation/　wide open!",
+   "en": "Это построение/　я разобью!",
    "refs": [
     {
      "line": 398,
@@ -12044,7 +12044,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll break that formation/　wide open!"
   },
   {
    "id": 316,
@@ -12053,7 +12053,7 @@
    "speakers": [
     40
    ],
-   "en": "I can still keep going!",
+   "en": "Ещё можно!",
    "refs": [
     {
      "line": 402,
@@ -12076,7 +12076,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I can still keep going!"
   },
   {
    "id": 317,
@@ -12085,7 +12085,7 @@
    "speakers": [
     40
    ],
-   "en": "This will finish you!",
+   "en": "Этим и прикончу!",
    "refs": [
     {
      "line": 403,
@@ -12108,7 +12108,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "This will finish you!"
   },
   {
    "id": 318,
@@ -12117,7 +12117,7 @@
    "speakers": [
     40
    ],
-   "en": "Looks like you couldn't get away!",
+   "en": "Не удалось уйти!",
    "refs": [
     {
      "line": 404,
@@ -12140,7 +12140,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Looks like you couldn't get away!"
   },
   {
    "id": 319,
@@ -12149,7 +12149,7 @@
    "speakers": [
     40
    ],
-   "en": "Split Missile!",
+   "en": "Сплит-ракеты!",
    "refs": [
     {
      "line": 421,
@@ -12208,7 +12208,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Split Missile!"
   },
   {
    "id": 320,
@@ -12217,7 +12217,7 @@
    "speakers": [
     40
    ],
-   "en": "Take this!",
+   "en": "Получай!",
    "refs": [
     {
      "line": 422,
@@ -12546,7 +12546,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take this!"
   },
   {
    "id": 321,
@@ -12555,7 +12555,7 @@
    "speakers": [
     40
    ],
-   "en": "Now, prepare yourself!",
+   "en": "Ну, готовься!",
    "refs": [
     {
      "line": 423,
@@ -12614,7 +12614,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Now, prepare yourself!"
   },
   {
    "id": 322,
@@ -12623,7 +12623,7 @@
    "speakers": [
     40
    ],
-   "en": "Leave the shootout to me!",
+   "en": "Стрельбу предоставьте мне!",
    "refs": [
     {
      "line": 424,
@@ -12646,7 +12646,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Leave the shootout to me!"
   },
   {
    "id": 323,
@@ -12655,7 +12655,7 @@
    "speakers": [
     40
    ],
-   "en": "Hi-Twin Launcher, fire!",
+   "en": "Хай-твин-пусковая, огонь!",
    "refs": [
     {
      "line": 425,
@@ -12678,7 +12678,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hi-Twin Launcher, fire!"
   },
   {
    "id": 324,
@@ -12687,7 +12687,7 @@
    "speakers": [
     40
    ],
-   "en": "Take this!",
+   "en": "Этим!",
    "refs": [
     {
      "line": 426,
@@ -12890,7 +12890,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take this!"
   },
   {
    "id": 325,
@@ -12899,7 +12899,7 @@
    "speakers": [
     40
    ],
-   "en": "Deploy barrels!",
+   "en": "Развёртывание ствола!",
    "refs": [
     {
      "line": 428,
@@ -12958,7 +12958,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Deploy barrels!"
   },
   {
    "id": 326,
@@ -12967,7 +12967,7 @@
    "speakers": [
     40
    ],
-   "en": "Target in sight!",
+   "en": "Цель в прицеле!",
    "refs": [
     {
      "line": 429,
@@ -13044,7 +13044,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target in sight!"
   },
   {
    "id": 327,
@@ -13053,7 +13053,7 @@
    "speakers": [
     40
    ],
-   "en": "Vanish from my sight!",
+   "en": "Исчезни с глаз моих!",
    "refs": [
     {
      "line": 430,
@@ -13094,7 +13094,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Vanish from my sight!"
   },
   {
    "id": 328,
@@ -13103,7 +13103,7 @@
    "speakers": [
     40
    ],
-   "en": "Hah!",
+   "en": "Ха!",
    "refs": [
     {
      "line": 431,
@@ -13216,7 +13216,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hah!"
   },
   {
    "id": 329,
@@ -13225,7 +13225,7 @@
    "speakers": [
     40
    ],
-   "en": "Here we go, Armorlion!",
+   "en": "Вперёд, Армарион!",
    "refs": [
     {
      "line": 432,
@@ -13248,7 +13248,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Here we go, Armorlion!"
   },
   {
    "id": 330,
@@ -13257,7 +13257,7 @@
    "speakers": [
     40
    ],
-   "en": "Sonic Boost Kick!",
+   "en": "Звуковой буст-удар ногой!",
    "refs": [
     {
      "line": 433,
@@ -13280,7 +13280,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sonic Boost Kick!"
   },
   {
    "id": 331,
@@ -13289,7 +13289,7 @@
    "speakers": [
     40
    ],
-   "en": "This Railgun is a cut above the rest!",
+   "en": "Этот рельсотрон — особенный!",
    "refs": [
     {
      "line": 434,
@@ -13312,7 +13312,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "This Railgun is a cut above the rest!"
   },
   {
    "id": 332,
@@ -13321,7 +13321,7 @@
    "speakers": [
     40
    ],
-   "en": "This calls for the Blade Railgun!",
+   "en": "Здесь — клинком-рельсотроном!",
    "refs": [
     {
      "line": 435,
@@ -13344,7 +13344,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "This calls for the Blade Railgun!"
   },
   {
    "id": 333,
@@ -13353,7 +13353,7 @@
    "speakers": [
     40
    ],
-   "en": "Can you escape this Continuous Attack?",
+   "en": "Уйдёшь ли ты от этой серии?",
    "refs": [
     {
      "line": 436,
@@ -13376,7 +13376,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Can you escape this Continuous Attack?"
   },
   {
    "id": 334,
@@ -13385,7 +13385,7 @@
    "speakers": [
     40
    ],
-   "en": "Don't think you can escape/　the Siegerlion!",
+   "en": "Не думай, что уйдёшь/　от Зигарлиона!",
    "refs": [
     {
      "line": 437,
@@ -13408,7 +13408,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Don't think you can escape/　the Siegerlion!"
   },
   {
    "id": 335,
@@ -13417,7 +13417,7 @@
    "speakers": [
     40
    ],
-   "en": "Break Field, deploy!",
+   "en": "Прорывное поле — развернуть!",
    "refs": [
     {
      "line": 438,
@@ -13458,7 +13458,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Break Field, deploy!"
   },
   {
    "id": 336,
@@ -13467,7 +13467,7 @@
    "speakers": [
     40
    ],
-   "en": "Block my path, and death awaits you!",
+   "en": "Преградишь мне путь — тебя ждёт смерть!",
    "refs": [
     {
      "line": 439,
@@ -13490,7 +13490,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Block my path, and death awaits you!"
   },
   {
    "id": 337,
@@ -13499,7 +13499,7 @@
    "speakers": [
     40
    ],
-   "en": "Your misfortune.../　was crossing my path!",
+   "en": "Твоё несчастье.../　в том, что ты предстал передо мной!",
    "refs": [
     {
      "line": 440,
@@ -13540,7 +13540,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Your misfortune.../　was crossing my path!"
   },
   {
    "id": 338,
@@ -13549,7 +13549,7 @@
    "speakers": [
     40
    ],
-   "en": "Siegerlion.../　true to your name, bring me victory!",
+   "en": "Зигарлион.../　как и гласит твоё имя, победу — мне!",
    "refs": [
     {
      "line": 441,
@@ -13572,7 +13572,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Siegerlion.../　true to your name, bring me victory!"
   },
   {
    "id": 339,
@@ -13581,7 +13581,7 @@
    "speakers": [
     40
    ],
-   "en": "Target acquired... You're finished.",
+   "en": "Прицел взят... тебе конец.",
    "refs": [
     {
      "line": 442,
@@ -13604,7 +13604,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target acquired... You're finished."
   },
   {
    "id": 340,
@@ -13613,7 +13613,7 @@
    "speakers": [
     40
    ],
-   "en": "Racing across the sky like a gale!",
+   "en": "Как вихрь, мчусь по небу!",
    "refs": [
     {
      "line": 443,
@@ -13636,7 +13636,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Racing across the sky like a gale!"
   },
   {
    "id": 341,
@@ -13645,7 +13645,7 @@
    "speakers": [
     40
    ],
-   "en": "Sonic Acceleration!!",
+   "en": "Звуковое ускорение!",
    "refs": [
     {
      "line": 444,
@@ -13668,7 +13668,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sonic Acceleration!!"
   },
   {
    "id": 342,
@@ -13677,7 +13677,7 @@
    "speakers": [
     40
    ],
-   "en": "Full Boost!!",
+   "en": "Полное ускорение!",
    "refs": [
     {
      "line": 445,
@@ -13700,7 +13700,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Full Boost!!"
   },
   {
    "id": 343,
@@ -13709,7 +13709,7 @@
    "speakers": [
     40
    ],
-   "en": "Over Boost! Attack!!",
+   "en": "Сверхускорение! Атака!",
    "refs": [
     {
      "line": 446,
@@ -13732,7 +13732,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Over Boost! Attack!!"
   },
   {
    "id": 344,
@@ -13741,7 +13741,7 @@
    "speakers": [
     40
    ],
-   "en": "The victor here will be me!",
+   "en": "Победителем стану я!",
    "refs": [
     {
      "line": 447,
@@ -13764,7 +13764,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "The victor here will be me!"
   },
   {
    "id": 345,
@@ -13773,7 +13773,7 @@
    "speakers": [
     40
    ],
-   "en": "Pierce through, Siegerlion!",
+   "en": "Пронзи! Зигарлион!",
    "refs": [
     {
      "line": 448,
@@ -13796,7 +13796,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Pierce through, Siegerlion!"
   },
   {
    "id": 346,
@@ -13805,7 +13805,7 @@
    "speakers": [
     40
    ],
-   "en": "Azure flash! Shatter the wicked shadow!!",
+   "en": "Лазурная вспышка! Разбей злую тень!",
    "refs": [
     {
      "line": 449,
@@ -13828,7 +13828,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Azure flash! Shatter the wicked shadow!!"
   },
   {
    "id": 347,
@@ -13837,7 +13837,7 @@
    "speakers": [
     40
    ],
-   "en": "This weapon has no blind spots!",
+   "en": "У этого оружия нет слепых зон!",
    "refs": [
     {
      "line": 450,
@@ -13896,7 +13896,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "This weapon has no blind spots!"
   },
   {
    "id": 348,
@@ -13905,7 +13905,7 @@
    "speakers": [
     40
    ],
-   "en": "No need to be shy.../　take it all!",
+   "en": "Не стесняйся.../　прими всё!",
    "refs": [
     {
      "line": 451,
@@ -13928,7 +13928,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "No need to be shy.../　take it all!"
   },
   {
    "id": 349,
@@ -13937,7 +13937,7 @@
    "speakers": [
     40
    ],
-   "en": "Drill Boost Knuckle!",
+   "en": "Бур-буст-кулак!",
    "refs": [
     {
      "line": 452,
@@ -13978,7 +13978,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Drill Boost Knuckle!"
   },
   {
    "id": 350,
@@ -13987,7 +13987,7 @@
    "speakers": [
     40
    ],
-   "en": "Attack!!",
+   "en": "Атака!",
    "refs": [
     {
      "line": 453,
@@ -14028,7 +14028,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Attack!!"
   },
   {
    "id": 351,
@@ -14037,7 +14037,7 @@
    "speakers": [
     40
    ],
-   "en": "Drill Boost Knuckle, fire!",
+   "en": "Бур-буст-кулак, пуск!",
    "refs": [
     {
      "line": 456,
@@ -14060,7 +14060,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Drill Boost Knuckle, fire!"
   },
   {
    "id": 352,
@@ -14069,7 +14069,7 @@
    "speakers": [
     40
    ],
-   "en": "Omega Blaster, maximum output! Fire!",
+   "en": "Омега-бластер, максимальная мощность! Огонь!",
    "refs": [
     {
      "line": 457,
@@ -14092,7 +14092,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Omega Blaster, maximum output! Fire!"
   },
   {
    "id": 353,
@@ -14101,7 +14101,7 @@
    "speakers": [
     40
    ],
-   "en": "Crusher, set!",
+   "en": "Крашер — установить!",
    "refs": [
     {
      "line": 460,
@@ -14124,7 +14124,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Crusher, set!"
   },
   {
    "id": 354,
@@ -14133,7 +14133,7 @@
    "speakers": [
     40
    ],
-   "en": "Got you!",
+   "en": "Поймала!",
    "refs": [
     {
      "line": 461,
@@ -14174,7 +14174,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Got you!"
   },
   {
    "id": 355,
@@ -14183,7 +14183,7 @@
    "speakers": [
     40
    ],
-   "en": "Jacket Armor, purge!",
+   "en": "Сброс курточной брони!",
    "refs": [
     {
      "line": 465,
@@ -14206,7 +14206,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Jacket Armor, purge!"
   },
   {
    "id": 356,
@@ -14215,7 +14215,7 @@
    "speakers": [
     40
    ],
-   "en": "Fly, Bilger!",
+   "en": "Лети, Вюргер!",
    "refs": [
     {
      "line": 466,
@@ -14238,7 +14238,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Fly, Bilger!"
   },
   {
    "id": 357,
@@ -14247,7 +14247,7 @@
    "speakers": [
     40
    ],
-   "en": "Boost!",
+   "en": "Ускорение!",
    "refs": [
     {
      "line": 467,
@@ -14342,7 +14342,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Boost!"
   },
   {
    "id": 358,
@@ -14351,7 +14351,7 @@
    "speakers": [
     40
    ],
-   "en": "One more strike!",
+   "en": "Ещё удар!",
    "refs": [
     {
      "line": 468,
@@ -14410,7 +14410,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "One more strike!"
   },
   {
    "id": 359,
@@ -14419,7 +14419,7 @@
    "speakers": [
     40
    ],
-   "en": "It's over!",
+   "en": "Конец!",
    "refs": [
     {
      "line": 469,
@@ -14460,7 +14460,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "It's over!"
   },
   {
    "id": 360,
@@ -14469,7 +14469,7 @@
    "speakers": [
     40
    ],
-   "en": "Locking on...!/　Split Missile, fire!",
+   "en": "Захват!../　Сплит-ракеты, огонь!",
    "refs": [
     {
      "line": 470,
@@ -14492,7 +14492,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Locking on...!/　Split Missile, fire!"
   },
   {
    "id": 361,
@@ -14501,7 +14501,7 @@
    "speakers": [
     40
    ],
-   "en": "Target in sight...! Fire!",
+   "en": "Цель в прицеле!.. Огонь!",
    "refs": [
     {
      "line": 471,
@@ -14542,7 +14542,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target in sight...! Fire!"
   },
   {
    "id": 362,
@@ -14551,7 +14551,7 @@
    "speakers": [
     40
    ],
-   "en": "Mode select, W...!",
+   "en": "Выбор режима: W!..",
    "refs": [
     {
      "line": 473,
@@ -14574,7 +14574,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Mode select, W...!"
   },
   {
    "id": 363,
@@ -14583,7 +14583,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll run you through!",
+   "en": "Я тебя пронжу!",
    "refs": [
     {
      "line": 474,
@@ -14606,7 +14606,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll run you through!"
   },
   {
    "id": 364,
@@ -14615,7 +14615,7 @@
    "speakers": [
     40
    ],
-   "en": "G-Circle Blaster, fire!",
+   "en": "G-сёркл-бластер, огонь!",
    "refs": [
     {
      "line": 476,
@@ -14638,7 +14638,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "G-Circle Blaster, fire!"
   },
   {
    "id": 365,
@@ -14647,7 +14647,7 @@
    "speakers": [
     40
    ],
-   "en": "Even the strongest shield, used right,/　becomes the strongest spear!",
+   "en": "И сильнейший щит, если умело использовать, —/　сильнейшее копьё!",
    "refs": [
     {
      "line": 478,
@@ -14670,7 +14670,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Even the strongest shield, used right,/　becomes the strongest spear!"
   },
   {
    "id": 366,
@@ -14679,7 +14679,7 @@
    "speakers": [
     40
    ],
-   "en": "If Tasuku can do it,/　there's no way I can't!",
+   "en": "Если может Таску,/　то и я смогу!",
    "refs": [
     {
      "line": 479,
@@ -14702,7 +14702,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "If Tasuku can do it,/　there's no way I can't!"
   },
   {
    "id": 367,
@@ -14711,7 +14711,7 @@
    "speakers": [
     40
    ],
-   "en": "Can you withstand/　this tempest!?",
+   "en": "Сумеешь ли ты выдержать/　этот ураган?!",
    "refs": [
     {
      "line": 480,
@@ -14752,7 +14752,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Can you withstand/　this tempest!?"
   },
   {
    "id": 368,
@@ -14761,7 +14761,7 @@
    "speakers": [
     40
    ],
-   "en": "This is the end!/　Gigante Unghia!!",
+   "en": "Это конец!/　Гиганте Унгья!",
    "refs": [
     {
      "line": 481,
@@ -14784,7 +14784,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "This is the end!/　Gigante Unghia!!"
   },
   {
    "id": 369,
@@ -14793,7 +14793,7 @@
    "speakers": [
     40
    ],
-   "en": "Take this! Gigante Unghia!!",
+   "en": "Прими! Гиганте Унгья!",
    "refs": [
     {
      "line": 483,
@@ -14816,7 +14816,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take this! Gigante Unghia!!"
   },
   {
    "id": 370,
@@ -14825,7 +14825,7 @@
    "speakers": [
     40
    ],
-   "en": "Halberd Launcher, fire!",
+   "en": "Алебарда-пусковая, огонь!",
    "refs": [
     {
      "line": 484,
@@ -14848,7 +14848,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Halberd Launcher, fire!"
   },
   {
    "id": 371,
@@ -14857,7 +14857,7 @@
    "speakers": [
     40
    ],
-   "en": "Go! Swordbreakers!",
+   "en": "Вперёд! Мечеломы!",
    "refs": [
     {
      "line": 486,
@@ -14880,7 +14880,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Go! Swordbreakers!"
   },
   {
    "id": 372,
@@ -14889,7 +14889,7 @@
    "speakers": [
     40
    ],
-   "en": "Target multi-lock! Fire!",
+   "en": "Цели, множественный захват! Огонь!",
    "refs": [
     {
      "line": 487,
@@ -14930,7 +14930,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target multi-lock! Fire!"
   },
   {
    "id": 373,
@@ -14939,7 +14939,7 @@
    "speakers": [
     40
    ],
-   "en": "Bunching up was your downfall!!",
+   "en": "Сбились в кучу — вот и конец удаче!",
    "refs": [
     {
      "line": 488,
@@ -14980,7 +14980,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Bunching up was your downfall!!"
   },
   {
    "id": 374,
@@ -14989,7 +14989,7 @@
    "speakers": [
     40
    ],
-   "en": "Graviton Launcher, fire!",
+   "en": "Гравитонная пусковая, огонь!",
    "refs": [
     {
      "line": 490,
@@ -15012,7 +15012,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Graviton Launcher, fire!"
   },
   {
    "id": 375,
@@ -15021,7 +15021,7 @@
    "speakers": [
     40
    ],
-   "en": "Taste the lion's fangs!",
+   "en": "Прими клыки льва!",
    "refs": [
     {
      "line": 491,
@@ -15044,7 +15044,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Taste the lion's fangs!"
   },
   {
    "id": 376,
@@ -15053,7 +15053,7 @@
    "speakers": [
     40
    ],
-   "en": "Shishioh Blade!!",
+   "en": "Клинок Шишио!",
    "refs": [
     {
      "line": 492,
@@ -15076,7 +15076,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Shishioh Blade!!"
   },
   {
    "id": 377,
@@ -15085,7 +15085,7 @@
    "speakers": [
     40
    ],
-   "en": "Target in sight...!",
+   "en": "Цель в прицеле!..",
    "refs": [
     {
      "line": 494,
@@ -15144,7 +15144,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target in sight...!"
   },
   {
    "id": 378,
@@ -15153,7 +15153,7 @@
    "speakers": [
     40
    ],
-   "en": "Slash Ripper, launch!",
+   "en": "Слэш-риппер, пуск!",
    "refs": [
     {
      "line": 495,
@@ -15176,7 +15176,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Slash Ripper, launch!"
   },
   {
    "id": 379,
@@ -15185,7 +15185,7 @@
    "speakers": [
     40
    ],
-   "en": "Leap Slasher, launch!",
+   "en": "Прыжок-слэшер, пуск!",
    "refs": [
     {
      "line": 496,
@@ -15208,7 +15208,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Leap Slasher, launch!"
   },
   {
    "id": 380,
@@ -15217,7 +15217,7 @@
    "speakers": [
     40
    ],
-   "en": "Go! Leap Slasher!",
+   "en": "Вперёд! Прыжок-слэшер!",
    "refs": [
     {
      "line": 497,
@@ -15240,7 +15240,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Go! Leap Slasher!"
   },
   {
    "id": 381,
@@ -15249,7 +15249,7 @@
    "speakers": [
     40
    ],
-   "en": "Revolver Bunker!",
+   "en": "Револьверный бункер!",
    "refs": [
     {
      "line": 499,
@@ -15272,7 +15272,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Revolver Bunker!"
   },
   {
    "id": 382,
@@ -15281,7 +15281,7 @@
    "speakers": [
     40
    ],
-   "en": "Pierce through!",
+   "en": "Пробью!",
    "refs": [
     {
      "line": 500,
@@ -15304,7 +15304,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Pierce through!"
   },
   {
    "id": 383,
@@ -15313,7 +15313,7 @@
    "speakers": [
     40
    ],
-   "en": "Claymore!",
+   "en": "Клеймор!",
    "refs": [
     {
      "line": 502,
@@ -15336,7 +15336,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Claymore!"
   },
   {
    "id": 384,
@@ -15345,7 +15345,7 @@
    "speakers": [
     40
    ],
-   "en": "I'm just getting started!",
+   "en": "Отсюда — дальше!",
    "refs": [
     {
      "line": 503,
@@ -15386,7 +15386,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'm just getting started!"
   },
   {
    "id": 385,
@@ -15395,7 +15395,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll pierce you through!!",
+   "en": "Пронзаю!",
    "refs": [
     {
      "line": 505,
@@ -15418,7 +15418,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll pierce you through!!"
   },
   {
    "id": 386,
@@ -15427,7 +15427,7 @@
    "speakers": [
     40
    ],
-   "en": "Your luck has run out...!",
+   "en": "И твоей удаче конец!..",
    "refs": [
     {
      "line": 506,
@@ -15450,7 +15450,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Your luck has run out...!"
   },
   {
    "id": 387,
@@ -15459,7 +15459,7 @@
    "speakers": [
     40
    ],
-   "en": "Blade Tonfa, set!",
+   "en": "Клинковые тонфа, на изготовку!",
    "refs": [
     {
      "line": 507,
@@ -15482,7 +15482,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Blade Tonfa, set!"
   },
   {
    "id": 388,
@@ -15491,7 +15491,7 @@
    "speakers": [
     40
    ],
-   "en": "All right, here I come!",
+   "en": "Ну, вперёд!",
    "refs": [
     {
      "line": 508,
@@ -15514,7 +15514,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "All right, here I come!"
   },
   {
    "id": 389,
@@ -15523,7 +15523,7 @@
    "speakers": [
     40
    ],
-   "en": "Haaah!",
+   "en": "Хааа!",
    "refs": [
     {
      "line": 509,
@@ -15600,7 +15600,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Haaah!"
   },
   {
    "id": 390,
@@ -15609,7 +15609,7 @@
    "speakers": [
     40
    ],
-   "en": "Blade Rhinoceros, active!",
+   "en": "Клинок-носорог, активировать!",
    "refs": [
     {
      "line": 512,
@@ -15650,7 +15650,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Blade Rhinoceros, active!"
   },
   {
    "id": 391,
@@ -15659,7 +15659,7 @@
    "speakers": [
     40
    ],
-   "en": "Pattern select!",
+   "en": "Выбор схемы!",
    "refs": [
     {
      "line": 513,
@@ -15682,7 +15682,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Pattern select!"
   },
   {
    "id": 392,
@@ -15691,7 +15691,7 @@
    "speakers": [
     40
    ],
-   "en": "You can't escape this Continuous Attack!",
+   "en": "От этой серии не уйти!",
    "refs": [
     {
      "line": 514,
@@ -15732,7 +15732,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You can't escape this Continuous Attack!"
   },
   {
    "id": 393,
@@ -15741,7 +15741,7 @@
    "speakers": [
     40
    ],
-   "en": "Finishing blow!",
+   "en": "Добиваю!",
    "refs": [
     {
      "line": 515,
@@ -15782,7 +15782,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Finishing blow!"
   },
   {
    "id": 394,
@@ -15791,7 +15791,7 @@
    "speakers": [
     40
    ],
-   "en": "Mode change!",
+   "en": "Смена режима!",
    "refs": [
     {
      "line": 518,
@@ -15814,7 +15814,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Mode change!"
   },
   {
    "id": 395,
@@ -15823,7 +15823,7 @@
    "speakers": [
     40
    ],
-   "en": "You have nowhere left to run!",
+   "en": "Тебе больше некуда бежать!",
    "refs": [
     {
      "line": 519,
@@ -15846,7 +15846,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You have nowhere left to run!"
   },
   {
    "id": 396,
@@ -15855,7 +15855,7 @@
    "speakers": [
     40
    ],
-   "en": "Plasma Stake, active!",
+   "en": "Плазменный кол, активация!",
    "refs": [
     {
      "line": 523,
@@ -15932,7 +15932,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Plasma Stake, active!"
   },
   {
    "id": 397,
@@ -15941,7 +15941,7 @@
    "speakers": [
     40
    ],
-   "en": "Jet Magnum!",
+   "en": "Джет-магнум!",
    "refs": [
     {
      "line": 524,
@@ -15982,7 +15982,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Jet Magnum!"
   },
   {
    "id": 398,
@@ -15991,7 +15991,7 @@
    "speakers": [
     40
    ],
-   "en": "Long-range mode!",
+   "en": "Дальнобойный режим!",
    "refs": [
     {
      "line": 526,
@@ -16014,7 +16014,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Long-range mode!"
   },
   {
    "id": 399,
@@ -16023,7 +16023,7 @@
    "speakers": [
     40
    ],
-   "en": "I won't miss!",
+   "en": "Не промахнусь!",
    "refs": [
     {
      "line": 527,
@@ -16046,7 +16046,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I won't miss!"
   },
   {
    "id": 400,
@@ -16055,7 +16055,7 @@
    "speakers": [
     40
    ],
-   "en": "You can't dodge this Continuous Attack!",
+   "en": "От этой серии не увернуться!",
    "refs": [
     {
      "line": 529,
@@ -16096,7 +16096,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You can't dodge this Continuous Attack!"
   },
   {
    "id": 401,
@@ -16105,7 +16105,7 @@
    "speakers": [
     40
    ],
-   "en": "Mega Blaster Cannon, fire!",
+   "en": "Мега-бластер-пушка, огонь!",
    "refs": [
     {
      "line": 533,
@@ -16128,7 +16128,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Mega Blaster Cannon, fire!"
   },
   {
    "id": 402,
@@ -16137,7 +16137,7 @@
    "speakers": [
     40
    ],
-   "en": "Now, prepare yourself!",
+   "en": "Ну, готовься!",
    "refs": [
     {
      "line": 536,
@@ -16196,7 +16196,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Now, prepare yourself!"
   },
   {
    "id": 403,
@@ -16205,7 +16205,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll crush you!",
+   "en": "Разобью тебя!",
    "refs": [
     {
      "line": 537,
@@ -16264,7 +16264,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll crush you!"
   },
   {
    "id": 404,
@@ -16273,7 +16273,7 @@
    "speakers": [
     40
    ],
-   "en": "Jet Phantom!",
+   "en": "Джет-фантом!",
    "refs": [
     {
      "line": 538,
@@ -16296,7 +16296,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Jet Phantom!"
   },
   {
    "id": 405,
@@ -16305,7 +16305,7 @@
    "speakers": [
     40
    ],
-   "en": "Target all-lock! Fire!",
+   "en": "Все цели захвачены! Огонь!",
    "refs": [
     {
      "line": 541,
@@ -16328,7 +16328,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target all-lock! Fire!"
   },
   {
    "id": 406,
@@ -16337,7 +16337,7 @@
    "speakers": [
     40
    ],
-   "en": "Twin Beam Cannon, fire!",
+   "en": "Двойной лучемёт, огонь!",
    "refs": [
     {
      "line": 543,
@@ -16378,7 +16378,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Twin Beam Cannon, fire!"
   },
   {
    "id": 407,
@@ -16387,7 +16387,7 @@
    "speakers": [
     40
    ],
-   "en": "Dark Rock!",
+   "en": "Тёмная скала!",
    "refs": [
     {
      "line": 546,
@@ -16410,7 +16410,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Dark Rock!"
   },
   {
    "id": 408,
@@ -16419,7 +16419,7 @@
    "speakers": [
     40
    ],
-   "en": "Hyper Boost Knuckle!",
+   "en": "Гипер-буст-кулак!",
    "refs": [
     {
      "line": 549,
@@ -16442,7 +16442,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hyper Boost Knuckle!"
   },
   {
    "id": 409,
@@ -16451,7 +16451,7 @@
    "speakers": [
     40
    ],
-   "en": "Go!",
+   "en": "Вперёд!",
    "refs": [
     {
      "line": 550,
@@ -16600,7 +16600,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Go!"
   },
   {
    "id": 410,
@@ -16609,7 +16609,7 @@
    "speakers": [
     40
    ],
-   "en": "Beam cannons, linked!",
+   "en": "Синхронизация лучевых пушек!",
    "refs": [
     {
      "line": 551,
@@ -16632,7 +16632,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Beam cannons, linked!"
   },
   {
    "id": 411,
@@ -16641,7 +16641,7 @@
    "speakers": [
     40
    ],
-   "en": "Ultimate Beam, fire!!",
+   "en": "Ультимат-луч, огонь!",
    "refs": [
     {
      "line": 552,
@@ -16664,7 +16664,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ultimate Beam, fire!!"
   },
   {
    "id": 412,
@@ -16673,7 +16673,7 @@
    "speakers": [
     40
    ],
-   "en": "Block my path, and death awaits you.",
+   "en": "Преградишь мне путь — тебя ждёт смерть.",
    "refs": [
     {
      "line": 553,
@@ -16696,7 +16696,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Block my path, and death awaits you."
   },
   {
    "id": 413,
@@ -16705,7 +16705,7 @@
    "speakers": [
     40
    ],
-   "en": "Keito Rago Ken!!",
+   "en": "Меч Кету!",
    "refs": [
     {
      "line": 554,
@@ -16746,7 +16746,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Keito Rago Ken!!"
   },
   {
    "id": 414,
@@ -16755,7 +16755,7 @@
    "speakers": [
     40
    ],
-   "en": "Ankensatsu!!",
+   "en": "Анкенсацу!",
    "refs": [
     {
      "line": 555,
@@ -16778,7 +16778,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ankensatsu!!"
   },
   {
    "id": 415,
@@ -16787,7 +16787,7 @@
    "speakers": [
     40
    ],
-   "en": "Slash!!",
+   "en": "Рассечь!",
    "refs": [
     {
      "line": 556,
@@ -16864,7 +16864,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Slash!!"
   },
   {
    "id": 416,
@@ -16873,7 +16873,7 @@
    "speakers": [
     40
    ],
-   "en": "Farewell.",
+   "en": "Прощай.",
    "refs": [
     {
      "line": 557,
@@ -16896,7 +16896,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Farewell."
   },
   {
    "id": 417,
@@ -16905,7 +16905,7 @@
    "speakers": [
     40
    ],
-   "en": "The doom star's blade shows your fate...!",
+   "en": "Меч злой звезды укажет твою судьбу!..",
    "refs": [
     {
      "line": 558,
@@ -16928,7 +16928,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "The doom star's blade shows your fate...!"
   },
   {
    "id": 418,
@@ -16937,7 +16937,7 @@
    "speakers": [
     40
    ],
-   "en": "Go!",
+   "en": "Го!",
    "refs": [
     {
      "line": 560,
@@ -16960,7 +16960,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Go!"
   },
   {
    "id": 419,
@@ -16969,7 +16969,7 @@
    "speakers": [
     40
    ],
-   "en": "Oh!",
+   "en": "О!",
    "refs": [
     {
      "line": 561,
@@ -16992,7 +16992,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Oh!"
   },
   {
    "id": 420,
@@ -17001,7 +17001,7 @@
    "speakers": [
     40
    ],
-   "en": "Satsu!!",
+   "en": "Сацу!",
    "refs": [
     {
      "line": 562,
@@ -17024,7 +17024,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Satsu!!"
   },
   {
    "id": 421,
@@ -17033,7 +17033,7 @@
    "speakers": [
     40
    ],
-   "en": "Depart to the realm of ill omen.",
+   "en": "Уходи за пределы злой стороны.",
    "refs": [
     {
      "line": 564,
@@ -17056,7 +17056,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Depart to the realm of ill omen."
   },
   {
    "id": 422,
@@ -17065,7 +17065,7 @@
    "speakers": [
     40
    ],
-   "en": "Twin Beam Cannon, fire!",
+   "en": "Двойная лучевая пушка, огонь!",
    "refs": [
     {
      "line": 565,
@@ -17088,7 +17088,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Twin Beam Cannon, fire!"
   },
   {
    "id": 423,
@@ -17097,7 +17097,7 @@
    "speakers": [
     40
    ],
-   "en": "Spiral Breaker!",
+   "en": "Спираль-брейкер!",
    "refs": [
     {
      "line": 566,
@@ -17120,7 +17120,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Spiral Breaker!"
   },
   {
    "id": 424,
@@ -17129,7 +17129,7 @@
    "speakers": [
     40
    ],
-   "en": "Attack!",
+   "en": "Атака!",
    "refs": [
     {
      "line": 567,
@@ -17170,7 +17170,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Attack!"
   },
   {
    "id": 425,
@@ -17179,7 +17179,7 @@
    "speakers": [
     40
    ],
-   "en": "First, take this!",
+   "en": "Сначала прими это!",
    "refs": [
     {
      "line": 570,
@@ -17202,7 +17202,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "First, take this!"
   },
   {
    "id": 426,
@@ -17211,7 +17211,7 @@
    "speakers": [
     40
    ],
-   "en": "With Raptor and Bison working together!",
+   "en": "Связкой Раптора и Бизона!",
    "refs": [
     {
      "line": 572,
@@ -17234,7 +17234,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "With Raptor and Bison working together!"
   },
   {
    "id": 427,
@@ -17243,7 +17243,7 @@
    "speakers": [
     40
    ],
-   "en": "Crush and pierce!!",
+   "en": "Разбить и пронзить!",
    "refs": [
     {
      "line": 573,
@@ -17266,7 +17266,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Crush and pierce!!"
   },
   {
    "id": 428,
@@ -17275,7 +17275,7 @@
    "speakers": [
     40
    ],
-   "en": "The lion beckons you toward ill fate...!",
+   "en": "Лев уводит тебя на злую сторону!..",
    "refs": [
     {
      "line": 574,
@@ -17298,7 +17298,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "The lion beckons you toward ill fate...!"
   },
   {
    "id": 429,
@@ -17307,7 +17307,7 @@
    "speakers": [
     40
    ],
-   "en": "Shishioh Blade, Saiha!",
+   "en": "Шишио, Сайха!",
    "refs": [
     {
      "line": 575,
@@ -17330,7 +17330,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Shishioh Blade, Saiha!"
   },
   {
    "id": 430,
@@ -17339,7 +17339,7 @@
    "speakers": [
     40
    ],
-   "en": "Full boost!!",
+   "en": "Полное ускорение!",
    "refs": [
     {
      "line": 576,
@@ -17380,7 +17380,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Full boost!!"
   },
   {
    "id": 431,
@@ -17389,7 +17389,7 @@
    "speakers": [
     40
    ],
-   "en": "Accept your fate.",
+   "en": "Прими свою судьбу.",
    "refs": [
     {
      "line": 578,
@@ -17412,7 +17412,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Accept your fate."
   },
   {
    "id": 432,
@@ -17421,7 +17421,7 @@
    "speakers": [
     40
    ],
-   "en": "MTD guided missiles, fire!",
+   "en": "MTD-ракеты, пуск!",
    "refs": [
     {
      "line": 579,
@@ -17462,7 +17462,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "MTD guided missiles, fire!"
   },
   {
    "id": 433,
@@ -17471,7 +17471,7 @@
    "speakers": [
     40
    ],
-   "en": "Don't think you can/　escape my Missiles!",
+   "en": "Не думай, что уйдёшь/　от этих ракет!",
    "refs": [
     {
      "line": 580,
@@ -17494,7 +17494,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Don't think you can/　escape my Missiles!"
   },
   {
    "id": 434,
@@ -17503,7 +17503,7 @@
    "speakers": [
     40
    ],
-   "en": "Illuminator link!",
+   "en": "Связь с иллюминатором!",
    "refs": [
     {
      "line": 581,
@@ -17526,7 +17526,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Illuminator link!"
   },
   {
    "id": 435,
@@ -17535,7 +17535,7 @@
    "speakers": [
     40
    ],
-   "en": "A blow from Space... there's no escape!",
+   "en": "Удар из космоса... не уйдёшь!",
    "refs": [
     {
      "line": 582,
@@ -17558,7 +17558,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "A blow from Space... there's no escape!"
   },
   {
    "id": 436,
@@ -17567,7 +17567,7 @@
    "speakers": [
     40
    ],
-   "en": "Slasher, set!",
+   "en": "Слэшер, установка!",
    "refs": [
     {
      "line": 586,
@@ -17608,7 +17608,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Slasher, set!"
   },
   {
    "id": 437,
@@ -17617,7 +17617,7 @@
    "speakers": [
     40
    ],
-   "en": "Can you see through this?",
+   "en": "Сумеешь ли ты это разгадать?",
    "refs": [
     {
      "line": 589,
@@ -17640,7 +17640,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Can you see through this?"
   },
   {
    "id": 438,
@@ -17649,7 +17649,7 @@
    "speakers": [
     40
    ],
-   "en": "Fang Slasher!",
+   "en": "Клык-слэшер!",
    "refs": [
     {
      "line": 590,
@@ -17672,7 +17672,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Fang Slasher!"
   },
   {
    "id": 439,
@@ -17681,7 +17681,7 @@
    "speakers": [
     40
    ],
-   "en": "Motion Select!",
+   "en": "Выбор движения!",
    "refs": [
     {
      "line": 591,
@@ -17722,7 +17722,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Motion Select!"
   },
   {
    "id": 440,
@@ -17731,7 +17731,7 @@
    "speakers": [
     40
    ],
-   "en": "You cannot dodge this fist!",
+   "en": "От этого кулака не увернуться!",
    "refs": [
     {
      "line": 592,
@@ -17754,7 +17754,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You cannot dodge this fist!"
   },
   {
    "id": 441,
@@ -17763,7 +17763,7 @@
    "speakers": [
     40
    ],
-   "en": "Geist Knuckle!",
+   "en": "Гайст-кулак!",
    "refs": [
     {
      "line": 595,
@@ -17786,7 +17786,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Geist Knuckle!"
   },
   {
    "id": 442,
@@ -17795,7 +17795,7 @@
    "speakers": [
     40
    ],
-   "en": "Shatter to pieces!",
+   "en": "Разлетись вдребезги!",
    "refs": [
     {
      "line": 596,
@@ -17818,7 +17818,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Shatter to pieces!"
   },
   {
    "id": 443,
@@ -17827,7 +17827,7 @@
    "speakers": [
     40
    ],
-   "en": "You can't escape my aim!",
+   "en": "От моего прицела не уйти!",
    "refs": [
     {
      "line": 599,
@@ -17850,7 +17850,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You can't escape my aim!"
   },
   {
    "id": 444,
@@ -17859,7 +17859,7 @@
    "speakers": [
     40
    ],
-   "en": "Catapult Kick!!",
+   "en": "Катапульт-удар!",
    "refs": [
     {
      "line": 602,
@@ -17900,7 +17900,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Catapult Kick!!"
   },
   {
    "id": 445,
@@ -17909,7 +17909,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll show you everything the Boxer has!",
+   "en": "Покажу тебе всё, на что способен Боксер!",
    "refs": [
     {
      "line": 604,
@@ -17932,7 +17932,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll show you everything the Boxer has!"
   },
   {
    "id": 446,
@@ -17941,7 +17941,7 @@
    "speakers": [
     40
    ],
-   "en": "Sequence start!",
+   "en": "Последовательность: старт!",
    "refs": [
     {
      "line": 605,
@@ -18000,7 +18000,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sequence start!"
   },
   {
    "id": 447,
@@ -18009,7 +18009,7 @@
    "speakers": [
     40
    ],
-   "en": "AM Boxer, purge!",
+   "en": "AM-Боксер, сброс!",
    "refs": [
     {
      "line": 610,
@@ -18032,7 +18032,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "AM Boxer, purge!"
   },
   {
    "id": 448,
@@ -18041,7 +18041,7 @@
    "speakers": [
     40
    ],
-   "en": "Slash Mode!",
+   "en": "Режим слэш!",
    "refs": [
     {
      "line": 611,
@@ -18064,7 +18064,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Slash Mode!"
   },
   {
    "id": 449,
@@ -18073,7 +18073,7 @@
    "speakers": [
     40
    ],
-   "en": "I won't give you anywhere to run!",
+   "en": "Бежать некуда!",
    "refs": [
     {
      "line": 612,
@@ -18096,7 +18096,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't give you anywhere to run!"
   },
   {
    "id": 450,
@@ -18105,7 +18105,7 @@
    "speakers": [
     40
    ],
-   "en": "TK Field!",
+   "en": "ТК-поле!",
    "refs": [
     {
      "line": 613,
@@ -18164,7 +18164,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "TK Field!"
   },
   {
    "id": 451,
@@ -18173,7 +18173,7 @@
    "speakers": [
     40
    ],
-   "en": "G-Sword!",
+   "en": "G-меч!",
    "refs": [
     {
      "line": 615,
@@ -18214,7 +18214,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "G-Sword!"
   },
   {
    "id": 452,
@@ -18223,7 +18223,7 @@
    "speakers": [
     40
    ],
-   "en": "Diver!!",
+   "en": "Дайвер!",
    "refs": [
     {
      "line": 617,
@@ -18246,7 +18246,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Diver!!"
   },
   {
    "id": 453,
@@ -18255,7 +18255,7 @@
    "speakers": [
     40
    ],
-   "en": "How did you like the power of the ill-omened bird's kin?",
+   "en": "Как тебе сила родни Зловещей птицы?",
    "refs": [
     {
      "line": 618,
@@ -18278,7 +18278,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "How did you like the power of the ill-omened bird's kin?"
   },
   {
    "id": 454,
@@ -18287,7 +18287,7 @@
    "speakers": [
     40
    ],
-   "en": "Multi-Trace Missile, fire!",
+   "en": "Мульти-трейс-ракеты, пуск!",
    "refs": [
     {
      "line": 619,
@@ -18328,7 +18328,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Multi-Trace Missile, fire!"
   },
   {
    "id": 455,
@@ -18337,7 +18337,7 @@
    "speakers": [
     40
    ],
-   "en": "Rifle, begin guidance!",
+   "en": "Винтовка, начинаю наведение!",
    "refs": [
     {
      "line": 621,
@@ -18360,7 +18360,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Rifle, begin guidance!"
   },
   {
    "id": 456,
@@ -18369,7 +18369,7 @@
    "speakers": [
     40
    ],
-   "en": "Access point confirmed!",
+   "en": "Точка доступа подтверждена!",
    "refs": [
     {
      "line": 622,
@@ -18392,7 +18392,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Access point confirmed!"
   },
   {
    "id": 457,
@@ -18401,7 +18401,7 @@
    "speakers": [
     40
    ],
-   "en": "Connect!",
+   "en": "Коннект!",
    "refs": [
     {
      "line": 623,
@@ -18424,7 +18424,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Connect!"
   },
   {
    "id": 458,
@@ -18433,7 +18433,7 @@
    "speakers": [
     40
    ],
-   "en": "Fire!",
+   "en": "Огонь!",
    "refs": [
     {
      "line": 625,
@@ -18492,7 +18492,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Fire!"
   },
   {
    "id": 459,
@@ -18501,7 +18501,7 @@
    "speakers": [
     40
    ],
-   "en": "Charge through, Exbein Gunner!",
+   "en": "Мчись, Эксбайн Ганнер!",
    "refs": [
     {
      "line": 626,
@@ -18524,7 +18524,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Charge through, Exbein Gunner!"
   },
   {
    "id": 460,
@@ -18533,7 +18533,7 @@
    "speakers": [
     40
    ],
-   "en": "G-Impact Zapper, fire!",
+   "en": "G-импакт-заппер, огонь!",
    "refs": [
     {
      "line": 628,
@@ -18556,7 +18556,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "G-Impact Zapper, fire!"
   },
   {
    "id": 461,
@@ -18565,7 +18565,7 @@
    "speakers": [
     40
    ],
-   "en": "T-Link Contact!",
+   "en": "T-Link, контакт!",
    "refs": [
     {
      "line": 631,
@@ -18588,7 +18588,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "T-Link Contact!"
   },
   {
    "id": 462,
@@ -18597,7 +18597,7 @@
    "speakers": [
     40
    ],
-   "en": "T-Link Slider!",
+   "en": "T-Link-слайдер!",
    "refs": [
     {
      "line": 633,
@@ -18638,7 +18638,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "T-Link Slider!"
   },
   {
    "id": 463,
@@ -18647,7 +18647,7 @@
    "speakers": [
     40
    ],
-   "en": "Slider, purge!",
+   "en": "Слайдер, сброс!",
    "refs": [
     {
      "line": 635,
@@ -18670,7 +18670,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Slider, purge!"
   },
   {
    "id": 464,
@@ -18679,7 +18679,7 @@
    "speakers": [
     40
    ],
-   "en": "Strike Shield!",
+   "en": "Страйк-щит!",
    "refs": [
     {
      "line": 636,
@@ -18702,7 +18702,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Strike Shield!"
   },
   {
    "id": 465,
@@ -18711,7 +18711,7 @@
    "speakers": [
     40
    ],
-   "en": "T-Link Saber!",
+   "en": "T-Link-сабля!",
    "refs": [
     {
      "line": 637,
@@ -18734,7 +18734,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "T-Link Saber!"
   },
   {
    "id": 466,
@@ -18743,7 +18743,7 @@
    "speakers": [
     40
    ],
-   "en": "Active!",
+   "en": "Активировать!",
    "refs": [
     {
      "line": 638,
@@ -18766,7 +18766,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Active!"
   },
   {
    "id": 467,
@@ -18775,7 +18775,7 @@
    "speakers": [
     40
    ],
-   "en": "Right through!",
+   "en": "Пронжу!",
    "refs": [
     {
      "line": 640,
@@ -18816,7 +18816,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Right through!"
   },
   {
    "id": 468,
@@ -18825,7 +18825,7 @@
    "speakers": [
     40
    ],
-   "en": "Burst!",
+   "en": "Бёрст!",
    "refs": [
     {
      "line": 641,
@@ -18848,7 +18848,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Burst!"
   },
   {
    "id": 469,
@@ -18857,7 +18857,7 @@
    "speakers": [
     40
    ],
-   "en": "Open Blade!",
+   "en": "Раскрыть клинки!",
    "refs": [
     {
      "line": 643,
@@ -18916,7 +18916,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Open Blade!"
   },
   {
    "id": 470,
@@ -18925,7 +18925,7 @@
    "speakers": [
     40
    ],
-   "en": "T-Link Revolution!",
+   "en": "T-Link-револьютер!",
    "refs": [
     {
      "line": 645,
@@ -18948,7 +18948,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "T-Link Revolution!"
   },
   {
    "id": 471,
@@ -18957,7 +18957,7 @@
    "speakers": [
     40
    ],
-   "en": "This ends it!!",
+   "en": "Добиваю!",
    "refs": [
     {
      "line": 646,
@@ -19016,7 +19016,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "This ends it!!"
   },
   {
    "id": 472,
@@ -19025,7 +19025,7 @@
    "speakers": [
     40
    ],
-   "en": "Sequence, BBC!",
+   "en": "Последовательность: BBC!",
    "refs": [
     {
      "line": 647,
@@ -19048,7 +19048,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sequence, BBC!"
   },
   {
    "id": 473,
@@ -19057,7 +19057,7 @@
    "speakers": [
     40
    ],
-   "en": "Saturn Formation!",
+   "en": "Сатурн-формация!",
    "refs": [
     {
      "line": 651,
@@ -19080,7 +19080,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Saturn Formation!"
   },
   {
    "id": 474,
@@ -19089,7 +19089,7 @@
    "speakers": [
     40
    ],
-   "en": "Docking!",
+   "en": "Стыковка!",
    "refs": [
     {
      "line": 653,
@@ -19112,7 +19112,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Docking!"
   },
   {
    "id": 475,
@@ -19121,7 +19121,7 @@
    "speakers": [
     40
    ],
-   "en": "Black Hole Buster Cannon!",
+   "en": "Чернодырная бастер-пушка!",
    "refs": [
     {
      "line": 654,
@@ -19144,7 +19144,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Black Hole Buster Cannon!"
   },
   {
    "id": 476,
@@ -19153,7 +19153,7 @@
    "speakers": [
     40
    ],
-   "en": "Be annihilated!!",
+   "en": "Исчезни!",
    "refs": [
     {
      "line": 655,
@@ -19212,7 +19212,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Be annihilated!!"
   },
   {
    "id": 477,
@@ -19221,7 +19221,7 @@
    "speakers": [
     40
    ],
-   "en": "Gran Slash Ripper, set!",
+   "en": "Гран-слэш-риппер — установить!",
    "refs": [
     {
      "line": 656,
@@ -19244,7 +19244,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Gran Slash Ripper, set!"
   },
   {
    "id": 478,
@@ -19253,7 +19253,7 @@
    "speakers": [
     40
    ],
-   "en": "Knight Foul, active!",
+   "en": "Найт-фаул, активация!",
    "refs": [
     {
      "line": 660,
@@ -19276,7 +19276,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Knight Foul, active!"
   },
   {
    "id": 479,
@@ -19285,7 +19285,7 @@
    "speakers": [
     40
    ],
-   "en": "Driving you into a corner!",
+   "en": "Загоняю!",
    "refs": [
     {
      "line": 661,
@@ -19308,7 +19308,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Driving you into a corner!"
   },
   {
    "id": 480,
@@ -19317,7 +19317,7 @@
    "speakers": [
     40
    ],
-   "en": "Not yet!",
+   "en": "Ещё нет!",
    "refs": [
     {
      "line": 663,
@@ -19340,7 +19340,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Not yet!"
   },
   {
    "id": 481,
@@ -19349,7 +19349,7 @@
    "speakers": [
     40
    ],
-   "en": "Let's go with Phoenix Showdown.",
+   "en": "Применяю «Феникс: решающий бой».",
    "refs": [
     {
      "line": 665,
@@ -19390,7 +19390,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Let's go with Phoenix Showdown."
   },
   {
    "id": 482,
@@ -19399,7 +19399,7 @@
    "speakers": [
     95
    ],
-   "en": "Make it ring out, tone-deaf girl.",
+   "en": "Пусть зазвучит, Девочка-без-слуха.",
    "refs": [
     {
      "line": 667,
@@ -19422,7 +19422,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Make it ring out, tone-deaf girl."
   },
   {
    "id": 483,
@@ -19431,7 +19431,7 @@
    "speakers": [
     40
    ],
-   "en": "Gran Plasma Cutter, set!",
+   "en": "Гран-плазменный резак, установка!",
    "refs": [
     {
      "line": 668,
@@ -19454,7 +19454,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Gran Plasma Cutter, set!"
   },
   {
    "id": 484,
@@ -19463,7 +19463,7 @@
    "speakers": [
     40
    ],
-   "en": "The ghost is reborn as a phoenix!",
+   "en": "Призрак перерождается в феникса!",
    "refs": [
     {
      "line": 669,
@@ -19486,7 +19486,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The ghost is reborn as a phoenix!"
   },
   {
    "id": 485,
@@ -19495,7 +19495,7 @@
    "speakers": [
     40
    ],
-   "en": "You cannot dodge this Continuous Attack!",
+   "en": "От этой серии не увернуться!",
    "refs": [
     {
      "line": 671,
@@ -19518,7 +19518,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You cannot dodge this Continuous Attack!"
   },
   {
    "id": 486,
@@ -19527,7 +19527,7 @@
    "speakers": [
     95
    ],
-   "en": "Code DTD activated~ Leave it to me!",
+   "en": "Код DTD активирован♪ Положитесь на меня!",
    "refs": [
     {
      "line": 673,
@@ -19550,7 +19550,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Code DTD activated~ Leave it to me!"
   },
   {
    "id": 487,
@@ -19559,7 +19559,7 @@
    "speakers": [
     95
    ],
-   "en": "Aschen Punch, rapid-fire, rapid-fire!",
+   "en": "Ашен-панч, серией, серией!",
    "refs": [
     {
      "line": 674,
@@ -19582,7 +19582,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Aschen Punch, rapid-fire, rapid-fire!"
   },
   {
    "id": 488,
@@ -19591,7 +19591,7 @@
    "speakers": [
     95
    ],
-   "en": "Time to finish you off!",
+   "en": "Наконец-то добиваю!",
    "refs": [
     {
      "line": 675,
@@ -19614,7 +19614,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Time to finish you off!"
   },
   {
    "id": 489,
@@ -19623,7 +19623,7 @@
    "speakers": [
     95
    ],
-   "en": "Oh my! Striking!",
+   "en": "Ой! Попадание!",
    "refs": [
     {
      "line": 676,
@@ -19646,7 +19646,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Oh my! Striking!"
   },
   {
    "id": 490,
@@ -19655,7 +19655,7 @@
    "speakers": [
     40
    ],
-   "en": "Neutron Blaster, set!",
+   "en": "Нейтронный бластер, установка!",
    "refs": [
     {
      "line": 679,
@@ -19678,7 +19678,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Neutron Blaster, set!"
   },
   {
    "id": 491,
@@ -19687,7 +19687,7 @@
    "speakers": [
     40
    ],
-   "en": "Fire!!",
+   "en": "Огонь!",
    "refs": [
     {
      "line": 680,
@@ -19710,7 +19710,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Fire!!"
   },
   {
    "id": 492,
@@ -19719,7 +19719,7 @@
    "speakers": [
     40
    ],
-   "en": "Burn away to nothing.",
+   "en": "Так и сгори дотла.",
    "refs": [
     {
      "line": 681,
@@ -19742,7 +19742,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Burn away to nothing."
   },
   {
    "id": 493,
@@ -19751,7 +19751,7 @@
    "speakers": [
     95
    ],
-   "en": "You're actually a good singer, right?",
+   "en": "А на самом деле ты хорошо поёшь, да~?",
    "refs": [
     {
      "line": 682,
@@ -19774,7 +19774,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You're actually a good singer, right?"
   },
   {
    "id": 494,
@@ -19783,7 +19783,7 @@
    "speakers": [
     40
    ],
-   "en": "Eye-Solid Laser, fire!",
+   "en": "Айсолид-лазер, огонь!",
    "refs": [
     {
      "line": 683,
@@ -19806,7 +19806,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Eye-Solid Laser, fire!"
   },
   {
    "id": 495,
@@ -19815,7 +19815,7 @@
    "speakers": [
     40
    ],
-   "en": "Spiral Action!",
+   "en": "Спиральное действие!",
    "refs": [
     {
      "line": 685,
@@ -19838,7 +19838,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Spiral Action!"
   },
   {
    "id": 496,
@@ -19847,7 +19847,7 @@
    "speakers": [
     40
    ],
-   "en": "Boost Knuckle!",
+   "en": "Буст-кулак!",
    "refs": [
     {
      "line": 687,
@@ -19870,7 +19870,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Boost Knuckle!"
   },
   {
    "id": 497,
@@ -19879,7 +19879,7 @@
    "speakers": [
     40
    ],
-   "en": "Go! Boost Knuckle!!",
+   "en": "Вперёд! Буст-кулак!",
    "refs": [
     {
      "line": 688,
@@ -19902,7 +19902,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Go! Boost Knuckle!!"
   },
   {
    "id": 498,
@@ -19911,7 +19911,7 @@
    "speakers": [
     40
    ],
-   "en": "Now, turn to ash!",
+   "en": "Ну, обратись в пепел!",
    "refs": [
     {
      "line": 689,
@@ -19934,7 +19934,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Now, turn to ash!"
   },
   {
    "id": 499,
@@ -19943,7 +19943,7 @@
    "speakers": [
     40
    ],
-   "en": "Maxi Blaster, fire!",
+   "en": "Макси-бластер, огонь!",
    "refs": [
     {
      "line": 690,
@@ -19966,7 +19966,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Maxi Blaster, fire!"
   },
   {
    "id": 500,
@@ -19975,7 +19975,7 @@
    "speakers": [
     40
    ],
-   "en": "To see the twinkle of the evil star is to die!",
+   "en": "Кто узрит мерцание злой звезды — того ждёт смерть!",
    "refs": [
     {
      "line": 694,
@@ -19998,7 +19998,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "To see the twinkle of the evil star is to die!"
   },
   {
    "id": 501,
@@ -20007,7 +20007,7 @@
    "speakers": [
     40
    ],
-   "en": "Keito Shungoku Blade!",
+   "en": "Кейто Шунгоку Кен!",
    "refs": [
     {
      "line": 695,
@@ -20030,7 +20030,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Keito Shungoku Blade!"
   },
   {
    "id": 502,
@@ -20039,7 +20039,7 @@
    "speakers": [
     40
    ],
-   "en": "Haaaaah!",
+   "en": "Хаааааа!",
    "refs": [
     {
      "line": 696,
@@ -20062,7 +20062,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Haaaaah!"
   },
   {
    "id": 503,
@@ -20071,7 +20071,7 @@
    "speakers": [
     40
    ],
-   "en": "Honmei Satsu!!",
+   "en": "Хонмей Сацу!",
    "refs": [
     {
      "line": 698,
@@ -20094,7 +20094,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Honmei Satsu!!"
   },
   {
    "id": 504,
@@ -20103,7 +20103,7 @@
    "speakers": [
     40
    ],
-   "en": "Sleep beneath a sky lit by the evil star.",
+   "en": "Спи под небом, где сияет злая звезда.",
    "refs": [
     {
      "line": 699,
@@ -20126,7 +20126,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Sleep beneath a sky lit by the evil star."
   },
   {
    "id": 505,
@@ -20135,7 +20135,7 @@
    "speakers": [
     40
    ],
-   "en": "Sword Launcher, fire!",
+   "en": "Мечевая пусковая, огонь!",
    "refs": [
     {
      "line": 700,
@@ -20158,7 +20158,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sword Launcher, fire!"
   },
   {
    "id": 506,
@@ -20167,7 +20167,7 @@
    "speakers": [
     40
    ],
-   "en": "Take this!!",
+   "en": "Получай!",
    "refs": [
     {
      "line": 704,
@@ -20190,7 +20190,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take this!!"
   },
   {
    "id": 507,
@@ -20199,7 +20199,7 @@
    "speakers": [
     40
    ],
-   "en": "First!",
+   "en": "Сначала!",
    "refs": [
     {
      "line": 706,
@@ -20222,7 +20222,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "First!"
   },
   {
    "id": 508,
@@ -20231,7 +20231,7 @@
    "speakers": [
     40
    ],
-   "en": "I'll cut you down!",
+   "en": "Рассеку!",
    "refs": [
     {
      "line": 707,
@@ -20272,7 +20272,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll cut you down!"
   },
   {
    "id": 509,
@@ -20281,7 +20281,7 @@
    "speakers": [
     40
    ],
-   "en": "Sword Launcher!",
+   "en": "Мечевая пусковая!",
    "refs": [
     {
      "line": 709,
@@ -20322,7 +20322,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sword Launcher!"
   },
   {
    "id": 510,
@@ -20331,7 +20331,7 @@
    "speakers": [
     40
    ],
-   "en": "Target locked!",
+   "en": "Захват цели!",
    "refs": [
     {
      "line": 714,
@@ -20390,7 +20390,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target locked!"
   },
   {
    "id": 511,
@@ -20399,7 +20399,7 @@
    "speakers": [
     40
    ],
-   "en": "Gun Stabblader, fire!",
+   "en": "Ган-стаблейдер, огонь!",
    "refs": [
     {
      "line": 715,
@@ -20440,7 +20440,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Gun Stabblader, fire!"
   },
   {
    "id": 512,
@@ -20449,7 +20449,7 @@
    "speakers": [
     40
    ],
-   "en": "Weapon bay, open!",
+   "en": "Оружейный отсек, открыть!",
    "refs": [
     {
      "line": 718,
@@ -20472,7 +20472,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Weapon bay, open!"
   },
   {
    "id": 513,
@@ -20481,7 +20481,7 @@
    "speakers": [
     40
    ],
-   "en": "Run, Cylion!",
+   "en": "Мчись, Сайлион!",
    "refs": [
     {
      "line": 720,
@@ -20504,7 +20504,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Run, Cylion!"
   },
   {
    "id": 514,
@@ -20513,7 +20513,7 @@
    "speakers": [
     40
    ],
-   "en": "My supersonic arrow will pierce you!",
+   "en": "Сверхзвуковая стрела пронзит тебя!",
    "refs": [
     {
      "line": 721,
@@ -20536,7 +20536,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "My supersonic arrow will pierce you!"
   },
   {
    "id": 515,
@@ -20545,7 +20545,7 @@
    "speakers": [
     40
    ],
-   "en": "Boost on!",
+   "en": "Ускорение!",
    "refs": [
     {
      "line": 722,
@@ -20586,7 +20586,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Boost on!"
   },
   {
    "id": 516,
@@ -20595,7 +20595,7 @@
    "speakers": [
     40
    ],
-   "en": "There's no escape!",
+   "en": "Способа спастись нет!",
    "refs": [
     {
      "line": 724,
@@ -20618,7 +20618,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "There's no escape!"
   },
   {
    "id": 517,
@@ -20627,7 +20627,7 @@
    "speakers": [
     40
    ],
-   "en": "Super Sonic Breaker!!",
+   "en": "Суперсоник-брейкер!",
    "refs": [
     {
      "line": 726,
@@ -20650,7 +20650,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Super Sonic Breaker!!"
   },
   {
    "id": 518,
@@ -20659,7 +20659,7 @@
    "speakers": [
     40
    ],
-   "en": "First, this!",
+   "en": "Сначала — этим!",
    "refs": [
     {
      "line": 729,
@@ -20700,7 +20700,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "First, this!"
   },
   {
    "id": 519,
@@ -20709,7 +20709,7 @@
    "speakers": [
     40
    ],
-   "en": "Turnail, deploy!",
+   "en": "Тёрнейл, развёртывание!",
    "refs": [
     {
      "line": 731,
@@ -20732,7 +20732,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Turnail, deploy!"
   },
   {
    "id": 520,
@@ -20741,7 +20741,7 @@
    "speakers": [
     40
    ],
-   "en": "Pierce through! Cerberlion!",
+   "en": "Пронзи! Керберион!",
    "refs": [
     {
      "line": 732,
@@ -20764,7 +20764,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Pierce through! Cerberlion!"
   },
   {
    "id": 521,
@@ -20773,7 +20773,7 @@
    "speakers": [
     40
    ],
-   "en": "Break Field!",
+   "en": "Брейк-поле!",
    "refs": [
     {
      "line": 733,
@@ -20796,7 +20796,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Break Field!"
   },
   {
    "id": 522,
@@ -20805,7 +20805,7 @@
    "speakers": [
     40
    ],
-   "en": "All that awaits those in my way is death!",
+   "en": "Тех, кто преграждает путь, ждёт лишь смерть!",
    "refs": [
     {
      "line": 734,
@@ -20828,7 +20828,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All that awaits those in my way is death!"
   },
   {
    "id": 523,
@@ -20837,7 +20837,7 @@
    "speakers": [
     40
    ],
-   "en": "Your fate can no longer be changed!",
+   "en": "Судьбу уже не изменить!",
    "refs": [
     {
      "line": 735,
@@ -20860,7 +20860,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your fate can no longer be changed!"
   },
   {
    "id": 524,
@@ -20869,7 +20869,7 @@
    "speakers": [
     40
    ],
-   "en": "Pierce your body!",
+   "en": "Пронзить!",
    "refs": [
     {
      "line": 738,
@@ -20892,7 +20892,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Pierce your body!"
   },
   {
    "id": 525,
@@ -20901,7 +20901,7 @@
    "speakers": [
     40
    ],
-   "en": "And shatter it!!",
+   "en": "И разбить!",
    "refs": [
     {
      "line": 739,
@@ -20942,7 +20942,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "And shatter it!!"
   },
   {
    "id": 526,
@@ -20951,7 +20951,7 @@
    "speakers": [
     40
    ],
-   "en": "Slicer Haken, active!",
+   "en": "Слайсер-Хакен, активация!",
    "refs": [
     {
      "line": 741,
@@ -20974,7 +20974,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Slicer Haken, active!"
   },
   {
    "id": 527,
@@ -20983,7 +20983,7 @@
    "speakers": [
     40
    ],
-   "en": "Can you see through this blade?",
+   "en": "Сумеешь ли ты разгадать этот клинок?",
    "refs": [
     {
      "line": 742,
@@ -21006,7 +21006,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Can you see through this blade?"
   },
   {
    "id": 528,
@@ -21015,7 +21015,7 @@
    "speakers": [
     40
    ],
-   "en": "Haaaah!",
+   "en": "Хааааа!",
    "refs": [
     {
      "line": 743,
@@ -21038,7 +21038,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Haaaah!"
   },
   {
    "id": 529,
@@ -21047,7 +21047,7 @@
    "speakers": [
     40
    ],
-   "en": "Escape is impossible!",
+   "en": "Сбежать невозможно!",
    "refs": [
     {
      "line": 744,
@@ -21088,7 +21088,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Escape is impossible!"
   },
   {
    "id": 530,
@@ -21097,7 +21097,7 @@
    "speakers": [
     40
    ],
-   "en": "If you stand in my way...!",
+   "en": "Если преградишь мне путь!..",
    "refs": [
     {
      "line": 748,
@@ -21120,7 +21120,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If you stand in my way...!"
   },
   {
    "id": 531,
@@ -21129,7 +21129,7 @@
    "speakers": [
     40
    ],
-   "en": "Prepare yourself!",
+   "en": "Готовься!",
    "refs": [
     {
      "line": 749,
@@ -21152,7 +21152,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Prepare yourself!"
   },
   {
    "id": 532,
@@ -21161,7 +21161,7 @@
    "speakers": [
     40
    ],
-   "en": "Take this too!",
+   "en": "Прими и это!",
    "refs": [
     {
      "line": 750,
@@ -21184,7 +21184,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Take this too!"
   },
   {
    "id": 533,
@@ -21193,7 +21193,7 @@
    "speakers": [
     40
    ],
-   "en": "I won't give you a chance to counter!",
+   "en": "Возможности для контратаки не дам!",
    "refs": [
     {
      "line": 751,
@@ -21216,7 +21216,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't give you a chance to counter!"
   },
   {
    "id": 534,
@@ -21225,7 +21225,7 @@
    "speakers": [
     40
    ],
-   "en": "Boost!!",
+   "en": "Ускорение!",
    "refs": [
     {
      "line": 752,
@@ -21248,7 +21248,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Boost!!"
   },
   {
    "id": 535,
@@ -21257,7 +21257,7 @@
    "speakers": [
     40
    ],
-   "en": "This is your fate!",
+   "en": "Это твоя судьба!",
    "refs": [
     {
      "line": 753,
@@ -21280,7 +21280,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "This is your fate!"
   },
   {
    "id": 536,
@@ -21289,7 +21289,7 @@
    "speakers": [
     40
    ],
-   "en": "Accept it!!",
+   "en": "Прими её!",
    "refs": [
     {
      "line": 754,
@@ -21312,7 +21312,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Accept it!!"
   },
   {
    "id": 537,
@@ -21321,7 +21321,7 @@
    "speakers": [
     40
    ],
-   "en": "Don't think you can run!",
+   "en": "Не думай, что уйдёшь!",
    "refs": [
     {
      "line": 760,
@@ -21344,7 +21344,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Don't think you can run!"
   },
   {
    "id": 538,
@@ -21353,7 +21353,7 @@
    "speakers": [
     40
    ],
-   "en": "This is the real attack!",
+   "en": "Главное — вот это!",
    "refs": [
     {
      "line": 761,
@@ -21376,7 +21376,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "This is the real attack!"
   },
   {
    "id": 539,
@@ -21385,7 +21385,7 @@
    "speakers": [
     40
    ],
-   "en": "The flash of light brings you death!",
+   "en": "Вспышка несёт тебе смерть!",
    "refs": [
     {
      "line": 764,
@@ -21408,7 +21408,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The flash of light brings you death!"
   },
   {
    "id": 540,
@@ -21417,7 +21417,7 @@
    "speakers": [
     40
    ],
-   "en": "Spread your wings, Leonysis!",
+   "en": "Взмахни крыльями, Леонисис!",
    "refs": [
     {
      "line": 765,
@@ -21440,7 +21440,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Spread your wings, Leonysis!"
   },
   {
    "id": 541,
@@ -21449,7 +21449,7 @@
    "speakers": [
     40
    ],
-   "en": "Now, the time has come to prepare yourself!",
+   "en": "Ну, время готовиться настало!",
    "refs": [
     {
      "line": 766,
@@ -21472,7 +21472,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Now, the time has come to prepare yourself!"
   },
   {
    "id": 542,
@@ -21481,7 +21481,7 @@
    "speakers": [
     40
    ],
-   "en": "Buster Mode!",
+   "en": "Режим «Бастер»!",
    "refs": [
     {
      "line": 767,
@@ -21504,7 +21504,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Buster Mode!"
   }
  ]
 }

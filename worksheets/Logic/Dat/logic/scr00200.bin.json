@@ -579,26 +579,25 @@
   {
    "id": 10,
    "pool": "B",
-   "en": "1. Razangriff Raven reaches the designated point.",
+   "en": "1. Довести Разангрифф Рейвен до указанной точки.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Razangriff Raven reaches the designated point."
   },
   {
    "id": 11,
    "pool": "B",
-   "en": "1. None.",
+   "en": "1. Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. None."
   },
   {
    "id": 12,
    "pool": "B",
    "en": "- ???",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 13,
@@ -666,18 +665,18 @@
   {
    "id": 22,
    "pool": "B",
-   "en": "1. Razangriff Raven reaches the designated point.",
+   "en": "1. Довести Разангрифф Рейвен до указанной точки.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Razangriff Raven reaches the designated point."
   },
   {
    "id": 23,
    "pool": "B",
-   "en": "・Achieve victory in one move.",
+   "en": "- Победить за одно перемещение.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "・Achieve victory in one move."
   },
   {
    "id": 24,
@@ -899,30 +898,30 @@
   {
    "id": 55,
    "pool": "B",
-   "en": "",
+   "en": "Мораль+",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 56,
    "pool": "B",
-   "en": "",
+   "en": "Мораль+",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 57,
    "pool": "B",
-   "en": "",
+   "en": "Мораль+",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 58,
    "pool": "B",
-   "en": "",
+   "en": "Мораль+",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 59,
@@ -990,18 +989,18 @@
   {
    "id": 68,
    "pool": "B",
-   "en": "1. Rout enemy",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Rout enemy"
   },
   {
    "id": 69,
    "pool": "B",
-   "en": "1. Allies lost.",
+   "en": "1. Потеря всех союзников.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Allies lost."
   },
   {
    "id": 70,
@@ -1062,10 +1061,10 @@
   {
    "id": 78,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   }
  ]
 }

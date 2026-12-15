@@ -126,8 +126,7 @@
    },
    "en": "??????",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 3,
@@ -146,10 +145,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Telekinesis",
+   "en": "Телекинез",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 4,
@@ -168,10 +166,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Higher levels raise accuracy and evasion in battle.",
+   "en": "Чем выше уровень, тем выше точность и уклонение в бою.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 5,
@@ -190,10 +187,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Lucky",
+   "en": "Везунчик",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 6,
@@ -213,10 +209,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "When triggered, hit, evasion and critical rates become 100% for that battle. Higher skill levels\nraise the activation rate.",
+   "en": "При срабатывании точность, уклонение и шанс крита 100% на этот бой.\nЧем выше уровень, тем чаще срабатывает.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 7,
@@ -235,10 +230,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Potential",
+   "en": "Потенциал",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 8,
@@ -258,10 +252,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the unit's hit rate, evasion, armor and critical rate based on its remaining HP%.\nHigher skill levels increase the effect.",
+   "en": "Повышает точность, уклонение, броню и шанс крита по мере потери HP.\nЧем выше уровень, тем сильнее эффект.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 9,
@@ -280,10 +273,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Support Attack",
+   "en": "Поддержка атакой",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 10,
@@ -302,10 +294,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Performs Support Attacks for adjacent allies. Higher levels allow more uses.",
+   "en": "Поддерживает атакой соседних союзников. Чем выше уровень, тем больше раз.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 11,
@@ -324,10 +315,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Support Defense",
+   "en": "Прикрытие",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 12,
@@ -346,10 +336,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Performs Support Defense for adjacent allies. Higher levels allow more uses.",
+   "en": "Прикрывает соседних союзников. Чем выше уровень, тем больше раз.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 13,
@@ -368,10 +357,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Counter",
+   "en": "Контратака",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 14,
@@ -390,10 +378,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Triggers a counterattack before the enemy attacks. Higher skill levels raise its rate.",
+   "en": "При срабатывании контратакует до атаки врага. Чем выше уровень, тем чаще.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 15,
@@ -412,10 +399,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "In-Fighter",
+   "en": "Ближний бой",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 16,
@@ -434,10 +420,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Higher skill levels raise the unit's Move and non-MAP melee weapon power.",
+   "en": "Чем выше уровень, тем выше ход машины и сила оружия ближнего боя (кроме MAP).",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 17,
@@ -456,10 +441,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gunfighter",
+   "en": "Стрелок",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 18,
@@ -478,10 +462,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Higher skill levels raise the power and range of the unit's non-MAP ranged weapons.",
+   "en": "Чем выше уровень, тем выше сила и дальность стрелкового оружия (кроме MAP).",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 19,
@@ -500,10 +483,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "SP Up",
+   "en": "SP+",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 20,
@@ -522,10 +504,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Higher levels raise max SP.",
+   "en": "Чем выше уровень, тем больше макс. SP.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 21,
@@ -544,10 +525,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Commander",
+   "en": "Командир",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 22,
@@ -566,10 +546,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Higher skill levels raise hit and evasion of allies in this unit's command range.",
+   "en": "Чем выше уровень, тем выше точность и уклонение союзников в зоне командования.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 23,
@@ -588,10 +567,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Continuous Atk",
+   "en": "Серия атак",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 24,
@@ -611,10 +589,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Triggers a combination attack when attacking with a combination-capable weapon.\nContinuous Attack Lv + 1 = number of units that can attack.",
+   "en": "При атаке комбо-оружием запускает комбинированную атаку.\nУр. «Серии атак» + 1 = число атакующих машин.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 25,
@@ -633,10 +610,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "SP Regen",
+   "en": "Восст. SP",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 26,
@@ -655,10 +631,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Recovers 10 SP at the start of player phase.",
+   "en": "В начале своей фазы восстанавливает 10 SP.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 27,
@@ -677,10 +652,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Concentrate",
+   "en": "Концентрация",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 28,
@@ -699,10 +673,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Spirit Command and Twin Spirit Command costs are reduced to 80%.",
+   "en": "Расход SP на команды духа и команды духа пары — 80%.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 29,
@@ -721,10 +694,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Hit&Away",
+   "en": "Удар-отход",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 30,
@@ -743,10 +715,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Can move after attacking if it hasn't moved.",
+   "en": "Если атаковал без хода, может потом двигаться.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 31,
@@ -765,10 +736,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Genius",
+   "en": "Гений",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 32,
@@ -787,10 +757,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises accuracy, evasion and critical rate by 20.",
+   "en": "Точность, уклонение и шанс крита +20.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 33,
@@ -809,10 +778,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Attacker",
+   "en": "Атакующий",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 34,
@@ -831,10 +799,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At Will 130+, damage dealt is multiplied by 1.2.",
+   "en": "При морали 130+ урон ×1,2.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 35,
@@ -853,10 +820,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Revenge",
+   "en": "Месть",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 36,
@@ -875,10 +841,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Deals 1.2x damage when counterattacking.",
+   "en": "Урон при контратаке ×1,2.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 37,
@@ -897,10 +862,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Foresight",
+   "en": "Предвидение",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 38,
@@ -919,10 +883,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At Will 130+, final evasion rises by 30 during enemy phases only.",
+   "en": "При морали 130+ итоговое уклонение +30 только в фазе врага.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 39,
@@ -941,10 +904,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Fortune",
+   "en": "Фортуна",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 40,
@@ -964,10 +926,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Money from destroying enemy units is x1.2. Even when stacked with effects such as Luck,\nthe money gained is capped at 2x.",
+   "en": "Деньги за сбитых врагов ×1,2. Даже вместе с «Удачей» и подобным\nденег не больше чем ×2.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 41,
@@ -986,10 +947,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Predict",
+   "en": "Расчёт",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 42,
@@ -1008,10 +968,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At Will 130+, accuracy and evasion rise by 10.",
+   "en": "При морали 130+ точность и уклонение +10.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 43,
@@ -1030,10 +989,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Energy Save",
+   "en": "Экономия EN",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 44,
@@ -1052,10 +1010,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Weapon EN costs are reduced to 70%.",
+   "en": "Расход EN оружием — 70%.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 45,
@@ -1074,10 +1031,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Bullet Save",
+   "en": "Экономия патронов",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 46,
@@ -1096,10 +1052,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Weapon max ammo is multiplied by 1.5.",
+   "en": "Макс. боеприпасы оружия ×1,5.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 47,
@@ -1118,10 +1073,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Learning",
+   "en": "Обучаемость",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 48,
@@ -1140,10 +1094,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Sub units earn the same EXP and PP as the main unit in battle.",
+   "en": "Доп. машина получает в бою столько же опыта и PP, сколько основная.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 49,
@@ -1162,10 +1115,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Resolve",
+   "en": "Боевитость",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 50,
@@ -1184,10 +1136,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "+5 Will on deployment.",
+   "en": "Мораль при вылете +5.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 51,
@@ -1206,10 +1157,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Morale",
+   "en": "Подъём духа",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 52,
@@ -1228,10 +1178,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "+2 Will at the start of player phase.",
+   "en": "В начале своей фазы мораль +2.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 53,
@@ -1250,10 +1199,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Will+ (Evade)",
+   "en": "Мораль+ (уклонение)",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 54,
@@ -1272,10 +1220,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gain 1 extra Will when evading an attack.",
+   "en": "При уклонении от атаки мораль ещё +1.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 55,
@@ -1294,10 +1241,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Will+ (Hit)",
+   "en": "Мораль+ (попадание)",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 56,
@@ -1316,10 +1262,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gain 1 extra Will when hitting an enemy.",
+   "en": "При попадании по врагу мораль ещё +1.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 57,
@@ -1338,10 +1283,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Will+ (Damaged)",
+   "en": "Мораль+ (урон)",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 58,
@@ -1360,10 +1304,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gain 2 extra Will when taking damage from an attack.",
+   "en": "При получении урона мораль ещё +2.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 59,
@@ -1382,10 +1325,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Will+ (Kill)",
+   "en": "Мораль+ (сбитие)",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 60,
@@ -1404,10 +1346,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gain 1 extra Will when an enemy is shot down.",
+   "en": "Когда враг сбит, мораль ещё +1.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 61,
@@ -1426,10 +1367,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Cooperative Atk",
+   "en": "Совместная атака",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 62,
@@ -1448,10 +1388,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Support Attacks deal 100% damage.",
+   "en": "Урон при поддержке атакой — 100%.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 63,
@@ -1470,10 +1409,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Focused Attack",
+   "en": "Фокус-атака",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 64,
@@ -1492,10 +1430,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Reduces the damage penalty when main (sub) units attack sub (main) units by 20%.",
+   "en": "Штраф урона, когда основная (доп.) машина бьёт доп. (основную), меньше на 20%.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 65,
@@ -1514,10 +1451,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Guard",
+   "en": "Защитник",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 66,
@@ -1536,10 +1472,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At Will 130+, damage taken in battle is reduced to 80%.",
+   "en": "При морали 130+ получаемый урон — 80%.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 67,
@@ -1558,10 +1493,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Will Limit Break",
+   "en": "Предел морали+",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 68,
@@ -1580,10 +1514,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Will cap is raised to 170.",
+   "en": "Предел морали: 170.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 69,
@@ -1602,10 +1535,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Mechanic",
+   "en": "Навык ремонта",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 70,
@@ -1624,10 +1556,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "HP restored by the Repair command is multiplied by 1.2.",
+   "en": "HP при команде «Ремонт» ×1,2.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 71,
@@ -1646,10 +1577,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Resupply",
+   "en": "Навык снабжения",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 72,
@@ -1668,10 +1598,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Can use the Resupply command after moving.",
+   "en": "Команда «Снабжение» доступна после хода.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 73,
@@ -1690,10 +1619,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Double Action",
+   "en": "Двойной ход",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 74,
@@ -1712,10 +1640,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gains 1 extra action per turn.",
+   "en": "+1 действие за ход.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 75,
@@ -1734,10 +1661,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "EXP Up",
+   "en": "Опыт+",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 76,
@@ -1756,10 +1682,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Battle EXP is multiplied by 1.2.",
+   "en": "Опыт за бой ×1,2.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 77,
@@ -1778,10 +1703,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Attack Again",
+   "en": "Вторая атака",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 78,
@@ -1801,10 +1725,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If this pilot's Skill is 20+ higher than the target's main pilot, it makes a support\nattack for itself after the target's counterattack.",
+   "en": "Если НВК пилота на 20+ выше, чем у основного пилота цели, после её контратаки\nон сам поддерживает себя атакой.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 79,
@@ -1823,10 +1746,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "ESP",
+   "en": "Экстрасенс",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 80,
@@ -1845,10 +1767,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Higher skill levels raise hit, evasion and critical rates in battle.",
+   "en": "Чем выше уровень, тем выше точность, уклонение и шанс крита в бою.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 81,
@@ -1867,10 +1788,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "MB Activate",
+   "en": "Запуск MB",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 82,
@@ -1889,10 +1809,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ability that triggers Maximum Break.",
+   "en": "Запускает Максимальный прорыв.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 83,
@@ -1911,10 +1830,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Pilot",
+   "en": "Пилот",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 84,
@@ -1933,10 +1851,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Used only as a skill required for weapons",
+   "en": "Только как навык, нужный для оружия",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 85,
@@ -1955,10 +1872,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Continuous Move",
+   "en": "Серия действий",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 86,
@@ -1978,10 +1894,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If you destroy an enemy unit you attacked with 120+ Will, you can act again without ending your turn. Works once\nper phase per unit (changing the main pilot via Transform etc. does not add more uses).",
+   "en": "Если при морали 120+ сбить атакованного врага, можно действовать снова. Раз за фазу\nна машину (смена пилота трансформацией и т.п. не добавляет попыток).",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 87,
@@ -2000,10 +1915,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Triple Action",
+   "en": "Тройной ход",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 88,
@@ -2022,10 +1936,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gains 2 extra actions per turn.",
+   "en": "+2 действия за ход.",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 89,
@@ -2044,10 +1957,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dummy 01",
+   "en": "Пусто 01",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 90,
@@ -2066,10 +1978,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dummy 02",
+   "en": "Пусто 02",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 91,
@@ -2088,10 +1999,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dummy 03",
+   "en": "Пусто 03",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 92,
@@ -2110,10 +2020,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dummy 04",
+   "en": "Пусто 04",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 93,
@@ -2132,10 +2041,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dummy 05",
+   "en": "Пусто 05",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 94,
@@ -2154,10 +2062,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dummy 06",
+   "en": "Пусто 06",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 95,
@@ -2176,10 +2083,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dummy 07",
+   "en": "Пусто 07",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 96,
@@ -2198,10 +2104,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dummy 08",
+   "en": "Пусто 08",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 97,
@@ -2220,10 +2125,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dummy 09",
+   "en": "Пусто 09",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 98,
@@ -2242,10 +2146,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dummy 10",
+   "en": "Пусто 10",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 99,
@@ -2264,10 +2167,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dummy 11",
+   "en": "Пусто 11",
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 100,
@@ -2286,10 +2188,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dummy 12",
+   "en": "Пусто 12",
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 101,
@@ -2308,10 +2209,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dummy 13",
+   "en": "Пусто 13",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 102,
@@ -2330,10 +2230,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dummy 14",
+   "en": "Пусто 14",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 103,
@@ -2352,10 +2251,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dummy 15",
+   "en": "Пусто 15",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   }
  ],
  "inline_strings": []

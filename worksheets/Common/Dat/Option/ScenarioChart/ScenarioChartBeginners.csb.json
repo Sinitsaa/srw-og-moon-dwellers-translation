@@ -6,19 +6,18 @@
  "strings": [
   {
    "id": 0,
-   "en": "Scenario Chart",
+   "en": "Схема сценария",
    "cell": "r0c0",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Scenario Chart"
   },
   {
    "id": 2,
    "en": "│─┌┐└┘┬┴┼┤├",
    "cell": "r0c3",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 9,
@@ -26,8 +25,7 @@
    "cell": "r3c2",
    "uses": 46,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 50,
@@ -35,8 +33,7 @@
    "cell": "r43c1",
    "uses": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 51,
@@ -44,8 +41,7 @@
    "cell": "r43c2",
    "uses": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 52,
@@ -53,8 +49,7 @@
    "cell": "r43c3",
    "uses": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 62,
@@ -62,8 +57,7 @@
    "cell": "r49c1",
    "uses": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 63,
@@ -71,8 +65,7 @@
    "cell": "r49c2",
    "uses": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 64,
@@ -80,8 +73,7 @@
    "cell": "r49c3",
    "uses": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   }
  ]
 }

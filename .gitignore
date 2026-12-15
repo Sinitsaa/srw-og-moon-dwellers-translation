@@ -1,4 +1,4 @@
-# Game data never goes in the repo
+# Данные игры в репозиторий не попадают
 *.iso
 *.ISO
 *.7z
@@ -12,25 +12,21 @@
 *.ELF
 *.PUP
 EBOOT.*
-# ...but the EBOOT's translation worksheet is ours
+# ...кроме таблицы перевода EBOOT
 !worksheets/EBOOT.elf.json
-/Super Robot Taisen*/
 PS3_GAME/
 PS3_UPDATE/
 work/
 build/
 extracted/
+*.en-orig
 
-# Scratch
+# Личные настройки и служебные файлы
+work_path.txt
+editor/settings.json
+editor/state/
+editor/backups/
 __pycache__/
 *.pyc
 .venv/
-
-# Third-party patches (not ours to redistribute)
-*.xdelta
-*.ppf
 screenshots/
-
-# API keys
-anthropic_key.txt
-*_key.txt

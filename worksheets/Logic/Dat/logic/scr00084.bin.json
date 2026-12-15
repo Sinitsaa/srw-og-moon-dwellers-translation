@@ -565,50 +565,50 @@
   {
    "id": 8,
    "pool": "B",
-   "en": "1. Reduce the Gyanonia Ogre to #0 HP or less.",
+   "en": "1. Снизить HP Гьянония Огр до #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Reduce the Gyanonia Ogre to #0 HP or less."
   },
   {
    "id": 9,
    "pool": "B",
-   "en": "1. Destroy Kurogane.",
+   "en": "1. Потеря «Курогане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Destroy Kurogane."
   },
   {
    "id": 10,
    "pool": "B",
-   "en": "2. Enemy next to the Kurogane.",
+   "en": "2. Враг рядом с «Курогане».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Enemy next to the Kurogane."
   },
   {
    "id": 11,
    "pool": "B",
-   "en": "3. #PN[#1] defeated.",
+   "en": "3. Потеря #PN[#1].",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "3. #PN[#1] defeated."
   },
   {
    "id": 12,
    "pool": "B",
-   "en": "- Shoot down Leonysis before achieving victory.",
+   "en": "- Сбить Леонисис до выполнения условий победы.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Shoot down Leonysis before achieving victory."
   },
   {
    "id": 13,
    "pool": "B",
-   "en": "  Leonysis retreats at #2 HP or less.",
+   "en": "Леонисис отступит при HP #2 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "  Leonysis retreats at #2 HP or less."
   },
   {
    "id": 14,
@@ -781,18 +781,18 @@
   {
    "id": 38,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 39,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

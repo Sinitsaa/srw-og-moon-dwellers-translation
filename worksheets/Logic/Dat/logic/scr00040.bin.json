@@ -614,34 +614,34 @@
   {
    "id": 15,
    "pool": "B",
-   "en": "1. Get the Hagane to the target point within #0 turns.",
+   "en": "1. К концу хода #0 довести «Хагане» до указанной точки.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Get the Hagane to the target point within #0 turns."
   },
   {
    "id": 16,
    "pool": "B",
-   "en": "1. The victory condition is not met within #0 turns.",
+   "en": "1. Условия победы не выполнены к концу хода #0.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. The victory condition is not met within #0 turns."
   },
   {
    "id": 17,
    "pool": "B",
-   "en": "2. Hagane sunk.",
+   "en": "2. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "2. Hagane sunk."
   },
   {
    "id": 18,
    "pool": "B",
-   "en": "- Defeat all enemies except Gyanonia Ogre.",
+   "en": "- Сбить всех врагов, кроме Гьянония Огр.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Defeat all enemies except Gyanonia Ogre."
   },
   {
    "id": 19,
@@ -842,10 +842,10 @@
   {
    "id": 47,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   }
  ]
 }

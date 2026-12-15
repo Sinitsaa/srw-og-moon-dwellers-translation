@@ -551,26 +551,26 @@
   {
    "id": 6,
    "pool": "B",
-   "en": "1. Reduce Compatible Kaiser's HP to #0 or less.",
+   "en": "1. Снизить HP Компатибл Кайзера до #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Reduce Compatible Kaiser's HP to #0 or less."
   },
   {
    "id": 7,
    "pool": "B",
-   "en": "1. Akimi is defeated.",
+   "en": "1. Потеря Акими.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Akimi is defeated."
   },
   {
    "id": 8,
    "pool": "B",
-   "en": "- Win without Soul Saber FF taking any hits.",
+   "en": "- Победить без попаданий по Соул Сейбер FF.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Win without Soul Saber FF taking any hits."
   },
   {
    "id": 9,
@@ -610,10 +610,10 @@
   {
    "id": 14,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

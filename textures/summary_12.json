@@ -17,72 +17,72 @@
   {
    "x": 5,
    "y": 6,
-   "text": "● There are 5 main {o|attack methods}:"
+   "text": "● Есть 5 основных {o|видов атаки}:"
   },
   {
    "x": 28,
    "y": 40,
-   "text": "{G|Normal Attack}"
+   "text": "{G|Обычная атака}"
   },
   {
    "x": 28,
    "y": 65,
-   "text": "• 2 forms, Focused Attack and Single Attack. Support Attacks can be used."
+   "text": "• 2 вида: Фокус и Раздельная атака. Можно применять Поддержку атакой."
   },
   {
    "x": 28,
    "y": 98,
-   "text": "{G|ALL Attack}"
+   "text": "{G|Атака по всем}"
   },
   {
    "x": 28,
    "y": 123,
-   "text": "• ALL Attack Weapons damage every machine in the target unit."
+   "text": "• Оружие атаки по всем наносит урон всем машинам в отряде цели."
   },
   {
    "x": 28,
    "y": 156,
-   "text": "{G|MAP Weapon}"
+   "text": "{G|MAP-оружие}"
   },
   {
    "x": 28,
    "y": 181,
-   "text": "• MAP Weapons damage every unit in their attack area."
+   "text": "• Наносит урон всем отрядам в области атаки."
   },
   {
    "x": 28,
    "y": 214,
-   "text": "{G|Combination Attack}"
+   "text": "{G|Комбинированная атака}"
   },
   {
    "x": 28,
    "y": 239,
-   "text": "• Damages up to 5 machines when the targets are adjacent to each other."
+   "text": "• Поражает до 5 машин, если цели стоят рядом друг с другом."
   },
   {
    "x": 28,
    "y": 262,
-   "text": "• The main pilot needs the Special Skill \"Continuous Attack\"."
+   "text": "• Основному пилоту нужен навык «Серия атак»."
   },
   {
    "x": 28,
    "y": 295,
-   "text": "{G|Maximum Break}"
+   "text": "{G|Максимальный прорыв}"
   },
   {
    "x": 28,
    "y": 320,
-   "text": "• 2 adjacent Twin Units attack an enemy unit with all 4 machines at once."
+   "text": "• 2 соседние пары атакуют врага всеми 4 машинами сразу."
   },
   {
    "x": 28,
    "y": 343,
-   "text": "• Needs Will 140 or more and a support weapon {i:f}."
+   "text": "• Нужны мораль от 140 и оружие поддержки {i:f}."
   },
   {
    "x": 28,
    "y": 366,
-   "text": "• The attackers' main pilots need the Special Skill \"MB Activate\"."
+   "text": "• Основным пилотам атакующих нужен навык «Запуск MB»."
   }
  ]
 }

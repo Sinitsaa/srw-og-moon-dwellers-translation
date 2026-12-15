@@ -9,43 +9,43 @@
   {
    "x": 5,
    "y": 6,
-   "text": "● {o|Spirit Commands} are used with the {o|\"Spirit\"} unit command. They can raise hit and evasion rates, restore HP and EN, raise the damage you deal, reduce the damage you take, raise movement or Will, and more. Some examples:",
+   "text": "● {o|Команды духа} применяются командой отряда {o|«Дух»}. Они повышают шанс попадания и уклонения, восстанавливают HP и EN, увеличивают наносимый урон, снижают получаемый, повышают перемещение или мораль и многое другое. Например:",
    "h": 100
   },
   {
    "x": 28,
    "y": 113,
-   "text": "{G|Accel}"
+   "text": "{G|Ускорение}"
   },
   {
    "x": 28,
    "y": 138,
-   "text": "• Movement +3, once."
+   "text": "• Однократно перемещение +3."
   },
   {
    "x": 28,
    "y": 171,
-   "text": "{G|Vigor}"
+   "text": "{G|Бодрость}"
   },
   {
    "x": 28,
    "y": 196,
-   "text": "• Restores 30% of your max HP."
+   "text": "• Восстанавливает 30% максимального HP."
   },
   {
    "x": 28,
    "y": 229,
-   "text": "{G|Focus}"
+   "text": "{G|Фокус}"
   },
   {
    "x": 28,
    "y": 254,
-   "text": "• Hit and evasion rates +30% for 1 turn."
+   "text": "• На 1 ход шанс попадания и уклонения +30%."
   },
   {
    "x": 5,
    "y": 292,
-   "text": "● Each pilot holds up to 5 of the 42 Spirit Commands and learns each one on reaching a set level. The level and SP cost of the same Spirit Command differ by pilot.",
+   "text": "● У каждого пилота до 5 из 42 команд духа; каждую он получает на определённом уровне. Уровень и расход SP одной и той же команды у пилотов разные.",
    "h": 75
   }
  ]

@@ -307,8 +307,7 @@
     }
    ],
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 1,
@@ -317,7 +316,7 @@
    "speakers": [
     166
    ],
-   "en": "Ulalaa...",
+   "en": "Нена-а-а...",
    "refs": [
     {
      "line": 1,
@@ -430,7 +429,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ulalaa..."
   },
   {
    "id": 2,
@@ -439,7 +438,7 @@
    "speakers": [
     166
    ],
-   "en": "Meshaaa...",
+   "en": "...ви-и-и...",
    "refs": [
     {
      "line": 2,
@@ -552,7 +551,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Meshaaa..."
   },
   {
    "id": 3,
@@ -561,7 +560,7 @@
    "speakers": [
     166
    ],
-   "en": "Yaaaa...",
+   "en": "...жу-у-у...",
    "refs": [
     {
      "line": 3,
@@ -674,7 +673,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Yaaaa..."
   },
   {
    "id": 4,
@@ -683,7 +682,7 @@
    "speakers": [
     166
    ],
-   "en": "Norooo...",
+   "en": "Прокля-а-а...",
    "refs": [
     {
      "line": 4,
@@ -814,7 +813,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Norooo..."
   },
   {
    "id": 5,
@@ -823,7 +822,7 @@
    "speakers": [
     166
    ],
-   "en": "Teyaruruu...!",
+   "en": "...ну-у-у!..",
    "refs": [
     {
      "line": 5,
@@ -954,7 +953,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Teyaruruu...!"
   },
   {
    "id": 6,
@@ -963,7 +962,7 @@
    "speakers": [
     166
    ],
-   "en": "Ooohh",
+   "en": "Ооо-оу",
    "refs": [
     {
      "line": 6,
@@ -1094,7 +1093,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ooohh"
   },
   {
    "id": 7,
@@ -1103,7 +1102,7 @@
    "speakers": [
     166
    ],
-   "en": "Koooh",
+   "en": "Коо-оу",
    "refs": [
     {
      "line": 7,
@@ -1234,7 +1233,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Koooh"
   },
   {
    "id": 8,
@@ -1243,7 +1242,7 @@
    "speakers": [
     166
    ],
-   "en": "Rurururu...!",
+   "en": "Рррр!..",
    "refs": [
     {
      "line": 8,
@@ -1374,7 +1373,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Rurururu...!"
   },
   {
    "id": 9,
@@ -1383,7 +1382,7 @@
    "speakers": [
     166
    ],
-   "en": "Uuugh...!",
+   "en": "Ууу!..",
    "refs": [
     {
      "line": 9,
@@ -1514,7 +1513,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Uuugh...!"
   },
   {
    "id": 10,
@@ -1523,7 +1522,7 @@
    "speakers": [
     166
    ],
-   "en": "Raaa...!",
+   "en": "Ла-а!..",
    "refs": [
     {
      "line": 10,
@@ -1654,7 +1653,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raaa...!"
   },
   {
    "id": 11,
@@ -1663,7 +1662,7 @@
    "speakers": [
     166
    ],
-   "en": "Maaa...!",
+   "en": "Ма-а!..",
    "refs": [
     {
      "line": 11,
@@ -1794,7 +1793,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Maaa...!"
   },
   {
    "id": 12,
@@ -1803,7 +1802,7 @@
    "speakers": [
     166
    ],
-   "en": "Riii...!",
+   "en": "Ри-и!..",
    "refs": [
     {
      "line": 12,
@@ -1934,7 +1933,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Riii...!"
   },
   {
    "id": 13,
@@ -1943,7 +1942,7 @@
    "speakers": [
     166
    ],
-   "en": "Shauuu...!",
+   "en": "Ссс-у-у!..",
    "refs": [
     {
      "line": 13,
@@ -2074,7 +2073,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Shauuu...!"
   },
   {
    "id": 14,
@@ -2083,7 +2082,7 @@
    "speakers": [
     166
    ],
-   "en": "Kaiii...!",
+   "en": "Каи-и-и!..",
    "refs": [
     {
      "line": 14,
@@ -2106,7 +2105,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kaiii...!"
   },
   {
    "id": 15,
@@ -2115,7 +2114,7 @@
    "speakers": [
     166
    ],
-   "en": "Tsuiii...!",
+   "en": "Цуи-и-и!..",
    "refs": [
     {
      "line": 15,
@@ -2138,7 +2137,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Tsuiii...!"
   },
   {
    "id": 16,
@@ -2147,7 +2146,7 @@
    "speakers": [
     166
    ],
-   "en": "Davah!",
+   "en": "Дава!",
    "refs": [
     {
      "line": 16,
@@ -2170,7 +2169,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Davah!"
   },
   {
    "id": 17,
@@ -2179,7 +2178,7 @@
    "speakers": [
     166
    ],
-   "en": "Seeeh!",
+   "en": "Сэ-э!",
    "refs": [
     {
      "line": 17,
@@ -2202,7 +2201,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Seeeh!"
   },
   {
    "id": 18,
@@ -2211,7 +2210,7 @@
    "speakers": [
     166
    ],
-   "en": "Dureh!",
+   "en": "Дурэ!",
    "refs": [
     {
      "line": 18,
@@ -2234,7 +2233,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Dureh!"
   },
   {
    "id": 19,
@@ -2243,7 +2242,7 @@
    "speakers": [
     166
    ],
-   "en": "Houfuh!",
+   "en": "Хоуфу!",
    "refs": [
     {
      "line": 19,
@@ -2266,7 +2265,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Houfuh!"
   },
   {
    "id": 20,
@@ -2275,7 +2274,7 @@
    "speakers": [
     166
    ],
-   "en": "Dudoh!",
+   "en": "Дудо!",
    "refs": [
     {
      "line": 20,
@@ -2298,7 +2297,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Dudoh!"
   },
   {
    "id": 21,
@@ -2307,7 +2306,7 @@
    "speakers": [
     166
    ],
-   "en": "Hoooooo...!!",
+   "en": "Хоооо!..",
    "refs": [
     {
      "line": 21,
@@ -2330,7 +2329,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hoooooo...!!"
   },
   {
    "id": 22,
@@ -2339,7 +2338,7 @@
    "speakers": [
     166
    ],
-   "en": "Fuaaaaa...!!",
+   "en": "Фааааа!..",
    "refs": [
     {
      "line": 22,
@@ -2362,7 +2361,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Fuaaaaa...!!"
   },
   {
    "id": 23,
@@ -2371,7 +2370,7 @@
    "speakers": [
     166
    ],
-   "en": "Gugyaaahn!",
+   "en": "Гьяаан!",
    "refs": [
     {
      "line": 23,
@@ -2394,7 +2393,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Gugyaaahn!"
   },
   {
    "id": 24,
@@ -2403,7 +2402,7 @@
    "speakers": [
     166
    ],
-   "en": "Gufuh! Fuuh!",
+   "en": "Гуфу! Фу!",
    "refs": [
     {
      "line": 24,
@@ -2426,7 +2425,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Gufuh! Fuuh!"
   },
   {
    "id": 25,
@@ -2435,7 +2434,7 @@
    "speakers": [
     166
    ],
-   "en": "Kogoooo!",
+   "en": "Когоооо!",
    "refs": [
     {
      "line": 25,
@@ -2458,7 +2457,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kogoooo!"
   },
   {
    "id": 26,
@@ -2467,7 +2466,7 @@
    "speakers": [
     166
    ],
-   "en": "Gaaaah!",
+   "en": "Гаааа!",
    "refs": [
     {
      "line": 26,
@@ -2490,7 +2489,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Gaaaah!"
   },
   {
    "id": 27,
@@ -2499,7 +2498,7 @@
    "speakers": [
     166
    ],
-   "en": "Shuguuuu!",
+   "en": "Шугууу!",
    "refs": [
     {
      "line": 27,
@@ -2522,7 +2521,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Shuguuuu!"
   },
   {
    "id": 28,
@@ -2531,7 +2530,7 @@
    "speakers": [
     166
    ],
-   "en": "Gugah! Gaaah!",
+   "en": "Гга! Гаааа!",
    "refs": [
     {
      "line": 28,
@@ -2554,7 +2553,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Gugah! Gaaah!"
   },
   {
    "id": 29,
@@ -2563,7 +2562,7 @@
    "speakers": [
     166
    ],
-   "en": "Gyauh!",
+   "en": "Гьяу!",
    "refs": [
     {
      "line": 29,
@@ -2586,7 +2585,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Gyauh!"
   },
   {
    "id": 30,
@@ -2595,7 +2594,7 @@
    "speakers": [
     166
    ],
-   "en": "Kuhaaah!",
+   "en": "Кхаааа!",
    "refs": [
     {
      "line": 30,
@@ -2618,7 +2617,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kuhaaah!"
   },
   {
    "id": 31,
@@ -2627,7 +2626,7 @@
    "speakers": [
     166
    ],
-   "en": "Kueeh!",
+   "en": "Кээ!",
    "refs": [
     {
      "line": 31,
@@ -2650,7 +2649,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kueeh!"
   },
   {
    "id": 32,
@@ -2659,7 +2658,7 @@
    "speakers": [
     166
    ],
-   "en": "Gohaah!",
+   "en": "Гоха!",
    "refs": [
     {
      "line": 32,
@@ -2682,7 +2681,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Gohaah!"
   },
   {
    "id": 33,
@@ -2691,7 +2690,7 @@
    "speakers": [
     166
    ],
-   "en": "Guh, gugu...!",
+   "en": "Гх, ггг!..",
    "refs": [
     {
      "line": 33,
@@ -2714,7 +2713,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Guh, gugu...!"
   },
   {
    "id": 34,
@@ -2723,7 +2722,7 @@
    "speakers": [
     166
    ],
-   "en": "Jaaaah!",
+   "en": "Джааа!",
    "refs": [
     {
      "line": 34,
@@ -2746,7 +2745,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Jaaaah!"
   },
   {
    "id": 35,
@@ -2755,7 +2754,7 @@
    "speakers": [
     166
    ],
-   "en": "Tuu?",
+   "en": "Ту-у?",
    "refs": [
     {
      "line": 36,
@@ -2778,7 +2777,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Tuu?"
   },
   {
    "id": 36,
@@ -2787,7 +2786,7 @@
    "speakers": [
     166
    ],
-   "en": "Tah, taa...",
+   "en": "Ка... ра-а...",
    "refs": [
     {
      "line": 37,
@@ -2810,7 +2809,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Tah, taa..."
   },
   {
    "id": 37,
@@ -2819,7 +2818,7 @@
    "speakers": [
     166
    ],
-   "en": "Kou, mu...",
+   "en": "Ко-у, м...",
    "refs": [
     {
      "line": 38,
@@ -2842,7 +2841,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kou, mu..."
   },
   {
    "id": 38,
@@ -2851,7 +2850,7 @@
    "speakers": [
     166
    ],
-   "en": "Jakuuu...",
+   "en": "Джаку-у...",
    "refs": [
     {
      "line": 39,
@@ -2874,7 +2873,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Jakuuu..."
   },
   {
    "id": 39,
@@ -2883,7 +2882,7 @@
    "speakers": [
     166
    ],
-   "en": "Kufuh, fuh",
+   "en": "Кху, фу",
    "refs": [
     {
      "line": 40,
@@ -2906,7 +2905,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kufuh, fuh"
   },
   {
    "id": 40,
@@ -2915,7 +2914,7 @@
    "speakers": [
     166
    ],
-   "en": "Kahaa...",
+   "en": "Каха-а...",
    "refs": [
     {
      "line": 41,
@@ -2938,7 +2937,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kahaa..."
   },
   {
    "id": 41,
@@ -2947,7 +2946,7 @@
    "speakers": [
     166
    ],
-   "en": "Fuuuuu",
+   "en": "Фууу",
    "refs": [
     {
      "line": 43,
@@ -3042,7 +3041,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Fuuuuu"
   },
   {
    "id": 42,
@@ -3051,7 +3050,7 @@
    "speakers": [
     166
    ],
-   "en": "Kihii...",
+   "en": "Кихи-и...",
    "refs": [
     {
      "line": 44,
@@ -3146,7 +3145,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kihii..."
   },
   {
    "id": 43,
@@ -3155,7 +3154,7 @@
    "speakers": [
     166
    ],
-   "en": "Kasou...",
+   "en": "Касо-у...",
    "refs": [
     {
      "line": 45,
@@ -3250,7 +3249,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kasou..."
   },
   {
    "id": 44,
@@ -3259,7 +3258,7 @@
    "speakers": [
     166
    ],
-   "en": "Tiii...",
+   "en": "Ти-и...",
    "refs": [
     {
      "line": 46,
@@ -3354,7 +3353,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Tiii..."
   },
   {
    "id": 45,
@@ -3363,7 +3362,7 @@
    "speakers": [
     166
    ],
-   "en": "Fah!",
+   "en": "Фа!",
    "refs": [
     {
      "line": 151,
@@ -3440,7 +3439,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Fah!"
   },
   {
    "id": 46,
@@ -3449,7 +3448,7 @@
    "speakers": [
     166
    ],
-   "en": "Baah!",
+   "en": "Ба!",
    "refs": [
     {
      "line": 152,
@@ -3526,7 +3525,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Baah!"
   },
   {
    "id": 47,
@@ -3535,7 +3534,7 @@
    "speakers": [
     166
    ],
-   "en": "Kaaah!",
+   "en": "Каа!",
    "refs": [
     {
      "line": 153,
@@ -3612,7 +3611,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kaaah!"
   },
   {
    "id": 48,
@@ -3621,7 +3620,7 @@
    "speakers": [
     166
    ],
-   "en": "Doh!",
+   "en": "До!",
    "refs": [
     {
      "line": 154,
@@ -3698,7 +3697,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Doh!"
   },
   {
    "id": 49,
@@ -3707,7 +3706,7 @@
    "speakers": [
     166
    ],
-   "en": "Gauh!",
+   "en": "Гау!",
    "refs": [
     {
      "line": 155,
@@ -3766,7 +3765,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Gauh!"
   },
   {
    "id": 50,
@@ -3775,7 +3774,7 @@
    "speakers": [
     166
    ],
-   "en": "Koooooo!",
+   "en": "Коооо!",
    "refs": [
     {
      "line": 170,
@@ -3798,7 +3797,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Koooooo!"
   },
   {
    "id": 51,
@@ -3807,7 +3806,7 @@
    "speakers": [
     166
    ],
-   "en": "Kaaaaaa!",
+   "en": "Кааааа!",
    "refs": [
     {
      "line": 171,
@@ -3830,7 +3829,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kaaaaaa!"
   },
   {
    "id": 52,
@@ -3839,7 +3838,7 @@
    "speakers": [
     166
    ],
-   "en": "Hoooooo!",
+   "en": "Хоооо!",
    "refs": [
     {
      "line": 172,
@@ -3862,7 +3861,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hoooooo!"
   },
   {
    "id": 53,
@@ -3871,7 +3870,7 @@
    "speakers": [
     166
    ],
-   "en": "Biooooo!",
+   "en": "Биоооо!",
    "refs": [
     {
      "line": 173,
@@ -3894,7 +3893,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Biooooo!"
   },
   {
    "id": 54,
@@ -3903,7 +3902,7 @@
    "speakers": [
     166
    ],
-   "en": "Baaaaaa!",
+   "en": "Баааа!",
    "refs": [
     {
      "line": 174,
@@ -3926,7 +3925,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Baaaaaa!"
   }
  ]
 }

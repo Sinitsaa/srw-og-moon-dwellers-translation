@@ -31,7 +31,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image, ImageDraw, ImageFont  # noqa: E402
 from texture_text import load_dds, save_dds  # noqa: E402
 
-FONT_DIR = r"C:\Windows\Fonts"
+FONT_DIR = os.environ.get("SRW_FONT_DIR") or next((d for d in (r"C:\Windows\Fonts", os.path.expanduser("~/mnt/Fonts")) if os.path.isdir(d)), r"C:\Windows\Fonts")
 COLOURS = {"": (255, 255, 255), "o": (255, 128, 0), "r": (255, 0, 0), "b": (0, 106, 255),
            "g": (0, 255, 0), "y": (255, 204, 0)}
 OUTLINE = (12, 14, 24)

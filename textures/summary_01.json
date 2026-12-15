@@ -23,58 +23,58 @@
   {
    "x": 5,
    "y": 6,
-   "text": "● Meet the condition set for each stage to earn +1 {o|SR Point}. Check the conditions with the {o|\"Objectives\"} general command.",
+   "text": "● За выполнение особого условия этапа дают +1 {o|очко SR}. Условия видны в общей команде {o|«Цели операции»}.",
    "h": 50
   },
   {
    "x": 5,
    "y": 66,
-   "text": "● Earning an SR Point gives +10 PP to every allied pilot on the map."
+   "text": "● Каждое очко SR даёт +10 PP всем союзным пилотам на карте."
   },
   {
    "x": 5,
    "y": 104,
-   "text": "● Your SR Point rate sets the next stage's difficulty. There are 2 ranks, {r|HARD} and {b|NORMAL}, and the current one is shown in the general commands.",
+   "text": "● Доля полученных очков SR задаёт сложность следующего этапа. Уровней два — {r|СЛОЖНО} и {b|НОРМАЛЬНО}; текущий виден в общих командах.",
    "w": 760,
    "h": 75
   },
   {
    "x": 28,
    "y": 182,
-   "text": "{R|HARD} (80% or more)"
+   "text": "{R|СЛОЖНО} (80% и выше)"
   },
   {
    "x": 28,
    "y": 207,
-   "text": "• More enemies than on NORMAL, and stronger enemies may appear.",
+   "text": "• Врагов больше, чем на НОРМАЛЬНО, могут появиться враги сильнее.",
    "w": 740
   },
   {
    "x": 28,
    "y": 230,
-   "text": "• Enemy machines and weapons get +3 upgrade levels.",
+   "text": "• Машины и оружие врагов улучшены на 3 ступени больше.",
    "w": 740
   },
   {
    "x": 28,
    "y": 255,
-   "text": "{B|NORMAL} (under 80%)"
+   "text": "{B|НОРМАЛЬНО} (ниже 80%)"
   },
   {
    "x": 28,
    "y": 280,
-   "text": "• Battles pay 1.2x the funds of HARD.",
+   "text": "• За бои дают в 1,2 раза больше денег, чем на СЛОЖНО.",
    "w": 740
   },
   {
    "x": 45,
    "y": 311,
-   "text": "{y|Beginner's Mode}"
+   "text": "{y|Режим новичка}"
   },
   {
    "x": 45,
    "y": 341,
-   "text": "Choose {o|\"Beginner's Mode\"} when you start the game to fix the difficulty at {b|NORMAL}. You also get an extra 20000 funds whenever you earn an SR Point.",
+   "text": "Если в начале игры выбрать {o|«Режим новичка»}, сложность всегда будет {b|НОРМАЛЬНО}, а за каждое очко SR дополнительно дают 20 000 денег.",
    "h": 50
   }
  ]

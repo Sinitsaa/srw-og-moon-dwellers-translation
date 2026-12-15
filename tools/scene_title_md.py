@@ -156,7 +156,7 @@ def render(orig_dir, out_dir, json_path, font_path=FONT):
                 skipped.append((rel, "stage %d has no English title" % sid))
                 continue
         else:
-            text = "Final Stage" if sid == 999 else "Stage %d" % sid
+            text = "Финальный этап" if sid == 999 else "Этап %d" % sid
         strip, size = build_strip(kind, text, font_path, seed=sid * 7 + (kind == "sn"), size=im.size)
         dst = os.path.join(out_dir, rel)
         os.makedirs(os.path.dirname(dst), exist_ok=True)

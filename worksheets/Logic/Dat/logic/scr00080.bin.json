@@ -537,34 +537,34 @@
   {
    "id": 4,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 5,
    "pool": "B",
-   "en": "<W=63>　</W>Skull Knight retreats at #0 HP or less.",
+   "en": "<W=63>　</W>Рыцарь-череп отступит при HP #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "<W=63>　</W>Skull Knight retreats at #0 HP or less."
   },
   {
    "id": 6,
    "pool": "B",
-   "en": "1. Hiryu Custom sunk.",
+   "en": "1. Потеря «Хирю Кай».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hiryu Custom sunk."
   },
   {
    "id": 7,
    "pool": "B",
-   "en": "- Destroy all enemies but Skull Knight in #1 turns.",
+   "en": "- К концу хода #1 сбить всех, кроме Рыцаря-черепа.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Destroy all enemies but Skull Knight in #1 turns."
   },
   {
    "id": 8,
@@ -611,18 +611,18 @@
   {
    "id": 14,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 15,
    "pool": "B",
-   "en": "- Destroy all enemies in #1 turns.",
+   "en": "- К концу хода #1 сбить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Destroy all enemies in #1 turns."
   },
   {
    "id": 16,
@@ -655,18 +655,18 @@
   {
    "id": 20,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 21,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

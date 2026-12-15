@@ -181,8 +181,7 @@
     }
    ],
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 1,
@@ -191,7 +190,7 @@
    "speakers": [
     128
    ],
-   "en": "I am Crystal Dragoon.",
+   "en": "Моё имя... Кристальный Драгун.",
    "refs": [
     {
      "line": 1,
@@ -214,7 +213,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I am Crystal Dragoon."
   },
   {
    "id": 2,
@@ -223,7 +222,7 @@
    "speakers": [
     128
    ],
-   "en": "I shall show no mercy.",
+   "en": "Пощады... не будет.",
    "refs": [
     {
      "line": 2,
@@ -300,7 +299,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall show no mercy."
   },
   {
    "id": 3,
@@ -309,7 +308,7 @@
    "speakers": [
     128
    ],
-   "en": "I shall show you my power.",
+   "en": "Я покажу... свою силу.",
    "refs": [
     {
      "line": 3,
@@ -386,7 +385,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall show you my power."
   },
   {
    "id": 4,
@@ -395,7 +394,7 @@
    "speakers": [
     128
    ],
-   "en": "I shall be your opponent.",
+   "en": "Я... буду твоим противником.",
    "refs": [
     {
      "line": 4,
@@ -436,7 +435,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall be your opponent."
   },
   {
    "id": 5,
@@ -445,7 +444,7 @@
    "speakers": [
     128
    ],
-   "en": "Let us begin.",
+   "en": "Начнём.",
    "refs": [
     {
      "line": 5,
@@ -486,7 +485,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Let us begin."
   },
   {
    "id": 6,
@@ -495,7 +494,7 @@
    "speakers": [
     128
    ],
-   "en": "Take this.",
+   "en": "Получай.",
    "refs": [
     {
      "line": 6,
@@ -536,7 +535,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Take this."
   },
   {
    "id": 7,
@@ -545,7 +544,7 @@
    "speakers": [
     128
    ],
-   "en": "Wherever you flee, it is futile.",
+   "en": "Куда бы ты ни бежал... бесполезно.",
    "refs": [
     {
      "line": 7,
@@ -568,7 +567,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Wherever you flee, it is futile."
   },
   {
    "id": 8,
@@ -577,7 +576,7 @@
    "speakers": [
     128
    ],
-   "en": "Receive this.",
+   "en": "Прими.",
    "refs": [
     {
      "line": 8,
@@ -636,7 +635,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Receive this."
   },
   {
    "id": 9,
@@ -645,7 +644,7 @@
    "speakers": [
     128
    ],
-   "en": "Shatter.",
+   "en": "Разлетись.",
    "refs": [
     {
      "line": 9,
@@ -686,7 +685,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Shatter."
   },
   {
    "id": 10,
@@ -695,7 +694,7 @@
    "speakers": [
     128
    ],
-   "en": "Rot away.",
+   "en": "Сгний.",
    "refs": [
     {
      "line": 10,
@@ -718,7 +717,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Rot away."
   },
   {
    "id": 11,
@@ -727,7 +726,7 @@
    "speakers": [
     128
    ],
-   "en": "I shall tear you apart.",
+   "en": "Разорву.",
    "refs": [
     {
      "line": 11,
@@ -750,7 +749,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall tear you apart."
   },
   {
    "id": 12,
@@ -759,7 +758,7 @@
    "speakers": [
     128
    ],
-   "en": "Do not move.",
+   "en": "Стой... на месте.",
    "refs": [
     {
      "line": 12,
@@ -800,7 +799,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Do not move."
   },
   {
    "id": 13,
@@ -809,7 +808,7 @@
    "speakers": [
     128
    ],
-   "en": "A mass attack.",
+   "en": "Удар массой.",
    "refs": [
     {
      "line": 14,
@@ -832,7 +831,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A mass attack."
   },
   {
    "id": 14,
@@ -841,7 +840,7 @@
    "speakers": [
     128
    ],
-   "en": "Do not move, Compatible Kaiser.",
+   "en": "Стой на месте... Компатибл Кайзер.",
    "refs": [
     {
      "line": 15,
@@ -864,7 +863,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Do not move, Compatible Kaiser."
   },
   {
    "id": 15,
@@ -873,7 +872,7 @@
    "speakers": [
     128
    ],
-   "en": "My mortal enemy, Compatible Kaiser.",
+   "en": "Заклятый враг... Компатибл Кайзер.",
    "refs": [
     {
      "line": 16,
@@ -896,7 +895,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "My mortal enemy, Compatible Kaiser."
   },
   {
    "id": 16,
@@ -905,7 +904,7 @@
    "speakers": [
     128
    ],
-   "en": "Roa... You shall be annihilated.",
+   "en": "Роа... исчезни.",
    "refs": [
     {
      "line": 17,
@@ -928,7 +927,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Roa... You shall be annihilated."
   },
   {
    "id": 17,
@@ -937,7 +936,7 @@
    "speakers": [
     128
    ],
-   "en": "It has been a while, Roa.",
+   "en": "Давно... не виделись, Роа.",
    "refs": [
     {
      "line": 18,
@@ -960,7 +959,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It has been a while, Roa."
   },
   {
    "id": 18,
@@ -969,7 +968,7 @@
    "speakers": [
     128
    ],
-   "en": "I shall make sure you never fly again.",
+   "en": "Больше ты... летать не будешь.",
    "refs": [
     {
      "line": 19,
@@ -992,7 +991,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall make sure you never fly again."
   },
   {
    "id": 19,
@@ -1001,7 +1000,7 @@
    "speakers": [
     128
    ],
-   "en": "Regret ever becoming involved with Roa.",
+   "en": "Пожалей... что связался с Роа.",
    "refs": [
     {
      "line": 20,
@@ -1024,7 +1023,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Regret ever becoming involved with Roa."
   },
   {
    "id": 20,
@@ -1033,7 +1032,7 @@
    "speakers": [
     128
    ],
-   "en": "That one's aura...",
+   "en": "Его волны...",
    "refs": [
     {
      "line": 21,
@@ -1056,7 +1055,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That one's aura..."
   },
   {
    "id": 21,
@@ -1065,7 +1064,7 @@
    "speakers": [
     128
    ],
-   "en": "Clad in a dragon or not, it is futile.",
+   "en": "Облачись хоть в дракона... бесполезно.",
    "refs": [
     {
      "line": 22,
@@ -1088,7 +1087,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Clad in a dragon or not, it is futile."
   },
   {
    "id": 22,
@@ -1097,7 +1096,7 @@
    "speakers": [
     128
    ],
-   "en": "I shall fight you on your own ground.",
+   "en": "Сразимся... на твоём поле.",
    "refs": [
     {
      "line": 23,
@@ -1120,7 +1119,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall fight you on your own ground."
   },
   {
    "id": 23,
@@ -1129,7 +1128,7 @@
    "speakers": [
     128
    ],
-   "en": "Worthless dragon...",
+   "en": "Никчёмный дракон...",
    "refs": [
     {
      "line": 24,
@@ -1152,7 +1151,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Worthless dragon..."
   },
   {
    "id": 24,
@@ -1161,7 +1160,7 @@
    "speakers": [
     128
    ],
-   "en": "An azure dragon is no match for me.",
+   "en": "Какой-то лазурный дракон... мне не противник.",
    "refs": [
     {
      "line": 25,
@@ -1184,7 +1183,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "An azure dragon is no match for me."
   },
   {
    "id": 25,
@@ -1193,7 +1192,7 @@
    "speakers": [
     128
    ],
-   "en": "The day has come to cast away your royal name.",
+   "en": "Пришёл день... отречься от имени короля.",
    "refs": [
     {
      "line": 26,
@@ -1216,7 +1215,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The day has come to cast away your royal name."
   },
   {
    "id": 26,
@@ -1225,7 +1224,7 @@
    "speakers": [
     128
    ],
-   "en": "Wings or no, you cannot escape me.",
+   "en": "Пусть у тебя крылья... от меня не уйти.",
    "refs": [
     {
      "line": 27,
@@ -1302,7 +1301,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Wings or no, you cannot escape me."
   },
   {
    "id": 27,
@@ -1311,7 +1310,7 @@
    "speakers": [
     128
    ],
-   "en": "You have made a foolish choice.",
+   "en": "Ты сделал... глупый выбор.",
    "refs": [
     {
      "line": 32,
@@ -1334,7 +1333,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You have made a foolish choice."
   },
   {
    "id": 28,
@@ -1343,7 +1342,7 @@
    "speakers": [
     128
    ],
-   "en": "That was careless.",
+   "en": "Неосторожно.",
    "refs": [
     {
      "line": 33,
@@ -1366,7 +1365,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That was careless."
   },
   {
    "id": 29,
@@ -1375,7 +1374,7 @@
    "speakers": [
     128
    ],
-   "en": "You have been lured out.",
+   "en": "Тебя... выманили.",
    "refs": [
     {
      "line": 34,
@@ -1398,7 +1397,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You have been lured out."
   },
   {
    "id": 30,
@@ -1407,7 +1406,7 @@
    "speakers": [
     128
    ],
-   "en": "Now it is my turn.",
+   "en": "Теперь... мой ход.",
    "refs": [
     {
      "line": 35,
@@ -1430,7 +1429,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Now it is my turn."
   },
   {
    "id": 31,
@@ -1439,7 +1438,7 @@
    "speakers": [
     128
    ],
-   "en": "...It is time.",
+   "en": "...Пора.",
    "refs": [
     {
      "line": 36,
@@ -1462,7 +1461,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...It is time."
   },
   {
    "id": 32,
@@ -1471,7 +1470,7 @@
    "speakers": [
     128
    ],
-   "en": "I shall withdraw.",
+   "en": "Отступлю.",
    "refs": [
     {
      "line": 37,
@@ -1494,7 +1493,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall withdraw."
   },
   {
    "id": 33,
@@ -1503,7 +1502,7 @@
    "speakers": [
     128
    ],
-   "en": "We shall meet again.",
+   "en": "Ещё... увидимся.",
    "refs": [
     {
      "line": 38,
@@ -1526,7 +1525,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We shall meet again."
   },
   {
    "id": 34,
@@ -1535,7 +1534,7 @@
    "speakers": [
     128
    ],
-   "en": "Shattering...! I am shatteriiing!!",
+   "en": "Раскалываюсь!.. Раскалываюсь!",
    "refs": [
     {
      "line": 39,
@@ -1558,7 +1557,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Shattering...! I am shatteriiing!!"
   },
   {
    "id": 35,
@@ -1567,7 +1566,7 @@
    "speakers": [
     128
    ],
-   "en": "Stronger than I expected.",
+   "en": "Сильнее... чем я думал.",
    "refs": [
     {
      "line": 40,
@@ -1590,7 +1589,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Stronger than I expected."
   },
   {
    "id": 36,
@@ -1599,7 +1598,7 @@
    "speakers": [
     128
    ],
-   "en": "Ngh...! My body...!",
+   "en": "Нх!.. Моё тело!..",
    "refs": [
     {
      "line": 41,
@@ -1622,7 +1621,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh...! My body...!"
   },
   {
    "id": 37,
@@ -1631,7 +1630,7 @@
    "speakers": [
     128
    ],
-   "en": "My duty is not yet done...!",
+   "en": "Моя роль... ещё не окончена!..",
    "refs": [
     {
      "line": 42,
@@ -1654,7 +1653,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "My duty is not yet done...!"
   },
   {
    "id": 38,
@@ -1663,7 +1662,7 @@
    "speakers": [
     128
    ],
-   "en": "Hm... Am I being pushed back?",
+   "en": "Хм... меня теснят.",
    "refs": [
     {
      "line": 43,
@@ -1686,7 +1685,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Hm... Am I being pushed back?"
   },
   {
    "id": 39,
@@ -1695,7 +1694,7 @@
    "speakers": [
     128
    ],
-   "en": "Oh... To inflict such wounds on me...!",
+   "en": "Хо... нанести мне такие раны!..",
    "refs": [
     {
      "line": 44,
@@ -1718,7 +1717,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Oh... To inflict such wounds on me...!"
   },
   {
    "id": 40,
@@ -1727,7 +1726,7 @@
    "speakers": [
     128
    ],
-   "en": "Accursed Compatible Kaiser...",
+   "en": "Проклятый... Компатибл Кайзер...",
    "refs": [
     {
      "line": 45,
@@ -1750,7 +1749,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Accursed Compatible Kaiser..."
   },
   {
    "id": 41,
@@ -1759,7 +1758,7 @@
    "speakers": [
     128
    ],
-   "en": "Roa... I shall not forgive you.",
+   "en": "Роа... не прощу.",
    "refs": [
     {
      "line": 46,
@@ -1782,7 +1781,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Roa... I shall not forgive you."
   },
   {
    "id": 42,
@@ -1791,7 +1790,7 @@
    "speakers": [
     128
    ],
-   "en": "Could Emmy be lending you power...?",
+   "en": "Неужели Эми... даёт ему силу?..",
    "refs": [
     {
      "line": 47,
@@ -1814,7 +1813,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Could Emmy be lending you power...?"
   },
   {
    "id": 43,
@@ -1823,7 +1822,7 @@
    "speakers": [
     128
    ],
-   "en": "That which lies hidden in that body...",
+   "en": "Что таится... в этом теле...",
    "refs": [
     {
      "line": 48,
@@ -1846,7 +1845,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That which lies hidden in that body..."
   },
   {
    "id": 44,
@@ -1855,7 +1854,7 @@
    "speakers": [
     128
    ],
-   "en": "That power... must not be underestimated.",
+   "en": "Эта сила... опасна.",
    "refs": [
     {
      "line": 49,
@@ -1878,7 +1877,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That power... must not be underestimated."
   },
   {
    "id": 45,
@@ -1887,7 +1886,7 @@
    "speakers": [
     128
    ],
-   "en": "So this is the fusion of dragon and tiger...!",
+   "en": "Вот оно... слияние дракона и тигра!..",
    "refs": [
     {
      "line": 50,
@@ -1928,7 +1927,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "So this is the fusion of dragon and tiger...!"
   },
   {
    "id": 46,
@@ -1937,7 +1936,7 @@
    "speakers": [
     128
    ],
-   "en": "To overwhelm even me...!/　I must admit, impressive...!",
+   "en": "Даже меня... подавить!../　Надо признать... достойно!..",
    "refs": [
     {
      "line": 52,
@@ -1960,7 +1959,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "To overwhelm even me...!/　I must admit, impressive...!"
   },
   {
    "id": 47,
@@ -1969,7 +1968,7 @@
    "speakers": [
     128
    ],
-   "en": "That will not shatter my body.",
+   "en": "Этим... моё тело не расколоть.",
    "refs": [
     {
      "line": 53,
@@ -1992,7 +1991,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That will not shatter my body."
   },
   {
    "id": 48,
@@ -2001,7 +2000,7 @@
    "speakers": [
     128
    ],
-   "en": "Interesting.",
+   "en": "Любопытно.",
    "refs": [
     {
      "line": 54,
@@ -2024,7 +2023,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Interesting."
   },
   {
    "id": 49,
@@ -2033,7 +2032,7 @@
    "speakers": [
     128
    ],
-   "en": "Do not think this will win you the fight.",
+   "en": "Не думай... что победишь этим.",
    "refs": [
     {
      "line": 55,
@@ -2056,7 +2055,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Do not think this will win you the fight."
   },
   {
    "id": 50,
@@ -2065,7 +2064,7 @@
    "speakers": [
     128
    ],
-   "en": "Hold nothing back.",
+   "en": "Не сдерживайся.",
    "refs": [
     {
      "line": 56,
@@ -2088,7 +2087,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Hold nothing back."
   },
   {
    "id": 51,
@@ -2097,7 +2096,7 @@
    "speakers": [
     128
    ],
-   "en": "How feeble.",
+   "en": "Слабо.",
    "refs": [
     {
      "line": 57,
@@ -2120,7 +2119,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "How feeble."
   },
   {
    "id": 52,
@@ -2129,7 +2128,7 @@
    "speakers": [
     128
    ],
-   "en": "Is that all, Compatible Kaiser?",
+   "en": "И это всё... Компатибл Кайзер?",
    "refs": [
     {
      "line": 58,
@@ -2152,7 +2151,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Is that all, Compatible Kaiser?"
   },
   {
    "id": 53,
@@ -2161,7 +2160,7 @@
    "speakers": [
     128
    ],
-   "en": "Your power has grown somewhat.",
+   "en": "Сила... немного выросла.",
    "refs": [
     {
      "line": 59,
@@ -2184,7 +2183,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your power has grown somewhat."
   },
   {
    "id": 54,
@@ -2193,7 +2192,7 @@
    "speakers": [
     128
    ],
-   "en": "That power...",
+   "en": "Эта сила...",
    "refs": [
     {
      "line": 60,
@@ -2216,7 +2215,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That power..."
   },
   {
    "id": 55,
@@ -2225,7 +2224,7 @@
    "speakers": [
     128
    ],
-   "en": "I shall strip that dragon from you...!",
+   "en": "Я сорву... с тебя этого дракона!..",
    "refs": [
     {
      "line": 61,
@@ -2248,7 +2247,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall strip that dragon from you...!"
   },
   {
    "id": 56,
@@ -2257,7 +2256,7 @@
    "speakers": [
     128
    ],
-   "en": "You, a Dragon King... I do not accept it.",
+   "en": "Ты — король-дракон?.. Не признаю.",
    "refs": [
     {
      "line": 62,
@@ -2280,7 +2279,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You, a Dragon King... I do not accept it."
   },
   {
    "id": 57,
@@ -2289,7 +2288,7 @@
    "speakers": [
     128
    ],
-   "en": "What of it?",
+   "en": "И что с того.",
    "refs": [
     {
      "line": 64,
@@ -2312,7 +2311,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What of it?"
   },
   {
    "id": 58,
@@ -2321,7 +2320,7 @@
    "speakers": [
     128
    ],
-   "en": "Laughable.",
+   "en": "Смешно.",
    "refs": [
     {
      "line": 65,
@@ -2344,7 +2343,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Laughable."
   },
   {
    "id": 59,
@@ -2353,7 +2352,7 @@
    "speakers": [
     128
    ],
-   "en": "A worthless attack.",
+   "en": "Пустая атака.",
    "refs": [
     {
      "line": 66,
@@ -2376,7 +2375,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A worthless attack."
   },
   {
    "id": 60,
@@ -2385,7 +2384,7 @@
    "speakers": [
     128
    ],
-   "en": "You cannot pierce my body.",
+   "en": "Моё тело... не пробить.",
    "refs": [
     {
      "line": 67,
@@ -2408,7 +2407,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You cannot pierce my body."
   },
   {
    "id": 61,
@@ -2417,7 +2416,7 @@
    "speakers": [
     128
    ],
-   "en": "Do you understand the gap in our power?",
+   "en": "Понял... разницу в силе?",
    "refs": [
     {
      "line": 68,
@@ -2440,7 +2439,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Do you understand the gap in our power?"
   },
   {
    "id": 62,
@@ -2449,7 +2448,7 @@
    "speakers": [
     128
    ],
-   "en": "Resistance is futile, Roa.",
+   "en": "Сопротивление... бесполезно, Роа.",
    "refs": [
     {
      "line": 69,
@@ -2472,7 +2471,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Resistance is futile, Roa."
   },
   {
    "id": 63,
@@ -2481,7 +2480,7 @@
    "speakers": [
     128
    ],
-   "en": "Compatible Kaiser... Not what you once were.",
+   "en": "Компатибл Кайзер... уже не тот.",
    "refs": [
     {
      "line": 70,
@@ -2504,7 +2503,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Compatible Kaiser... Not what you once were."
   },
   {
    "id": 64,
@@ -2513,7 +2512,7 @@
    "speakers": [
     128
    ],
-   "en": "That aura... Was it my imagination?",
+   "en": "Эти волны... показалось?",
    "refs": [
     {
      "line": 71,
@@ -2536,7 +2535,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That aura... Was it my imagination?"
   },
   {
    "id": 65,
@@ -2545,7 +2544,7 @@
    "speakers": [
     128
    ],
-   "en": "It is similar...",
+   "en": "Похож...",
    "refs": [
     {
      "line": 72,
@@ -2568,7 +2567,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It is similar..."
   },
   {
    "id": 66,
@@ -2577,7 +2576,7 @@
    "speakers": [
     128
    ],
-   "en": "And you call yourself a Dragon King?",
+   "en": "И это... король-дракон?",
    "refs": [
     {
      "line": 73,
@@ -2600,7 +2599,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "And you call yourself a Dragon King?"
   },
   {
    "id": 67,
@@ -2609,7 +2608,7 @@
    "speakers": [
     128
    ],
-   "en": "I shall not allow it.",
+   "en": "Не позволю.",
    "refs": [
     {
      "line": 75,
@@ -2632,7 +2631,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall not allow it."
   },
   {
    "id": 68,
@@ -2641,7 +2640,7 @@
    "speakers": [
     128
    ],
-   "en": "Futile, Compatible Kaiser.",
+   "en": "Бесполезно... Компатибл Кайзер.",
    "refs": [
     {
      "line": 76,
@@ -2664,7 +2663,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Futile, Compatible Kaiser."
   },
   {
    "id": 69,
@@ -2673,7 +2672,7 @@
    "speakers": [
     128
    ],
-   "en": "No need even to read that.",
+   "en": "Даже разгадывать... не нужно.",
    "refs": [
     {
      "line": 77,
@@ -2696,7 +2695,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "No need even to read that."
   },
   {
    "id": 70,
@@ -2705,7 +2704,7 @@
    "speakers": [
     128
    ],
-   "en": "Pathetic.",
+   "en": "Жалкое зрелище.",
    "refs": [
     {
      "line": 78,
@@ -2746,7 +2745,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Pathetic."
   },
   {
    "id": 71,
@@ -2755,7 +2754,7 @@
    "speakers": [
     128
    ],
-   "en": "Dragon of steel? Hardly.",
+   "en": "Какой ещё... стальной дракон.",
    "refs": [
     {
      "line": 79,
@@ -2778,7 +2777,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Dragon of steel? Hardly."
   },
   {
    "id": 72,
@@ -2787,7 +2786,7 @@
    "speakers": [
     128
    ],
-   "en": "Not with so incompetent a pilot.",
+   "en": "Раз пилот... бездарен.",
    "refs": [
     {
      "line": 80,
@@ -2810,7 +2809,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Not with so incompetent a pilot."
   },
   {
    "id": 73,
@@ -2819,7 +2818,7 @@
    "speakers": [
     128
    ],
-   "en": "Futile.",
+   "en": "Бесполезно.",
    "refs": [
     {
      "line": 82,
@@ -2860,7 +2859,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Futile."
   },
   {
    "id": 74,
@@ -2869,7 +2868,7 @@
    "speakers": [
     128
    ],
-   "en": "No matter how many times, the result is the same.",
+   "en": "Сколько ни пытайся... итог один.",
    "refs": [
     {
      "line": 83,
@@ -2892,7 +2891,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "No matter how many times, the result is the same."
   },
   {
    "id": 75,
@@ -2901,7 +2900,7 @@
    "speakers": [
     128
    ],
-   "en": "Ineffective.",
+   "en": "Не действует.",
    "refs": [
     {
      "line": 84,
@@ -2924,7 +2923,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ineffective."
   },
   {
    "id": 76,
@@ -2933,7 +2932,7 @@
    "speakers": [
     128
    ],
-   "en": "That trick will not work.",
+   "en": "Этот приём... не пройдёт.",
    "refs": [
     {
      "line": 86,
@@ -2956,7 +2955,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That trick will not work."
   },
   {
    "id": 77,
@@ -2965,7 +2964,7 @@
    "speakers": [
     128
    ],
-   "en": "Did I take too long?",
+   "en": "Слишком... затянул.",
    "refs": [
     {
      "line": 90,
@@ -2988,7 +2987,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Did I take too long?"
   },
   {
    "id": 78,
@@ -2997,7 +2996,7 @@
    "speakers": [
     128
    ],
-   "en": "Impudent.",
+   "en": "Наглец.",
    "refs": [
     {
      "line": 92,
@@ -3038,7 +3037,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Impudent."
   },
   {
    "id": 79,
@@ -3047,7 +3046,7 @@
    "speakers": [
     128
    ],
-   "en": "An opening.",
+   "en": "Удачный момент.",
    "refs": [
     {
      "line": 95,
@@ -3070,7 +3069,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "An opening."
   },
   {
    "id": 80,
@@ -3079,7 +3078,7 @@
    "speakers": [
     128
    ],
-   "en": "I shall use this chance.",
+   "en": "Воспользуюсь... случаем.",
    "refs": [
     {
      "line": 96,
@@ -3102,7 +3101,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall use this chance."
   },
   {
    "id": 81,
@@ -3111,7 +3110,7 @@
    "speakers": [
     128
    ],
-   "en": "I shall be your opponent.",
+   "en": "Я... займусь им.",
    "refs": [
     {
      "line": 97,
@@ -3134,7 +3133,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall be your opponent."
   },
   {
    "id": 82,
@@ -3143,7 +3142,7 @@
    "speakers": [
     128
    ],
-   "en": "I shall handle this.",
+   "en": "Беру... на себя.",
    "refs": [
     {
      "line": 98,
@@ -3166,7 +3165,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall handle this."
   },
   {
    "id": 83,
@@ -3175,7 +3174,7 @@
    "speakers": [
     128
    ],
-   "en": "It is not over yet.",
+   "en": "Ещё... не конец.",
    "refs": [
     {
      "line": 105,
@@ -3198,7 +3197,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It is not over yet."
   },
   {
    "id": 84,
@@ -3207,7 +3206,7 @@
    "speakers": [
     128
    ],
-   "en": "Here I come.",
+   "en": "Иду.",
    "refs": [
     {
      "line": 110,
@@ -3266,7 +3265,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Here I come."
   },
   {
    "id": 85,
@@ -3275,7 +3274,7 @@
    "speakers": [
     128
    ],
-   "en": "Not so easily blocked.",
+   "en": "Так легко... не отбиться.",
    "refs": [
     {
      "line": 112,
@@ -3298,7 +3297,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Not so easily blocked."
   },
   {
    "id": 86,
@@ -3307,7 +3306,7 @@
    "speakers": [
     128
    ],
-   "en": "Kaaah!",
+   "en": "Каа!",
    "refs": [
     {
      "line": 113,
@@ -3330,7 +3329,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Kaaah!"
   },
   {
    "id": 87,
@@ -3339,7 +3338,7 @@
    "speakers": [
     128
    ],
-   "en": "Gaaah!",
+   "en": "Гаа!",
    "refs": [
     {
      "line": 114,
@@ -3362,7 +3361,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Gaaah!"
   },
   {
    "id": 88,
@@ -3371,7 +3370,7 @@
    "speakers": [
     128
    ],
-   "en": "Tremble in fear.",
+   "en": "Трепещи.",
    "refs": [
     {
      "line": 116,
@@ -3394,7 +3393,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Tremble in fear."
   },
   {
    "id": 89,
@@ -3403,7 +3402,7 @@
    "speakers": [
     128
    ],
-   "en": "Resign yourself.",
+   "en": "Смирись.",
    "refs": [
     {
      "line": 118,
@@ -3426,7 +3425,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Resign yourself."
   },
   {
    "id": 90,
@@ -3435,7 +3434,7 @@
    "speakers": [
     128
    ],
-   "en": "Your life...",
+   "en": "Твою жизнь...",
    "refs": [
     {
      "line": 119,
@@ -3458,7 +3457,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your life..."
   },
   {
    "id": 91,
@@ -3467,7 +3466,7 @@
    "speakers": [
     128
    ],
-   "en": "I shall carve away.",
+   "en": "Срежу.",
    "refs": [
     {
      "line": 120,
@@ -3490,7 +3489,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall carve away."
   },
   {
    "id": 92,
@@ -3499,7 +3498,7 @@
    "speakers": [
     128
    ],
-   "en": "It is not over yet.",
+   "en": "Ещё... не конец.",
    "refs": [
     {
      "line": 121,
@@ -3522,7 +3521,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It is not over yet."
   },
   {
    "id": 93,
@@ -3531,7 +3530,7 @@
    "speakers": [
     128
    ],
-   "en": "The finishing touch.",
+   "en": "Завершение.",
    "refs": [
     {
      "line": 123,
@@ -3572,7 +3571,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The finishing touch."
   },
   {
    "id": 94,
@@ -3581,7 +3580,7 @@
    "speakers": [
     128
    ],
-   "en": "I shall crush you.",
+   "en": "Сокрушу.",
    "refs": [
     {
      "line": 124,
@@ -3604,7 +3603,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall crush you."
   },
   {
    "id": 95,
@@ -3613,7 +3612,7 @@
    "speakers": [
     128
    ],
-   "en": "Kwaaaaah!",
+   "en": "Кваааа!",
    "refs": [
     {
      "line": 125,
@@ -3636,7 +3635,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Kwaaaaah!"
   },
   {
    "id": 96,
@@ -3645,7 +3644,7 @@
    "speakers": [
     128
    ],
-   "en": "Playtime is over.",
+   "en": "Игры... окончены.",
    "refs": [
     {
      "line": 126,
@@ -3668,7 +3667,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Playtime is over."
   },
   {
    "id": 97,
@@ -3677,7 +3676,7 @@
    "speakers": [
     128
    ],
-   "en": "There is no escape from this storm.",
+   "en": "От этой бури... не спастись.",
    "refs": [
     {
      "line": 127,
@@ -3700,7 +3699,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "There is no escape from this storm."
   },
   {
    "id": 98,
@@ -3709,7 +3708,7 @@
    "speakers": [
     128
    ],
-   "en": "Rage.",
+   "en": "Бушуй.",
    "refs": [
     {
      "line": 128,
@@ -3732,7 +3731,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Rage."
   },
   {
    "id": 99,
@@ -3741,7 +3740,7 @@
    "speakers": [
     128
    ],
-   "en": "O storm of crystal.",
+   "en": "Буря кристаллов.",
    "refs": [
     {
      "line": 129,
@@ -3764,7 +3763,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "O storm of crystal."
   },
   {
    "id": 100,
@@ -3773,7 +3772,7 @@
    "speakers": [
     128
    ],
-   "en": "With this...",
+   "en": "Этим.",
    "refs": [
     {
      "line": 130,
@@ -3796,7 +3795,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "With this..."
   },
   {
    "id": 101,
@@ -3805,7 +3804,7 @@
    "speakers": [
     128
    ],
-   "en": "It ends.",
+   "en": "Добью.",
    "refs": [
     {
      "line": 131,
@@ -3828,7 +3827,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It ends."
   },
   {
    "id": 102,
@@ -3837,7 +3836,7 @@
    "speakers": [
     128
    ],
-   "en": "Quake in terror.",
+   "en": "Трепещи... от страха.",
    "refs": [
     {
      "line": 132,
@@ -3860,7 +3859,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Quake in terror."
   },
   {
    "id": 103,
@@ -3869,7 +3868,7 @@
    "speakers": [
     128
    ],
-   "en": "Hiding is futile.",
+   "en": "Прятаться... бесполезно.",
    "refs": [
     {
      "line": 133,
@@ -3892,7 +3891,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Hiding is futile."
   },
   {
    "id": 104,
@@ -3901,7 +3900,7 @@
    "speakers": [
     128
    ],
-   "en": "I shall sweep you away.",
+   "en": "Смету.",
    "refs": [
     {
      "line": 134,
@@ -3924,7 +3923,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall sweep you away."
   },
   {
    "id": 105,
@@ -3933,7 +3932,7 @@
    "speakers": [
     128
    ],
-   "en": "Found you.",
+   "en": "Нашёл.",
    "refs": [
     {
      "line": 135,
@@ -3956,7 +3955,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Found you."
   },
   {
    "id": 106,
@@ -3965,7 +3964,7 @@
    "speakers": [
     128
    ],
-   "en": "I shall drag you to hell.",
+   "en": "Заберу... в ад.",
    "refs": [
     {
      "line": 136,
@@ -3988,7 +3987,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall drag you to hell."
   },
   {
    "id": 107,
@@ -3997,7 +3996,7 @@
    "speakers": [
     128
    ],
-   "en": "This is...",
+   "en": "Вот...",
    "refs": [
     {
      "line": 138,
@@ -4020,7 +4019,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "This is..."
   },
   {
    "id": 108,
@@ -4029,7 +4028,7 @@
    "speakers": [
     128
    ],
-   "en": "Mars Fire Breath!",
+   "en": "Огненное дыхание Марса!",
    "refs": [
     {
      "line": 139,
@@ -4052,7 +4051,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Mars Fire Breath!"
   }
  ]
 }

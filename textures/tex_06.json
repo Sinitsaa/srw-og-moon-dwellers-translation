@@ -4,7 +4,159 @@
  "note": "Moon Dwellers window sprite sheet (584x384). Only two sprites are Japanese: the dialogue-log title 對話紀錄 and the orange 合体 badge (2nd OG style: COMBINE, orange italic with black outline).",
  "font": "bahnschrift.ttf",
  "labels": [
-  {"box": [116, 81, 188, 100], "jp": "對話紀錄", "en": "Backlog", "fill": [255, 255, 255], "outline": [31, 44, 50], "variation": "Bold"},
-  {"box": [377, 172, 422, 194], "jp": "合体", "en": "COMBINE", "fill": [255, 136, 40], "outline": [0, 0, 0], "italic": true, "variation": "Bold"}
+  {
+   "box": [
+    116,
+    81,
+    188,
+    100
+   ],
+   "jp": "對話紀錄",
+   "en": "Журнал",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    31,
+    44,
+    50
+   ],
+   "variation": "Bold"
+  },
+  {
+   "box": [
+    377,
+    172,
+    422,
+    194
+   ],
+   "jp": "合体",
+   "en": "КОМБО",
+   "fill": [
+    255,
+    136,
+    40
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "italic": true,
+   "variation": "Bold"
+  },
+  {
+   "box": [
+    235,
+    103,
+    416,
+    135
+   ],
+   "jp": "COMMAND (battle prep)",
+   "en": "КОМАНДЫ",
+   "fill": [
+    0,
+    0,
+    0
+   ],
+   "outline": [
+    110,
+    215,
+    225
+   ],
+   "italic": true,
+   "hollow": true,
+   "variation": "Bold",
+   "vpad": 3
+  },
+  {
+   "box": [
+    334,
+    142,
+    416,
+    166
+   ],
+   "jp": "EVENT",
+   "en": "СОБЫТИЕ",
+   "fill": [
+    245,
+    45,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "variation": "Bold"
+  },
+  {
+   "box": [
+    209,
+    179,
+    315,
+    209
+   ],
+   "jp": "1st score.",
+   "en": "1е место",
+   "fill": [
+    0,
+    0,
+    0
+   ],
+   "outline": [
+    110,
+    215,
+    225
+   ],
+   "hollow": true,
+   "variation": "Bold"
+  },
+  {
+   "box": [
+    322,
+    193,
+    356,
+    216
+   ],
+   "jp": "2nd",
+   "en": "2е",
+   "fill": [
+    0,
+    0,
+    0
+   ],
+   "outline": [
+    110,
+    215,
+    225
+   ],
+   "hollow": true,
+   "variation": "Bold"
+  },
+  {
+   "box": [
+    356,
+    193,
+    392,
+    216
+   ],
+   "jp": "3rd",
+   "en": "3е",
+   "fill": [
+    0,
+    0,
+    0
+   ],
+   "outline": [
+    110,
+    215,
+    225
+   ],
+   "hollow": true,
+   "variation": "Bold"
+  }
  ]
 }

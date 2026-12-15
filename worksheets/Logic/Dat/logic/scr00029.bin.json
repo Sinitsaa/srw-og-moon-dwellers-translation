@@ -691,34 +691,34 @@
   {
    "id": 26,
    "pool": "B",
-   "en": "1. Reduce the Raftclans to #0 HP or less.",
+   "en": "1. Снизить HP Рафтклэнса до #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Reduce the Raftclans to #0 HP or less."
   },
   {
    "id": 27,
    "pool": "B",
-   "en": "2. Shoot down #1 or more Ganjar or Donna Lumpy.",
+   "en": "2. Сбить «Ганджар»/«Донна Люмпи»: всего не менее #1.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Shoot down #1 or more Ganjar or Donna Lumpy."
   },
   {
    "id": 28,
    "pool": "B",
-   "en": "1. Ally ship downed.",
+   "en": "1. Сбит наш носитель.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Ally ship downed."
   },
   {
    "id": 29,
    "pool": "B",
-   "en": "- Destroy all Lamaris and Lamaris Kaana within #2 turns.",
+   "en": "- К концу хода #2 уничтожить все Ламарис и Ламарис Каана.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Destroy all Lamaris and Lamaris Kaana within #2 turns."
   },
   {
    "id": 30,
@@ -765,18 +765,18 @@
   {
    "id": 36,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 37,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 38,
@@ -900,18 +900,18 @@
   {
    "id": 55,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 56,
    "pool": "B",
-   "en": "1. Calvina is shot down.",
+   "en": "1. Потеря Кальвины.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Calvina is shot down."
   },
   {
    "id": 57,
@@ -1210,18 +1210,18 @@
   {
    "id": 99,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 100,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

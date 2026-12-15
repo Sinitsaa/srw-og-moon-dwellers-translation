@@ -565,34 +565,34 @@
   {
    "id": 8,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 9,
    "pool": "B",
-   "en": "2. Turn #0 begins.",
+   "en": "2. Начало хода #0.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "2. Turn #0 begins."
   },
   {
    "id": 10,
    "pool": "B",
-   "en": "1. Ally ship downed.",
+   "en": "1. Сбит наш носитель.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Ally ship downed."
   },
   {
    "id": 11,
    "pool": "B",
-   "en": "- Hagane takes no hits.",
+   "en": "- Хагане: без попаданий.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Hagane takes no hits."
   },
   {
    "id": 12,
@@ -639,10 +639,10 @@
   {
    "id": 18,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

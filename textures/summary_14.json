@@ -9,19 +9,19 @@
   {
    "x": 5,
    "y": 6,
-   "text": "● After a Game Over, you replay the stage from the state before it began.",
+   "text": "● После поражения этап переигрывается с состояния до его начала.",
    "h": 50
   },
   {
    "x": 5,
    "y": 70,
-   "text": "● When you replay, you keep the funds and each pilot's PP (Pilot Points), EXP and kill counts earned before the Game Over. This doesn't apply to newly debuting pilots or pilots exclusive to that scenario.",
+   "text": "● При переигрывании сохраняются деньги, а также PP (очки пилота), опыт и число сбитых у каждого пилота, полученные до поражения. Это не касается новых пилотов и пилотов, участвующих только в этом сценарии.",
    "h": 100
   },
   {
    "x": 5,
    "y": 182,
-   "text": "● You can't earn the SR Point when you replay a stage."
+   "text": "● При переигрывании этапа очко SR получить нельзя."
   }
  ]
 }

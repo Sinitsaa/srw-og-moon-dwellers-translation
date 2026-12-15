@@ -537,26 +537,26 @@
   {
    "id": 4,
    "pool": "B",
-   "en": "1. #PR[#0] defeated.",
+   "en": "1. Потеря #PR[#0].",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. #PR[#0] defeated."
   },
   {
    "id": 5,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 6,
    "pool": "B",
-   "en": "- Defeat #2+ enemies within #1 turns.",
+   "en": "- К концу хода #1 сбить не менее #2 врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- Defeat #2+ enemies within #1 turns."
   },
   {
    "id": 7,
@@ -582,16 +582,16 @@
   {
    "id": 10,
    "pool": "B",
-   "en": "",
+   "en": "Восст. EN",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 11,
    "pool": "B",
-   "en": "",
+   "en": "Мораль+",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 12,
@@ -673,18 +673,18 @@
   {
    "id": 23,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 24,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

@@ -551,42 +551,42 @@
   {
    "id": 6,
    "pool": "B",
-   "en": "1. Reduce all enemy units' HP except Volrent's to #0 or less.",
+   "en": "1. Снизить HP всех врагов, кроме Вольрента, до #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Reduce all enemy units' HP except Volrent's to #0 or less."
   },
   {
    "id": 7,
    "pool": "B",
-   "en": "2. Reduce Volrent's HP to #1 or less.",
+   "en": "2. Снизить HP Вольрента до #1 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Reduce Volrent's HP to #1 or less."
   },
   {
    "id": 8,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 9,
    "pool": "B",
-   "en": "2. Any enemy unit is defeated.",
+   "en": "2. Сбит любой враг.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "2. Any enemy unit is defeated."
   },
   {
    "id": 10,
    "pool": "B",
-   "en": "- Reduce Volrent's HP to #1 or less within #2 turns.",
+   "en": "- К концу хода #2 HP Вольрента — не выше #1.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Reduce Volrent's HP to #1 or less within #2 turns."
   },
   {
    "id": 11,
@@ -661,18 +661,18 @@
   {
    "id": 21,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 22,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

@@ -15,8 +15,9 @@ What it does, in order (each step is skipped when it is already done):
   6. builds the English files (tools/build.py) into WORK/build
   7. copies them into the game (tools/deploy.py)
 
---game is the folder that holds PS3_GAME. --work defaults to a folder named
-srwmd-work in your user folder; it needs about 13 GB the first time.
+--game is the folder that holds PS3_GAME. --work defaults to SRWMD_WORK, then
+the folder named in work_path.txt (repository root), then srwmd-work in your
+user folder; it needs about 13 GB the first time.
 Options for testing: --build-only (stop before step 7), --no-verify (skip
 the original-file check in step 3).
 """
@@ -105,18 +106,24 @@ def run_tool(args):
 def check_packages():
     step("Checking Python packages")
     missing = []
-    for module, package in (("Crypto", "pycryptodome"), ("PIL", "pillow")):
+    try:
+        import PIL
+        if int(PIL.__version__.split(".")[0]) < 11:     # DXT5 writing (map pop-up labels) needs Pillow 11+
+            missing.append("pillow>=11")
+    except ImportError:
+        pass
+    for module, package in (("Crypto", "pycryptodome"), ("PIL", "pillow"), ("numpy", "numpy")):
         try:
             __import__(module)
         except ImportError:
             missing.append(package)
     if not missing:
-        say("pycryptodome and pillow are installed.")
+        say("pycryptodome, pillow and numpy are installed.")
         return
     say("Missing: " + ", ".join(missing))
     if not ask("Install them now with pip?"):
         raise Stop("Install them with:  %s -m pip install %s" % (sys.executable, " ".join(missing)))
-    r = subprocess.run([sys.executable, "-m", "pip", "install", "--user"] + missing)
+    r = subprocess.run([sys.executable, "-m", "pip", "install", "--user", "--upgrade"] + missing)
     if r.returncode != 0:
         raise Stop("pip could not install %s." % ", ".join(missing))
 
@@ -274,7 +281,7 @@ def decrypt_archives(work):
 # --- 6. Build -----------------------------------------------------------------
 
 def build(work):
-    step("Building the English files (several minutes)")
+    step("Building the Russian files (several minutes)")
     out = os.path.join(work, "build")
     shutil.rmtree(out, ignore_errors=True)
     run_tool([os.path.join(TOOLS, "build.py"), "--work", work, "--out", out])
@@ -309,7 +316,11 @@ def main(argv):
 
     YES = "--yes" in argv
     verify = "--no-verify" not in argv
-    work = os.path.abspath(opt("--work") or os.path.join(os.path.expanduser("~"), "srwmd-work"))
+    # Same rule as every tool: --work, else SRWMD_WORK, else work_path.txt in
+    # the repository root, else ~/srwmd-work (tools/workdir.py).
+    sys.path.insert(0, TOOLS)
+    import workdir
+    work = os.path.abspath(opt("--work") or workdir.work())
     pristine = os.path.join(work, "pristine", "USRDIR")
     if len(work) > 80:
         # game paths inside the work folder run to ~150 characters, and
@@ -317,7 +328,7 @@ def main(argv):
         raise Stop("The work folder path is too long for Windows (%d characters). "
                    "Pick a shorter one with --work, for example C:\\srwmd-work." % len(work))
 
-    say("Super Robot Wars OG: The Moon Dwellers English patch")
+    say("Super Robot Wars OG: The Moon Dwellers - русский перевод / Russian translation")
     if sys.version_info < (3, 10):
         raise Stop("Python 3.10 or newer is needed; this is %d.%d." % sys.version_info[:2])
     if os.name != "nt":
@@ -351,9 +362,9 @@ def main(argv):
     step("Installing into the game")
     deploy(["install", out] + common)
     warn_if_update(rpcs3)
-    say("\nDone. Start the game in RPCS3; it is now in English.")
+    say("\nГотово / Done. Запустите игру в RPCS3: она на русском.")
     say("If the game asks to install data, confirm with Cross. In the game's menus, Circle confirms.")
-    say("To go back to Japanese, run Uninstall.bat.")
+    say("Чтобы вернуть японскую версию, запустите Uninstall.bat.")
     return 0
 
 

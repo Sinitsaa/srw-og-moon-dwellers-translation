@@ -60,106 +60,91 @@
    "id": 9,
    "en": "1234567890123456789012345678901234567890",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 10,
    "en": "1234567890123456789012345678901234567890@1234567890",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 11,
    "en": "Lefina",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 12,
    "en": "What level should the Pilots be?",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 13,
    "en": "Leave as is;@Set to 45;@Set to 99",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 14,
    "en": "Fully upgrade all units?",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 15,
    "en": "Do nothing;@One step short of full upgrade;@Full upgrade",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 16,
    "en": "Force them to sortie?",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 17,
    "en": "No;@Yes",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 18,
    "en": "Sortie screen type?",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 19,
    "en": "2nd OG;@OGDP;@Both OGDP and 2nd OG",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 20,
    "en": "Is this OK?@Or do you want to start over?",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 21,
    "en": "These settings are fine;@Start over",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 22,
    "en": "Add the Coustwell Brachium?",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 23,
    "en": "Don't add;@Add",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   }
  ]
 }

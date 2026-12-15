@@ -15,7 +15,7 @@
    "speakers": [
     92
    ],
-   "en": "I'll break through no matter what!",
+   "en": "Я прорвусь любой ценой!",
    "refs": [
     {
      "line": 0,
@@ -218,7 +218,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll break through no matter what!"
   },
   {
    "id": 1,
@@ -227,7 +227,7 @@
    "speakers": [
     92
    ],
-   "en": "In range!",
+   "en": "Цель в зоне огня!",
    "refs": [
     {
      "line": 1,
@@ -286,7 +286,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "In range!"
   },
   {
    "id": 2,
@@ -295,7 +295,7 @@
    "speakers": [
     92
    ],
-   "en": "Out of my way!",
+   "en": "С дороги!",
    "refs": [
     {
      "line": 2,
@@ -354,7 +354,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Out of my way!"
   },
   {
    "id": 3,
@@ -363,7 +363,7 @@
    "speakers": [
     92
    ],
-   "en": "I know it's reckless!",
+   "en": "Я знаю, что это безумие!",
    "refs": [
     {
      "line": 3,
@@ -440,7 +440,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I know it's reckless!"
   },
   {
    "id": 4,
@@ -449,7 +449,7 @@
    "speakers": [
     92
    ],
-   "en": "Target locked!",
+   "en": "Захват цели!",
    "refs": [
     {
      "line": 4,
@@ -508,7 +508,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target locked!"
   },
   {
    "id": 5,
@@ -517,7 +517,7 @@
    "speakers": [
     92
    ],
-   "en": "Within reach!",
+   "en": "Цель в пределах досягаемости!",
    "refs": [
     {
      "line": 6,
@@ -540,7 +540,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Within reach!"
   },
   {
    "id": 6,
@@ -549,7 +549,7 @@
    "speakers": [
     92
    ],
-   "en": "Let's finish this fast, Elma!",
+   "en": "Быстро покончим с ними, Эльма!",
    "refs": [
     {
      "line": 7,
@@ -572,7 +572,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Let's finish this fast, Elma!"
   },
   {
    "id": 7,
@@ -581,7 +581,7 @@
    "speakers": [
     93
    ],
-   "en": "Roger!",
+   "en": "Принято!",
    "refs": [
     {
      "line": 8,
@@ -640,7 +640,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Roger!"
   },
   {
    "id": 8,
@@ -649,7 +649,7 @@
    "speakers": [
     93
    ],
-   "en": "Enemy unit beginning to withdraw!",
+   "en": "Вражеская машина начинает отход!",
    "refs": [
     {
      "line": 9,
@@ -672,7 +672,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Enemy unit beginning to withdraw!"
   },
   {
    "id": 9,
@@ -681,7 +681,7 @@
    "speakers": [
     92
    ],
-   "en": "You're not getting away!",
+   "en": "Не уйдёшь!",
    "refs": [
     {
      "line": 10,
@@ -704,7 +704,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You're not getting away!"
   },
   {
    "id": 10,
@@ -713,7 +713,7 @@
    "speakers": [
     92
    ],
-   "en": "Elma, trace the enemy unit!",
+   "en": "Эльма, отслеживай цель!",
    "refs": [
     {
      "line": 11,
@@ -736,7 +736,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Elma, trace the enemy unit!"
   },
   {
    "id": 11,
@@ -745,7 +745,7 @@
    "speakers": [
     92
    ],
-   "en": "Whoever you people are...!",
+   "en": "Кем бы вы ни были!..",
    "refs": [
     {
      "line": 13,
@@ -768,7 +768,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Whoever you people are...!"
   },
   {
    "id": 12,
@@ -777,7 +777,7 @@
    "speakers": [
     92
    ],
-   "en": "If I take out the Commander's unit...!",
+   "en": "Если сбить машину командира!",
    "refs": [
     {
      "line": 14,
@@ -800,7 +800,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "If I take out the Commander's unit...!"
   },
   {
    "id": 13,
@@ -809,7 +809,7 @@
    "speakers": [
     92
    ],
-   "en": "If I take that one down, I can open a way through!",
+   "en": "Уничтожу её — и путь свободен!",
    "refs": [
     {
      "line": 15,
@@ -832,7 +832,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If I take that one down, I can open a way through!"
   },
   {
    "id": 14,
@@ -841,7 +841,7 @@
    "speakers": [
     92
    ],
-   "en": "I'll kill you with my own hands!!",
+   "en": "Я убью тебя своими руками!!!",
    "refs": [
     {
      "line": 16,
@@ -864,7 +864,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll kill you with my own hands!!"
   },
   {
    "id": 15,
@@ -873,7 +873,7 @@
    "speakers": [
     92
    ],
-   "en": "I'll avenge everyone!",
+   "en": "Я отомщу за всех!",
    "refs": [
     {
      "line": 17,
@@ -896,7 +896,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll avenge everyone!"
   },
   {
    "id": 16,
@@ -905,7 +905,7 @@
    "speakers": [
     92
    ],
-   "en": "You killed Al! You killed my comrades!/　Now pay for it!",
+   "en": "Ты убила Аля! Моих товарищей! Ответь за это!",
    "refs": [
     {
      "line": 18,
@@ -928,7 +928,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You killed Al! You killed my comrades!/　Now pay for it!"
   },
   {
    "id": 17,
@@ -937,7 +937,7 @@
    "speakers": [
     92
    ],
-   "en": "There!",
+   "en": "Вот там!",
    "refs": [
     {
      "line": 19,
@@ -978,7 +978,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "There!"
   },
   {
    "id": 18,
@@ -987,7 +987,7 @@
    "speakers": [
     92
    ],
-   "en": "Not you!",
+   "en": "Тебя-то я точно не прощу!",
    "refs": [
     {
      "line": 20,
@@ -1010,7 +1010,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Not you!"
   },
   {
    "id": 19,
@@ -1019,7 +1019,7 @@
    "speakers": [
     92
    ],
-   "en": "Looks like you haven't noticed you were lured in...!",
+   "en": "Похоже, ловушки ты и не замечаешь!..",
    "refs": [
     {
      "line": 21,
@@ -1042,7 +1042,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Looks like you haven't noticed you were lured in...!"
   },
   {
    "id": 20,
@@ -1051,7 +1051,7 @@
    "speakers": [
     92
    ],
-   "en": "An opening!",
+   "en": "Вот и брешь!",
    "refs": [
     {
      "line": 22,
@@ -1074,7 +1074,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "An opening!"
   },
   {
    "id": 21,
@@ -1083,7 +1083,7 @@
    "speakers": [
     92
    ],
-   "en": "I'll hit whoever's closest!",
+   "en": "Ударю по ближайшему врагу!",
    "refs": [
     {
      "line": 23,
@@ -1106,7 +1106,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll hit whoever's closest!"
   },
   {
    "id": 22,
@@ -1115,7 +1115,7 @@
    "speakers": [
     92
    ],
-   "en": "If you've taken the bait...!",
+   "en": "Раз уж ты на приманку клюёшь!..",
    "refs": [
     {
      "line": 24,
@@ -1138,7 +1138,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If you've taken the bait...!"
   },
   {
    "id": 23,
@@ -1147,7 +1147,7 @@
    "speakers": [
     92
    ],
-   "en": "Sorry, Elma! I don't think I can make it!",
+   "en": "Прости, Эльма! Похоже, это конец!",
    "refs": [
     {
      "line": 25,
@@ -1170,7 +1170,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Sorry, Elma! I don't think I can make it!"
   },
   {
    "id": 24,
@@ -1179,7 +1179,7 @@
    "speakers": [
     92
    ],
-   "en": "Wh-Waaaaah!!",
+   "en": "А-а-а-а!!!",
    "refs": [
     {
      "line": 26,
@@ -1202,7 +1202,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Wh-Waaaaah!!"
   },
   {
    "id": 25,
@@ -1211,7 +1211,7 @@
    "speakers": [
     92
    ],
-   "en": "I'm sorry, Al... Captain...!",
+   "en": "Простите, Аль... Командир!..",
    "refs": [
     {
      "line": 27,
@@ -1234,7 +1234,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'm sorry, Al... Captain...!"
   },
   {
    "id": 26,
@@ -1243,7 +1243,7 @@
    "speakers": [
     92
    ],
-   "en": "N-No way!!",
+   "en": "Н-не может быть!",
    "refs": [
     {
      "line": 28,
@@ -1266,7 +1266,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "N-No way!!"
   },
   {
    "id": 27,
@@ -1275,7 +1275,7 @@
    "speakers": [
     92
    ],
-   "en": "A direct hit at the worst possible time?!",
+   "en": "Прямое попадание в самый неподходящий момент!",
    "refs": [
     {
      "line": 29,
@@ -1298,7 +1298,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A direct hit at the worst possible time?!"
   },
   {
    "id": 28,
@@ -1307,7 +1307,7 @@
    "speakers": [
     92
    ],
-   "en": "I can't die without knowing/　what happened to the captain and the others!",
+   "en": "Я не умру, пока не узнаю, что с командиром и/　остальными!",
    "refs": [
     {
      "line": 30,
@@ -1330,7 +1330,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't die without knowing/　what happened to the captain and the others!"
   },
   {
    "id": 29,
@@ -1339,7 +1339,7 @@
    "speakers": [
     93
    ],
-   "en": "Serena, damage is in the danger zone!",
+   "en": "Серена, повреждения достигли опасного уровня!",
    "refs": [
     {
      "line": 31,
@@ -1362,7 +1362,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Serena, damage is in the danger zone!"
   },
   {
    "id": 30,
@@ -1371,7 +1371,7 @@
    "speakers": [
     92
    ],
-   "en": "We can't die here!",
+   "en": "Мы не можем здесь погибнуть!",
    "refs": [
     {
      "line": 32,
@@ -1394,7 +1394,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We can't die here!"
   },
   {
    "id": 31,
@@ -1403,7 +1403,7 @@
    "speakers": [
     93
    ],
-   "en": "Serena! Fall back!",
+   "en": "Серена! Отступайте!",
    "refs": [
     {
      "line": 33,
@@ -1426,7 +1426,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Serena! Fall back!"
   },
   {
    "id": 32,
@@ -1435,7 +1435,7 @@
    "speakers": [
     92
    ],
-   "en": "No! I can't do that!",
+   "en": "Нет! Я не могу!",
    "refs": [
     {
      "line": 34,
@@ -1458,7 +1458,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "No! I can't do that!"
   },
   {
    "id": 33,
@@ -1467,7 +1467,7 @@
    "speakers": [
     92
    ],
-   "en": "They outsmarted me?!",
+   "en": "Меня перехитрили!",
    "refs": [
     {
      "line": 35,
@@ -1490,7 +1490,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "They outsmarted me?!"
   },
   {
    "id": 34,
@@ -1499,7 +1499,7 @@
    "speakers": [
     92
    ],
-   "en": "As long as this unit moves, I won't give up...!",
+   "en": "Пока машина движется, я не сдамся!..",
    "refs": [
     {
      "line": 36,
@@ -1522,7 +1522,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "As long as this unit moves, I won't give up...!"
   },
   {
    "id": 35,
@@ -1531,7 +1531,7 @@
    "speakers": [
     92
    ],
-   "en": "Not yet! I won't end here!!",
+   "en": "Ещё нет! Не позволю всему закончиться здесь!",
    "refs": [
     {
      "line": 37,
@@ -1554,7 +1554,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Not yet! I won't end here!!"
   },
   {
    "id": 36,
@@ -1563,7 +1563,7 @@
    "speakers": [
     93
    ],
-   "en": "Serena, damage is accumulating!",
+   "en": "Серена, повреждения накапливаются!",
    "refs": [
     {
      "line": 38,
@@ -1586,7 +1586,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Serena, damage is accumulating!"
   },
   {
    "id": 37,
@@ -1595,7 +1595,7 @@
    "speakers": [
     92
    ],
-   "en": "I know!",
+   "en": "Знаю!",
    "refs": [
     {
      "line": 39,
@@ -1618,7 +1618,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I know!"
   },
   {
    "id": 38,
@@ -1627,7 +1627,7 @@
    "speakers": [
     93
    ],
-   "en": "That's reckless, Serena!",
+   "en": "Это безумие, Серена!",
    "refs": [
     {
      "line": 40,
@@ -1650,7 +1650,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That's reckless, Serena!"
   },
   {
    "id": 39,
@@ -1659,7 +1659,7 @@
    "speakers": [
     92
    ],
-   "en": "Enough! I'm not backing off until I beat that one!",
+   "en": "Хватит! Я не отступлю, пока не уничтожу её!",
    "refs": [
     {
      "line": 41,
@@ -1682,7 +1682,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Enough! I'm not backing off until I beat that one!"
   },
   {
    "id": 40,
@@ -1691,7 +1691,7 @@
    "speakers": [
     92
    ],
-   "en": "They can have a plate or two of armor!",
+   "en": "Пусть забирают пару бронеплит!",
    "refs": [
     {
      "line": 42,
@@ -1714,7 +1714,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "They can have a plate or two of armor!"
   },
   {
    "id": 41,
@@ -1723,7 +1723,7 @@
    "speakers": [
     92
    ],
-   "en": "I have to do something while it's just scratches...!",
+   "en": "Надо что-то делать, пока дело ограничилось/　царапинами!..",
    "refs": [
     {
      "line": 43,
@@ -1746,7 +1746,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have to do something while it's just scratches...!"
   },
   {
    "id": 42,
@@ -1755,7 +1755,7 @@
    "speakers": [
     92
    ],
-   "en": "Not to the likes of you...!",
+   "en": "Да чтоб таким, как вы!..",
    "refs": [
     {
      "line": 44,
@@ -1796,7 +1796,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Not to the likes of you...!"
   },
   {
    "id": 43,
@@ -1805,7 +1805,7 @@
    "speakers": [
     92
    ],
-   "en": "The unit's response lagged?!",
+   "en": "Машина не успела среагировать?!",
    "refs": [
     {
      "line": 45,
@@ -1828,7 +1828,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The unit's response lagged?!"
   },
   {
    "id": 44,
@@ -1837,7 +1837,7 @@
    "speakers": [
     93
    ],
-   "en": "I'll adjust it right away!",
+   "en": "Немедленно отрегулирую!",
    "refs": [
     {
      "line": 46,
@@ -1860,7 +1860,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll adjust it right away!"
   },
   {
    "id": 45,
@@ -1869,7 +1869,7 @@
    "speakers": [
     92
    ],
-   "en": "I won't die until I've beaten you!",
+   "en": "Не умру, пока тебя не одолею!",
    "refs": [
     {
      "line": 47,
@@ -1892,7 +1892,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't die until I've beaten you!"
   },
   {
    "id": 46,
@@ -1901,7 +1901,7 @@
    "speakers": [
     92
    ],
-   "en": "Like I'd just let myself get hit!",
+   "en": "Думаешь, я просто дам по себе попасть?!",
    "refs": [
     {
      "line": 48,
@@ -1942,7 +1942,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Like I'd just let myself get hit!"
   },
   {
    "id": 47,
@@ -1951,7 +1951,7 @@
    "speakers": [
     92
    ],
-   "en": "Let's get out of here, Elma!",
+   "en": "Уходим, Эльма!",
    "refs": [
     {
      "line": 49,
@@ -1974,7 +1974,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Let's get out of here, Elma!"
   },
   {
    "id": 48,
@@ -1983,7 +1983,7 @@
    "speakers": [
     92
    ],
-   "en": "They're all ganging up on me!",
+   "en": "Все скопом на меня!",
    "refs": [
     {
      "line": 51,
@@ -2024,7 +2024,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "They're all ganging up on me!"
   },
   {
    "id": 49,
@@ -2033,7 +2033,7 @@
    "speakers": [
     92
    ],
-   "en": "That one moves differently from the others...!",
+   "en": "Её движения отличаются от остальных!..",
    "refs": [
     {
      "line": 52,
@@ -2074,7 +2074,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That one moves differently from the others...!"
   },
   {
    "id": 50,
@@ -2083,7 +2083,7 @@
    "speakers": [
     92
    ],
-   "en": "I... can't die!!",
+   "en": "Я... не могу умереть!!!",
    "refs": [
     {
      "line": 53,
@@ -2124,7 +2124,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I... can't die!!"
   },
   {
    "id": 51,
@@ -2133,7 +2133,7 @@
    "speakers": [
     92
    ],
-   "en": "Right now, a single hit could be fatal...!",
+   "en": "Сейчас и одного попадания хватит, чтобы погибнуть!..",
    "refs": [
     {
      "line": 54,
@@ -2156,7 +2156,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Right now, a single hit could be fatal...!"
   },
   {
    "id": 52,
@@ -2165,7 +2165,7 @@
    "speakers": [
     93
    ],
-   "en": "Evasion successful, Serena!",
+   "en": "Уклонение удалось, Серена!",
    "refs": [
     {
      "line": 56,
@@ -2188,7 +2188,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Evasion successful, Serena!"
   },
   {
    "id": 53,
@@ -2197,7 +2197,7 @@
    "speakers": [
     92
    ],
-   "en": "Don't relax! The next one's coming!",
+   "en": "Не расслабляйся! Сейчас будет следующая атака!",
    "refs": [
     {
      "line": 57,
@@ -2220,7 +2220,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't relax! The next one's coming!"
   },
   {
    "id": 54,
@@ -2229,7 +2229,7 @@
    "speakers": [
     92
    ],
-   "en": "It's no use!",
+   "en": "Бесполезно!",
    "refs": [
     {
      "line": 61,
@@ -2288,7 +2288,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "It's no use!"
   },
   {
    "id": 55,
@@ -2297,7 +2297,7 @@
    "speakers": [
     92
    ],
-   "en": "How unlike me. Looks like I made a silly mistake.",
+   "en": "Надо же, похоже, я допустила глупую ошибку.",
    "refs": [
     {
      "line": 65,
@@ -2320,7 +2320,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "How unlike me. Looks like I made a silly mistake."
   },
   {
    "id": 56,
@@ -2329,7 +2329,7 @@
    "speakers": [
     92
    ],
-   "en": "Just watching the enemy go/　doesn't feel good...",
+   "en": "Неприятно просто провожать врага взглядом...",
    "refs": [
     {
      "line": 66,
@@ -2352,7 +2352,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Just watching the enemy go/　doesn't feel good..."
   },
   {
    "id": 57,
@@ -2361,7 +2361,7 @@
    "speakers": [
     92
    ],
-   "en": "Can't counter?! At this rate...!",
+   "en": "Не могу контратаковать?! Так дело не пойдёт!..",
    "refs": [
     {
      "line": 67,
@@ -2420,7 +2420,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Can't counter?! At this rate...!"
   },
   {
    "id": 58,
@@ -2429,7 +2429,7 @@
    "speakers": [
     92
    ],
-   "en": "A mistake at a time like this?!",
+   "en": "Допустить промах в такой момент!",
    "refs": [
     {
      "line": 68,
@@ -2470,7 +2470,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A mistake at a time like this?!"
   },
   {
    "id": 59,
@@ -2479,7 +2479,7 @@
    "speakers": [
     92
    ],
-   "en": "So it's outside my weapons' range...",
+   "en": "За пределами дальности моего оружия...",
    "refs": [
     {
      "line": 71,
@@ -2502,7 +2502,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "So it's outside my weapons' range..."
   },
   {
    "id": 60,
@@ -2511,7 +2511,7 @@
    "speakers": [
     92
    ],
-   "en": "Reading my range like that... No ordinary pilot.",
+   "en": "Так точно вычислить мою дистанцию... Непростой/　противник.",
    "refs": [
     {
      "line": 72,
@@ -2534,7 +2534,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Reading my range like that... No ordinary pilot."
   },
   {
    "id": 61,
@@ -2543,7 +2543,7 @@
    "speakers": [
     92
    ],
-   "en": "The trace can't keep up?!",
+   "en": "Не успеваю отследить?!",
    "refs": [
     {
      "line": 73,
@@ -2584,7 +2584,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The trace can't keep up?!"
   },
   {
    "id": 62,
@@ -2593,7 +2593,7 @@
    "speakers": [
     92
    ],
-   "en": "I need to change position right away...!",
+   "en": "Нужно немедленно сменить позицию!..",
    "refs": [
     {
      "line": 74,
@@ -2634,7 +2634,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I need to change position right away...!"
   },
   {
    "id": 63,
@@ -2643,7 +2643,7 @@
    "speakers": [
     92
    ],
-   "en": "Leave the rest to me!",
+   "en": "Остальное предоставь мне!",
    "refs": [
     {
      "line": 78,
@@ -2666,7 +2666,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Leave the rest to me!"
   },
   {
    "id": 64,
@@ -2675,7 +2675,7 @@
    "speakers": [
     92
    ],
-   "en": "Guess you didn't notice me in your blind spot!",
+   "en": "А я-то у тебя в слепой зоне!",
    "refs": [
     {
      "line": 79,
@@ -2698,7 +2698,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Guess you didn't notice me in your blind spot!"
   },
   {
    "id": 65,
@@ -2707,7 +2707,7 @@
    "speakers": [
     92
    ],
-   "en": "I'll take the attack here!",
+   "en": "Я приму удар на себя!",
    "refs": [
     {
      "line": 80,
@@ -2730,7 +2730,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll take the attack here!"
   },
   {
    "id": 66,
@@ -2739,7 +2739,7 @@
    "speakers": [
     92
    ],
-   "en": "I won't let you run wild in front of me!",
+   "en": "Не позволю творить что вздумается у меня на глазах!",
    "refs": [
     {
      "line": 81,
@@ -2762,7 +2762,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't let you run wild in front of me!"
   },
   {
    "id": 67,
@@ -2771,7 +2771,7 @@
    "speakers": [
     92
    ],
-   "en": "I'll take you all out at once!",
+   "en": "Покончу со всеми разом!",
    "refs": [
     {
      "line": 82,
@@ -2812,7 +2812,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll take you all out at once!"
   },
   {
    "id": 68,
@@ -2821,7 +2821,7 @@
    "speakers": [
     92
    ],
-   "en": "This will finish it!",
+   "en": "Этим добью!",
    "refs": [
     {
      "line": 92,
@@ -2844,7 +2844,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "This will finish it!"
   },
   {
    "id": 69,
@@ -2853,7 +2853,7 @@
    "speakers": [
     92
    ],
-   "en": "I'll make sure of the kill!",
+   "en": "Наверняка уничтожу!",
    "refs": [
     {
      "line": 93,
@@ -2966,7 +2966,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll make sure of the kill!"
   },
   {
    "id": 70,
@@ -2975,7 +2975,7 @@
    "speakers": [
     92
    ],
-   "en": "You're going down!",
+   "en": "Собью!",
    "refs": [
     {
      "line": 96,
@@ -3160,7 +3160,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You're going down!"
   },
   {
    "id": 71,
@@ -3169,7 +3169,7 @@
    "speakers": [
     92
    ],
-   "en": "Pierce!",
+   "en": "Прямое попадание!",
    "refs": [
     {
      "line": 97,
@@ -3354,7 +3354,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Pierce!"
   },
   {
    "id": 72,
@@ -3363,7 +3363,7 @@
    "speakers": [
     92
    ],
-   "en": "First, this!",
+   "en": "Для начала — это!",
    "refs": [
     {
      "line": 100,
@@ -3386,7 +3386,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "First, this!"
   },
   {
    "id": 73,
@@ -3395,7 +3395,7 @@
    "speakers": [
     92
    ],
-   "en": "Take this!",
+   "en": "Получай!",
    "refs": [
     {
      "line": 101,
@@ -3418,7 +3418,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Take this!"
   },
   {
    "id": 74,
@@ -3427,7 +3427,7 @@
    "speakers": [
     92
    ],
-   "en": "Now!",
+   "en": "Сейчас!",
    "refs": [
     {
      "line": 102,
@@ -3450,7 +3450,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Now!"
   },
   {
    "id": 75,
@@ -3459,7 +3459,7 @@
    "speakers": [
     92
    ],
-   "en": "Got you!",
+   "en": "Поймала!",
    "refs": [
     {
      "line": 105,
@@ -3500,7 +3500,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Got you!"
   },
   {
    "id": 76,
@@ -3509,7 +3509,7 @@
    "speakers": [
     92
    ],
-   "en": "Seeeyah!!",
+   "en": "Сееейя!",
    "refs": [
     {
      "line": 107,
@@ -3550,7 +3550,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Seeeyah!!"
   },
   {
    "id": 77,
@@ -3559,7 +3559,7 @@
    "speakers": [
     92
    ],
-   "en": "Haaah!",
+   "en": "Ха-а-а!",
    "refs": [
     {
      "line": 109,
@@ -3582,7 +3582,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Haaah!"
   },
   {
    "id": 78,
@@ -3591,7 +3591,7 @@
    "speakers": [
     92
    ],
-   "en": "Why you!",
+   "en": "Ах ты-ы!",
    "refs": [
     {
      "line": 112,
@@ -3632,7 +3632,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Why you!"
   },
   {
    "id": 79,
@@ -3641,7 +3641,7 @@
    "speakers": [
     92
    ],
-   "en": "Not you!!",
+   "en": "Тебя я не прощу!!!",
    "refs": [
     {
      "line": 114,
@@ -3682,7 +3682,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Not you!!"
   },
   {
    "id": 80,
@@ -3691,7 +3691,7 @@
    "speakers": [
     92
    ],
-   "en": "Let's go! Cleaver!",
+   "en": "Начинаем! Кливер!",
    "refs": [
     {
      "line": 116,
@@ -3714,7 +3714,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Let's go! Cleaver!"
   },
   {
    "id": 81,
@@ -3723,7 +3723,7 @@
    "speakers": [
     92
    ],
-   "en": "Set!",
+   "en": "Установка!",
    "refs": [
     {
      "line": 117,
@@ -3800,7 +3800,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Set!"
   },
   {
    "id": 82,
@@ -3809,7 +3809,7 @@
    "speakers": [
     92
    ],
-   "en": "Tear them apart!",
+   "en": "Рассеки!",
    "refs": [
     {
      "line": 119,
@@ -3886,7 +3886,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Tear them apart!"
   },
   {
    "id": 83,
@@ -3895,7 +3895,7 @@
    "speakers": [
     92
    ],
-   "en": "Cleaver, active!",
+   "en": "Кливер, активация!",
    "refs": [
     {
      "line": 121,
@@ -3918,7 +3918,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Cleaver, active!"
   },
   {
    "id": 84,
@@ -3927,7 +3927,7 @@
    "speakers": [
     92
    ],
-   "en": "Ready!",
+   "en": "Готовность!",
    "refs": [
     {
      "line": 122,
@@ -3968,7 +3968,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ready!"
   },
   {
    "id": 85,
@@ -3977,7 +3977,7 @@
    "speakers": [
     92
    ],
-   "en": "Go!!",
+   "en": "Вперёд!",
    "refs": [
     {
      "line": 124,
@@ -4018,7 +4018,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Go!!"
   },
   {
    "id": 86,
@@ -4027,7 +4027,7 @@
    "speakers": [
     92
    ],
-   "en": "Cleaver!",
+   "en": "Кливер!",
    "refs": [
     {
      "line": 126,
@@ -4050,7 +4050,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Cleaver!"
   },
   {
    "id": 87,
@@ -4059,7 +4059,7 @@
    "speakers": [
     92
    ],
-   "en": "Now for the real one!",
+   "en": "А теперь главный удар!",
    "refs": [
     {
      "line": 131,
@@ -4082,7 +4082,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Now for the real one!"
   },
   {
    "id": 88,
@@ -4091,7 +4091,7 @@
    "speakers": [
     92
    ],
-   "en": "Take it all!!",
+   "en": "Получай!",
    "refs": [
     {
      "line": 132,
@@ -4114,7 +4114,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Take it all!!"
   },
   {
    "id": 89,
@@ -4123,7 +4123,7 @@
    "speakers": [
     92
    ],
-   "en": "This ends it!",
+   "en": "Решающий удар!",
    "refs": [
     {
      "line": 133,
@@ -4146,7 +4146,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "This ends it!"
   },
   {
    "id": 90,
@@ -4155,7 +4155,7 @@
    "speakers": [
     92
    ],
-   "en": "Sure kill, sure hit!!",
+   "en": "Точный смертельный удар!",
    "refs": [
     {
      "line": 134,
@@ -4178,7 +4178,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Sure kill, sure hit!!"
   },
   {
    "id": 91,
@@ -4187,7 +4187,7 @@
    "speakers": [
     92
    ],
-   "en": "This is the end...!",
+   "en": "Добиваю!..",
    "refs": [
     {
      "line": 135,
@@ -4210,7 +4210,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "This is the end...!"
   },
   {
    "id": 92,
@@ -4219,7 +4219,7 @@
    "speakers": [
     92
    ],
-   "en": "Disappear!!",
+   "en": "Исчезни!",
    "refs": [
     {
      "line": 136,
@@ -4242,7 +4242,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Disappear!!"
   },
   {
    "id": 93,
@@ -4251,7 +4251,7 @@
    "speakers": [
     92
    ],
-   "en": "To get through this!",
+   "en": "Чтобы отсюда вырваться!",
    "refs": [
     {
      "line": 138,
@@ -4292,7 +4292,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "To get through this!"
   },
   {
    "id": 94,
@@ -4301,7 +4301,7 @@
    "speakers": [
     92
    ],
-   "en": "Cleaver, set!",
+   "en": "Кливер, на изготовку!",
    "refs": [
     {
      "line": 140,
@@ -4342,7 +4342,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Cleaver, set!"
   },
   {
    "id": 95,
@@ -4351,7 +4351,7 @@
    "speakers": [
     92
    ],
-   "en": "Go!",
+   "en": "Вперёд!",
    "refs": [
     {
      "line": 142,
@@ -4374,7 +4374,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Go!"
   },
   {
    "id": 96,
@@ -4383,7 +4383,7 @@
    "speakers": [
     93
    ],
-   "en": "Carver Tempest, standby!",
+   "en": "Карвер-буря, готовность!",
    "refs": [
     {
      "line": 143,
@@ -4406,7 +4406,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Carver Tempest, standby!"
   },
   {
    "id": 97,
@@ -4415,7 +4415,7 @@
    "speakers": [
     92
    ],
-   "en": "I'll take that one down!!",
+   "en": "Я уничтожу её!",
    "refs": [
     {
      "line": 144,
@@ -4456,7 +4456,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll take that one down!!"
   },
   {
    "id": 98,
@@ -4465,7 +4465,7 @@
    "speakers": [
     92
    ],
-   "en": "Goooo!",
+   "en": "Вперёёёд!",
    "refs": [
     {
      "line": 147,
@@ -4506,7 +4506,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Goooo!"
   },
   {
    "id": 99,
@@ -4515,7 +4515,7 @@
    "speakers": [
     92
    ],
-   "en": "I'm charging straight in!",
+   "en": "Так и врываюсь!",
    "refs": [
     {
      "line": 149,
@@ -4538,7 +4538,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'm charging straight in!"
   },
   {
    "id": 100,
@@ -4547,7 +4547,7 @@
    "speakers": [
     92
    ],
-   "en": "Hah!",
+   "en": "Ха!",
    "refs": [
     {
      "line": 150,
@@ -4588,7 +4588,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hah!"
   },
   {
    "id": 101,
@@ -4597,7 +4597,7 @@
    "speakers": [
     93
    ],
-   "en": "Ready for the finish!",
+   "en": "Можно добивать!",
    "refs": [
     {
      "line": 152,
@@ -4620,7 +4620,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ready for the finish!"
   },
   {
    "id": 102,
@@ -4629,7 +4629,7 @@
    "speakers": [
     92
    ],
-   "en": "You don't have to tell me!",
+   "en": "Без тебя знаю!",
    "refs": [
     {
      "line": 153,
@@ -4652,7 +4652,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You don't have to tell me!"
   },
   {
    "id": 103,
@@ -4661,7 +4661,7 @@
    "speakers": [
     92
    ],
-   "en": "This finishes it!!",
+   "en": "А теперь добиваю!",
    "refs": [
     {
      "line": 155,
@@ -4702,7 +4702,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "This finishes it!!"
   },
   {
    "id": 104,
@@ -4711,7 +4711,7 @@
    "speakers": [
     92
    ],
-   "en": "It's not over yet!!",
+   "en": "Это ещё не всё!",
    "refs": [
     {
      "line": 157,
@@ -4734,7 +4734,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "It's not over yet!!"
   },
   {
    "id": 105,
@@ -4743,7 +4743,7 @@
    "speakers": [
     92
    ],
-   "en": "Haaah!!",
+   "en": "Хаа!",
    "refs": [
     {
      "line": 158,
@@ -4784,7 +4784,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Haaah!!"
   },
   {
    "id": 106,
@@ -4793,7 +4793,7 @@
    "speakers": [
     93
    ],
-   "en": "Serena, now!",
+   "en": "Серена, сейчас!",
    "refs": [
     {
      "line": 160,
@@ -4816,7 +4816,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Serena, now!"
   },
   {
    "id": 107,
@@ -4825,7 +4825,7 @@
    "speakers": [
     92
    ],
-   "en": "Feel my rage!!",
+   "en": "Почувствуй мой гнев!",
    "refs": [
     {
      "line": 161,
@@ -4848,7 +4848,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Feel my rage!!"
   },
   {
    "id": 108,
@@ -4857,7 +4857,7 @@
    "speakers": [
     92
    ],
-   "en": "Learn your lesson!!",
+   "en": "На своей шкуре-е-е!!!",
    "refs": [
     {
      "line": 163,
@@ -4898,7 +4898,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Learn your lesson!!"
   },
   {
    "id": 109,
@@ -4907,7 +4907,7 @@
    "speakers": [
     92
    ],
-   "en": "I'll blast right through!",
+   "en": "Пробью насквозь!",
    "refs": [
     {
      "line": 165,
@@ -4984,7 +4984,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll blast right through!"
   },
   {
    "id": 110,
@@ -4993,7 +4993,7 @@
    "speakers": [
     92
    ],
-   "en": "You're finished!",
+   "en": "Добиваю!",
    "refs": [
     {
      "line": 169,
@@ -5070,7 +5070,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You're finished!"
   },
   {
    "id": 111,
@@ -5079,7 +5079,7 @@
    "speakers": [
     92
    ],
-   "en": "Take this!!",
+   "en": "Получай!",
    "refs": [
     {
      "line": 170,
@@ -5246,7 +5246,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take this!!"
   },
   {
    "id": 112,
@@ -5255,7 +5255,7 @@
    "speakers": [
     92
    ],
-   "en": "Go down!!",
+   "en": "Падай!",
    "refs": [
     {
      "line": 171,
@@ -5386,7 +5386,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Go down!!"
   },
   {
    "id": 113,
@@ -5395,7 +5395,7 @@
    "speakers": [
     92
    ],
-   "en": "I'm taking you down!",
+   "en": "Собью тебя!",
    "refs": [
     {
      "line": 193,
@@ -5454,7 +5454,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'm taking you down!"
   },
   {
    "id": 114,
@@ -5463,7 +5463,7 @@
    "speakers": [
     92
    ],
-   "en": "I won't miss!",
+   "en": "Не промахнусь!",
    "refs": [
     {
      "line": 194,
@@ -5558,7 +5558,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I won't miss!"
   },
   {
    "id": 115,
@@ -5567,7 +5567,7 @@
    "speakers": [
     92
    ],
-   "en": "Direct hit!",
+   "en": "Прямое попадание!",
    "refs": [
     {
      "line": 195,
@@ -5644,7 +5644,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Direct hit!"
   },
   {
    "id": 116,
@@ -5653,7 +5653,7 @@
    "speakers": [
     92
    ],
-   "en": "There! Go down!",
+   "en": "Вот там! Падай!",
    "refs": [
     {
      "line": 196,
@@ -5730,7 +5730,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "There! Go down!"
   },
   {
    "id": 117,
@@ -5739,7 +5739,7 @@
    "speakers": [
     92
    ],
-   "en": "Every shot will hit!",
+   "en": "Все выстрелы попадут!",
    "refs": [
     {
      "line": 197,
@@ -5780,7 +5780,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Every shot will hit!"
   },
   {
    "id": 118,
@@ -5789,7 +5789,7 @@
    "speakers": [
     92
    ],
-   "en": "I can't waste any shots!",
+   "en": "Нельзя тратить боеприпасы зря!",
    "refs": [
     {
      "line": 215,
@@ -5812,7 +5812,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't waste any shots!"
   },
   {
    "id": 119,
@@ -5821,7 +5821,7 @@
    "speakers": [
     92
    ],
-   "en": "Close combat!",
+   "en": "В ближнем бою!",
    "refs": [
     {
      "line": 217,
@@ -5898,7 +5898,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Close combat!"
   },
   {
    "id": 120,
@@ -5907,7 +5907,7 @@
    "speakers": [
     92
    ],
-   "en": "Slash!",
+   "en": "Рублю!",
    "refs": [
     {
      "line": 218,
@@ -5948,7 +5948,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Slash!"
   },
   {
    "id": 121,
@@ -5957,7 +5957,7 @@
    "speakers": [
     92
    ],
-   "en": "Hyah!",
+   "en": "Сэй!",
    "refs": [
     {
      "line": 219,
@@ -5998,7 +5998,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Hyah!"
   },
   {
    "id": 122,
@@ -6007,7 +6007,7 @@
    "speakers": [
     92
    ],
-   "en": "I'll cut you down!",
+   "en": "Рассеку!",
    "refs": [
     {
      "line": 220,
@@ -6030,7 +6030,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll cut you down!"
   },
   {
    "id": 123,
@@ -6039,7 +6039,7 @@
    "speakers": [
     93
    ],
-   "en": "Slash Ripper, set!",
+   "en": "Слэш-риппер, на изготовку!",
    "refs": [
     {
      "line": 222,
@@ -6062,7 +6062,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Slash Ripper, set!"
   },
   {
    "id": 124,
@@ -6071,7 +6071,7 @@
    "speakers": [
     92
    ],
-   "en": "You're not getting away!",
+   "en": "Не уйдёшь!",
    "refs": [
     {
      "line": 223,
@@ -6094,7 +6094,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You're not getting away!"
   },
   {
    "id": 125,
@@ -6103,7 +6103,7 @@
    "speakers": [
     92
    ],
-   "en": "Ripper, set!",
+   "en": "Риппер, установка!",
    "refs": [
     {
      "line": 224,
@@ -6126,7 +6126,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ripper, set!"
   },
   {
    "id": 126,
@@ -6135,7 +6135,7 @@
    "speakers": [
     92
    ],
-   "en": "Tear them apart!",
+   "en": "Разрежь!",
    "refs": [
     {
      "line": 225,
@@ -6248,7 +6248,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Tear them apart!"
   },
   {
    "id": 127,
@@ -6257,7 +6257,7 @@
    "speakers": [
     92
    ],
-   "en": "Illuminator link!",
+   "en": "Связь с иллюминатором!",
    "refs": [
     {
      "line": 242,
@@ -6280,7 +6280,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Illuminator link!"
   },
   {
    "id": 128,
@@ -6289,7 +6289,7 @@
    "speakers": [
     92
    ],
-   "en": "Just disappear!!",
+   "en": "Сгинь!",
    "refs": [
     {
      "line": 243,
@@ -6312,7 +6312,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Just disappear!!"
   },
   {
    "id": 129,
@@ -6321,7 +6321,7 @@
    "speakers": [
     93
    ],
-   "en": "Illuminator link confirmed!",
+   "en": "Связь с Иллюминатором подтверждена!",
    "refs": [
     {
      "line": 244,
@@ -6344,7 +6344,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Illuminator link confirmed!"
   },
   {
    "id": 130,
@@ -6353,7 +6353,7 @@
    "speakers": [
     92
    ],
-   "en": "You can't... escape from this one!!",
+   "en": "От этого... не уйти!",
    "refs": [
     {
      "line": 245,
@@ -6376,7 +6376,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You can't... escape from this one!!"
   }
  ]
 }

@@ -600,34 +600,34 @@
   {
    "id": 13,
    "pool": "B",
-   "en": "1. Reduce all enemies' HP to #0 or less.",
+   "en": "1. HP всех врагов — не выше #0.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Reduce all enemies' HP to #0 or less."
   },
   {
    "id": 14,
    "pool": "B",
-   "en": "1. Any ally unit is destroyed.",
+   "en": "1. Потеря любой союзной машины.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Any ally unit is destroyed."
   },
   {
    "id": 15,
    "pool": "B",
-   "en": "2. Any enemy unit is defeated.",
+   "en": "2. Сбит любой враг.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Any enemy unit is defeated."
   },
   {
    "id": 16,
    "pool": "B",
-   "en": "- Lure all enemies out of the city (marked line) and win.",
+   "en": "- Выманить всех врагов из города (за заданную линию) и победить.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Lure all enemies out of the city (marked line) and win."
   },
   {
    "id": 17,
@@ -674,10 +674,10 @@
   {
    "id": 23,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

@@ -558,26 +558,26 @@
   {
    "id": 7,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 8,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 9,
    "pool": "B",
-   "en": "- Shoot down #1 or more enemies within #0 player phases.",
+   "en": "- К концу фазы игрока хода #0 сбить не менее #1 врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Shoot down #1 or more enemies within #0 player phases."
   },
   {
    "id": 10,
@@ -617,18 +617,18 @@
   {
    "id": 15,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 16,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

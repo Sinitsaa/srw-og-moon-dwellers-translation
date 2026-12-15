@@ -69,8 +69,7 @@
    },
    "en": "Dummy",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 1,
@@ -89,10 +88,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Max HP +10%",
+   "en": "Макс. HP +10%",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Max HP +10%"
   },
   {
    "id": 2,
@@ -111,10 +110,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises max HP by 10%.",
+   "en": "Увеличивает макс. HP на 10%.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises max HP by 10%."
   },
   {
    "id": 3,
@@ -133,10 +132,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Max EN +10%",
+   "en": "Макс. EN +10%",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Max EN +10%"
   },
   {
    "id": 4,
@@ -155,10 +154,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises max EN by 10%.",
+   "en": "Увеличивает макс. EN на 10%.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises max EN by 10%."
   },
   {
    "id": 5,
@@ -177,10 +176,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Armor +10%",
+   "en": "Броня +10%",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Armor +10%"
   },
   {
    "id": 6,
@@ -199,10 +198,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Armor by 10%.",
+   "en": "Увеличивает броню на 10%.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises Armor by 10%."
   },
   {
    "id": 7,
@@ -221,10 +220,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Mobility +10%",
+   "en": "Моб. +10%",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Mobility +10%"
   },
   {
    "id": 8,
@@ -243,10 +242,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Mobility by 10%.",
+   "en": "Увеличивает моб. на 10%.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises Mobility by 10%."
   },
   {
    "id": 9,
@@ -265,10 +264,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Aim +10%",
+   "en": "Точность +10%",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Aim +10%"
   },
   {
    "id": 10,
@@ -287,10 +286,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Aim by 10%.",
+   "en": "Увеличивает точность на 10%.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises Aim by 10%."
   },
   {
    "id": 11,
@@ -309,10 +308,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Movement +1",
+   "en": "Перемещение +1",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Movement +1"
   },
   {
    "id": 12,
@@ -331,10 +330,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Move by 1.",
+   "en": "Перемещение машины +1.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises Move by 1."
   },
   {
    "id": 13,
@@ -353,10 +352,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Unit's Air terrain rating to S",
+   "en": "Адаптивность машины: воздух S",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Unit's Air terrain rating to S"
   },
   {
    "id": 14,
@@ -375,10 +374,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Sets Air Terrain Ability to S.",
+   "en": "Адаптивность машины к воздуху — S.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sets Air Terrain Ability to S."
   },
   {
    "id": 15,
@@ -397,10 +396,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Unit's Land terrain rating to S",
+   "en": "Адаптивность машины: земля S",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Unit's Land terrain rating to S"
   },
   {
    "id": 16,
@@ -419,10 +418,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Sets Land Terrain Ability to S.",
+   "en": "Адаптивность машины к земле — S.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sets Land Terrain Ability to S."
   },
   {
    "id": 17,
@@ -441,10 +440,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Unit's Sea terrain rating to S",
+   "en": "Адаптивность машины: вода S",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Unit's Sea terrain rating to S"
   },
   {
    "id": 18,
@@ -463,10 +462,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Sets Sea Terrain Ability to S.",
+   "en": "Адаптивность машины к воде — S.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sets Sea Terrain Ability to S."
   },
   {
    "id": 19,
@@ -485,10 +484,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Unit's Space terrain rating to S",
+   "en": "Адаптивность машины: космос S",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Unit's Space terrain rating to S"
   },
   {
    "id": 20,
@@ -507,10 +506,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Sets Space Terrain Ability to S.",
+   "en": "Адаптивность машины к космосу — S.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sets Space Terrain Ability to S."
   },
   {
    "id": 21,
@@ -529,10 +528,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Cannot earn an Ace Bonus",
+   "en": "Бонус аса недоступен",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Cannot earn an Ace Bonus"
   },
   {
    "id": 22,
@@ -551,10 +550,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "No Ace Bonus can be earned.",
+   "en": "Получить бонус аса нельзя.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "No Ace Bonus can be earned."
   },
   {
    "id": 23,
@@ -574,10 +573,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Mobility +10, range +1 (except range-1 and MAP weapons)",
+   "en": "Моб. +10, дальность +1 (кроме оружия с дальн. 1 и MAP)",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Mobility +10, range +1 (except range-1 and MAP weapons)"
   },
   {
    "id": 24,
@@ -597,10 +596,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All weapons' power +200, critical rate +10",
+   "en": "Сила всего оружия +200, поправка крита +10",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All weapons' power +200, critical rate +10"
   },
   {
    "id": 25,
@@ -620,10 +619,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Movement +1, Armor +300",
+   "en": "Перемещ. +1, броня +300",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Movement +1, Armor +300"
   },
   {
    "id": 26,
@@ -643,10 +642,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Command effect +15%, max SP of all pilots aboard +5",
+   "en": "Командование +15%, макс. SP экипажа +5",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Command effect +15%, max SP of all pilots aboard +5"
   },
   {
    "id": 27,
@@ -666,10 +665,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Command effect +10%, max SP of all pilots aboard +10",
+   "en": "Командование +10%, макс. SP экипажа +10",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Command effect +10%, max SP of all pilots aboard +10"
   },
   {
    "id": 28,
@@ -689,10 +688,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At player phase start, all pilots of carried units gain 5 Will",
+   "en": "Начало своей фазы: мораль всех пилотов перевозимых машин +5",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At player phase start, all pilots of carried units gain 5 Will"
   },
   {
    "id": 29,
@@ -712,10 +711,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Telekinetic weapons' final damage +10%",
+   "en": "Итог. урон ТК-оружия +10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Telekinetic weapons' final damage +10%"
   },
   {
    "id": 30,
@@ -735,10 +734,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Squad's final evasion +10%, critical rate +10%",
+   "en": "Свой отряд: итог. уклонение +10%, шанс крита +10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Squad's final evasion +10%, critical rate +10%"
   },
   {
    "id": 31,
@@ -757,10 +756,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "In Maximum Breaks you start, participating pilots lose no Will",
+   "en": "В своём Максимальном прорыве участники не теряют мораль",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "In Maximum Breaks you start, participating pilots lose no Will"
   },
   {
    "id": 32,
@@ -780,10 +779,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "In Maximum Breaks you start, participating pilots\nlose no Will",
+   "en": "В своём Максимальном прорыве участники\nне теряют мораль",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "In Maximum Breaks you start, participating pilots\nlose no Will"
   },
   {
    "id": 33,
@@ -803,10 +802,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "SP reduction of the skill Concentrate +10%",
+   "en": "«Концентрация»: экономия SP +10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "SP reduction of the skill Concentrate +10%"
   },
   {
    "id": 34,
@@ -826,10 +825,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At 150 Will or more, SP restored by SP Regen +5",
+   "en": "При морали 150+ навык «Восст. SP» даёт на 5 SP больше",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At 150 Will or more, SP restored by SP Regen +5"
   },
   {
    "id": 35,
@@ -849,10 +848,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "When a Counter occurs, final damage dealt +20%",
+   "en": "При срабатывании «Контратаки» итог. урон +20%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "When a Counter occurs, final damage dealt +20%"
   },
   {
    "id": 36,
@@ -872,10 +871,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Support Attack damage +10%, Support Defense damage -20%",
+   "en": "Итог. урон: Подд. атакой +10%, Прикрытие — получ. -20%",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Support Attack damage +10%, Support Defense damage -20%"
   },
   {
    "id": 37,
@@ -895,10 +894,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Spirit Command Wall becomes Belief",
+   "en": "«Стена» заменяется на «Вера»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Spirit Command Wall becomes Belief"
   },
   {
    "id": 38,
@@ -918,10 +917,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Drive activates once at HP 30% or less",
+   "en": "При HP 30% и ниже один раз действует «Напор»",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Drive activates once at HP 30% or less"
   },
   {
    "id": 39,
@@ -941,10 +940,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Squad's Support Attack final dmg +10%",
+   "en": "Отряд: Подд. атакой, итог. урон +10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Squad's Support Attack final dmg +10%"
   },
   {
    "id": 40,
@@ -964,10 +963,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If the squad partner is Arieil, gains Valor at player phase start",
+   "en": "Если напарник в отряде — Ариэль, начало своей фазы: «Пыл»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If the squad partner is Arieil, gains Valor at player phase start"
   },
   {
    "id": 41,
@@ -987,10 +986,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Spirit Command Love: 45 SP",
+   "en": "«Любовь» расходует 45 SP",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Spirit Command Love: 45 SP"
   },
   {
    "id": 42,
@@ -1010,10 +1009,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "No Repeat Penalty",
+   "en": "Нет штрафа серии атак",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "No Repeat Penalty"
   },
   {
    "id": 43,
@@ -1032,10 +1031,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Squad's final hit rate +10%, range +1 (except range-1 and MAP weapons)",
+   "en": "Отряд: итог. точность +10%, дальность +1 (кроме дальн. 1 и MAP)",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Squad's final hit rate +10%, range +1 (except range-1 and MAP weapons)"
   },
   {
    "id": 44,
@@ -1055,10 +1054,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Squad's final hit rate +10%, range +1 for weapons except\nrange-1 and MAP weapons",
+   "en": "Отряд: итог. точность +10%, дальность +1 (кроме дальн. 1 и MAP)",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Squad's final hit rate +10%, range +1 for weapons except\nrange-1 and MAP weapons"
   },
   {
    "id": 45,
@@ -1078,10 +1077,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Training costs 25 SP",
+   "en": "«Тренировка» расходует 25 SP",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Training costs 25 SP"
   },
   {
    "id": 46,
@@ -1100,10 +1099,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Units named Gespenst in your command range (incl. this one): final damage +5%",
+   "en": "В зоне командования машины с «Гешпенст» в названии (включая свою): итог. урон +5%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Units named Gespenst in your command range (incl. this one): final damage +5%"
   },
   {
    "id": 47,
@@ -1123,10 +1122,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Units named Gespenst in your command range (incl. this\none): final damage +5%",
+   "en": "В зоне командования машины с «Гешпенст» в названии (включая свою):\nитог. урон +5%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Units named Gespenst in your command range (incl. this\none): final damage +5%"
   },
   {
    "id": 48,
@@ -1146,10 +1145,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Pilot's terrain ratings other than Sea become S",
+   "en": "Адаптивность пилота: все среды S, кроме воды",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Pilot's terrain ratings other than Sea become S"
   },
   {
    "id": 49,
@@ -1169,10 +1168,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At 50% HP or less, gains Persist at player phase start",
+   "en": "При HP 50% и ниже, начало своей фазы: «Стойкость»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At 50% HP or less, gains Persist at player phase start"
   },
   {
    "id": 50,
@@ -1192,10 +1191,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At 50% HP or less, gains Focus at player phase start",
+   "en": "При HP 50% и ниже, начало своей фазы: «Фокус»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At 50% HP or less, gains Focus at player phase start"
   },
   {
    "id": 51,
@@ -1215,10 +1214,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If Seolla is in the squad, starting Will +15",
+   "en": "Если в отряде Сеолла, нач. мораль +15",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If Seolla is in the squad, starting Will +15"
   },
   {
    "id": 52,
@@ -1238,10 +1237,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If Arado is in the squad, Will +5 at player phase start",
+   "en": "Если в отряде есть Арадо, начало своей фазы: мораль +5",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If Arado is in the squad, Will +5 at player phase start"
   },
   {
    "id": 53,
@@ -1261,10 +1260,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Squad's final hit rate +10%, EXP earned +20%",
+   "en": "Свой отряд: итог. точность +10%, опыт +20%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Squad's final hit rate +10%, EXP earned +20%"
   },
   {
    "id": 54,
@@ -1284,10 +1283,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Squad's final evasion +10%, funds earned +20%",
+   "en": "Отряд: итог. уклонение +10%, деньги +20%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Squad's final evasion +10%, funds earned +20%"
   },
   {
    "id": 55,
@@ -1306,10 +1305,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Red units in the squad (incl. this one): Movement +1, final damage +5%",
+   "en": "Красные машины отряда (включая свою): перемещение +1, итог. урон +5%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Red units in the squad (incl. this one): Movement +1, final damage +5%"
   },
   {
    "id": 56,
@@ -1329,10 +1328,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Squad's red units (incl. this one): Movement +1,\nfinal damage dealt +5%",
+   "en": "Красные машины отряда (включая свою):\nперемещение +1, итог. урон +5%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Squad's red units (incl. this one): Movement +1,\nfinal damage dealt +5%"
   },
   {
    "id": 57,
@@ -1352,10 +1351,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Support Defense damage -30%",
+   "en": "Прикрытие: вх. итог. урон -30%",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Support Defense damage -30%"
   },
   {
    "id": 58,
@@ -1374,10 +1373,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If Leona is within 1 square, Lucky activation +25%, final damage taken -10%",
+   "en": "Если Леона в пределах 1 клетки: шанс «Везунчика» +25%, получ. итог. урон -10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If Leona is within 1 square, Lucky activation +25%, final damage taken -10%"
   },
   {
    "id": 59,
@@ -1397,10 +1396,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If Leona is within 1 square, Lucky activation +25%,\nfinal damage taken -10%",
+   "en": "Если Леона в пределах 1 клетки: шанс «Везунчика» +25%, получ.\nитог. урон -10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If Leona is within 1 square, Lucky activation +25%,\nfinal damage taken -10%"
   },
   {
    "id": 60,
@@ -1420,10 +1419,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Telekinesis level +1",
+   "en": "Уровень «Телекинеза» +1",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Telekinesis level +1"
   },
   {
    "id": 61,
@@ -1443,10 +1442,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Will 130+: gains Pierce at player phase start",
+   "en": "При морали 130+, начало своей фазы: «Пробой»",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Will 130+: gains Pierce at player phase start"
   },
   {
    "id": 62,
@@ -1465,10 +1464,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If a black unit is within 1 square, gains Focus at player phase start",
+   "en": "Если чёрная машина в пределах 1 клетки, начало своей фазы: «Фокус»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If a black unit is within 1 square, gains Focus at player phase start"
   },
   {
    "id": 63,
@@ -1488,10 +1487,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If a black unit is within 1 square, gains Focus at\nplayer phase start",
+   "en": "Если чёрная машина в пределах 1 клетки, начало своей фазы:\n«Фокус»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If a black unit is within 1 square, gains Focus at\nplayer phase start"
   },
   {
    "id": 64,
@@ -1511,10 +1510,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At 20% HP or less, gains Mettle at player phase start",
+   "en": "При HP 20% и ниже, начало своей фазы: «Азарт»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At 20% HP or less, gains Mettle at player phase start"
   },
   {
    "id": 65,
@@ -1534,10 +1533,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Squad's range +2 (except range-1 and MAP weapons)",
+   "en": "Отряд: дальность +2 (кроме оружия с дальн. 1 и MAP)",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Squad's range +2 (except range-1 and MAP weapons)"
   },
   {
    "id": 66,
@@ -1557,10 +1556,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Starting Will of all squad pilots +5",
+   "en": "Пилоты пары: начальная мораль +5",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Starting Will of all squad pilots +5"
   },
   {
    "id": 67,
@@ -1580,10 +1579,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Final hit +20%, final damage taken -10%",
+   "en": "Итог. точность +20%, получ. итог. урон -10%",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Final hit +20%, final damage taken -10%"
   },
   {
    "id": 68,
@@ -1603,10 +1602,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Final damage to L-size or larger enemies +10%",
+   "en": "Итог. урон врагам размера L и больше +10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Final damage to L-size or larger enemies +10%"
   },
   {
    "id": 69,
@@ -1626,10 +1625,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If not yet acted, gains Luck at player phase end",
+   "en": "Если действие не завершено, конец своей фазы: «Удача»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If not yet acted, gains Luck at player phase end"
   },
   {
    "id": 70,
@@ -1649,10 +1648,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Target pilot loses no Will from Resupply",
+   "en": "«Снабжение» не снижает мораль цели",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Target pilot loses no Will from Resupply"
   },
   {
    "id": 71,
@@ -1672,10 +1671,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "In the air or Space, squad's Accel effect +2",
+   "en": "Воздух/космос: эффект «Ускорения» своего отряда +2",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "In the air or Space, squad's Accel effect +2"
   },
   {
    "id": 72,
@@ -1695,10 +1694,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If not yet acted, gains Accel at player phase end",
+   "en": "Если действие не завершено, конец своей фазы: «Ускорение»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If not yet acted, gains Accel at player phase end"
   },
   {
    "id": 73,
@@ -1717,10 +1716,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At player phase start, allies within 1 square (not self) recover 20% HP",
+   "en": "Начало своей фазы: союзникам в пределах 1 клетки HP +20% (кроме себя)",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At player phase start, allies within 1 square (not self) recover 20% HP"
   },
   {
    "id": 74,
@@ -1740,10 +1739,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At player phase start, allies within 1 square (not self)\nrecover 20% HP",
+   "en": "Начало своей фазы: союзникам в пределах 1 клетки HP +20%\n(кроме себя)",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At player phase start, allies within 1 square (not self)\nrecover 20% HP"
   },
   {
    "id": 75,
@@ -1762,10 +1761,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If the squad partner is Raul, gains Training once at player phase start",
+   "en": "Если напарник в отряде — Рауль, начало своей фазы: один раз «Тренировка»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If the squad partner is Raul, gains Training once at player phase start"
   },
   {
    "id": 76,
@@ -1785,10 +1784,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If the squad partner is Raul, gains Training once at\nplayer phase start",
+   "en": "Если напарник в отряде — Рауль, начало своей фазы: один раз\n«Тренировка»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If the squad partner is Raul, gains Training once at\nplayer phase start"
   },
   {
    "id": 77,
@@ -1808,10 +1807,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Assault becomes Violent Assault",
+   "en": "«Штурм» заменяется на «Натиск»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Assault becomes Violent Assault"
   },
   {
    "id": 78,
@@ -1831,10 +1830,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Bullseye becomes Sense",
+   "en": "«Меткость» заменяется на «Чутьё»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Bullseye becomes Sense"
   },
   {
    "id": 79,
@@ -1854,10 +1853,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If Josh is within 1 square, SP cost of all Spirit Commands -10%",
+   "en": "Если Джош в пределах 1 клетки, расход SP всех команд духа -10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If Josh is within 1 square, SP cost of all Spirit Commands -10%"
   },
   {
    "id": 80,
@@ -1877,10 +1876,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Melee attacks on adjacent enemies always land criticals",
+   "en": "Атаки ближним оружием по соседним врагам всегда дают крит",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Melee attacks on adjacent enemies always land criticals"
   },
   {
    "id": 81,
@@ -1900,10 +1899,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At player phase start, Scans foes within 10 squares",
+   "en": "Начало своей фазы: «Разведка» в пределах 10 кл.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At player phase start, Scans foes within 10 squares"
   },
   {
    "id": 82,
@@ -1923,10 +1922,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "SP cost of all Spirit Commands for pilots aboard -10%",
+   "en": "Расход SP всех команд духа у экипажа -10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "SP cost of all Spirit Commands for pilots aboard -10%"
   },
   {
    "id": 83,
@@ -1946,10 +1945,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Final hit rate +10% and final damage +10% when countering",
+   "en": "При ответном ударе: итог. точность +10%, исход. итог. урон +10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Final hit rate +10% and final damage +10% when countering"
   },
   {
    "id": 84,
@@ -1968,10 +1967,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Against Zovorg units, squad's final hit rate +10%, final damage dealt +10%",
+   "en": "Свой отряд против машин Зоворга: итог. точность +10%, исход. итог. урон +10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Against Zovorg units, squad's final hit rate +10%, final damage dealt +10%"
   },
   {
    "id": 85,
@@ -1991,10 +1990,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Against Zovorg units, squad's final hit rate +10%,\nfinal damage dealt +10%",
+   "en": "Свой отряд против машин Зоворга: итог. точность +10%,\nисход. итог. урон +10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Against Zovorg units, squad's final hit rate +10%,\nfinal damage dealt +10%"
   },
   {
    "id": 86,
@@ -2014,10 +2013,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At 140+ Will, gains Violent Assault at player phase start",
+   "en": "При морали 140+, начало своей фазы: «Натиск»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At 140+ Will, gains Violent Assault at player phase start"
   },
   {
    "id": 87,
@@ -2037,10 +2036,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Movement +1, critical rate +30% against enemies in the air",
+   "en": "Перемещение +1, шанс крита по врагам в воздухе +30%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Movement +1, critical rate +30% against enemies in the air"
   },
   {
    "id": 88,
@@ -2060,10 +2059,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Support Attack Fin. Dmg +15%",
+   "en": "Итог. урон Подд. атакой +15%",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Support Attack Fin. Dmg +15%"
   },
   {
    "id": 89,
@@ -2083,10 +2082,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Final dmg taken from non-range-1 weapons -20%",
+   "en": "Получ. итог. урон от оружия (дальн. не 1): -20%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Final dmg taken from non-range-1 weapons -20%"
   },
   {
    "id": 90,
@@ -2105,10 +2104,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If Shu is within 1 square, gains Spirit and Focus once at player phase start",
+   "en": "Если Шу в пределах 1 клетки, начало своей фазы: один раз действуют «Решимость» и «Фокус»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If Shu is within 1 square, gains Spirit and Focus once at player phase start"
   },
   {
    "id": 91,
@@ -2128,10 +2127,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If Shu is within 1 square, gains Spirit and Focus once at\nplayer phase start",
+   "en": "Если Шу в пределах 1 клетки, начало своей фазы: один раз\nдействуют «Решимость» и «Фокус»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If Shu is within 1 square, gains Spirit and Focus once at\nplayer phase start"
   },
   {
    "id": 92,
@@ -2151,10 +2150,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At 140 Will or more, final hit rate +10%, final damage taken -10%",
+   "en": "При морали 140+: итог. точность +10%, получ. итог. урон -10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At 140 Will or more, final hit rate +10%, final damage taken -10%"
   },
   {
    "id": 93,
@@ -2174,10 +2173,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At 140 Will or more, final evasion +10%, critical rate +30%",
+   "en": "При морали 140+: итог. уклонение +10%, шанс крита +30%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At 140 Will or more, final evasion +10%, critical rate +30%"
   },
   {
    "id": 94,
@@ -2197,10 +2196,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Final damage dealt +5% per female pilot in the squad",
+   "en": "Исход. итог. урон +5% за каждую женщину-пилота в отряде",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Final damage dealt +5% per female pilot in the squad"
   },
   {
    "id": 95,
@@ -2220,10 +2219,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All pilots aboard: starting Will +10, max SP +5",
+   "en": "Экипаж: начальная мораль +10, макс. SP +5",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All pilots aboard: starting Will +10, max SP +5"
   },
   {
    "id": 96,
@@ -2243,10 +2242,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All pilots aboard: starting Will +5, max SP +10",
+   "en": "Экипаж: начальная мораль +5, макс. SP +10",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All pilots aboard: starting Will +5, max SP +10"
   },
   {
    "id": 97,
@@ -2266,10 +2265,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Uses Huge Encour. at player phase start",
+   "en": "Нач. своей фазы: применяет «Ободрение+»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Uses Huge Encour. at player phase start"
   },
   {
    "id": 98,
@@ -2289,10 +2288,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Always lands criticals against foes with lower Skill",
+   "en": "Против врагов с меньшим НВК всегда наносит крит",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Always lands criticals against foes with lower Skill"
   },
   {
    "id": 99,
@@ -2312,10 +2311,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If Reggiane is on the map, gains Spirit at player phase start",
+   "en": "Если Реджиане есть на карте, начало своей фазы: «Решимость»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If Reggiane is on the map, gains Spirit at player phase start"
   },
   {
    "id": 100,
@@ -2335,10 +2334,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All Gadisword Soldiers and Royal Guards on the map: all stats +5",
+   "en": "Все солдаты и гвардейцы Гадисорда на карте: все хар-ки +5",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All Gadisword Soldiers and Royal Guards on the map: all stats +5"
   },
   {
    "id": 101,
@@ -2358,10 +2357,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gains Mettle at player phase start",
+   "en": "Начало своей фазы: «Азарт»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Gains Mettle at player phase start"
   },
   {
    "id": 102,
@@ -2381,10 +2380,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At 140+ Will, gains Flash at player phase end",
+   "en": "При морали 140+, конец своей фазы: «Вспышка»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At 140+ Will, gains Flash at player phase end"
   },
   {
    "id": 103,
@@ -2404,10 +2403,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At 140+ Will, gains Persist at player phase end",
+   "en": "При морали 140+, конец своей фазы: «Стойкость»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At 140+ Will, gains Persist at player phase end"
   },
   {
    "id": 104,
@@ -2427,10 +2426,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All allied pilots: all stats +5",
+   "en": "Союзные пилоты: хар-ки +5",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All allied pilots: all stats +5"
   },
   {
    "id": 105,
@@ -2450,10 +2449,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At player phase start, all allied pilots gain 3 Will",
+   "en": "Начало своей фазы: мораль союзников +3",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At player phase start, all allied pilots gain 3 Will"
   },
   {
    "id": 106,
@@ -2473,10 +2472,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Will cap +20, max SP of all pilots aboard +5",
+   "en": "Предел морали +20, макс. SP экипажа +5",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Will cap +20, max SP of all pilots aboard +5"
   },
   {
    "id": 107,
@@ -2495,10 +2494,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Max SP of all pilots aboard +5; final damage to Fury units +10%",
+   "en": "Макс. SP экипажа +5, итог. урон по машинам фьюри +10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Max SP of all pilots aboard +5; final damage to Fury units +10%"
   },
   {
    "id": 108,
@@ -2518,10 +2517,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Max SP of all pilots aboard +5; against Fury units,\nfinal damage dealt +10%",
+   "en": "Макс. SP экипажа +5, итог. урон по машинам фьюри +10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Max SP of all pilots aboard +5; against Fury units,\nfinal damage dealt +10%"
   },
   {
    "id": 109,
@@ -2541,10 +2540,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Counter always activates",
+   "en": "«Контратака» безотказна",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Counter always activates"
   },
   {
    "id": 110,
@@ -2564,10 +2563,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If Al-Van is on the map, gains Mettle at player phase start",
+   "en": "Если Ал-Ван есть на карте, начало своей фазы: «Азарт»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If Al-Van is on the map, gains Mettle at player phase start"
   },
   {
    "id": 111,
@@ -2587,10 +2586,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Always lands criticals",
+   "en": "Всегда наносит крит",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Always lands criticals"
   },
   {
    "id": 112,
@@ -2610,10 +2609,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Squires, Junior Knights on map: stats +5",
+   "en": "Оружен./мл. рыцари на карте: хар-ки +5",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Squires, Junior Knights on map: stats +5"
   },
   {
    "id": 113,
@@ -2632,10 +2631,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If the squad partner is Calvina, gains Love once at player phase start",
+   "en": "Если напарник в отряде — Кальвина, начало своей фазы: один раз действует «Любовь»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If the squad partner is Calvina, gains Love once at player phase start"
   },
   {
    "id": 114,
@@ -2655,10 +2654,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If the squad partner is Calvina, gains Love once at player\nphase start",
+   "en": "Если напарник в отряде — Кальвина, начало своей фазы: один раз\nдействует «Любовь»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If the squad partner is Calvina, gains Love once at player\nphase start"
   },
   {
    "id": 115,
@@ -2678,10 +2677,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Final damage when countering +20%",
+   "en": "Итог. урон ответного удара +20%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Final damage when countering +20%"
   },
   {
    "id": 116,
@@ -2701,10 +2700,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At 150+ Will, uses Bond once",
+   "en": "При морали 150+ один раз применяет «Узы»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At 150+ Will, uses Bond once"
   },
   {
    "id": 117,
@@ -2724,10 +2723,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Final damage to lower-level foes +10%",
+   "en": "Итог. урон врагам с меньшим уровнем +10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Final damage to lower-level foes +10%"
   },
   {
    "id": 118,
@@ -2747,10 +2746,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At 70% HP or less, gains Valor at player phase start",
+   "en": "При HP 70% и ниже, начало своей фазы: «Пыл»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At 70% HP or less, gains Valor at player phase start"
   },
   {
    "id": 119,
@@ -2770,10 +2769,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At 30% HP or less, uses Disrupt at player phase start",
+   "en": "При HP 30% и ниже, начало своей фазы: применяет «Помеха»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At 30% HP or less, uses Disrupt at player phase start"
   },
   {
    "id": 120,
@@ -2793,10 +2792,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At 50% HP or less, gains Bullseye at player phase start",
+   "en": "При HP 50% и ниже, начало своей фазы: «Меткость»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At 50% HP or less, gains Bullseye at player phase start"
   },
   {
    "id": 121,
@@ -2816,10 +2815,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Inflicts Spirit Seal (P) on targets it damages (Block-type abilities etc. still work)",
+   "en": "Повреждённая цель получает «Запрет духа» (P). Защита вроде «Блока» действует",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Inflicts Spirit Seal (P) on targets it damages (Block-type abilities etc. still work)"
   },
   {
    "id": 122,
@@ -2839,10 +2838,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Final Acc +5%, Final Eva +5%",
+   "en": "Итог.: точность +5%, уклонение +5%",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Final Acc +5%, Final Eva +5%"
   },
   {
    "id": 123,
@@ -2862,10 +2861,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Final Hit Rate +10%",
+   "en": "Итог. точность +10%",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Final Hit Rate +10%"
   },
   {
    "id": 124,
@@ -2885,10 +2884,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Final hit rate +5%, final evasion +10%",
+   "en": "Итог.: точность +5%, уклонение +10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Final hit rate +5%, final evasion +10%"
   },
   {
    "id": 125,
@@ -2908,10 +2907,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Final hit rate +10%, critical rate +20%",
+   "en": "Итог. точность +10%, шанс крита +20%",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Final hit rate +10%, critical rate +20%"
   },
   {
    "id": 126,
@@ -2931,10 +2930,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Final hit rate +5%, critical rate +5%",
+   "en": "Итог. точность +5%, шанс крита +5%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Final hit rate +5%, critical rate +5%"
   },
   {
    "id": 127,
@@ -2954,10 +2953,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Final hit rate +10%, critical rate +5%",
+   "en": "Итог. точность +10%, шанс крита +5%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Final hit rate +10%, critical rate +5%"
   },
   {
    "id": 128,
@@ -2977,10 +2976,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Final evasion +10%, critical rate +5%",
+   "en": "Итог. уклонение +10%, шанс крита +5%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Final evasion +10%, critical rate +5%"
   },
   {
    "id": 129,
@@ -3000,10 +2999,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At player phase start, Will +1 per ally within 1 square (incl. self)",
+   "en": "Начало своей фазы: мораль +1 за союзника в радиусе 1 кл. (включая себя)",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At player phase start, Will +1 per ally within 1 square (incl. self)"
   },
   {
    "id": 130,
@@ -3023,10 +3022,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All Lamaris: all stats +1",
+   "en": "Ламарисы: все хар-ки +1",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All Lamaris: all stats +1"
   },
   {
    "id": 131,
@@ -3046,10 +3045,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All Lamaris and Lamaris Kaana: all stats +1",
+   "en": "Все Ламарисы и Ламарис Каана: все хар-ки +1",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All Lamaris and Lamaris Kaana: all stats +1"
   },
   {
    "id": 132,
@@ -3069,10 +3068,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "When adjacent to Madnet, final evasion +10%",
+   "en": "Рядом с Мэднетом итог. уклонение +10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "When adjacent to Madnet, final evasion +10%"
   },
   {
    "id": 133,
@@ -3092,10 +3091,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If Arieil is on the map, final damage dealt +10%",
+   "en": "Если Ариэль есть на карте, исход. итог. урон +10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If Arieil is on the map, final damage dealt +10%"
   },
   {
    "id": 134,
@@ -3115,10 +3114,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All Bioroid Soldiers on the map: all stats +10%",
+   "en": "Солдаты-биороиды на карте: все хар-ки +10%",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All Bioroid Soldiers on the map: all stats +10%"
   },
   {
    "id": 135,
@@ -3138,10 +3137,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At player phase end, adjacent enemy pilots lose 10 Will",
+   "en": "Конец своей фазы: мораль соседних врагов -10",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At player phase end, adjacent enemy pilots lose 10 Will"
   },
   {
    "id": 136,
@@ -3161,10 +3160,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If Calvina is on the map, gains Mettle at player phase start",
+   "en": "Если Кальвина есть на карте, начало своей фазы: «Азарт»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If Calvina is on the map, gains Mettle at player phase start"
   },
   {
    "id": 137,
@@ -3183,10 +3182,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If the squad partner is Fiona, gains Awaken once at player phase start",
+   "en": "Если напарник в отряде — Фиона, начало своей фазы: один раз «Пробуждение»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If the squad partner is Fiona, gains Awaken once at player phase start"
   },
   {
    "id": 138,
@@ -3206,10 +3205,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "If the squad partner is Fiona, gains Awaken once at\nplayer phase start",
+   "en": "Если напарник в отряде — Фиона, начало своей фазы: один раз\n«Пробуждение»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If the squad partner is Fiona, gains Awaken once at\nplayer phase start"
   },
   {
    "id": 139,
@@ -3228,10 +3227,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "TK weapons' power +100, Will needed -5",
+   "en": "Сила ТК-оружия +100, треб. мораль -5",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "TK weapons' power +100, Will needed -5"
   },
   {
    "id": 140,
@@ -3250,10 +3249,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the unit's telekinetic weapons' power by 100 and lowers their Will needed by 5.",
+   "en": "Сила ТК-оружия +100, требуемая мораль -5.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the unit's telekinetic weapons' power by 100 and lowers their Will needed by 5."
   },
   {
    "id": 141,
@@ -3272,10 +3271,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Mobility +10, ranged weapons +100",
+   "en": "Моб. +10, сила стрелк. оружия +100",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Mobility +10, ranged weapons +100"
   },
   {
    "id": 142,
@@ -3294,10 +3293,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Mobility by 10 and the power of the unit's ranged weapons by 100.",
+   "en": "Моб. +10, сила стрелкового оружия +100.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises Mobility by 10 and the power of the unit's ranged weapons by 100."
   },
   {
    "id": 143,
@@ -3316,10 +3315,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Equips the ability TK Field S",
+   "en": "Даёт способность «ТК-поле S»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Equips the ability TK Field S"
   },
   {
    "id": 144,
@@ -3338,10 +3337,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gains an ability that nullifies damage up to Telekinesis skill level x 250 (needs 5 EN, 110 Will).",
+   "en": "Отменяет урон до (уровень «Телекинеза» × 250). Нужно 5 EN и 110 морали.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Gains an ability that nullifies damage up to Telekinesis skill level x 250 (needs 5 EN, 110 Will)."
   },
   {
    "id": 145,
@@ -3360,10 +3359,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Max EN +50, Will needed for Hi-Twin Launcher -10",
+   "en": "Макс. EN +50, требуемая мораль «Хай-твин-пусковой» -10",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Max EN +50, Will needed for Hi-Twin Launcher -10"
   },
   {
    "id": 146,
@@ -3382,10 +3381,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises max EN by 50; lowers the Will needed for the fixed weapon Hi-Twin Launcher by 10.",
+   "en": "Макс. EN +50, требуемая мораль встроенной «Хай-твин-пусковой» -10.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises max EN by 50; lowers the Will needed for the fixed weapon Hi-Twin Launcher by 10."
   },
   {
    "id": 147,
@@ -3404,10 +3403,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Max Parts slots +1",
+   "en": "Макс. число деталей +1",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Max Parts slots +1"
   },
   {
    "id": 148,
@@ -3426,10 +3425,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Adds 1 to the unit's Part Slots.",
+   "en": "Число устанавливаемых на машину деталей +1.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Adds 1 to the unit's Part Slots."
   },
   {
    "id": 149,
@@ -3448,10 +3447,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "TK weapons' power +100, hit modifier +20",
+   "en": "Сила ТК-оружия +100, поправка точности +20",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "TK weapons' power +100, hit modifier +20"
   },
   {
    "id": 150,
@@ -3470,10 +3469,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the power of the unit's telekinetic weapons by 100 and their hit modifier by 20.",
+   "en": "У ТК-оружия: сила +100, поправка точности +20.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the power of the unit's telekinetic weapons by 100 and their hit modifier by 20."
   },
   {
    "id": 151,
@@ -3492,10 +3491,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Melee weapons' power +100, Claymore Avalanche can Double Attack",
+   "en": "Сила ближнего оружия +100, «Лавина клейморов» получает Двойную атаку",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Melee weapons' power +100, Claymore Avalanche can Double Attack"
   },
   {
    "id": 152,
@@ -3514,10 +3513,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the power of the unit's melee weapons by 100 and lets the fixed weapon Claymore Avalanche Double Attack.",
+   "en": "Сила ближнего оружия +100. Встроенная «Лавина клейморов» получает Двойную атаку.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the power of the unit's melee weapons by 100 and lets the fixed weapon Claymore Avalanche Double Attack."
   },
   {
    "id": 153,
@@ -3536,10 +3535,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Mobility +10, beam weapons' power +200",
+   "en": "Моб. +10, сила лучевого оружия +200",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Mobility +10, beam weapons' power +200"
   },
   {
    "id": 154,
@@ -3558,10 +3557,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Mobility by 10 and the power of the unit's beam weapons by 200.",
+   "en": "Моб. +10, сила лучевого оружия +200.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises Mobility by 10 and the power of the unit's beam weapons by 200."
   },
   {
    "id": 155,
@@ -3580,10 +3579,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ammo fixed weapons' power +100, ammo +2",
+   "en": "Встр. оружие с боепр.: сила +100, запас +2",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ammo fixed weapons' power +100, ammo +2"
   },
   {
    "id": 156,
@@ -3602,10 +3601,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the unit's ammo-based fixed weapons' power by 100 and their ammo by 2.",
+   "en": "У встроенного оружия с боеприпасами: сила +100, боеприпасы +2.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the unit's ammo-based fixed weapons' power by 100 and their ammo by 2."
   },
   {
    "id": 157,
@@ -3624,10 +3623,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Grants the Afterimage effect to squad units too",
+   "en": "Эффект «Двойника» — и машинам своего отряда",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Grants the Afterimage effect to squad units too"
   },
   {
    "id": 158,
@@ -3646,10 +3645,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Also grants the Afterimage ability's effect to the partner's unit.",
+   "en": "Даёт эффект способности «Двойник» и машине напарника в отряде.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Also grants the Afterimage ability's effect to the partner's unit."
   },
   {
    "id": 159,
@@ -3668,10 +3667,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All weapons' power +200, range +1 (not range-1)",
+   "en": "Сила всего оружия +200, дальн. +1 (кроме дальн. 1)",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All weapons' power +200, range +1 (not range-1)"
   },
   {
    "id": 160,
@@ -3690,10 +3689,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the unit's weapons' power by 200 and the range of non-range-1 weapons by 1.",
+   "en": "Сила оружия +200. Дальность оружия с дальностью не 1: +1.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the unit's weapons' power by 200 and the range of non-range-1 weapons by 1."
   },
   {
    "id": 161,
@@ -3712,10 +3711,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All weapons' Will needed -10, range +1 (not range-1)",
+   "en": "Оружие: треб. мораль -10, дальн. +1 (кроме дальн. 1)",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All weapons' Will needed -10, range +1 (not range-1)"
   },
   {
    "id": 162,
@@ -3734,10 +3733,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Lowers the unit's weapons' Will needed by 10 and raises non-range-1 weapons' range by 1.",
+   "en": "Требуемая мораль оружия -10. Дальность оружия с дальностью не 1: +1.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Lowers the unit's weapons' Will needed by 10 and raises non-range-1 weapons' range by 1."
   },
   {
    "id": 163,
@@ -3756,10 +3755,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Mobility +10, Aim +10, range +1 (except range-1 and MAP weapons)",
+   "en": "Моб. +10, точность +10, дальность оружия +1 (кроме дальности 1 и MAP)",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Mobility +10, Aim +10, range +1 (except range-1 and MAP weapons)"
   },
   {
    "id": 164,
@@ -3778,10 +3777,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Mobility by 10, Aim by 10, and the range of the unit's weapons (except range-1 and MAP weapons) by 1.",
+   "en": "Моб. +10, точность +10. Дальность оружия +1, кроме оружия с дальностью 1 и MAP-оружия.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises Mobility by 10, Aim by 10, and the range of the unit's weapons (except range-1 and MAP weapons) by 1."
   },
   {
    "id": 165,
@@ -3800,10 +3799,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Telekinetic weapons' power rises with skill level (level x 30)",
+   "en": "Сила ТК-оружия растёт с уровнем навыка (уровень × 30)",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Telekinetic weapons' power rises with skill level (level x 30)"
   },
   {
    "id": 166,
@@ -3822,10 +3821,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the power of the unit's telekinetic weapons by Telekinesis skill level x 30.",
+   "en": "Сила ТК-оружия возрастает на (уровень «Телекинеза» × 30).",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the power of the unit's telekinetic weapons by Telekinesis skill level x 30."
   },
   {
    "id": 167,
@@ -3844,10 +3843,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All weapons' critical modifier +30, all terrain ratings to A",
+   "en": "Поправка крита всего оружия +30. Машина: все среды A",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All weapons' critical modifier +30, all terrain ratings to A"
   },
   {
    "id": 168,
@@ -3866,10 +3865,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the critical modifier of the unit's weapons by 30 and sets all its terrain ratings to A.",
+   "en": "У оружия поправка крита +30. Адаптивность машины ко всем средам — A.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the critical modifier of the unit's weapons by 30 and sets all its terrain ratings to A."
   },
   {
    "id": 169,
@@ -3888,10 +3887,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All weapons +100",
+   "en": "Сила всего оруж. +100",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All weapons +100"
   },
   {
    "id": 170,
@@ -3910,10 +3909,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the power of all the unit's weapons by 100.",
+   "en": "Сила всего оружия +100.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises the power of all the unit's weapons by 100."
   },
   {
    "id": 171,
@@ -3932,10 +3931,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Transform command usable after Move",
+   "en": "Команда «Смена формы» доступна после «Хода»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Transform command usable after Move"
   },
   {
    "id": 172,
@@ -3954,10 +3953,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Makes the Transform command usable after Move.",
+   "en": "После команды «Ход» доступна команда «Смена формы».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Makes the Transform command usable after Move."
   },
   {
    "id": 173,
@@ -3976,10 +3975,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Melee weapons +200",
+   "en": "Сила ближн. оруж. +200",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Melee weapons +200"
   },
   {
    "id": 174,
@@ -3998,10 +3997,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the power of the unit's melee weapons by 200.",
+   "en": "Сила ближнего оружия +200.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises the power of the unit's melee weapons by 200."
   },
   {
    "id": 175,
@@ -4020,10 +4019,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Adds Ability: EN Regen (M)",
+   "en": "Даёт «Восст. EN (средн.)»",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Adds Ability: EN Regen (M)"
   },
   {
    "id": 176,
@@ -4042,10 +4041,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Recovers 20% of EN every turn.",
+   "en": "Даёт восстановление 20% EN каждый ход.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Recovers 20% of EN every turn."
   },
   {
    "id": 177,
@@ -4064,10 +4063,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Non-range-1 fixed weapons' range +1, unit's Air rating to S",
+   "en": "Встр. оружие: дальность +1 (кроме дальности 1). Машина: воздух S",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Non-range-1 fixed weapons' range +1, unit's Air rating to S"
   },
   {
    "id": 178,
@@ -4086,10 +4085,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the range of the unit's non-range-1 fixed weapons by 1 and sets its Air terrain rating to S.",
+   "en": "Дальность встроенного оружия с дальностью не 1: +1. Адаптивность машины к воздуху — S.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the range of the unit's non-range-1 fixed weapons by 1 and sets its Air terrain rating to S."
   },
   {
    "id": 179,
@@ -4108,10 +4107,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Fixed weapons' max ammo +1, unit's Air rating to S",
+   "en": "Макс. боеприпасы встр. оружия +1. Машина: воздух S",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Fixed weapons' max ammo +1, unit's Air rating to S"
   },
   {
    "id": 180,
@@ -4130,10 +4129,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the ammo of the unit's fixed weapons by 1 and sets its Air terrain rating to S.",
+   "en": "Боеприпасы встроенного оружия +1. Адаптивность машины к воздуху — S.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the ammo of the unit's fixed weapons by 1 and sets its Air terrain rating to S."
   },
   {
    "id": 181,
@@ -4152,10 +4151,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Fixed weapons' power +100, adds P",
+   "en": "Сила встр. оружия +100, свойство P",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Fixed weapons' power +100, adds P"
   },
   {
    "id": 182,
@@ -4174,10 +4173,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the power of the unit's fixed weapons by 100 and makes them usable after Move.",
+   "en": "Сила встроенного оружия +100. Его можно применять после команды «Ход».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the power of the unit's fixed weapons by 100 and makes them usable after Move."
   },
   {
    "id": 183,
@@ -4196,10 +4195,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All weapons +200",
+   "en": "Сила всего оруж. +200",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All weapons +200"
   },
   {
    "id": 184,
@@ -4218,10 +4217,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the power of all the unit's weapons by 200.",
+   "en": "Сила всего оружия +200.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises the power of all the unit's weapons by 200."
   },
   {
    "id": 185,
@@ -4240,10 +4239,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Replaceable weapons' power +100, terrain ratings except Air to S",
+   "en": "Сила сменного оружия +100. Машина: все среды S, кроме воздуха",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Replaceable weapons' power +100, terrain ratings except Air to S"
   },
   {
    "id": 186,
@@ -4262,10 +4261,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the power of the unit's Replaceable Weapons by 100 and sets its terrain ratings except Air to S.",
+   "en": "Сила сменного оружия +100. Адаптивность машины ко всем средам, кроме воздуха, — S.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the power of the unit's Replaceable Weapons by 100 and sets its terrain ratings except Air to S."
   },
   {
    "id": 187,
@@ -4284,10 +4283,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Carver Tempest's power +200, Will needed -10",
+   "en": "«Карвер-буря»: сила +200, требуемая мораль -10",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Carver Tempest's power +200, Will needed -10"
   },
   {
    "id": 188,
@@ -4306,10 +4305,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the fixed weapon Carver Tempest's power by 200 and lowers its Will needed by 10.",
+   "en": "У встроенной «Карвер-бури»: сила +200, требуемая мораль -10.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the fixed weapon Carver Tempest's power by 200 and lowers its Will needed by 10."
   },
   {
    "id": 189,
@@ -4328,10 +4327,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Fixed wpn ammo +4",
+   "en": "Встр. макс. боепр. +4",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Fixed wpn ammo +4"
   },
   {
    "id": 190,
@@ -4350,10 +4349,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Adds 4 ammo to the unit's fixed weapons.",
+   "en": "Боеприпасы встроенного оружия +4.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Adds 4 ammo to the unit's fixed weapons."
   },
   {
    "id": 191,
@@ -4372,10 +4371,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Melee weapon attack rises with Aschen's level (Level x 5)",
+   "en": "Сила ближнего оружия растёт с уровнем Ашен (уровень × 5)",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Melee weapon attack rises with Aschen's level (Level x 5)"
   },
   {
    "id": 192,
@@ -4394,10 +4393,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the attack of the unit's melee weapons by sub-pilot Aschen's Level x 5.",
+   "en": "Сила ближнего оружия возрастает на (уровень доп. пилота Ашен × 5).",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the attack of the unit's melee weapons by sub-pilot Aschen's Level x 5."
   },
   {
    "id": 193,
@@ -4416,10 +4415,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Armor +200, G Territory EN cost -10",
+   "en": "Броня +200, расход EN «G-территории» -10",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Armor +200, G Territory EN cost -10"
   },
   {
    "id": 194,
@@ -4438,10 +4437,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Armor by 200 and lowers the EN cost of the G Territory ability by 10.",
+   "en": "Броня +200, расход EN способности «G-территория» -10.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises Armor by 200 and lowers the EN cost of the G Territory ability by 10."
   },
   {
    "id": 195,
@@ -4460,10 +4459,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Armor +200, melee weapon Atk +200",
+   "en": "Броня +200, сила ближнего оружия +200",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Armor +200, melee weapon Atk +200"
   },
   {
    "id": 196,
@@ -4482,10 +4481,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Armor and the attack of the unit's melee weapons by 200 each.",
+   "en": "Броня +200, сила ближнего оружия +200.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises Armor and the attack of the unit's melee weapons by 200 each."
   },
   {
    "id": 197,
@@ -4504,10 +4503,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Move +1, Mobility +10",
+   "en": "Перемещ. +1, моб. +10",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Move +1, Mobility +10"
   },
   {
    "id": 198,
@@ -4526,10 +4525,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Move by 1, Mobility by 10.",
+   "en": "Перемещение +1, мобильность +10.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises Move by 1, Mobility by 10."
   },
   {
    "id": 199,
@@ -4548,10 +4547,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Mobility +25, Vostok Laser can Double Attack",
+   "en": "Моб. +25, «Восток-лазер» получает Двойную атаку",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Mobility +25, Vostok Laser can Double Attack"
   },
   {
    "id": 200,
@@ -4570,10 +4569,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Mobility by 25 and lets the built-in Vostok Laser Double Attack.",
+   "en": "Моб. +25. Встроенный «Восток-лазер» получает Двойную атаку.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises Mobility by 25 and lets the built-in Vostok Laser Double Attack."
   },
   {
    "id": 201,
@@ -4592,10 +4591,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Move +1, unit/weapon Air and Space terrain: S",
+   "en": "Перемещение +1. Машина и всё оружие: воздух и космос S",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Move +1, unit/weapon Air and Space terrain: S"
   },
   {
    "id": 202,
@@ -4614,10 +4613,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Move by 1 and sets the Air and Space Terrain Ability of the unit and its weapons to S.",
+   "en": "Перемещение +1. Адаптивность машины и оружия к воздуху и космосу — S.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises Move by 1 and sets the Air and Space Terrain Ability of the unit and its weapons to S."
   },
   {
    "id": 203,
@@ -4636,10 +4635,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All weapon terrain: S, adds P attribute",
+   "en": "Всё оружие: все среды S, свойство P",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All weapon terrain: S, adds P attribute"
   },
   {
    "id": 204,
@@ -4658,10 +4657,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Sets the Terrain Ability of the unit's weapons to S and lets them attack after moving.",
+   "en": "Адаптивность оружия ко всем средам — S. Его можно применять после команды «Ход».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Sets the Terrain Ability of the unit's weapons to S and lets them attack after moving."
   },
   {
    "id": 205,
@@ -4680,10 +4679,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Melee weapon Atk +100, General Blaster can Double Attack",
+   "en": "Сила ближнего оружия +100, «Дженерал-бластер» получает Двойную атаку",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Melee weapon Atk +100, General Blaster can Double Attack"
   },
   {
    "id": 206,
@@ -4702,10 +4701,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the attack of the unit's melee weapons by 100 and lets the built-in General Blaster Double Attack.",
+   "en": "Сила ближнего оружия +100. Встроенный «Дженерал-бластер» получает Двойную атаку.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the attack of the unit's melee weapons by 100 and lets the built-in General Blaster Double Attack."
   },
   {
    "id": 207,
@@ -4724,10 +4723,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ranged weapon Atk +100, all unit terrain: A",
+   "en": "Сила стрелкового оружия +100. Машина: все среды A",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ranged weapon Atk +100, all unit terrain: A"
   },
   {
    "id": 208,
@@ -4746,10 +4745,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the attack of the unit's ranged weapons by 100 and sets all the unit's Terrain Abilities to A.",
+   "en": "Сила стрелкового оружия +100. Адаптивность машины ко всем средам — A.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the attack of the unit's ranged weapons by 100 and sets all the unit's Terrain Abilities to A."
   },
   {
    "id": 209,
@@ -4768,10 +4767,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "8710 Dragon Tiger Atk +200, terrain set to S",
+   "en": "«8710: Дракон и Тигр»: сила +200, адаптивность — S",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "8710 Dragon Tiger Atk +200, terrain set to S"
   },
   {
    "id": 210,
@@ -4790,10 +4789,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises 8710 Dragon and Tiger Barrage's power by 200 and sets all its Terrain Abilities to S.",
+   "en": "Сила встроенного «8710: Дракон и Тигр» +200. Адаптивность ко всем средам — S.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises 8710 Dragon and Tiger Barrage's power by 200 and sets all its Terrain Abilities to S."
   },
   {
    "id": 211,
@@ -4812,10 +4811,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Afterimage rate +20%",
+   "en": "Шанс «Двойника» +20%",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Afterimage rate +20%"
   },
   {
    "id": 212,
@@ -4834,10 +4833,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Afterimage activation rate by 20%.",
+   "en": "Шанс срабатывания способности «Двойник» +20%.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises Afterimage activation rate by 20%."
   },
   {
    "id": 213,
@@ -4856,10 +4855,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ranged weapon Atk +200, Jammer always works on missiles",
+   "en": "Сила стрелкового оружия +200, «Глушилка» всегда срабатывает против ракет",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ranged weapon Atk +200, Jammer always works on missiles"
   },
   {
    "id": 214,
@@ -4878,10 +4877,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the attack of the unit's ranged weapons by 200, and the Jammer ability always activates against missile weapons.",
+   "en": "Сила стрелкового оружия +200. Способность «Глушилка» всегда срабатывает против ракетного оружия.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the attack of the unit's ranged weapons by 200, and the Jammer ability always activates against missile weapons."
   },
   {
    "id": 215,
@@ -4900,10 +4899,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Mobility +10, built-in weapon Atk +100",
+   "en": "Моб. +10, сила встр. оружия +100",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Mobility +10, built-in weapon Atk +100"
   },
   {
    "id": 216,
@@ -4922,10 +4921,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Mobility by 10 and the attack of the unit's built-in weapons by 100.",
+   "en": "Моб. +10, сила встроенного оружия +100.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises Mobility by 10 and the attack of the unit's built-in weapons by 100."
   },
   {
    "id": 217,
@@ -4944,10 +4943,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Aim +10, built-in weapon Atk +100",
+   "en": "Точность +10, сила встр. оружия +100",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Aim +10, built-in weapon Atk +100"
   },
   {
    "id": 218,
@@ -4966,10 +4965,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Aim by 10 and the attack of the unit's built-in weapons by 100.",
+   "en": "Точность +10, сила встроенного оружия +100.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises Aim by 10 and the attack of the unit's built-in weapons by 100."
   },
   {
    "id": 219,
@@ -4988,10 +4987,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Mobility +10, Cosmo Nova ammo +1",
+   "en": "Моб. +10, боеприпасы «Космо Новы» +1",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Mobility +10, Cosmo Nova ammo +1"
   },
   {
    "id": 220,
@@ -5010,10 +5009,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Mobility by 10 and Cosmo Nova's ammo by 1.",
+   "en": "Моб. +10, боеприпасы встроенной «Космо Новы» +1.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises Mobility by 10 and Cosmo Nova's ammo by 1."
   },
   {
    "id": 221,
@@ -5032,10 +5031,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Adds Beam Absorption",
+   "en": "Даёт «Поглощение лучей»",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Adds Beam Absorption"
   },
   {
    "id": 222,
@@ -5054,10 +5053,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Restores HP equal to the damage beam attacks would deal.",
+   "en": "Лучевые атаки восстанавливают HP на величину своего обычного урона.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Restores HP equal to the damage beam attacks would deal."
   },
   {
    "id": 223,
@@ -5076,10 +5075,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Built-in Max Ammo +2",
+   "en": "Встр. макс. боепр. +2",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Built-in Max Ammo +2"
   },
   {
    "id": 224,
@@ -5098,10 +5097,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Adds 2 ammo to the unit's fixed weapons.",
+   "en": "Боеприпасы встроенного оружия +2.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Adds 2 ammo to the unit's fixed weapons."
   },
   {
    "id": 225,
@@ -5120,10 +5119,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Unit Land and Sea terrain: S",
+   "en": "Адаптивность машины к земле и воде — S",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Unit Land and Sea terrain: S"
   },
   {
    "id": 226,
@@ -5142,10 +5141,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Sets the unit's Land and Sea Terrain Ability to S.",
+   "en": "Адаптивность машины к земле и воде — S.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Sets the unit's Land and Sea Terrain Ability to S."
   },
   {
    "id": 227,
@@ -5164,10 +5163,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Unit Air and Space terrain: S",
+   "en": "Адаптивность машины: воздух и космос S",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Unit Air and Space terrain: S"
   },
   {
    "id": 228,
@@ -5186,10 +5185,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Sets the unit's Air and Space Terrain Ability to S.",
+   "en": "Адаптивность машины к воздуху и космосу — S.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Sets the unit's Air and Space Terrain Ability to S."
   },
   {
    "id": 229,
@@ -5208,10 +5207,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All weapons' hit and crit bonuses rise with the sub-pilot's level (Level x 1)",
+   "en": "Поправки точности и крита всего оружия растут с уровнем доп. пилота (уровень × 1)",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All weapons' hit and crit bonuses rise with the sub-pilot's level (Level x 1)"
   },
   {
    "id": 230,
@@ -5230,10 +5229,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the hit and critical rate bonuses of the unit's weapons by the sub-pilot's Level x 1.",
+   "en": "У оружия поправки точности и крита возрастают на (уровень доп. пилота × 1).",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the hit and critical rate bonuses of the unit's weapons by the sub-pilot's Level x 1."
   },
   {
    "id": 231,
@@ -5252,10 +5251,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Move +1, negates target's Larseilam",
+   "en": "Перемещение +1, отменяет «Ларсейлам» у цели атаки",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Move +1, negates target's Larseilam"
   },
   {
    "id": 232,
@@ -5274,10 +5273,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Move by 1 and keeps the target's Larseilam ability from activating.",
+   "en": "Перемещение +1. Способность «Ларсейлам» у цели атаки не срабатывает.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises Move by 1 and keeps the target's Larseilam ability from activating."
   },
   {
    "id": 233,
@@ -5296,10 +5295,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Repair restores 2x HP and cures status ailments",
+   "en": "«Ремонт»: HP × 2, снимает вредные состояния",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Repair restores 2x HP and cures status ailments"
   },
   {
    "id": 234,
@@ -5318,10 +5317,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Doubles the HP that Repair restores to the target, and also cures status ailments.",
+   "en": "«Ремонт» восстанавливает цели в 2 раза больше HP и снимает вредные состояния.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Doubles the HP that Repair restores to the target, and also cures status ailments."
   },
   {
    "id": 235,
@@ -5340,10 +5339,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Carried units' Will no longer drops",
+   "en": "Перевозимые не теряют мораль",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Carried units' Will no longer drops"
   },
   {
    "id": 236,
@@ -5362,10 +5361,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Units carried aboard this unit no longer lose Will.",
+   "en": "Перевозимые этой машиной не теряют мораль.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Units carried aboard this unit no longer lose Will."
   },
   {
    "id": 237,
@@ -5384,10 +5383,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Carried units fully restore HP/EN in 1 turn",
+   "en": "HP и EN машин на борту: полностью за 1 ход",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Carried units fully restore HP/EN in 1 turn"
   },
   {
    "id": 238,
@@ -5406,10 +5405,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Fully restores the HP and EN of carried units in 1 turn.",
+   "en": "Полностью восстанавливает HP и EN машин на борту за 1 ход.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Fully restores the HP and EN of carried units in 1 turn."
   },
   {
    "id": 239,
@@ -5428,10 +5427,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Rotating Ram Atk +200, terrain set to S",
+   "en": "«Вращающийся таран»: сила +200, адаптивность — S",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Rotating Ram Atk +200, terrain set to S"
   },
   {
    "id": 240,
@@ -5450,10 +5449,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the attack of the built-in Rotating Ram by 200 and sets all its Terrain Abilities to S.",
+   "en": "Сила встроенного «Вращающегося тарана» +200. Адаптивность ко всем средам — S.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the attack of the built-in Rotating Ram by 200 and sets all its Terrain Abilities to S."
   },
   {
    "id": 241,
@@ -5472,10 +5471,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Armor +200",
+   "en": "Броня +200",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Armor +200"
   },
   {
    "id": 242,
@@ -5494,10 +5493,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Armor by 200.",
+   "en": "Увеличивает броню на 200.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises Armor by 200."
   },
   {
    "id": 243,
@@ -5516,10 +5515,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All weapons gain Negate Barrier",
+   "en": "Всё оружие: эффект «Игнор. барьер»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All weapons gain Negate Barrier"
   },
   {
    "id": 244,
@@ -5538,10 +5537,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gives the unit's weapons the Negate Barrier effect.",
+   "en": "Даёт всему оружию эффект «Игнор. барьер».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Gives the unit's weapons the Negate Barrier effect."
   },
   {
    "id": 245,
@@ -5560,10 +5559,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Mobility +25",
+   "en": "Моб. +25",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Mobility +25"
   },
   {
    "id": 246,
@@ -5582,10 +5581,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Mobility by 25.",
+   "en": "Увеличивает моб. на 25.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises Mobility by 25."
   },
   {
    "id": 247,
@@ -5604,10 +5603,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Mobility +10, Max EN +25",
+   "en": "Моб. +10, макс. EN +25",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Mobility +10, Max EN +25"
   },
   {
    "id": 248,
@@ -5626,10 +5625,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Mobility by 10 and max EN by 25.",
+   "en": "Увеличивает моб. на 10, макс. EN на 25.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises Mobility by 10 and max EN by 25."
   },
   {
    "id": 249,
@@ -5648,10 +5647,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "W-Gauge +30",
+   "en": "Шкала W +30",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "W-Gauge +30"
   },
   {
    "id": 250,
@@ -5670,10 +5669,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises max Weapon Gauge by 30.",
+   "en": "Макс. оружейная шкала +30.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises max Weapon Gauge by 30."
   },
   {
    "id": 251,
@@ -5692,10 +5691,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Mobility +10",
+   "en": "Моб. +10",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Mobility +10"
   },
   {
    "id": 252,
@@ -5714,10 +5713,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Mobility by 10.",
+   "en": "Увеличивает моб. на 10.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises Mobility by 10."
   },
   {
    "id": 253,
@@ -5736,10 +5735,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Max HP +2000",
+   "en": "Макс. HP +2000",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Max HP +2000"
   },
   {
    "id": 254,
@@ -5758,10 +5757,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises max HP by 2000.",
+   "en": "Увеличивает макс. HP на 2000.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises max HP by 2000."
   },
   {
    "id": 255,
@@ -5780,10 +5779,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Mobility +10, all weapon Atk +200",
+   "en": "Моб. +10, сила всего оружия +200",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Mobility +10, all weapon Atk +200"
   },
   {
    "id": 256,
@@ -5802,10 +5801,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Mobility by 10 and the attack of the unit's weapons by 200.",
+   "en": "Моб. +10, сила всего оружия +200.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises Mobility by 10 and the attack of the unit's weapons by 200."
   },
   {
    "id": 257,
@@ -5824,10 +5823,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ranged weapon Atk +300",
+   "en": "Сила стрелк. оруж. +300",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ranged weapon Atk +300"
   },
   {
    "id": 258,
@@ -5846,10 +5845,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Increases power of the unit's ranged weapons by 300.",
+   "en": "Сила стрелкового оружия +300.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Increases power of the unit's ranged weapons by 300."
   },
   {
    "id": 259,
@@ -5868,10 +5867,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Max HP +5000",
+   "en": "Макс. HP +5000",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Max HP +5000"
   },
   {
    "id": 260,
@@ -5890,10 +5889,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises max HP by 5000.",
+   "en": "Увеличивает макс. HP на 5000.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises max HP by 5000."
   },
   {
    "id": 261,
@@ -5912,10 +5911,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Aim +20",
+   "en": "Точность +20",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Aim +20"
   },
   {
    "id": 262,
@@ -5934,10 +5933,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Aim by 20.",
+   "en": "Повышает точность на 20.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises Aim by 20."
   },
   {
    "id": 263,
@@ -5956,10 +5955,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Aim +10",
+   "en": "Точность +10",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Aim +10"
   },
   {
    "id": 264,
@@ -5978,10 +5977,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Aim by 10.",
+   "en": "Повышает точность на 10.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises Aim by 10."
   },
   {
    "id": 265,
@@ -6000,10 +5999,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Armor +200, all weapon Atk +100",
+   "en": "Броня +200, сила всего оружия +100",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Armor +200, all weapon Atk +100"
   },
   {
    "id": 266,
@@ -6022,10 +6021,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Armor by 200 and the attack of the unit's weapons by 100.",
+   "en": "Броня +200, сила всего оружия +100.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises Armor by 200 and the attack of the unit's weapons by 100."
   },
   {
    "id": 267,
@@ -6044,10 +6043,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Immune to Ranged Attacks",
+   "en": "Защита от стрелкового оружия",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Immune to Ranged Attacks"
   },
   {
    "id": 268,
@@ -6066,10 +6065,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gains immunity to ranged weapon attacks.",
+   "en": "Отменяет атаки стрелковым оружием.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Gains immunity to ranged weapon attacks."
   },
   {
    "id": 269,
@@ -6088,10 +6087,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Lightning Assault Atk +200, adds Pierce Barrier",
+   "en": "«Молниеносный натиск»: сила +200, эффект «Пробой барьера»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Lightning Assault Atk +200, adds Pierce Barrier"
   },
   {
    "id": 270,
@@ -6110,10 +6109,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the attack of the built-in Lightning Assault by 200 and gives it the Pierce Barrier effect.",
+   "en": "У встроенного «Молниеносного натиска»: сила +200, эффект «Пробой барьера».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the attack of the built-in Lightning Assault by 200 and gives it the Pierce Barrier effect."
   },
   {
    "id": 271,
@@ -6132,10 +6131,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Flashing Assault Atk +200, adds Pierce Barrier",
+   "en": "«Сверкающий натиск»: сила +200, эффект «Пробой барьера»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Flashing Assault Atk +200, adds Pierce Barrier"
   },
   {
    "id": 272,
@@ -6154,10 +6153,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the attack of the built-in Flashing Assault by 200 and gives it the Pierce Barrier effect.",
+   "en": "У встроенного «Сверкающего натиска»: сила +200, эффект «Пробой барьера».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the attack of the built-in Flashing Assault by 200 and gives it the Pierce Barrier effect."
   },
   {
    "id": 273,
@@ -6176,10 +6175,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Mobility +10, Aim +5",
+   "en": "Моб. +10, точность +5",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Mobility +10, Aim +5"
   },
   {
    "id": 274,
@@ -6198,10 +6197,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Mobility by 10 and Aim by 5.",
+   "en": "Увеличивает моб. на 10, точность на 5.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises Mobility by 10 and Aim by 5."
   },
   {
    "id": 275,
@@ -6220,10 +6219,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Unit/weapon Space terrain: S",
+   "en": "Машина и всё оружие: космос S",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Unit/weapon Space terrain: S"
   },
   {
    "id": 276,
@@ -6242,10 +6241,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Sets the Space Terrain Ability of the unit and its weapons to S.",
+   "en": "Адаптивность машины и оружия к космосу — S.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Sets the Space Terrain Ability of the unit and its weapons to S."
   },
   {
    "id": 277,
@@ -6264,10 +6263,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Melee weapon Atk +200, negates target's Larseilam",
+   "en": "Сила ближнего оружия +200, отменяет «Ларсейлам» у цели атаки",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Melee weapon Atk +200, negates target's Larseilam"
   },
   {
    "id": 278,
@@ -6286,10 +6285,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the attack of the unit's melee weapons by 200 and keeps the target's Larseilam ability from activating.",
+   "en": "Сила ближнего оружия +200. Способность «Ларсейлам» у цели атаки не срабатывает.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the attack of the unit's melee weapons by 200 and keeps the target's Larseilam ability from activating."
   },
   {
    "id": 279,
@@ -6308,10 +6307,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ranged weapon Atk +200",
+   "en": "Сила стрелк. оруж. +200",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ranged weapon Atk +200"
   },
   {
    "id": 280,
@@ -6330,10 +6329,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the power of the unit's ranged weapons by 200.",
+   "en": "Сила стрелкового оружия +200.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises the power of the unit's ranged weapons by 200."
   },
   {
    "id": 281,
@@ -6352,10 +6351,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ranged weapon Atk +200, adds EN Recovery (Medium)",
+   "en": "Сила стрелкового оружия +200, «Восст. EN (средн.)»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ranged weapon Atk +200, adds EN Recovery (Medium)"
   },
   {
    "id": 282,
@@ -6374,10 +6373,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the attack of the unit's ranged weapons by 200 and grants the ability to recover 20% EN each turn.",
+   "en": "Сила стрелкового оружия +200. Даёт восстановление 20% EN каждый ход.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the attack of the unit's ranged weapons by 200 and grants the ability to recover 20% EN each turn."
   },
   {
    "id": 283,
@@ -6396,10 +6395,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Adds Ability: HP Regen (L)",
+   "en": "Даёт «Восст. HP (больш.)»",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Adds Ability: HP Regen (L)"
   },
   {
    "id": 284,
@@ -6418,10 +6417,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Recovers 30% of HP every turn.",
+   "en": "Даёт восстановление 30% HP каждый ход.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Recovers 30% of HP every turn."
   },
   {
    "id": 285,
@@ -6440,10 +6439,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Melee weapon Atk +300",
+   "en": "Сила ближн. оруж. +300",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Melee weapon Atk +300"
   },
   {
    "id": 286,
@@ -6462,10 +6461,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the power of the unit's melee weapons by 300.",
+   "en": "Сила ближнего оружия +300.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises the power of the unit's melee weapons by 300."
   },
   {
    "id": 287,
@@ -6484,10 +6483,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Beam weapon Atk +200",
+   "en": "Сила лучевого оружия +200",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Beam weapon Atk +200"
   },
   {
    "id": 288,
@@ -6506,10 +6505,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the attack of the unit's beam weapons by 200.",
+   "en": "Сила лучевого оружия +200.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises the attack of the unit's beam weapons by 200."
   },
   {
    "id": 289,
@@ -6528,10 +6527,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Armor +300, adds HP Recovery (Medium)",
+   "en": "Броня +300, способность «Восст. HP (средн.)»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Armor +300, adds HP Recovery (Medium)"
   },
   {
    "id": 290,
@@ -6550,10 +6549,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Armor by 300 and grants the ability to recover 20% HP each turn.",
+   "en": "Броня +300. Даёт восстановление 20% HP каждый ход.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises Armor by 300 and grants the ability to recover 20% HP each turn."
   },
   {
    "id": 291,
@@ -6572,10 +6571,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Adds the Full Block ability",
+   "en": "Способность «Полный блок»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Adds the Full Block ability"
   },
   {
    "id": 292,
@@ -6594,10 +6593,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Nullifies all special effects.",
+   "en": "Даёт защиту от всех особых эффектов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Nullifies all special effects."
   },
   {
    "id": 293,
@@ -6616,10 +6615,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Adds EN Recovery (Large)",
+   "en": "Даёт «Восст. EN (больш.)»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Adds EN Recovery (Large)"
   },
   {
    "id": 294,
@@ -6638,10 +6637,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Grants the ability to recover 30% EN each turn.",
+   "en": "Даёт восстановление 30% EN каждый ход.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Grants the ability to recover 30% EN each turn."
   },
   {
    "id": 295,
@@ -6660,10 +6659,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ability: HP Recovery (M)",
+   "en": "Даёт «Восст. HP (средн.)»",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ability: HP Recovery (M)"
   },
   {
    "id": 296,
@@ -6682,10 +6681,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Restores 20% of HP every turn.",
+   "en": "Даёт восстановление 20% HP каждый ход.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Restores 20% of HP every turn."
   },
   {
    "id": 297,
@@ -6704,10 +6703,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All weapons gain Incapacitate",
+   "en": "Всё оружие: «Небоеспособность»",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All weapons gain Incapacitate"
   },
   {
    "id": 298,
@@ -6726,10 +6725,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gives the unit's weapons the Incapacitate effect.",
+   "en": "Даёт всему оружию эффект «Небоеспособность».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Gives the unit's weapons the Incapacitate effect."
   },
   {
    "id": 299,
@@ -6748,10 +6747,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Replace Weapon Atk+200",
+   "en": "Сила сменн. оруж. +200",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Replace Weapon Atk+200"
   },
   {
    "id": 300,
@@ -6770,10 +6769,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the power of equipped Replace weapons by 200.",
+   "en": "Сила сменного оружия +200.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises the power of equipped Replace weapons by 200."
   },
   {
    "id": 301,
@@ -6792,10 +6791,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Aim +30",
+   "en": "Точность +30",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Aim +30"
   },
   {
    "id": 302,
@@ -6814,10 +6813,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Aim by 30.",
+   "en": "Повышает точность на 30.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raises Aim by 30."
   },
   {
    "id": 303,
@@ -6836,10 +6835,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Melee weapon Atk +100",
+   "en": "Сила ближн. оруж. +100",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Melee weapon Atk +100"
   },
   {
    "id": 304,
@@ -6858,10 +6857,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises the power of the unit's melee weapons by 100.",
+   "en": "Сила ближнего оружия +100.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises the power of the unit's melee weapons by 100."
   },
   {
    "id": 305,
@@ -6880,10 +6879,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Armor +200, Max HP +2000",
+   "en": "Броня +200, макс. HP +2000",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Armor +200, Max HP +2000"
   },
   {
    "id": 306,
@@ -6902,10 +6901,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raises Armor by 200 and max HP by 2000.",
+   "en": "Увеличивает броню на 200, макс. HP на 2000.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raises Armor by 200 and max HP by 2000."
   }
  ],
  "inline_strings": []

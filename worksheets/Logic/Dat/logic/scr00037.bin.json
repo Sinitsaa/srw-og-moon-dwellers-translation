@@ -579,26 +579,25 @@
   {
    "id": 10,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 11,
    "pool": "B",
-   "en": "1. Ally ship downed.",
+   "en": "1. Сбит наш носитель.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Ally ship downed."
   },
   {
    "id": 12,
    "pool": "B",
    "en": "- ???",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 13,
@@ -645,26 +644,26 @@
   {
    "id": 19,
    "pool": "B",
-   "en": "1. Reduce Zeidram's HP to #0 or less.",
+   "en": "1. Снизить HP Зейдрама до #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Reduce Zeidram's HP to #0 or less."
   },
   {
    "id": 20,
    "pool": "B",
-   "en": "- Defeat Zeidram.",
+   "en": "- Сбить Зейдрам.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Defeat Zeidram."
   },
   {
    "id": 21,
    "pool": "B",
-   "en": "　Note: Zeidram retreats at #0 HP or less.",
+   "en": "Зейдрам отступит при HP #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "　Note: Zeidram retreats at #0 HP or less."
   },
   {
    "id": 22,
@@ -718,10 +717,10 @@
   {
    "id": 29,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   }
  ]
 }

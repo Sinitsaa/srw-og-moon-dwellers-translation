@@ -31,29 +31,29 @@
   {
    "x": 5,
    "y": 6,
-   "text": "● Press {i:sel} while a window is shown to see help for each item and command.",
+   "text": "● Нажмите {i:sel}, когда открыто окно, чтобы увидеть справку по пунктам и командам.",
    "h": 50
   },
   {
    "x": 295,
    "y": 72,
-   "text": "{G|Heading Help}"
+   "text": "{G|Справка по заголовкам}"
   },
   {
    "x": 295,
    "y": 98,
-   "text": "• In windows that show stats, explains the headings shown there (Mobility, Attack and so on).",
+   "text": "• В окнах с параметрами объясняет показанные там заголовки (мобильность, атака и т. д.).",
    "h": 75
   },
   {
    "x": 295,
    "y": 248,
-   "text": "{G|Command Help}"
+   "text": "{G|Справка по командам}"
   },
   {
    "x": 295,
    "y": 274,
-   "text": "• For general and unit commands, explains the selected command.",
+   "text": "• Для общих команд и команд отряда объясняет выбранную команду.",
    "h": 75
   }
  ]

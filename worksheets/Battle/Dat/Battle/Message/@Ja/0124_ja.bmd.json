@@ -15,7 +15,7 @@
    "speakers": [
     124
    ],
-   "en": "Here I come. Are you prepared?",
+   "en": "Иду. Вы готовы?",
    "refs": [
     {
      "line": 0,
@@ -38,7 +38,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Here I come. Are you prepared?"
   },
   {
    "id": 1,
@@ -47,7 +47,7 @@
    "speakers": [
     124
    ],
-   "en": "I show no mercy to my enemies.",
+   "en": "К врагам я беспощадна.",
    "refs": [
     {
      "line": 1,
@@ -106,7 +106,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I show no mercy to my enemies."
   },
   {
    "id": 2,
@@ -115,7 +115,7 @@
    "speakers": [
     124
    ],
-   "en": "Since you've come forward, I'll assume you're prepared.",
+   "en": "Раз вы вышли вперёд, значит, готовы.",
    "refs": [
     {
      "line": 2,
@@ -174,7 +174,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Since you've come forward, I'll assume you're prepared."
   },
   {
    "id": 3,
@@ -183,7 +183,7 @@
    "speakers": [
     124
    ],
-   "en": "Allow me to take the first move.",
+   "en": "Позвольте мне начать первой.",
    "refs": [
     {
      "line": 3,
@@ -206,7 +206,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Allow me to take the first move."
   },
   {
    "id": 4,
@@ -215,7 +215,7 @@
    "speakers": [
     124
    ],
-   "en": "You've stepped out before me. How brave of you.",
+   "en": "Вышли против меня. Какая смелость.",
    "refs": [
     {
      "line": 4,
@@ -274,7 +274,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You've stepped out before me. How brave of you."
   },
   {
    "id": 5,
@@ -283,7 +283,7 @@
    "speakers": [
     124
    ],
-   "en": "As a knight, I shall fight with no shame.",
+   "en": "Я покажу бой, достойный рыцаря.",
    "refs": [
     {
      "line": 5,
@@ -324,7 +324,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "As a knight, I shall fight with no shame."
   },
   {
    "id": 6,
@@ -333,7 +333,7 @@
    "speakers": [
     124
    ],
-   "en": "You will accept my challenge.",
+   "en": "Примите мой вызов.",
    "refs": [
     {
      "line": 7,
@@ -356,7 +356,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You will accept my challenge."
   },
   {
    "id": 7,
@@ -365,7 +365,7 @@
    "speakers": [
     124
    ],
-   "en": "I won't underestimate you people.",
+   "en": "Я вас не недооцениваю.",
    "refs": [
     {
      "line": 8,
@@ -424,7 +424,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't underestimate you people."
   },
   {
    "id": 8,
@@ -433,7 +433,7 @@
    "speakers": [
     124
    ],
-   "en": "The skill and pride I've honed.../　I shall wield them to the fullest.",
+   "en": "Отточенное мастерство и гордость.../　позвольте пустить их в ход.",
    "refs": [
     {
      "line": 9,
@@ -456,7 +456,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The skill and pride I've honed.../　I shall wield them to the fullest."
   },
   {
    "id": 9,
@@ -465,7 +465,7 @@
    "speakers": [
     124
    ],
-   "en": "I won't let you go any further.",
+   "en": "Дальше я вас не пропущу.",
    "refs": [
     {
      "line": 10,
@@ -488,7 +488,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't let you go any further."
   },
   {
    "id": 10,
@@ -497,7 +497,7 @@
    "speakers": [
     124
    ],
-   "en": "I won't let you into Gaw-La.",
+   "en": "Внутрь Гау-Ра я вас не пущу.",
    "refs": [
     {
      "line": 11,
@@ -520,7 +520,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't let you into Gaw-La."
   },
   {
    "id": 11,
@@ -529,7 +529,7 @@
    "speakers": [
     124
    ],
-   "en": "A fine chance to dispose of a counterfeit.",
+   "en": "Отличный случай избавиться от подделки.",
    "refs": [
     {
      "line": 12,
@@ -552,7 +552,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A fine chance to dispose of a counterfeit."
   },
   {
    "id": 12,
@@ -561,7 +561,7 @@
    "speakers": [
     124
    ],
-   "en": "I can't overlook a counterfeit.",
+   "en": "Оставить подделку без внимания нельзя.",
    "refs": [
     {
      "line": 13,
@@ -584,7 +584,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't overlook a counterfeit."
   },
   {
    "id": 13,
@@ -593,7 +593,7 @@
    "speakers": [
     124
    ],
-   "en": "If only you and Al-Van had never met...",
+   "en": "Если бы вы с Ал-Ваном не встретились...",
    "refs": [
     {
      "line": 14,
@@ -616,7 +616,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If only you and Al-Van had never met..."
   },
   {
    "id": 14,
@@ -625,7 +625,7 @@
    "speakers": [
     124
    ],
-   "en": "You too are tied to the Fury's future.../　Though you don't realize it.",
+   "en": "Вы тоже связаны с будущим фьюри.../　пусть и не осознаёте этого.",
    "refs": [
     {
      "line": 15,
@@ -648,7 +648,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You too are tied to the Fury's future.../　Though you don't realize it."
   },
   {
    "id": 15,
@@ -657,7 +657,7 @@
    "speakers": [
     124
    ],
-   "en": "Boy... I won't let you leave Gaw-La.",
+   "en": "Мальчик... за пределы Гау-Ра я тебя не выпущу.",
    "refs": [
     {
      "line": 16,
@@ -680,7 +680,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Boy... I won't let you leave Gaw-La."
   },
   {
    "id": 16,
@@ -689,7 +689,7 @@
    "speakers": [
     124
    ],
-   "en": "Combining is the will of a god?/　I refuse to accept that.",
+   "en": "Слияние — воля бога? Я этого не признаю.",
    "refs": [
     {
      "line": 17,
@@ -712,7 +712,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Combining is the will of a god?/　I refuse to accept that."
   },
   {
    "id": 17,
@@ -721,7 +721,7 @@
    "speakers": [
     124
    ],
-   "en": "Your Highness, I...",
+   "en": "Ваше высочество, я вас...",
    "refs": [
     {
      "line": 18,
@@ -744,7 +744,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your Highness, I..."
   },
   {
    "id": 18,
@@ -753,7 +753,7 @@
    "speakers": [
     124
    ],
-   "en": "For Lord Gu-Landon's sake, I...",
+   "en": "Ради господина Гу-Ландона я...",
    "refs": [
     {
      "line": 19,
@@ -776,7 +776,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "For Lord Gu-Landon's sake, I..."
   },
   {
    "id": 19,
@@ -785,7 +785,7 @@
    "speakers": [
     124
    ],
-   "en": "Your Highness... you have no right/　to lead the people of the Fury.",
+   "en": "Ваше высочество... у вас нет права/　вести народ фьюри.",
    "refs": [
     {
      "line": 20,
@@ -808,7 +808,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your Highness... you have no right/　to lead the people of the Fury."
   },
   {
    "id": 20,
@@ -817,7 +817,7 @@
    "speakers": [
     124
    ],
-   "en": "Boy... take the full weight of my resolve...!",
+   "en": "Мальчик... прими мою решимость!..",
    "refs": [
     {
      "line": 21,
@@ -840,7 +840,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Boy... take the full weight of my resolve...!"
   },
   {
    "id": 21,
@@ -849,7 +849,7 @@
    "speakers": [
     124
    ],
-   "en": "With everything I have, this time the Throne Unit...!",
+   "en": "Поставлю на кон всё —/　и на этот раз Тронная машина!..",
    "refs": [
     {
      "line": 22,
@@ -872,7 +872,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "With everything I have, this time the Throne Unit...!"
   },
   {
    "id": 22,
@@ -881,7 +881,7 @@
    "speakers": [
     124
    ],
-   "en": "That machine no longer has a reason to exist.",
+   "en": "У этой машины больше нет смысла существовать.",
    "refs": [
     {
      "line": 23,
@@ -904,7 +904,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That machine no longer has a reason to exist."
   },
   {
    "id": 23,
@@ -913,7 +913,7 @@
    "speakers": [
     124
    ],
-   "en": "No matter how it's enhanced,/　a counterfeit can never surpass a knight's unit.",
+   "en": "Как подделку ни усиливай,/　рыцарскую машину ей не превзойти.",
    "refs": [
     {
      "line": 24,
@@ -936,7 +936,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "No matter how it's enhanced,/　a counterfeit can never surpass a knight's unit."
   },
   {
    "id": 24,
@@ -945,7 +945,7 @@
    "speakers": [
     124
    ],
-   "en": "Show me how far you can go with a counterfeit.",
+   "en": "Покажите, на что способна подделка.",
    "refs": [
     {
      "line": 25,
@@ -1040,7 +1040,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Show me how far you can go with a counterfeit."
   },
   {
    "id": 25,
@@ -1049,7 +1049,7 @@
    "speakers": [
     124
    ],
-   "en": "An interesting existence, but...",
+   "en": "Существо любопытное, но...",
    "refs": [
     {
      "line": 26,
@@ -1144,7 +1144,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "An interesting existence, but..."
   },
   {
    "id": 26,
@@ -1153,7 +1153,7 @@
    "speakers": [
     124
    ],
-   "en": "Like a flying armory./　But it's no match for a knight's unit.",
+   "en": "Прямо летающий арсенал./　Но рыцарской машине не ровня.",
    "refs": [
     {
      "line": 29,
@@ -1194,7 +1194,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Like a flying armory./　But it's no match for a knight's unit."
   },
   {
    "id": 27,
@@ -1203,7 +1203,7 @@
    "speakers": [
     124
    ],
-   "en": "That counterfeit lacks elegance.",
+   "en": "Неизящна эта подделка.",
    "refs": [
     {
      "line": 37,
@@ -1226,7 +1226,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That counterfeit lacks elegance."
   },
   {
    "id": 28,
@@ -1235,7 +1235,7 @@
    "speakers": [
     124
    ],
-   "en": "Ice-clad Vaula... you and I are fated to fight.",
+   "en": "Облачённая во льды Ваула... нам суждено сражаться.",
    "refs": [
     {
      "line": 38,
@@ -1258,7 +1258,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ice-clad Vaula... you and I are fated to fight."
   },
   {
    "id": 29,
@@ -1267,7 +1267,7 @@
    "speakers": [
     124
    ],
-   "en": "To think Vaula would stand alongside humans...",
+   "en": "Чтобы Ваула была с людьми...",
    "refs": [
     {
      "line": 39,
@@ -1290,7 +1290,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "To think Vaula would stand alongside humans..."
   },
   {
    "id": 30,
@@ -1299,7 +1299,7 @@
    "speakers": [
     124
    ],
-   "en": "The machine that broke Larseilam.../　I can't leave it be.",
+   "en": "Машина, преодолевшая Ларсейлам.../　оставить её нельзя.",
    "refs": [
     {
      "line": 40,
@@ -1322,7 +1322,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The machine that broke Larseilam.../　I can't leave it be."
   },
   {
    "id": 31,
@@ -1331,7 +1331,7 @@
    "speakers": [
     124
    ],
-   "en": "Can that great blade cut me down?",
+   "en": "Разрубит ли меня этот большой меч?",
    "refs": [
     {
      "line": 41,
@@ -1354,7 +1354,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Can that great blade cut me down?"
   },
   {
    "id": 32,
@@ -1363,7 +1363,7 @@
    "speakers": [
     124
    ],
-   "en": "A fierce armored warrior.../　A worthy opponent for a knight.",
+   "en": "Грозный воин в доспехах —/　достойный противник рыцаря.",
    "refs": [
     {
      "line": 42,
@@ -1386,7 +1386,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A fierce armored warrior.../　A worthy opponent for a knight."
   },
   {
    "id": 33,
@@ -1395,7 +1395,7 @@
    "speakers": [
     124
    ],
-   "en": "That huge body can never catch me.",
+   "en": "Такой громадине меня не поймать.",
    "refs": [
     {
      "line": 43,
@@ -1418,7 +1418,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That huge body can never catch me."
   },
   {
    "id": 34,
@@ -1427,7 +1427,7 @@
    "speakers": [
     124
    ],
-   "en": "The sturdier it is, the more worth breaking...",
+   "en": "Чем крепче оборона, тем интереснее её ломать...",
    "refs": [
     {
      "line": 44,
@@ -1450,7 +1450,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The sturdier it is, the more worth breaking..."
   },
   {
    "id": 35,
@@ -1459,7 +1459,7 @@
    "speakers": [
     124
    ],
-   "en": "Size alone won't give you the advantage.",
+   "en": "Одним размером преимущества не получить.",
    "refs": [
     {
      "line": 45,
@@ -1482,7 +1482,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Size alone won't give you the advantage."
   },
   {
    "id": 36,
@@ -1491,7 +1491,7 @@
    "speakers": [
     124
    ],
-   "en": "I'll return the favor.",
+   "en": "Возвращаю.",
    "refs": [
     {
      "line": 46,
@@ -1514,7 +1514,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll return the favor."
   },
   {
    "id": 37,
@@ -1523,7 +1523,7 @@
    "speakers": [
     124
    ],
-   "en": "Now, regret it.",
+   "en": "Ну же, пожалейте.",
    "refs": [
     {
      "line": 47,
@@ -1546,7 +1546,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Now, regret it."
   },
   {
    "id": 38,
@@ -1555,7 +1555,7 @@
    "speakers": [
     124
    ],
-   "en": "Accept the consequences you brought on yourself.",
+   "en": "Примите плоды собственных рук.",
    "refs": [
     {
      "line": 48,
@@ -1578,7 +1578,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Accept the consequences you brought on yourself."
   },
   {
    "id": 39,
@@ -1587,7 +1587,7 @@
    "speakers": [
     124
    ],
-   "en": "I'll come to you, then.",
+   "en": "Теперь иду я.",
    "refs": [
     {
      "line": 49,
@@ -1610,7 +1610,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll come to you, then."
   },
   {
    "id": 40,
@@ -1619,7 +1619,7 @@
    "speakers": [
     124
    ],
-   "en": "That was careless of you.",
+   "en": "Вы были неосторожны.",
    "refs": [
     {
      "line": 50,
@@ -1642,7 +1642,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That was careless of you."
   },
   {
    "id": 41,
@@ -1651,7 +1651,7 @@
    "speakers": [
     124
    ],
-   "en": "Still there...? How dutiful.",
+   "en": "Всё ещё там... какая исполнительность.",
    "refs": [
     {
      "line": 51,
@@ -1674,7 +1674,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Still there...? How dutiful."
   },
   {
    "id": 42,
@@ -1683,7 +1683,7 @@
    "speakers": [
     124
    ],
-   "en": "Allow me to strike as well.",
+   "en": "Позвольте и мне атаковать.",
    "refs": [
     {
      "line": 52,
@@ -1706,7 +1706,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Allow me to strike as well."
   },
   {
    "id": 43,
@@ -1715,7 +1715,7 @@
    "speakers": [
     124
    ],
-   "en": "Respect and defeat to the strong...",
+   "en": "Сильному — уважение и поражение...",
    "refs": [
     {
      "line": 53,
@@ -1738,7 +1738,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Respect and defeat to the strong..."
   },
   {
    "id": 44,
@@ -1747,7 +1747,7 @@
    "speakers": [
     124
    ],
-   "en": "Ngh! Splendid...!!",
+   "en": "Кх! Превосходно!..",
    "refs": [
     {
      "line": 54,
@@ -1770,7 +1770,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh! Splendid...!!"
   },
   {
    "id": 45,
@@ -1779,7 +1779,7 @@
    "speakers": [
     124
    ],
-   "en": "You surpassed... my resolve...?!",
+   "en": "Меня... превзошли решимостью?!..",
    "refs": [
     {
      "line": 55,
@@ -1802,7 +1802,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You surpassed... my resolve...?!"
   },
   {
    "id": 46,
@@ -1811,7 +1811,7 @@
    "speakers": [
     124
    ],
-   "en": "I see... So this is the outcome...",
+   "en": "Вот как... вот итог...",
    "refs": [
     {
      "line": 56,
@@ -1834,7 +1834,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I see... So this is the outcome..."
   },
   {
    "id": 47,
@@ -1843,7 +1843,7 @@
    "speakers": [
     124
    ],
-   "en": "This is battle./　I'm bound to be wounded too...!",
+   "en": "Это бой —/　раны получаю и я!..",
    "refs": [
     {
      "line": 57,
@@ -1866,7 +1866,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "This is battle./　I'm bound to be wounded too...!"
   },
   {
    "id": 48,
@@ -1875,7 +1875,7 @@
    "speakers": [
     124
    ],
-   "en": "Not bad. That's more like it!",
+   "en": "Неплохо, так и надо!",
    "refs": [
     {
      "line": 58,
@@ -1898,7 +1898,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Not bad. That's more like it!"
   },
   {
    "id": 49,
@@ -1907,7 +1907,7 @@
    "speakers": [
     124
    ],
-   "en": "The truly strong turn even hardship into strength...!",
+   "en": "Истинно сильный и трудности обращает в пищу!..",
    "refs": [
     {
      "line": 59,
@@ -1930,7 +1930,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The truly strong turn even hardship into strength...!"
   },
   {
    "id": 50,
@@ -1939,7 +1939,7 @@
    "speakers": [
     124
    ],
-   "en": "Wonderful! To drive me this far!",
+   "en": "Великолепно, так загнать меня!",
    "refs": [
     {
      "line": 60,
@@ -1962,7 +1962,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Wonderful! To drive me this far!"
   },
   {
    "id": 51,
@@ -1971,7 +1971,7 @@
    "speakers": [
     124
    ],
-   "en": "Victory and defeat are a hair apart.../　but the same holds for my foe.",
+   "en": "Победа и поражение — на волоске.../　но для врага тоже.",
    "refs": [
     {
      "line": 61,
@@ -1994,7 +1994,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Victory and defeat are a hair apart.../　but the same holds for my foe."
   },
   {
    "id": 52,
@@ -2003,7 +2003,7 @@
    "speakers": [
     124
    ],
-   "en": "Now, come at me once more!/　I'll give you my blessing!",
+   "en": "Ну же, нападайте снова!/　Я вас благословлю!",
    "refs": [
     {
      "line": 62,
@@ -2026,7 +2026,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Now, come at me once more!/　I'll give you my blessing!"
   },
   {
    "id": 53,
@@ -2035,7 +2035,7 @@
    "speakers": [
     124
    ],
-   "en": "To drive my Fauneia this far...!",
+   "en": "Так загнать мою Фаунею!..",
    "refs": [
     {
      "line": 63,
@@ -2058,7 +2058,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "To drive my Fauneia this far...!"
   },
   {
    "id": 54,
@@ -2067,7 +2067,7 @@
    "speakers": [
     124
    ],
-   "en": "Lady Shana-Mia... your existence is...!",
+   "en": "Госпожа Шана-Миа... ваше существование меня!..",
    "refs": [
     {
      "line": 64,
@@ -2090,7 +2090,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Lady Shana-Mia... your existence is...!"
   },
   {
    "id": 55,
@@ -2099,7 +2099,7 @@
    "speakers": [
     124
    ],
-   "en": "Your fighting spirit... I can feel it/　even without the Cytron System.",
+   "en": "Ваш боевой дух.../　понятен и без системы Сайтрон.",
    "refs": [
     {
      "line": 65,
@@ -2122,7 +2122,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your fighting spirit... I can feel it/　even without the Cytron System."
   },
   {
    "id": 56,
@@ -2131,7 +2131,7 @@
    "speakers": [
     124
    ],
-   "en": "Ngh! Is this the work/　of the Shune blood...?!",
+   "en": "Кх! Это сила/　крови Шунов?!..",
    "refs": [
     {
      "line": 66,
@@ -2154,7 +2154,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh! Is this the work/　of the Shune blood...?!"
   },
   {
    "id": 57,
@@ -2163,7 +2163,7 @@
    "speakers": [
     124
    ],
-   "en": "I refuse to accept that this/　is Fureim's will...!!",
+   "en": "Признать, что это воля Фьюрейма,/　я не могу!..",
    "refs": [
     {
      "line": 67,
@@ -2186,7 +2186,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I refuse to accept that this/　is Fureim's will...!!"
   },
   {
    "id": 58,
@@ -2195,7 +2195,7 @@
    "speakers": [
     124
    ],
-   "en": "Your skill, fighting this well in a counterfeit.../　I'll grant you that.",
+   "en": "Ваше мастерство — так сражаться на подделке.../　я его признаю.",
    "refs": [
     {
      "line": 68,
@@ -2236,7 +2236,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your skill, fighting this well in a counterfeit.../　I'll grant you that."
   },
   {
    "id": 59,
@@ -2245,7 +2245,7 @@
    "speakers": [
     124
    ],
-   "en": "My Fauneia, overwhelmed by a counterfeit...!",
+   "en": "Чтобы эту Фаунею подавила подделка!..",
    "refs": [
     {
      "line": 70,
@@ -2358,7 +2358,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "My Fauneia, overwhelmed by a counterfeit...!"
   },
   {
    "id": 60,
@@ -2367,7 +2367,7 @@
    "speakers": [
     124
    ],
-   "en": "That power... No wonder it helped/　bring about Vaula's sealing...!",
+   "en": "Эта сила... недаром она помогла/　запечатать Ваулу!..",
    "refs": [
     {
      "line": 73,
@@ -2426,7 +2426,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That power... No wonder it helped/　bring about Vaula's sealing...!"
   },
   {
    "id": 61,
@@ -2435,7 +2435,7 @@
    "speakers": [
     124
    ],
-   "en": "If I could obtain that machine's technology,/　Larseilam would...!",
+   "en": "Если заполучить технологии этой машины,/　Ларсейлам!..",
    "refs": [
     {
      "line": 79,
@@ -2458,7 +2458,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If I could obtain that machine's technology,/　Larseilam would...!"
   },
   {
    "id": 62,
@@ -2467,7 +2467,7 @@
    "speakers": [
     124
    ],
-   "en": "Ngh! That power, that great blade.../　It's a threat even in single combat...!",
+   "en": "Кх! Эта сила, этот меч... даже в поединке/　это серьёзная угроза!..",
    "refs": [
     {
      "line": 80,
@@ -2490,7 +2490,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh! That power, that great blade.../　It's a threat even in single combat...!"
   },
   {
    "id": 63,
@@ -2499,7 +2499,7 @@
    "speakers": [
     124
    ],
-   "en": "Hesitation will lead to your death, you know?",
+   "en": "Колебания ведут к собственной смерти.",
    "refs": [
     {
      "line": 81,
@@ -2522,7 +2522,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Hesitation will lead to your death, you know?"
   },
   {
    "id": 64,
@@ -2531,7 +2531,7 @@
    "speakers": [
     124
    ],
-   "en": "Heh... You seem a worthy opponent for me.",
+   "en": "Хи-хи... противник, достойный меня.",
    "refs": [
     {
      "line": 82,
@@ -2554,7 +2554,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Heh... You seem a worthy opponent for me."
   },
   {
    "id": 65,
@@ -2563,7 +2563,7 @@
    "speakers": [
     124
    ],
-   "en": "That's right! If you don't want to die, fight back!",
+   "en": "Да, если не хотите умирать — сопротивляйтесь!",
    "refs": [
     {
      "line": 83,
@@ -2586,7 +2586,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That's right! If you don't want to die, fight back!"
   },
   {
    "id": 66,
@@ -2595,7 +2595,7 @@
    "speakers": [
     124
    ],
-   "en": "Not enough yet.",
+   "en": "Этого мало.",
    "refs": [
     {
      "line": 84,
@@ -2618,7 +2618,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Not enough yet."
   },
   {
    "id": 67,
@@ -2627,7 +2627,7 @@
    "speakers": [
     124
    ],
-   "en": "That blow is far from deciding anything.",
+   "en": "До решающего удара далеко.",
    "refs": [
     {
      "line": 85,
@@ -2650,7 +2650,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That blow is far from deciding anything."
   },
   {
    "id": 68,
@@ -2659,7 +2659,7 @@
    "speakers": [
     124
    ],
-   "en": "Throwing me off balance even for a moment.../　I'll give you credit for that.",
+   "en": "Что вы хоть на миг сбили меня с позиции —/　похвально.",
    "refs": [
     {
      "line": 86,
@@ -2682,7 +2682,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Throwing me off balance even for a moment.../　I'll give you credit for that."
   },
   {
    "id": 69,
@@ -2691,7 +2691,7 @@
    "speakers": [
     124
    ],
-   "en": "My Fauneia is no easy opponent.",
+   "en": "Эта Фаунея — противник непростой.",
    "refs": [
     {
      "line": 87,
@@ -2714,7 +2714,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "My Fauneia is no easy opponent."
   },
   {
    "id": 70,
@@ -2723,7 +2723,7 @@
    "speakers": [
     124
    ],
-   "en": "Is this blow also the will/　of Her Highness...?",
+   "en": "Этот удар — тоже воля/　её высочества?..",
    "refs": [
     {
      "line": 88,
@@ -2746,7 +2746,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Is this blow also the will/　of Her Highness...?"
   },
   {
    "id": 71,
@@ -2755,7 +2755,7 @@
    "speakers": [
     124
    ],
-   "en": "What will my choice bring about...?/　I shall see it through.",
+   "en": "К чему приведёт мой выбор.../　я увижу сама.",
    "refs": [
     {
      "line": 89,
@@ -2814,7 +2814,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What will my choice bring about...?/　I shall see it through."
   },
   {
    "id": 72,
@@ -2823,7 +2823,7 @@
    "speakers": [
     124
    ],
-   "en": "Ngh, that much power, even with the boy piloting...",
+   "en": "Кх, даже в руках мальчишки такая сила...",
    "refs": [
     {
      "line": 90,
@@ -2846,7 +2846,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh, that much power, even with the boy piloting..."
   },
   {
    "id": 73,
@@ -2855,7 +2855,7 @@
    "speakers": [
     124
    ],
-   "en": "The Blade of the Imperial Family indeed.../　Not an easy opponent.",
+   "en": "Клинок императоров всё-таки.../　противник нелёгкий.",
    "refs": [
     {
      "line": 91,
@@ -2878,7 +2878,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The Blade of the Imperial Family indeed.../　Not an easy opponent."
   },
   {
    "id": 74,
@@ -2887,7 +2887,7 @@
    "speakers": [
     124
    ],
-   "en": "How deft. Keeping up with me in a counterfeit...",
+   "en": "Ловко. Угнаться за мной на подделке...",
    "refs": [
     {
      "line": 92,
@@ -2928,7 +2928,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "How deft. Keeping up with me in a counterfeit..."
   },
   {
    "id": 75,
@@ -2937,7 +2937,7 @@
    "speakers": [
     124
    ],
-   "en": "To think the Bellzelute could fight/　evenly with a Raftclans...",
+   "en": "Чтобы Бельзелют сражался/　на равных с Рафтклэнсом...",
    "refs": [
     {
      "line": 94,
@@ -2960,7 +2960,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "To think the Bellzelute could fight/　evenly with a Raftclans..."
   },
   {
    "id": 76,
@@ -2969,7 +2969,7 @@
    "speakers": [
     124
    ],
-   "en": "Not bad, that counterfeit...!",
+   "en": "Неплохо, эта подделка!..",
    "refs": [
     {
      "line": 95,
@@ -3010,7 +3010,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Not bad, that counterfeit...!"
   },
   {
    "id": 77,
@@ -3019,7 +3019,7 @@
    "speakers": [
     124
    ],
-   "en": "I can't let my guard down/　against that counterfeit's firepower...!",
+   "en": "Огонь подделки недооценивать нельзя!..",
    "refs": [
     {
      "line": 97,
@@ -3060,7 +3060,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't let my guard down/　against that counterfeit's firepower...!"
   },
   {
    "id": 78,
@@ -3069,7 +3069,7 @@
    "speakers": [
     124
    ],
-   "en": "Vaula's power is intact... Then!",
+   "en": "Сила Ваулы при ней... тогда!",
    "refs": [
     {
      "line": 99,
@@ -3092,7 +3092,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Vaula's power is intact... Then!"
   },
   {
    "id": 79,
@@ -3101,7 +3101,7 @@
    "speakers": [
     124
    ],
-   "en": "I cannot overlook anyone who would/　enter the Stasis Field...!",
+   "en": "Вторгающихся в стазисное поле/　оставить без внимания нельзя!..",
    "refs": [
     {
      "line": 100,
@@ -3124,7 +3124,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I cannot overlook anyone who would/　enter the Stasis Field...!"
   },
   {
    "id": 80,
@@ -3133,7 +3133,7 @@
    "speakers": [
     124
    ],
-   "en": "The Dygenguar is not to be taken lightly after all...!",
+   "en": "Дайзенгар всё-таки опасен!..",
    "refs": [
     {
      "line": 101,
@@ -3156,7 +3156,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The Dygenguar is not to be taken lightly after all...!"
   },
   {
    "id": 81,
@@ -3165,7 +3165,7 @@
    "speakers": [
     124
    ],
-   "en": "Surely one scratch doesn't satisfy you?",
+   "en": "Одной царапиной вы ведь не довольны?",
    "refs": [
     {
      "line": 102,
@@ -3188,7 +3188,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Surely one scratch doesn't satisfy you?"
   },
   {
    "id": 82,
@@ -3197,7 +3197,7 @@
    "speakers": [
     124
    ],
-   "en": "Don't underestimate me.",
+   "en": "Не надо меня недооценивать.",
    "refs": [
     {
      "line": 103,
@@ -3238,7 +3238,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't underestimate me."
   },
   {
    "id": 83,
@@ -3247,7 +3247,7 @@
    "speakers": [
     124
    ],
-   "en": "Your resolve is lacking. Don't disappoint me.",
+   "en": "Решимости мало. Не разочаровывайте.",
    "refs": [
     {
      "line": 104,
@@ -3288,7 +3288,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your resolve is lacking. Don't disappoint me."
   },
   {
    "id": 84,
@@ -3297,7 +3297,7 @@
    "speakers": [
     124
    ],
-   "en": "Is this the extent of your fighting spirit?",
+   "en": "Ваш боевой дух — только и всего?",
    "refs": [
     {
      "line": 105,
@@ -3338,7 +3338,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Is this the extent of your fighting spirit?"
   },
   {
    "id": 85,
@@ -3347,7 +3347,7 @@
    "speakers": [
     124
    ],
-   "en": "There's no need for games.",
+   "en": "Хитрости ни к чему.",
    "refs": [
     {
      "line": 106,
@@ -3388,7 +3388,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "There's no need for games."
   },
   {
    "id": 86,
@@ -3397,7 +3397,7 @@
    "speakers": [
     124
    ],
-   "en": "Is that composure?/　Either you're very strong, or a fool... Which is it?",
+   "en": "Это уверенность?/　Либо очень сильный, либо глупец... кто же вы?",
    "refs": [
     {
      "line": 107,
@@ -3438,7 +3438,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Is that composure?/　Either you're very strong, or a fool... Which is it?"
   },
   {
    "id": 87,
@@ -3447,7 +3447,7 @@
    "speakers": [
     124
    ],
-   "en": "Just catching the Fauneia is all you can manage.",
+   "en": "Еле поспеваете за Фаунеей.",
    "refs": [
     {
      "line": 108,
@@ -3488,7 +3488,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Just catching the Fauneia is all you can manage."
   },
   {
    "id": 88,
@@ -3497,7 +3497,7 @@
    "speakers": [
     124
    ],
-   "en": "My resolve... is not so light, boy!",
+   "en": "Моя решимость... не пустяк, мальчик!",
    "refs": [
     {
      "line": 109,
@@ -3538,7 +3538,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "My resolve... is not so light, boy!"
   },
   {
    "id": 89,
@@ -3547,7 +3547,7 @@
    "speakers": [
     124
    ],
-   "en": "Nimble, and therefore weak.",
+   "en": "Лёгкий, а потому слабый.",
    "refs": [
     {
      "line": 110,
@@ -3624,7 +3624,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Nimble, and therefore weak."
   },
   {
    "id": 90,
@@ -3633,7 +3633,7 @@
    "speakers": [
     124
    ],
-   "en": "You can't draw out the Throne Unit's full power.",
+   "en": "Сила Тронной машины не раскрыта до конца.",
    "refs": [
     {
      "line": 113,
@@ -3710,7 +3710,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You can't draw out the Throne Unit's full power."
   },
   {
    "id": 91,
@@ -3719,7 +3719,7 @@
    "speakers": [
     124
    ],
-   "en": "Even with the Basileus,/　is that all the power you can muster?",
+   "en": "Даже с Басилеусом/　только на такое способны?",
    "refs": [
     {
      "line": 115,
@@ -3760,7 +3760,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Even with the Basileus,/　is that all the power you can muster?"
   },
   {
    "id": 92,
@@ -3769,7 +3769,7 @@
    "speakers": [
     124
    ],
-   "en": "Its mobility is higher/　than the old Bellzelute's.",
+   "en": "По сравнению с прежним Бельзелютом/　подвижность выросла.",
    "refs": [
     {
      "line": 116,
@@ -3810,7 +3810,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Its mobility is higher/　than the old Bellzelute's."
   },
   {
    "id": 93,
@@ -3819,7 +3819,7 @@
    "speakers": [
     124
    ],
-   "en": "A weak counterfeit, despite its looks.",
+   "en": "Подделка слабее, чем выглядит.",
    "refs": [
     {
      "line": 117,
@@ -3932,7 +3932,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A weak counterfeit, despite its looks."
   },
   {
    "id": 94,
@@ -3941,7 +3941,7 @@
    "speakers": [
     124
    ],
-   "en": "Weak or not, I can't overlook that machine.",
+   "en": "Пусть силы нет, а эту машину упускать нельзя.",
    "refs": [
     {
      "line": 120,
@@ -3982,7 +3982,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Weak or not, I can't overlook that machine."
   },
   {
    "id": 95,
@@ -3991,7 +3991,7 @@
    "speakers": [
     124
    ],
-   "en": "What are you playing at, Vaula?",
+   "en": "Что это значит, Ваула?",
    "refs": [
     {
      "line": 121,
@@ -4032,7 +4032,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What are you playing at, Vaula?"
   },
   {
    "id": 96,
@@ -4041,7 +4041,7 @@
    "speakers": [
     124
    ],
-   "en": "It means there are things even you cannot cut.",
+   "en": "Значит, и вам не всё по силам разрубить.",
    "refs": [
     {
      "line": 122,
@@ -4082,7 +4082,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It means there are things even you cannot cut."
   },
   {
    "id": 97,
@@ -4091,7 +4091,7 @@
    "speakers": [
     124
    ],
-   "en": "Such scattered aim.",
+   "en": "Рассеянный прицел.",
    "refs": [
     {
      "line": 123,
@@ -4114,7 +4114,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Such scattered aim."
   },
   {
    "id": 98,
@@ -4123,7 +4123,7 @@
    "speakers": [
     124
    ],
-   "en": "Aim more carefully.",
+   "en": "Цельтесь получше.",
    "refs": [
     {
      "line": 124,
@@ -4164,7 +4164,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Aim more carefully."
   },
   {
    "id": 99,
@@ -4173,7 +4173,7 @@
    "speakers": [
     124
    ],
-   "en": "Haven't you the resolve to hit me?",
+   "en": "Решимости попасть нет?",
    "refs": [
     {
      "line": 125,
@@ -4214,7 +4214,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Haven't you the resolve to hit me?"
   },
   {
    "id": 100,
@@ -4223,7 +4223,7 @@
    "speakers": [
     124
    ],
-   "en": "My Fauneia, by something like that...",
+   "en": "Мою Фаунею — таким...",
    "refs": [
     {
      "line": 126,
@@ -4246,7 +4246,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "My Fauneia, by something like that..."
   },
   {
    "id": 101,
@@ -4255,7 +4255,7 @@
    "speakers": [
     124
    ],
-   "en": "I told you I'm serious too, boy!",
+   "en": "Я же сказала, что тоже бьюсь всерьёз, мальчик!",
    "refs": [
     {
      "line": 127,
@@ -4296,7 +4296,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I told you I'm serious too, boy!"
   },
   {
    "id": 102,
@@ -4305,7 +4305,7 @@
    "speakers": [
     124
    ],
-   "en": "You don't hesitate, do you, boy?",
+   "en": "Колебаний нет, мальчик.",
    "refs": [
     {
      "line": 128,
@@ -4346,7 +4346,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You don't hesitate, do you, boy?"
   },
   {
    "id": 103,
@@ -4355,7 +4355,7 @@
    "speakers": [
     124
    ],
-   "en": "Your Highness... you must know full well/　a knight's power.",
+   "en": "Ваше высочество... силу рыцарей вы знаете и сами.",
    "refs": [
     {
      "line": 129,
@@ -4396,7 +4396,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your Highness... you must know full well/　a knight's power."
   },
   {
    "id": 104,
@@ -4405,7 +4405,7 @@
    "speakers": [
     124
    ],
-   "en": "I can't fall behind a counterfeit.",
+   "en": "Отстать от подделки нельзя.",
    "refs": [
     {
      "line": 130,
@@ -4554,7 +4554,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't fall behind a counterfeit."
   },
   {
    "id": 105,
@@ -4563,7 +4563,7 @@
    "speakers": [
     124
    ],
-   "en": "The Throne Unit's power isn't meant/　to be used blindly.",
+   "en": "Силу Тронной машины нельзя/　применять как попало.",
    "refs": [
     {
      "line": 132,
@@ -4640,7 +4640,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The Throne Unit's power isn't meant/　to be used blindly."
   },
   {
    "id": 106,
@@ -4649,7 +4649,7 @@
    "speakers": [
     124
    ],
-   "en": "What's wrong? Don't you want to defeat me?",
+   "en": "Что такое? Вы ведь хотите меня одолеть?",
    "refs": [
     {
      "line": 136,
@@ -4690,7 +4690,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What's wrong? Don't you want to defeat me?"
   },
   {
    "id": 107,
@@ -4699,7 +4699,7 @@
    "speakers": [
     124
    ],
-   "en": "Is this the extent of your resolve?",
+   "en": "Ваша решимость — только и всего?",
    "refs": [
     {
      "line": 137,
@@ -4740,7 +4740,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Is this the extent of your resolve?"
   },
   {
    "id": 108,
@@ -4749,7 +4749,7 @@
    "speakers": [
     124
    ],
-   "en": "There's no shame in it. The one before you/　is a knight of the Fury, after all.",
+   "en": "Стыдиться нечего. Перед вами —/　рыцарь фьюри.",
    "refs": [
     {
      "line": 138,
@@ -4772,7 +4772,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "There's no shame in it. The one before you/　is a knight of the Fury, after all."
   },
   {
    "id": 109,
@@ -4781,7 +4781,7 @@
    "speakers": [
     124
    ],
-   "en": "That has no effect.",
+   "en": "Такое не действует.",
    "refs": [
     {
      "line": 168,
@@ -4822,7 +4822,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That has no effect."
   },
   {
    "id": 110,
@@ -4831,7 +4831,7 @@
    "speakers": [
     124
    ],
-   "en": "Heh, you keep coming, never learning.",
+   "en": "Хи-хи, не унимаетесь.",
    "refs": [
     {
      "line": 169,
@@ -4872,7 +4872,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Heh, you keep coming, never learning."
   },
   {
    "id": 111,
@@ -4881,7 +4881,7 @@
    "speakers": [
     124
    ],
-   "en": "Think of another approach.",
+   "en": "Придумайте что-нибудь другое.",
    "refs": [
     {
      "line": 170,
@@ -4922,7 +4922,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Think of another approach."
   },
   {
    "id": 112,
@@ -4931,7 +4931,7 @@
    "speakers": [
     124
    ],
-   "en": "Unable to strike... How lucky for you.",
+   "en": "Не можете ударить... какой вы везучий.",
    "refs": [
     {
      "line": 178,
@@ -4954,7 +4954,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Unable to strike... How lucky for you."
   },
   {
    "id": 113,
@@ -4963,7 +4963,7 @@
    "speakers": [
     124
    ],
-   "en": "I'll let you go.",
+   "en": "Так и быть, отпущу.",
    "refs": [
     {
      "line": 179,
@@ -4986,7 +4986,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll let you go."
   },
   {
    "id": 114,
@@ -4995,7 +4995,7 @@
    "speakers": [
     124
    ],
-   "en": "You've been spared, it seems.",
+   "en": "Вы спасли свою жизнь.",
    "refs": [
     {
      "line": 180,
@@ -5018,7 +5018,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You've been spared, it seems."
   },
   {
    "id": 115,
@@ -5027,7 +5027,7 @@
    "speakers": [
     124
    ],
-   "en": "You seem to know how to fight.",
+   "en": "Похоже, вы знаете толк в бою.",
    "refs": [
     {
      "line": 181,
@@ -5068,7 +5068,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You seem to know how to fight."
   },
   {
    "id": 116,
@@ -5077,7 +5077,7 @@
    "speakers": [
     124
    ],
-   "en": "You've shown me an opening.",
+   "en": "Вы подставились мне.",
    "refs": [
     {
      "line": 183,
@@ -5100,7 +5100,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You've shown me an opening."
   },
   {
    "id": 117,
@@ -5109,7 +5109,7 @@
    "speakers": [
     124
    ],
-   "en": "One more blow... Allow me to push through.",
+   "en": "Ещё удар... позвольте дожать.",
    "refs": [
     {
      "line": 184,
@@ -5132,7 +5132,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "One more blow... Allow me to push through."
   },
   {
    "id": 118,
@@ -5141,7 +5141,7 @@
    "speakers": [
     124
    ],
-   "en": "Jua-Mu, leave the follow-up to me.",
+   "en": "Джуа-Му, преследование оставь мне.",
    "refs": [
     {
      "line": 185,
@@ -5164,7 +5164,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Jua-Mu, leave the follow-up to me."
   },
   {
    "id": 119,
@@ -5173,7 +5173,7 @@
    "speakers": [
     124
    ],
-   "en": "I shall cover you.",
+   "en": "Я прикрою.",
    "refs": [
     {
      "line": 186,
@@ -5196,7 +5196,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall cover you."
   },
   {
    "id": 120,
@@ -5205,7 +5205,7 @@
    "speakers": [
     124
    ],
-   "en": "The Fauneia can withstand this.",
+   "en": "Фаунея выдержит удар.",
    "refs": [
     {
      "line": 187,
@@ -5228,7 +5228,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The Fauneia can withstand this."
   },
   {
    "id": 121,
@@ -5237,7 +5237,7 @@
    "speakers": [
     124
    ],
-   "en": "Stand back, Jua-Mu.",
+   "en": "Отойди, Джуа-Му.",
    "refs": [
     {
      "line": 188,
@@ -5260,7 +5260,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Stand back, Jua-Mu."
   },
   {
    "id": 122,
@@ -5269,7 +5269,7 @@
    "speakers": [
     124
    ],
-   "en": "If you want relief, just fall!",
+   "en": "Хотите покоя — падайте!",
    "refs": [
     {
      "line": 197,
@@ -5328,7 +5328,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If you want relief, just fall!"
   },
   {
    "id": 123,
@@ -5337,7 +5337,7 @@
    "speakers": [
     124
    ],
-   "en": "Take this!",
+   "en": "Примите!",
    "refs": [
     {
      "line": 200,
@@ -5396,7 +5396,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take this!"
   },
   {
    "id": 124,
@@ -5405,7 +5405,7 @@
    "speakers": [
     124
    ],
-   "en": "Can you keep up with the Fauneia's speed?",
+   "en": "Поспеете за скоростью Фаунеи?",
    "refs": [
     {
      "line": 202,
@@ -5428,7 +5428,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Can you keep up with the Fauneia's speed?"
   },
   {
    "id": 125,
@@ -5437,7 +5437,7 @@
    "speakers": [
     124
    ],
-   "en": "Claw, deploy!",
+   "en": "Когти — развернуть!",
    "refs": [
     {
      "line": 203,
@@ -5460,7 +5460,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Claw, deploy!"
   },
   {
    "id": 126,
@@ -5469,7 +5469,7 @@
    "speakers": [
     124
    ],
-   "en": "From that position, this will do.",
+   "en": "На этой позиции — вот этим.",
    "refs": [
     {
      "line": 204,
@@ -5492,7 +5492,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "From that position, this will do."
   },
   {
    "id": 127,
@@ -5501,7 +5501,7 @@
    "speakers": [
     124
    ],
-   "en": "Orgone Claw...!",
+   "en": "Оргонный коготь!..",
    "refs": [
     {
      "line": 205,
@@ -5524,7 +5524,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Orgone Claw...!"
   },
   {
    "id": 128,
@@ -5533,7 +5533,7 @@
    "speakers": [
     124
    ],
-   "en": "Caught you!",
+   "en": "Поймала!",
    "refs": [
     {
      "line": 206,
@@ -5556,7 +5556,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Caught you!"
   },
   {
    "id": 129,
@@ -5565,7 +5565,7 @@
    "speakers": [
     124
    ],
-   "en": "You shan't escape!",
+   "en": "Не уйдёте!",
    "refs": [
     {
      "line": 208,
@@ -5588,7 +5588,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You shan't escape!"
   },
   {
    "id": 130,
@@ -5597,7 +5597,7 @@
    "speakers": [
     124
    ],
-   "en": "Over here!",
+   "en": "Я здесь!",
    "refs": [
     {
      "line": 209,
@@ -5620,7 +5620,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Over here!"
   },
   {
    "id": 131,
@@ -5629,7 +5629,7 @@
    "speakers": [
     124
    ],
-   "en": "I'll take you all in one sweep!",
+   "en": "Позвольте всех разом!",
    "refs": [
     {
      "line": 210,
@@ -5652,7 +5652,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll take you all in one sweep!"
   },
   {
    "id": 132,
@@ -5661,7 +5661,7 @@
    "speakers": [
     124
    ],
-   "en": "Fall together, into the darkness of Voda!",
+   "en": "Падайте все вместе во тьму Вода!",
    "refs": [
     {
      "line": 211,
@@ -5684,7 +5684,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Fall together, into the darkness of Voda!"
   },
   {
    "id": 133,
@@ -5693,7 +5693,7 @@
    "speakers": [
     124
    ],
-   "en": "Orgone Materialization...!",
+   "en": "Оргонная материализация!..",
    "refs": [
     {
      "line": 212,
@@ -5716,7 +5716,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Orgone Materialization...!"
   },
   {
    "id": 134,
@@ -5725,7 +5725,7 @@
    "speakers": [
     124
    ],
-   "en": "No need to be afraid. Honor remains after death.",
+   "en": "Не бойтесь. После смерти остаётся честь.",
    "refs": [
     {
      "line": 213,
@@ -5748,7 +5748,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "No need to be afraid. Honor remains after death."
   },
   {
    "id": 135,
@@ -5757,7 +5757,7 @@
    "speakers": [
     124
    ],
-   "en": "This sword is proof of my resolve!",
+   "en": "Этот меч — знак решимости!",
    "refs": [
     {
      "line": 214,
@@ -5780,7 +5780,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "This sword is proof of my resolve!"
   },
   {
    "id": 136,
@@ -5789,7 +5789,7 @@
    "speakers": [
     124
    ],
-   "en": "It cannot be stopped!",
+   "en": "Его не остановить!",
    "refs": [
     {
      "line": 215,
@@ -5830,7 +5830,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It cannot be stopped!"
   },
   {
    "id": 137,
@@ -5839,7 +5839,7 @@
    "speakers": [
     124
    ],
-   "en": "Now, imagine it!",
+   "en": "Ну же, представьте!",
    "refs": [
     {
      "line": 217,
@@ -5862,7 +5862,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Now, imagine it!"
   },
   {
    "id": 138,
@@ -5871,7 +5871,7 @@
    "speakers": [
     124
    ],
-   "en": "The repose of true death!",
+   "en": "Покой истинной смерти!",
    "refs": [
     {
      "line": 218,
@@ -5894,7 +5894,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The repose of true death!"
   },
   {
    "id": 139,
@@ -5903,7 +5903,7 @@
    "speakers": [
     124
    ],
-   "en": "Busker Mode, activate.",
+   "en": "Режим Баскер — запуск.",
    "refs": [
     {
      "line": 219,
@@ -5926,7 +5926,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Busker Mode, activate."
   },
   {
    "id": 140,
@@ -5935,7 +5935,7 @@
    "speakers": [
     124
    ],
-   "en": "Orgonite Mirage!",
+   "en": "Оргонитовый мираж!",
    "refs": [
     {
      "line": 220,
@@ -5958,7 +5958,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Orgonite Mirage!"
   },
   {
    "id": 141,
@@ -5967,7 +5967,7 @@
    "speakers": [
     124
    ],
-   "en": "Busker Mode!",
+   "en": "Режим Баскер!",
    "refs": [
     {
      "line": 221,
@@ -5990,7 +5990,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Busker Mode!"
   },
   {
    "id": 142,
@@ -5999,7 +5999,7 @@
    "speakers": [
     124
    ],
-   "en": "Ride on, Fauneia!",
+   "en": "Мчись, Фаунея!",
    "refs": [
     {
      "line": 222,
@@ -6022,7 +6022,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ride on, Fauneia!"
   },
   {
    "id": 143,
@@ -6031,7 +6031,7 @@
    "speakers": [
     124
    ],
-   "en": "I'll put you out of your misery!",
+   "en": "Я подарю вам покой!",
    "refs": [
     {
      "line": 223,
@@ -6054,7 +6054,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll put you out of your misery!"
   },
   {
    "id": 144,
@@ -6063,7 +6063,7 @@
    "speakers": [
     124
    ],
-   "en": "This is your coffin...",
+   "en": "Это ваш гроб...",
    "refs": [
     {
      "line": 224,
@@ -6086,7 +6086,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "This is your coffin..."
   },
   {
    "id": 145,
@@ -6095,7 +6095,7 @@
    "speakers": [
     124
    ],
-   "en": "I'll guide you to eternal rest!",
+   "en": "Провожу к вечному покою!",
    "refs": [
     {
      "line": 225,
@@ -6118,7 +6118,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll guide you to eternal rest!"
   },
   {
    "id": 146,
@@ -6127,7 +6127,7 @@
    "speakers": [
     124
    ],
-   "en": "Sleep in the abyss of Voda!",
+   "en": "Спите в бездне Вода!",
    "refs": [
     {
      "line": 226,
@@ -6150,7 +6150,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Sleep in the abyss of Voda!"
   },
   {
    "id": 147,
@@ -6159,7 +6159,7 @@
    "speakers": [
     124
    ],
-   "en": "You're mine!",
+   "en": "Попались!",
    "refs": [
     {
      "line": 227,
@@ -6182,7 +6182,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You're mine!"
   },
   {
    "id": 148,
@@ -6191,7 +6191,7 @@
    "speakers": [
     124
    ],
-   "en": "You can't move anymore.",
+   "en": "Больше вы не двинетесь.",
    "refs": [
     {
      "line": 228,
@@ -6214,7 +6214,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You can't move anymore."
   },
   {
    "id": 149,
@@ -6223,7 +6223,7 @@
    "speakers": [
     124
    ],
-   "en": "Burn it into your eyes!",
+   "en": "Запечатлейте в своих глазах!",
    "refs": [
     {
      "line": 229,
@@ -6246,7 +6246,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Burn it into your eyes!"
   },
   {
    "id": 150,
@@ -6255,7 +6255,7 @@
    "speakers": [
     124
    ],
-   "en": "The form of the one who brings your defeat!",
+   "en": "Облик той, что принесла вам поражение!",
    "refs": [
     {
      "line": 230,
@@ -6278,7 +6278,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The form of the one who brings your defeat!"
   }
  ]
 }

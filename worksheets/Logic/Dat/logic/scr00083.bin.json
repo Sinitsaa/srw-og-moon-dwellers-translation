@@ -726,26 +726,25 @@
   {
    "id": 31,
    "pool": "B",
-   "en": "1. Reduce the Coustwell Brachium's HP to #0 or less.",
+   "en": "1. Снизить HP Кустуэлл Брахиум до #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Reduce the Coustwell Brachium's HP to #0 or less."
   },
   {
    "id": 32,
    "pool": "B",
-   "en": "1. Raul or Fiona is shot down.",
+   "en": "1. Потеря Рауля или Фионы.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Raul or Fiona is shot down."
   },
   {
    "id": 33,
    "pool": "B",
    "en": "- ???",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 34,
@@ -799,42 +798,42 @@
   {
    "id": 41,
    "pool": "B",
-   "en": "1. Reduce the Coustwell Brachium's HP to #0 or less.",
+   "en": "1. Снизить HP Кустуэлл Брахиум до #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Reduce the Coustwell Brachium's HP to #0 or less."
   },
   {
    "id": 42,
    "pool": "B",
-   "en": "2. Defeat all enemies but the Coustwell Brachium.",
+   "en": "2. Сбить всех врагов, кроме Кустуэлл Брахиум.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Defeat all enemies but the Coustwell Brachium."
   },
   {
    "id": 43,
    "pool": "B",
-   "en": "1. Destroy Kurogane.",
+   "en": "1. Потеря «Курогане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Destroy Kurogane."
   },
   {
    "id": 44,
    "pool": "B",
-   "en": "2. Raul or Fiona is shot down.",
+   "en": "2. Потеря Рауля или Фионы.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Raul or Fiona is shot down."
   },
   {
    "id": 45,
    "pool": "B",
-   "en": "- Defeat #2+ enemies within #1 turns.",
+   "en": "- К концу хода #1 сбить не менее #2 врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- Defeat #2+ enemies within #1 turns."
   },
   {
    "id": 46,
@@ -930,18 +929,18 @@
   {
    "id": 59,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 60,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

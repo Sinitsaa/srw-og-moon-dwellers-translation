@@ -15,7 +15,7 @@
    "speakers": [
     2
    ],
-   "en": "This ship will finish that enemy off.",
+   "en": "Этого врага уничтожит наш корабль.",
    "refs": [
     {
      "line": 0,
@@ -92,7 +92,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "This ship will finish that enemy off."
   },
   {
    "id": 1,
@@ -101,7 +101,7 @@
    "speakers": [
     2
    ],
-   "en": "All hands, I hope to see you fight well.",
+   "en": "Рассчитываю на всех.",
    "refs": [
     {
      "line": 1,
@@ -196,7 +196,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "All hands, I hope to see you fight well."
   },
   {
    "id": 2,
@@ -205,7 +205,7 @@
    "speakers": [
     2
    ],
-   "en": "This ship will take out that enemy.",
+   "en": "Этого врага уничтожит наш корабль.",
    "refs": [
     {
      "line": 2,
@@ -282,7 +282,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "This ship will take out that enemy."
   },
   {
    "id": 3,
@@ -291,7 +291,7 @@
    "speakers": [
     2
    ],
-   "en": "We're engaging, XO.",
+   "en": "Атакуем, старпом.",
    "refs": [
     {
      "line": 6,
@@ -314,7 +314,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We're engaging, XO."
   },
   {
    "id": 4,
@@ -323,7 +323,7 @@
    "speakers": [
     3
    ],
-   "en": "Hah!",
+   "en": "Ха!",
    "refs": [
     {
      "line": 7,
@@ -382,7 +382,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hah!"
   },
   {
    "id": 5,
@@ -391,7 +391,7 @@
    "speakers": [
     2
    ],
-   "en": "We're going ahead to Osaka./　Get us out of this combat zone, fast.",
+   "en": "Корабль идёт в Осаку первым./　Скорее выходим из района.",
    "refs": [
     {
      "line": 8,
@@ -414,7 +414,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We're going ahead to Osaka./　Get us out of this combat zone, fast."
   },
   {
    "id": 6,
@@ -423,7 +423,7 @@
    "speakers": [
     3
    ],
-   "en": "Sir. Destroying enemy units in our path.",
+   "en": "Есть. Уничтожаем вражеские машины/　на курсе корабля.",
    "refs": [
     {
      "line": 9,
@@ -446,7 +446,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Sir. Destroying enemy units in our path."
   },
   {
    "id": 7,
@@ -455,7 +455,7 @@
    "speakers": [
     2
    ],
-   "en": "XO, withdraw from this combat zone at once.",
+   "en": "Старпом, срочно выходим из района.",
    "refs": [
     {
      "line": 10,
@@ -478,7 +478,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "XO, withdraw from this combat zone at once."
   },
   {
    "id": 8,
@@ -487,7 +487,7 @@
    "speakers": [
     3
    ],
-   "en": "Roger. Clearing enemy units from our path.",
+   "en": "Принято. Устраняем вражеские машины на курсе.",
    "refs": [
     {
      "line": 11,
@@ -510,7 +510,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Roger. Clearing enemy units from our path."
   },
   {
    "id": 9,
@@ -519,7 +519,7 @@
    "speakers": [
     2
    ],
-   "en": "I can't repeat the mistake I made back then...!",
+   "en": "Повторять ту ошибку нельзя!..",
    "refs": [
     {
      "line": 12,
@@ -542,7 +542,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't repeat the mistake I made back then...!"
   },
   {
    "id": 10,
@@ -551,7 +551,7 @@
    "speakers": [
     2
    ],
-   "en": "XO, we're withdrawing from this combat zone now!",
+   "en": "Старпом, немедленно выходим из района!",
    "refs": [
     {
      "line": 13,
@@ -574,7 +574,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "XO, we're withdrawing from this combat zone now!"
   },
   {
    "id": 11,
@@ -583,7 +583,7 @@
    "speakers": [
     3
    ],
-   "en": "Sir, I'll open a breach!",
+   "en": "Есть, пробиваем брешь!",
    "refs": [
     {
      "line": 14,
@@ -606,7 +606,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Sir, I'll open a breach!"
   },
   {
    "id": 12,
@@ -615,7 +615,7 @@
    "speakers": [
     2
    ],
-   "en": "Destroy the enemy commander unit.",
+   "en": "Уничтожить командирскую машину врага.",
    "refs": [
     {
      "line": 15,
@@ -692,7 +692,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Destroy the enemy commander unit."
   },
   {
    "id": 13,
@@ -701,7 +701,7 @@
    "speakers": [
     2
    ],
-   "en": "We're taking down Karo-Ran's Raftclans.",
+   "en": "Уничтожить Рафтклэнс Каро-Рана.",
    "refs": [
     {
      "line": 19,
@@ -724,7 +724,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We're taking down Karo-Ran's Raftclans."
   },
   {
    "id": 14,
@@ -733,7 +733,7 @@
    "speakers": [
     2
    ],
-   "en": "XO, we're defeating Gu-Landon.",
+   "en": "Старпом, одолеем Гу-Ландона.",
    "refs": [
     {
      "line": 21,
@@ -756,7 +756,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "XO, we're defeating Gu-Landon."
   },
   {
    "id": 15,
@@ -765,7 +765,7 @@
    "speakers": [
     3
    ],
-   "en": "Sir! Target: Zee-Gadin!",
+   "en": "Есть! Цель атаки — Зи-Гадин!",
    "refs": [
     {
      "line": 22,
@@ -788,7 +788,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Sir! Target: Zee-Gadin!"
   },
   {
    "id": 16,
@@ -797,7 +797,7 @@
    "speakers": [
     2
    ],
-   "en": "Destroy Reggiane's Gyanonia.",
+   "en": "Уничтожить Гьянонию Реджиане.",
    "refs": [
     {
      "line": 23,
@@ -820,7 +820,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Destroy Reggiane's Gyanonia."
   },
   {
    "id": 17,
@@ -829,7 +829,7 @@
    "speakers": [
     2
    ],
-   "en": "We can't let that man take the Cross Gate./　XO!",
+   "en": "Нельзя отдать ему Крестовые Врата./　Старпом!",
    "refs": [
     {
      "line": 24,
@@ -852,7 +852,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We can't let that man take the Cross Gate./　XO!"
   },
   {
    "id": 18,
@@ -861,7 +861,7 @@
    "speakers": [
     3
    ],
-   "en": "Sir! Target: Floraga!",
+   "en": "Есть! Цель атаки — Флорага!",
    "refs": [
     {
      "line": 25,
@@ -884,7 +884,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Sir! Target: Floraga!"
   },
   {
    "id": 19,
@@ -893,7 +893,7 @@
    "speakers": [
     2
    ],
-   "en": "Target: Debudedabide.",
+   "en": "Цель — Дебудедабиде.",
    "refs": [
     {
      "line": 26,
@@ -916,7 +916,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Target: Debudedabide."
   },
   {
    "id": 20,
@@ -925,7 +925,7 @@
    "speakers": [
     5
    ],
-   "en": "No life signs inside the target!",
+   "en": "Признаков жизни внутри цели нет!",
    "refs": [
     {
      "line": 27,
@@ -948,7 +948,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "No life signs inside the target!"
   },
   {
    "id": 21,
@@ -957,7 +957,7 @@
    "speakers": [
     2
    ],
-   "en": "Then destroy it.",
+   "en": "Тогда уничтожить.",
    "refs": [
     {
      "line": 28,
@@ -980,7 +980,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Then destroy it."
   },
   {
    "id": 22,
@@ -989,7 +989,7 @@
    "speakers": [
     2
    ],
-   "en": "Target: Crystal Dragoon.",
+   "en": "Цель — Кристальный Драгун.",
    "refs": [
     {
      "line": 29,
@@ -1012,7 +1012,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Target: Crystal Dragoon."
   },
   {
    "id": 23,
@@ -1021,7 +1021,7 @@
    "speakers": [
     2
    ],
-   "en": "Target: Skull Knight.",
+   "en": "Цель — Рыцарь-череп.",
    "refs": [
     {
      "line": 30,
@@ -1044,7 +1044,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Target: Skull Knight."
   },
   {
    "id": 24,
@@ -1053,7 +1053,7 @@
    "speakers": [
     2
    ],
-   "en": "Final target: XN-L./　All hands, give it everything you've got!",
+   "en": "Последняя цель — XN-L./　Всем — сражаться изо всех сил!",
    "refs": [
     {
      "line": 31,
@@ -1076,7 +1076,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Final target: XN-L./　All hands, give it everything you've got!"
   },
   {
    "id": 25,
@@ -1085,7 +1085,7 @@
    "speakers": [
     2
    ],
-   "en": "XO. If that thing's a ship too, we can't fall behind it.",
+   "en": "Старпом. Раз он тоже корабль — отставать нельзя.",
    "refs": [
     {
      "line": 32,
@@ -1108,7 +1108,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "XO. If that thing's a ship too, we can't fall behind it."
   },
   {
    "id": 26,
@@ -1117,7 +1117,7 @@
    "speakers": [
     3
    ],
-   "en": "Yes, let's show it what this ship can do.",
+   "en": "Да, покажем им силу корабля.",
    "refs": [
     {
      "line": 33,
@@ -1140,7 +1140,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Yes, let's show it what this ship can do."
   },
   {
    "id": 27,
@@ -1149,7 +1149,7 @@
    "speakers": [
     2
    ],
-   "en": "The deity ship's voyage ends here...!/　XO!",
+   "en": "Поход божественного корабля здесь и закончится!../　Старпом!",
    "refs": [
     {
      "line": 34,
@@ -1172,7 +1172,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The deity ship's voyage ends here...!/　XO!"
   },
   {
    "id": 28,
@@ -1181,7 +1181,7 @@
    "speakers": [
     3
    ],
-   "en": "Sir! Target: XN-L!",
+   "en": "Есть! Цель атаки — XN-L!",
    "refs": [
     {
      "line": 35,
@@ -1204,7 +1204,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Sir! Target: XN-L!"
   },
   {
    "id": 29,
@@ -1213,7 +1213,7 @@
    "speakers": [
     2
    ],
-   "en": "Prepare for anti-ship combat.",
+   "en": "К бою с кораблём.",
    "refs": [
     {
      "line": 36,
@@ -1236,7 +1236,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Prepare for anti-ship combat."
   },
   {
    "id": 30,
@@ -1245,7 +1245,7 @@
    "speakers": [
     2
    ],
-   "en": "All hands, prepare for anti-ship combat.",
+   "en": "Всем — к бою с кораблём.",
    "refs": [
     {
      "line": 37,
@@ -1268,7 +1268,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All hands, prepare for anti-ship combat."
   },
   {
    "id": 31,
@@ -1277,7 +1277,7 @@
    "speakers": [
     2
    ],
-   "en": "XO, this ship will sink that vessel.",
+   "en": "Старпом, этот корабль потопим мы.",
    "refs": [
     {
      "line": 38,
@@ -1300,7 +1300,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "XO, this ship will sink that vessel."
   },
   {
    "id": 32,
@@ -1309,7 +1309,7 @@
    "speakers": [
     3
    ],
-   "en": "Roger! Target: Zeranio-class!",
+   "en": "Принято! Цель атаки — класс «Зеранио»!",
    "refs": [
     {
      "line": 39,
@@ -1332,7 +1332,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Roger! Target: Zeranio-class!"
   },
   {
    "id": 33,
@@ -1341,7 +1341,7 @@
    "speakers": [
     2
    ],
-   "en": "Destroy the Zovorg units.",
+   "en": "Уничтожить машины Зоворга.",
    "refs": [
     {
      "line": 40,
@@ -1364,7 +1364,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Destroy the Zovorg units."
   },
   {
    "id": 34,
@@ -1373,7 +1373,7 @@
    "speakers": [
     2
    ],
-   "en": "Eliminate the Zovorg units.",
+   "en": "Устранить машины Зоворга.",
    "refs": [
     {
      "line": 41,
@@ -1396,7 +1396,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Eliminate the Zovorg units."
   },
   {
    "id": 35,
@@ -1405,7 +1405,7 @@
    "speakers": [
     2
    ],
-   "en": "Destroy the Golaikunru units.",
+   "en": "Уничтожить машины Голайкунру.",
    "refs": [
     {
      "line": 42,
@@ -1428,7 +1428,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Destroy the Golaikunru units."
   },
   {
    "id": 36,
@@ -1437,7 +1437,7 @@
    "speakers": [
     2
    ],
-   "en": "Eliminate the Golaikunru units.",
+   "en": "Устранить машины Голайкунру.",
    "refs": [
     {
      "line": 43,
@@ -1460,7 +1460,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Eliminate the Golaikunru units."
   },
   {
    "id": 37,
@@ -1469,7 +1469,7 @@
    "speakers": [
     2
    ],
-   "en": "Target: Geios-Grude.",
+   "en": "Цель — Гейос-Груд.",
    "refs": [
     {
      "line": 44,
@@ -1492,7 +1492,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Target: Geios-Grude."
   },
   {
    "id": 38,
@@ -1501,7 +1501,7 @@
    "speakers": [
     2
    ],
-   "en": "Target: Raig-Geios.",
+   "en": "Цель — Райг-Гейос.",
    "refs": [
     {
      "line": 45,
@@ -1524,7 +1524,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Target: Raig-Geios."
   },
   {
    "id": 39,
@@ -1533,7 +1533,7 @@
    "speakers": [
     2
    ],
-   "en": "Destroy the Golaikunru commander unit.",
+   "en": "Уничтожить командирскую машину Голайкунру.",
    "refs": [
     {
      "line": 46,
@@ -1556,7 +1556,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Destroy the Golaikunru commander unit."
   },
   {
    "id": 40,
@@ -1565,7 +1565,7 @@
    "speakers": [
     3
    ],
-   "en": "Roger! Target: Zeidram!",
+   "en": "Принято! Цель атаки — Зейдрам!",
    "refs": [
     {
      "line": 47,
@@ -1588,7 +1588,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Roger! Target: Zeidram!"
   },
   {
    "id": 41,
@@ -1597,7 +1597,7 @@
    "speakers": [
     2
    ],
-   "en": "Destroy the Thick Cylinder.",
+   "en": "Уничтожить Сик Силиндер.",
    "refs": [
     {
      "line": 48,
@@ -1620,7 +1620,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Destroy the Thick Cylinder."
   },
   {
    "id": 42,
@@ -1629,7 +1629,7 @@
    "speakers": [
     2
    ],
-   "en": "Eliminate the Big Shoulder.",
+   "en": "Устранить Биг Шолдер.",
    "refs": [
     {
      "line": 49,
@@ -1652,7 +1652,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Eliminate the Big Shoulder."
   },
   {
    "id": 43,
@@ -1661,7 +1661,7 @@
    "speakers": [
     2
    ],
-   "en": "Destroy the White Horn.",
+   "en": "Уничтожить Уайт Хорн.",
    "refs": [
     {
      "line": 50,
@@ -1684,7 +1684,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Destroy the White Horn."
   },
   {
    "id": 44,
@@ -1693,7 +1693,7 @@
    "speakers": [
     2
    ],
-   "en": "Eliminate the Fury units ahead.",
+   "en": "Устранить машину фьюри впереди.",
    "refs": [
     {
      "line": 51,
@@ -1716,7 +1716,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Eliminate the Fury units ahead."
   },
   {
    "id": 45,
@@ -1725,7 +1725,7 @@
    "speakers": [
     2
    ],
-   "en": "Target: Thorn.",
+   "en": "Цель — Торн.",
    "refs": [
     {
      "line": 52,
@@ -1784,7 +1784,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Target: Thorn."
   },
   {
    "id": 46,
@@ -1793,7 +1793,7 @@
    "speakers": [
     2
    ],
-   "en": "Target: Raftclans.",
+   "en": "Цель — Рафтклэнс.",
    "refs": [
     {
      "line": 55,
@@ -1816,7 +1816,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Target: Raftclans."
   },
   {
    "id": 47,
@@ -1825,7 +1825,7 @@
    "speakers": [
     3
    ],
-   "en": "Captain, the Raftclans is within range.",
+   "en": "Капитан, Рафтклэнс вошёл в зону поражения.",
    "refs": [
     {
      "line": 56,
@@ -1848,7 +1848,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Captain, the Raftclans is within range."
   },
   {
    "id": 48,
@@ -1857,7 +1857,7 @@
    "speakers": [
     2
    ],
-   "en": "Commence the attack at once.",
+   "en": "Немедленно начать атаку.",
    "refs": [
     {
      "line": 57,
@@ -1880,7 +1880,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Commence the attack at once."
   },
   {
    "id": 49,
@@ -1889,7 +1889,7 @@
    "speakers": [
     2
    ],
-   "en": "XO, keep the enemy commander unit in check.",
+   "en": "Старпом, сковать командирскую машину врага.",
    "refs": [
     {
      "line": 58,
@@ -1912,7 +1912,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "XO, keep the enemy commander unit in check."
   },
   {
    "id": 50,
@@ -1921,7 +1921,7 @@
    "speakers": [
     3
    ],
-   "en": "Roger! Target: Raftclans!",
+   "en": "Принято! Цель атаки — Рафтклэнс!",
    "refs": [
     {
      "line": 59,
@@ -1944,7 +1944,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Roger! Target: Raftclans!"
   },
   {
    "id": 51,
@@ -1953,7 +1953,7 @@
    "speakers": [
     2
    ],
-   "en": "Eliminate the Gadisword units ahead.",
+   "en": "Устранить машину Гадисорда впереди.",
    "refs": [
     {
      "line": 60,
@@ -1976,7 +1976,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Eliminate the Gadisword units ahead."
   },
   {
    "id": 52,
@@ -1985,7 +1985,7 @@
    "speakers": [
     2
    ],
-   "en": "Destroy the Gadisword units.",
+   "en": "Уничтожить машины Гадисорда.",
    "refs": [
     {
      "line": 61,
@@ -2008,7 +2008,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Destroy the Gadisword units."
   },
   {
    "id": 53,
@@ -2017,7 +2017,7 @@
    "speakers": [
     2
    ],
-   "en": "Destroy the Cupid.",
+   "en": "Уничтожить Купидон.",
    "refs": [
     {
      "line": 62,
@@ -2058,7 +2058,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Destroy the Cupid."
   },
   {
    "id": 54,
@@ -2067,7 +2067,7 @@
    "speakers": [
     2
    ],
-   "en": "Eliminate the Gasbra.",
+   "en": "Устранить Гасбру.",
    "refs": [
     {
      "line": 64,
@@ -2108,7 +2108,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Eliminate the Gasbra."
   },
   {
    "id": 55,
@@ -2117,7 +2117,7 @@
    "speakers": [
     2
    ],
-   "en": "Keep the enemy commander unit away from this ship.",
+   "en": "Не подпускать командирскую машину к кораблю.",
    "refs": [
     {
      "line": 66,
@@ -2140,7 +2140,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Keep the enemy commander unit away from this ship."
   },
   {
    "id": 56,
@@ -2149,7 +2149,7 @@
    "speakers": [
     2
    ],
-   "en": "Annihilate the unknowns at once.",
+   "en": "Немедленно уничтожить неизвестных.",
    "refs": [
     {
      "line": 67,
@@ -2190,7 +2190,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Annihilate the unknowns at once."
   },
   {
    "id": 57,
@@ -2199,7 +2199,7 @@
    "speakers": [
     2
    ],
-   "en": "Eliminate the Lamaris.",
+   "en": "Устранить Ламарис.",
    "refs": [
     {
      "line": 69,
@@ -2222,7 +2222,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Eliminate the Lamaris."
   },
   {
    "id": 58,
@@ -2231,7 +2231,7 @@
    "speakers": [
     2
    ],
-   "en": "Destroy the Lamaris ahead.",
+   "en": "Уничтожить Ламарис впереди.",
    "refs": [
     {
      "line": 70,
@@ -2254,7 +2254,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Destroy the Lamaris ahead."
   },
   {
    "id": 59,
@@ -2263,7 +2263,7 @@
    "speakers": [
     2
    ],
-   "en": "XO, we're wiping out the Lamaris in this zone, fast.",
+   "en": "Старпом, быстро выбиваем Ламарис из района.",
    "refs": [
     {
      "line": 71,
@@ -2286,7 +2286,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "XO, we're wiping out the Lamaris in this zone, fast."
   },
   {
    "id": 60,
@@ -2295,7 +2295,7 @@
    "speakers": [
     2
    ],
-   "en": "Eliminate the large unknown.",
+   "en": "Устранить крупного неизвестного.",
    "refs": [
     {
      "line": 73,
@@ -2318,7 +2318,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Eliminate the large unknown."
   },
   {
    "id": 61,
@@ -2327,7 +2327,7 @@
    "speakers": [
     2
    ],
-   "en": "Destroy the Lamaris Kaana.",
+   "en": "Уничтожить Ламарис Каана.",
    "refs": [
     {
      "line": 74,
@@ -2350,7 +2350,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Destroy the Lamaris Kaana."
   },
   {
    "id": 62,
@@ -2359,7 +2359,7 @@
    "speakers": [
     2
    ],
-   "en": "Eliminate the Lamaris Kaana ahead.",
+   "en": "Устранить Ламарис Каана впереди.",
    "refs": [
     {
      "line": 75,
@@ -2382,7 +2382,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Eliminate the Lamaris Kaana ahead."
   },
   {
    "id": 63,
@@ -2391,7 +2391,7 @@
    "speakers": [
     2
    ],
-   "en": "Destroy the Lamaris Ida.",
+   "en": "Уничтожить Ламарис Ида.",
    "refs": [
     {
      "line": 76,
@@ -2414,7 +2414,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Destroy the Lamaris Ida."
   },
   {
    "id": 64,
@@ -2423,7 +2423,7 @@
    "speakers": [
     2
    ],
-   "en": "Target: Lamaris Ida.",
+   "en": "Цель — Ламарис Ида.",
    "refs": [
     {
      "line": 77,
@@ -2446,7 +2446,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Target: Lamaris Ida."
   },
   {
    "id": 65,
@@ -2455,7 +2455,7 @@
    "speakers": [
     2
    ],
-   "en": "We're moving to counterattack.",
+   "en": "Переходим в контратаку.",
    "refs": [
     {
      "line": 78,
@@ -2478,7 +2478,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We're moving to counterattack."
   },
   {
    "id": 66,
@@ -2487,7 +2487,7 @@
    "speakers": [
     2
    ],
-   "en": "Counterattack at once.",
+   "en": "Немедленно контратаковать.",
    "refs": [
     {
      "line": 79,
@@ -2510,7 +2510,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Counterattack at once."
   },
   {
    "id": 67,
@@ -2519,7 +2519,7 @@
    "speakers": [
     2
    ],
-   "en": "Pursue the target.",
+   "en": "Преследовать цель.",
    "refs": [
     {
      "line": 80,
@@ -2542,7 +2542,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Pursue the target."
   },
   {
    "id": 68,
@@ -2551,7 +2551,7 @@
    "speakers": [
     2
    ],
-   "en": "Time to strike back.",
+   "en": "Начать контратаку.",
    "refs": [
     {
      "line": 81,
@@ -2574,7 +2574,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Time to strike back."
   },
   {
    "id": 69,
@@ -2583,7 +2583,7 @@
    "speakers": [
     2
    ],
-   "en": "Don't let the target escape.",
+   "en": "Не упустить цель.",
    "refs": [
     {
      "line": 82,
@@ -2606,7 +2606,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't let the target escape."
   },
   {
    "id": 70,
@@ -2615,7 +2615,7 @@
    "speakers": [
     2
    ],
-   "en": "All hands, abandon ship!",
+   "en": "Всем покинуть корабль!",
    "refs": [
     {
      "line": 83,
@@ -2638,7 +2638,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All hands, abandon ship!"
   },
   {
    "id": 71,
@@ -2647,7 +2647,7 @@
    "speakers": [
     2
    ],
-   "en": "The Hagane... is sinking...!",
+   "en": "«Хагане»... тонет!..",
    "refs": [
     {
      "line": 84,
@@ -2670,7 +2670,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The Hagane... is sinking...!"
   },
   {
    "id": 72,
@@ -2679,7 +2679,7 @@
    "speakers": [
     3
    ],
-   "en": "Gugh! Send the allies at Range 2 to cover us!",
+   "en": "Гух! Машины в зоне 2 —/　на непосредственное прикрытие!",
    "refs": [
     {
      "line": 85,
@@ -2702,7 +2702,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Gugh! Send the allies at Range 2 to cover us!"
   },
   {
    "id": 73,
@@ -2711,7 +2711,7 @@
    "speakers": [
     7
    ],
-   "en": "R-Roger!",
+   "en": "П-принято!",
    "refs": [
     {
      "line": 86,
@@ -2734,7 +2734,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "R-Roger!"
   },
   {
    "id": 74,
@@ -2743,7 +2743,7 @@
    "speakers": [
     5
    ],
-   "en": "Wh-Whoaaah!!",
+   "en": "У-уаааа!",
    "refs": [
     {
      "line": 87,
@@ -2766,7 +2766,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Wh-Whoaaah!!"
   },
   {
    "id": 75,
@@ -2775,7 +2775,7 @@
    "speakers": [
     3
    ],
-   "en": "Kh! We have to avoid any more direct hits...!",
+   "en": "Кх! Больше прямых попаданий допускать нельзя!..",
    "refs": [
     {
      "line": 88,
@@ -2798,7 +2798,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Kh! We have to avoid any more direct hits...!"
   },
   {
    "id": 76,
@@ -2807,7 +2807,7 @@
    "speakers": [
     7
    ],
-   "en": "Kyaaah!!",
+   "en": "Кяааа!",
    "refs": [
     {
      "line": 89,
@@ -2830,7 +2830,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kyaaah!!"
   },
   {
    "id": 77,
@@ -2839,7 +2839,7 @@
    "speakers": [
     5
    ],
-   "en": "Wh-What's this shaking?!",
+   "en": "Т-такая тряска!",
    "refs": [
     {
      "line": 90,
@@ -2862,7 +2862,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Wh-What's this shaking?!"
   },
   {
    "id": 78,
@@ -2871,7 +2871,7 @@
    "speakers": [
     2
    ],
-   "en": "Damage report, now!",
+   "en": "Скорее доклад о попаданиях!",
    "refs": [
     {
      "line": 91,
@@ -2894,7 +2894,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Damage report, now!"
   },
   {
    "id": 79,
@@ -2903,7 +2903,7 @@
    "speakers": [
     5
    ],
-   "en": "Direct hit to the aft Tesla Drive pile!/　Output dropping!",
+   "en": "Прямое попадание в кормовую сваю Тесла-драйва!/　Мощность падает!",
    "refs": [
     {
      "line": 92,
@@ -2926,7 +2926,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Direct hit to the aft Tesla Drive pile!/　Output dropping!"
   },
   {
    "id": 80,
@@ -2935,7 +2935,7 @@
    "speakers": [
     2
    ],
-   "en": "Main rockets, 2 through 6! Two-second burn!",
+   "en": "Главные двигатели, со 2-го по 6-й!/　Импульс 2 секунды!",
    "refs": [
     {
      "line": 93,
@@ -2958,7 +2958,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Main rockets, 2 through 6! Two-second burn!"
   },
   {
    "id": 81,
@@ -2967,7 +2967,7 @@
    "speakers": [
     5
    ],
-   "en": "Port side, Frames 10, 20, 30! Critical damage!",
+   "en": "Шпангоуты 10, 20, 30, левый борт! Разрушены!",
    "refs": [
     {
      "line": 94,
@@ -2990,7 +2990,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Port side, Frames 10, 20, 30! Critical damage!"
   },
   {
    "id": 82,
@@ -2999,7 +2999,7 @@
    "speakers": [
     2
    ],
-   "en": "Damage control, hurry!",
+   "en": "Скорее борьба с повреждениями!",
    "refs": [
     {
      "line": 95,
@@ -3022,7 +3022,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Damage control, hurry!"
   },
   {
    "id": 83,
@@ -3031,7 +3031,7 @@
    "speakers": [
     7
    ],
-   "en": "Main cannons 4 through 7 aren't responding!",
+   "en": "Главные орудия с 4-го по 7-е не отвечают!",
    "refs": [
     {
      "line": 96,
@@ -3054,7 +3054,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Main cannons 4 through 7 aren't responding!"
   },
   {
    "id": 84,
@@ -3063,7 +3063,7 @@
    "speakers": [
     2
    ],
-   "en": "Bow up! Hard to port, minimum radius!/　Counter with the starboard turrets!",
+   "en": "Нос вверх, поворот налево по минимальному радиусу!/　Ответный огонь орудиями правого борта!",
    "refs": [
     {
      "line": 97,
@@ -3086,7 +3086,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Bow up! Hard to port, minimum radius!/　Counter with the starboard turrets!"
   },
   {
    "id": 85,
@@ -3095,7 +3095,7 @@
    "speakers": [
     3
    ],
-   "en": "Floraga... It has no openings...!",
+   "en": "Флорага... ни одной бреши!..",
    "refs": [
     {
      "line": 98,
@@ -3136,7 +3136,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Floraga... It has no openings...!"
   },
   {
    "id": 86,
@@ -3145,7 +3145,7 @@
    "speakers": [
     2
    ],
-   "en": "This ship has to be the wall/　that stops Zee-Gadin here...!",
+   "en": "Наш корабль должен стать стеной/　и остановить Зи-Гадина!..",
    "refs": [
     {
      "line": 99,
@@ -3186,7 +3186,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "This ship has to be the wall/　that stops Zee-Gadin here...!"
   },
   {
    "id": 87,
@@ -3195,7 +3195,7 @@
    "speakers": [
     2
    ],
-   "en": "However powerful the deity ship may be,/　we won't give ground here...!",
+   "en": "Какой бы силой ни обладал божественный корабль,/　здесь мы не уступим!..",
    "refs": [
     {
      "line": 100,
@@ -3236,7 +3236,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "However powerful the deity ship may be,/　we won't give ground here...!"
   },
   {
    "id": 88,
@@ -3245,7 +3245,7 @@
    "speakers": [
     2
    ],
-   "en": "...Against the Raftclans, we'll have to/　put up a barrage in every direction.",
+   "en": "...Против Рафтклэнса нужен/　заградительный огонь по всему кругу.",
    "refs": [
     {
      "line": 101,
@@ -3268,7 +3268,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...Against the Raftclans, we'll have to/　put up a barrage in every direction."
   },
   {
    "id": 89,
@@ -3277,7 +3277,7 @@
    "speakers": [
     5
    ],
-   "en": "Starboard side, Frames 30, 60! Moderate damage!",
+   "en": "Шпангоуты 30, 60, правый борт!/　Средние повреждения!",
    "refs": [
     {
      "line": 102,
@@ -3300,7 +3300,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Starboard side, Frames 30, 60! Moderate damage!"
   },
   {
    "id": 90,
@@ -3309,7 +3309,7 @@
    "speakers": [
     3
    ],
-   "en": "Thicken the starboard barrage!",
+   "en": "Плотнее заградогонь по правому борту!",
    "refs": [
     {
      "line": 103,
@@ -3332,7 +3332,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Thicken the starboard barrage!"
   },
   {
    "id": 91,
@@ -3341,7 +3341,7 @@
    "speakers": [
     3
    ],
-   "en": "Where were we hit?!",
+   "en": "Куда попали?!",
    "refs": [
     {
      "line": 104,
@@ -3364,7 +3364,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Where were we hit?!"
   },
   {
    "id": 92,
@@ -3373,7 +3373,7 @@
    "speakers": [
     5
    ],
-   "en": "Port side, Frame 30! Moderate damage!",
+   "en": "Шпангоут 30, левый борт! Средние повреждения!",
    "refs": [
     {
      "line": 105,
@@ -3396,7 +3396,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Port side, Frame 30! Moderate damage!"
   },
   {
    "id": 93,
@@ -3405,7 +3405,7 @@
    "speakers": [
     2
    ],
-   "en": "Where did we take the hit?",
+   "en": "Куда попадание?",
    "refs": [
     {
      "line": 106,
@@ -3428,7 +3428,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Where did we take the hit?"
   },
   {
    "id": 94,
@@ -3437,7 +3437,7 @@
    "speakers": [
     5
    ],
-   "en": "Bow lower control rudder!/　Force field inductor function dropping!",
+   "en": "Носовой нижний руль управления!/　Индуктор силового поля сбоит!",
    "refs": [
     {
      "line": 107,
@@ -3460,7 +3460,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Bow lower control rudder!/　Force field inductor function dropping!"
   },
   {
    "id": 95,
@@ -3469,7 +3469,7 @@
    "speakers": [
     5
    ],
-   "en": "Direct hit on the lower blade sail, Frame 20!",
+   "en": "Нижний клинок-парус,/　прямое попадание в шпангоут 20!",
    "refs": [
     {
      "line": 108,
@@ -3492,7 +3492,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Direct hit on the lower blade sail, Frame 20!"
   },
   {
    "id": 96,
@@ -3501,7 +3501,7 @@
    "speakers": [
     2
    ],
-   "en": "They hit us at the root...!",
+   "en": "Попали в основание!..",
    "refs": [
     {
      "line": 109,
@@ -3524,7 +3524,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "They hit us at the root...!"
   },
   {
    "id": 97,
@@ -3533,7 +3533,7 @@
    "speakers": [
     7
    ],
-   "en": "Kh, the direct hits keep coming...?!",
+   "en": "Кх, прямые попадания одно за другим?!..",
    "refs": [
     {
      "line": 110,
@@ -3556,7 +3556,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Kh, the direct hits keep coming...?!"
   },
   {
    "id": 98,
@@ -3565,7 +3565,7 @@
    "speakers": [
     5
    ],
-   "en": "Things might not be going our way here.",
+   "en": "Похоже, дела плохи.",
    "refs": [
     {
      "line": 111,
@@ -3588,7 +3588,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Things might not be going our way here."
   },
   {
    "id": 99,
@@ -3597,7 +3597,7 @@
    "speakers": [
     7
    ],
-   "en": "It's not just the explosions, the shaking's violent...?!",
+   "en": "Не только взрывы — такая тряска?!..",
    "refs": [
     {
      "line": 112,
@@ -3620,7 +3620,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It's not just the explosions, the shaking's violent...?!"
   },
   {
    "id": 100,
@@ -3629,7 +3629,7 @@
    "speakers": [
     5
    ],
-   "en": "That's because the bow control rudder took a hit.",
+   "en": "Это потому, что подбили носовой руль.",
    "refs": [
     {
      "line": 113,
@@ -3652,7 +3652,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That's because the bow control rudder took a hit."
   },
   {
    "id": 101,
@@ -3661,7 +3661,7 @@
    "speakers": [
     2
    ],
-   "en": "Don't let the enemy commander unit get any closer.",
+   "en": "Не подпускать командирскую машину ближе.",
    "refs": [
     {
      "line": 114,
@@ -3756,7 +3756,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't let the enemy commander unit get any closer."
   },
   {
    "id": 102,
@@ -3765,7 +3765,7 @@
    "speakers": [
     3
    ],
-   "en": "Damn those Lamaris...!",
+   "en": "Ламарисы, ну устроили!..",
    "refs": [
     {
      "line": 122,
@@ -3824,7 +3824,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Damn those Lamaris...!"
   },
   {
    "id": 103,
@@ -3833,7 +3833,7 @@
    "speakers": [
     2
    ],
-   "en": "Stop the Lamaris./　Don't let them get past here.",
+   "en": "Сдерживать Ламарис./　Дальше их не пропускать.",
    "refs": [
     {
      "line": 123,
@@ -3892,7 +3892,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Stop the Lamaris./　Don't let them get past here."
   },
   {
    "id": 104,
@@ -3901,7 +3901,7 @@
    "speakers": [
     3
    ],
-   "en": "Can't we stop the Raftclans...?!",
+   "en": "Рафтклэнса не остановить?!..",
    "refs": [
     {
      "line": 128,
@@ -3924,7 +3924,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Can't we stop the Raftclans...?!"
   },
   {
    "id": 105,
@@ -3933,7 +3933,7 @@
    "speakers": [
     2
    ],
-   "en": "Report the damage.",
+   "en": "Доложить о попаданиях.",
    "refs": [
     {
      "line": 129,
@@ -3974,7 +3974,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Report the damage."
   },
   {
    "id": 106,
@@ -3983,7 +3983,7 @@
    "speakers": [
     5
    ],
-   "en": "Bow booster beam capacitor! Minor damage!",
+   "en": "Носовые повышающие лучевые конденсаторы!/　Повреждения лёгкие!",
    "refs": [
     {
      "line": 130,
@@ -4006,7 +4006,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Bow booster beam capacitor! Minor damage!"
   },
   {
    "id": 107,
@@ -4015,7 +4015,7 @@
    "speakers": [
     5
    ],
-   "en": "Starboard side, Frame 30! Minor damage!",
+   "en": "Шпангоут 30, правый борт! Повреждения лёгкие!",
    "refs": [
     {
      "line": 132,
@@ -4038,7 +4038,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Starboard side, Frame 30! Minor damage!"
   },
   {
    "id": 108,
@@ -4047,7 +4047,7 @@
    "speakers": [
     5
    ],
-   "en": "Port blade wing, hit!",
+   "en": "Левое крыло-клинок — попадание!",
    "refs": [
     {
      "line": 133,
@@ -4070,7 +4070,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Port blade wing, hit!"
   },
   {
    "id": 109,
@@ -4079,7 +4079,7 @@
    "speakers": [
     2
    ],
-   "en": "Is our navigation affected?",
+   "en": "Ход не нарушен?",
    "refs": [
     {
      "line": 134,
@@ -4102,7 +4102,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Is our navigation affected?"
   },
   {
    "id": 110,
@@ -4111,7 +4111,7 @@
    "speakers": [
     3
    ],
-   "en": "No, sir, no problems.",
+   "en": "Нет, всё в порядке.",
    "refs": [
     {
      "line": 135,
@@ -4134,7 +4134,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "No, sir, no problems."
   },
   {
    "id": 111,
@@ -4143,7 +4143,7 @@
    "speakers": [
     5
    ],
-   "en": "Port side, Frames 20, 50, minor damage!",
+   "en": "Шпангоуты 20, 50, левый борт, повреждения лёгкие!",
    "refs": [
     {
      "line": 136,
@@ -4166,7 +4166,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Port side, Frames 20, 50, minor damage!"
   },
   {
    "id": 112,
@@ -4175,7 +4175,7 @@
    "speakers": [
     2
    ],
-   "en": "Machine gun turrets, keep the enemy away.",
+   "en": "Пулемёты — не подпускать врагов.",
    "refs": [
     {
      "line": 137,
@@ -4198,7 +4198,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Machine gun turrets, keep the enemy away."
   },
   {
    "id": 113,
@@ -4207,7 +4207,7 @@
    "speakers": [
     5
    ],
-   "en": "Electrical systems functioning normally!",
+   "en": "Электросистема в норме!",
    "refs": [
     {
      "line": 138,
@@ -4230,7 +4230,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Electrical systems functioning normally!"
   },
   {
    "id": 114,
@@ -4239,7 +4239,7 @@
    "speakers": [
     7
    ],
-   "en": "No abnormalities reported from any section!",
+   "en": "Ни из одного отсека нет докладов о неполадках!",
    "refs": [
     {
      "line": 139,
@@ -4262,7 +4262,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "No abnormalities reported from any section!"
   },
   {
    "id": 115,
@@ -4271,7 +4271,7 @@
    "speakers": [
     2
    ],
-   "en": "Good. We'll keep engaging the target.",
+   "en": "Так, продолжаем бой с целью.",
    "refs": [
     {
      "line": 140,
@@ -4294,7 +4294,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Good. We'll keep engaging the target."
   },
   {
    "id": 116,
@@ -4303,7 +4303,7 @@
    "speakers": [
     3
    ],
-   "en": "We couldn't evade in time...!",
+   "en": "Не успели уклониться!..",
    "refs": [
     {
      "line": 141,
@@ -4344,7 +4344,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We couldn't evade in time...!"
   },
   {
    "id": 117,
@@ -4353,7 +4353,7 @@
    "speakers": [
     2
    ],
-   "en": "Keep up the barrage and turn starboard to 60 degrees.",
+   "en": "Заградительный огонь, право руля до 60 градусов.",
    "refs": [
     {
      "line": 142,
@@ -4376,7 +4376,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Keep up the barrage and turn starboard to 60 degrees."
   },
   {
    "id": 118,
@@ -4385,7 +4385,7 @@
    "speakers": [
     2
    ],
-   "en": "Don't let the enemy commander unit approach.",
+   "en": "Не подпускать командирскую машину.",
    "refs": [
     {
      "line": 143,
@@ -4480,7 +4480,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't let the enemy commander unit approach."
   },
   {
    "id": 119,
@@ -4489,7 +4489,7 @@
    "speakers": [
     3
    ],
-   "en": "It's using the Cross Gate's power,/　and that's all it can do...?!",
+   "en": "Пользоваться силой Крестовых Врат —/　и только-то?!..",
    "refs": [
     {
      "line": 148,
@@ -4512,7 +4512,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It's using the Cross Gate's power,/　and that's all it can do...?!"
   },
   {
    "id": 120,
@@ -4521,7 +4521,7 @@
    "speakers": [
     3
    ],
-   "en": "Emperor unit or not,/　it doesn't seem able to do much damage to this ship.",
+   "en": "Хоть и зовут её машиной императора, —/　кораблю она большого вреда не нанесла.",
    "refs": [
     {
      "line": 149,
@@ -4544,7 +4544,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Emperor unit or not,/　it doesn't seem able to do much damage to this ship."
   },
   {
    "id": 121,
@@ -4553,7 +4553,7 @@
    "speakers": [
     3
    ],
-   "en": "XN-L... Is that meant to keep us in check?",
+   "en": "XN-L, отвлекающий удар?",
    "refs": [
     {
      "line": 150,
@@ -4576,7 +4576,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "XN-L... Is that meant to keep us in check?"
   },
   {
    "id": 122,
@@ -4585,7 +4585,7 @@
    "speakers": [
     2
    ],
-   "en": "Put up a barrage. Don't let the Lamaris approach.",
+   "en": "Заградительный огонь. Не подпускать Ламарис.",
    "refs": [
     {
      "line": 151,
@@ -4644,7 +4644,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Put up a barrage. Don't let the Lamaris approach."
   },
   {
    "id": 123,
@@ -4653,7 +4653,7 @@
    "speakers": [
     3
    ],
-   "en": "The Lamaris got their fangs into us...!",
+   "en": "Ламарисы вцепились!..",
    "refs": [
     {
      "line": 152,
@@ -4712,7 +4712,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The Lamaris got their fangs into us...!"
   },
   {
    "id": 124,
@@ -4721,7 +4721,7 @@
    "speakers": [
     2
    ],
-   "en": "Thicken the barrage./　Don't let the Raftclans approach.",
+   "en": "Плотнее огонь./　Не подпускать Рафтклэнс.",
    "refs": [
     {
      "line": 157,
@@ -4744,7 +4744,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Thicken the barrage./　Don't let the Raftclans approach."
   },
   {
    "id": 125,
@@ -4753,7 +4753,7 @@
    "speakers": [
     2
    ],
-   "en": "We won't be such an easy target.",
+   "en": "Так просто мы мишенью не станем.",
    "refs": [
     {
      "line": 158,
@@ -4794,7 +4794,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We won't be such an easy target."
   },
   {
    "id": 126,
@@ -4803,7 +4803,7 @@
    "speakers": [
     3
    ],
-   "en": "Your aim was sloppy.",
+   "en": "Прицел слабоват.",
    "refs": [
     {
      "line": 159,
@@ -4862,7 +4862,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your aim was sloppy."
   },
   {
    "id": 127,
@@ -4871,7 +4871,7 @@
    "speakers": [
     3
    ],
-   "en": "Captain, we dodged it!",
+   "en": "Капитан, уклонились!",
    "refs": [
     {
      "line": 160,
@@ -4912,7 +4912,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Captain, we dodged it!"
   },
   {
    "id": 128,
@@ -4921,7 +4921,7 @@
    "speakers": [
     2
    ],
-   "en": "Keep handling this carefully./　We're sinking XN-L here.",
+   "en": "Действовать так же осторожно./　Чтобы потопить здесь XN-L.",
    "refs": [
     {
      "line": 161,
@@ -4962,7 +4962,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Keep handling this carefully./　We're sinking XN-L here."
   },
   {
    "id": 129,
@@ -4971,7 +4971,7 @@
    "speakers": [
     3
    ],
-   "en": "We've tangled with Zeranio-class ships/　plenty of times.",
+   "en": "С классом «Зеранио» мы сходились не раз.",
    "refs": [
     {
      "line": 162,
@@ -5012,7 +5012,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We've tangled with Zeranio-class ships/　plenty of times."
   },
   {
    "id": 130,
@@ -5021,7 +5021,7 @@
    "speakers": [
     3
    ],
-   "en": "We won't let Golaikunru have its way.",
+   "en": "Голайкунру по-своему не будет.",
    "refs": [
     {
      "line": 163,
@@ -5206,7 +5206,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We won't let Golaikunru have its way."
   },
   {
    "id": 131,
@@ -5215,7 +5215,7 @@
    "speakers": [
     3
    ],
-   "en": "We can't let the Lamaris possess us.",
+   "en": "Нельзя, чтобы в нас вселились ламарисы.",
    "refs": [
     {
      "line": 168,
@@ -5256,7 +5256,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We can't let the Lamaris possess us."
   },
   {
    "id": 132,
@@ -5265,7 +5265,7 @@
    "speakers": [
     3
    ],
-   "en": "We won't let the Fury have their way.",
+   "en": "По-своему Фьюри не дам.",
    "refs": [
     {
      "line": 169,
@@ -5306,7 +5306,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We won't let the Fury have their way."
   },
   {
    "id": 133,
@@ -5315,7 +5315,7 @@
    "speakers": [
     2
    ],
-   "en": "Good, we evaded it.",
+   "en": "Так, уклонились.",
    "refs": [
     {
      "line": 170,
@@ -5356,7 +5356,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Good, we evaded it."
   },
   {
    "id": 134,
@@ -5365,7 +5365,7 @@
    "speakers": [
     2
    ],
-   "en": "We'll keep drawing the target's attention.",
+   "en": "Продолжаем отвлекать цель.",
    "refs": [
     {
      "line": 172,
@@ -5406,7 +5406,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We'll keep drawing the target's attention."
   },
   {
    "id": 135,
@@ -5415,7 +5415,7 @@
    "speakers": [
     3
    ],
-   "en": "We evaded in time.",
+   "en": "Успели уклониться.",
    "refs": [
     {
      "line": 174,
@@ -5438,7 +5438,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We evaded in time."
   },
   {
    "id": 136,
@@ -5447,7 +5447,7 @@
    "speakers": [
     3
    ],
-   "en": "Helmsman, dodge the next one too.",
+   "en": "Рулевой, увернись и в следующий раз.",
    "refs": [
     {
      "line": 175,
@@ -5470,7 +5470,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Helmsman, dodge the next one too."
   },
   {
    "id": 137,
@@ -5479,7 +5479,7 @@
    "speakers": [
     5
    ],
-   "en": "...That one was a little close, huh?",
+   "en": "...Это было опасно, да?",
    "refs": [
     {
      "line": 176,
@@ -5502,7 +5502,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...That one was a little close, huh?"
   },
   {
    "id": 138,
@@ -5511,7 +5511,7 @@
    "speakers": [
     7
    ],
-   "en": "Well, all's well that ends well.",
+   "en": "Но в итоге всё обошлось.",
    "refs": [
     {
      "line": 177,
@@ -5534,7 +5534,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Well, all's well that ends well."
   },
   {
    "id": 139,
@@ -5543,7 +5543,7 @@
    "speakers": [
     5
    ],
-   "en": "...Those Dark Brain leftovers are,/　honestly, a pretty weird bunch.",
+   "en": "...Остатки Дарк Брейна, если честно,/　какие-то несерьёзные.",
    "refs": [
     {
      "line": 180,
@@ -5602,7 +5602,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...Those Dark Brain leftovers are,/　honestly, a pretty weird bunch."
   },
   {
    "id": 140,
@@ -5611,7 +5611,7 @@
    "speakers": [
     7
    ],
-   "en": "They're strong, though.",
+   "en": "Но они сильные.",
    "refs": [
     {
      "line": 181,
@@ -5670,7 +5670,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "They're strong, though."
   },
   {
    "id": 141,
@@ -5679,7 +5679,7 @@
    "speakers": [
     3
    ],
-   "en": "That has no effect.",
+   "en": "Не действует.",
    "refs": [
     {
      "line": 195,
@@ -5720,7 +5720,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That has no effect."
   },
   {
    "id": 142,
@@ -5729,7 +5729,7 @@
    "speakers": [
     3
    ],
-   "en": "That attack won't get through.",
+   "en": "Эта атака не пройдёт.",
    "refs": [
     {
      "line": 196,
@@ -5770,7 +5770,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That attack won't get through."
   },
   {
    "id": 143,
@@ -5779,7 +5779,7 @@
    "speakers": [
     3
    ],
-   "en": "We blocked it all.",
+   "en": "Отразили.",
    "refs": [
     {
      "line": 197,
@@ -5820,7 +5820,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We blocked it all."
   },
   {
    "id": 144,
@@ -5829,7 +5829,7 @@
    "speakers": [
     3
    ],
-   "en": "Captain, the field blocked it.",
+   "en": "Капитан, защитились полем.",
    "refs": [
     {
      "line": 201,
@@ -5852,7 +5852,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Captain, the field blocked it."
   },
   {
    "id": 145,
@@ -5861,7 +5861,7 @@
    "speakers": [
     2
    ],
-   "en": "Good.",
+   "en": "Угу.",
    "refs": [
     {
      "line": 202,
@@ -5884,7 +5884,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Good."
   },
   {
    "id": 146,
@@ -5893,7 +5893,7 @@
    "speakers": [
     3
    ],
-   "en": "Deploy EP!",
+   "en": "Развернуть EP!",
    "refs": [
     {
      "line": 203,
@@ -5916,7 +5916,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Deploy EP!"
   },
   {
    "id": 147,
@@ -5925,7 +5925,7 @@
    "speakers": [
     3
    ],
-   "en": "Useless!",
+   "en": "Бесполезно!",
    "refs": [
     {
      "line": 204,
@@ -5966,7 +5966,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Useless!"
   },
   {
    "id": 148,
@@ -5975,7 +5975,7 @@
    "speakers": [
     3
    ],
-   "en": "That won't work on us.",
+   "en": "Такое не пройдёт.",
    "refs": [
     {
      "line": 205,
@@ -6016,7 +6016,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That won't work on us."
   },
   {
    "id": 149,
@@ -6025,7 +6025,7 @@
    "speakers": [
     2
    ],
-   "en": "Reload the ammunition, hurry.",
+   "en": "Скорее перезарядить боеприпасы.",
    "refs": [
     {
      "line": 211,
@@ -6048,7 +6048,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Reload the ammunition, hurry."
   },
   {
    "id": 150,
@@ -6057,7 +6057,7 @@
    "speakers": [
     5
    ],
-   "en": "Target lost!",
+   "en": "Цель потеряна!",
    "refs": [
     {
      "line": 212,
@@ -6134,7 +6134,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target lost!"
   },
   {
    "id": 151,
@@ -6143,7 +6143,7 @@
    "speakers": [
     3
    ],
-   "en": "Lock onto it, quickly!",
+   "en": "Скорее захватить цель!",
    "refs": [
     {
      "line": 214,
@@ -6184,7 +6184,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Lock onto it, quickly!"
   },
   {
    "id": 152,
@@ -6193,7 +6193,7 @@
    "speakers": [
     5
    ],
-   "en": "Target has left our range!",
+   "en": "Цель вышла из зоны досягаемости!",
    "refs": [
     {
      "line": 215,
@@ -6216,7 +6216,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target has left our range!"
   },
   {
    "id": 153,
@@ -6225,7 +6225,7 @@
    "speakers": [
     3
    ],
-   "en": "The enemy will be back. Stay alert.",
+   "en": "Враг ещё вернётся. Не расслабляться.",
    "refs": [
     {
      "line": 216,
@@ -6248,7 +6248,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The enemy will be back. Stay alert."
   },
   {
    "id": 154,
@@ -6257,7 +6257,7 @@
    "speakers": [
     2
    ],
-   "en": "We'll support our allies.",
+   "en": "Прикрыть своих.",
    "refs": [
     {
      "line": 220,
@@ -6316,7 +6316,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We'll support our allies."
   },
   {
    "id": 155,
@@ -6325,7 +6325,7 @@
    "speakers": [
     2
    ],
-   "en": "Keep attacking.",
+   "en": "Продолжать атаку.",
    "refs": [
     {
      "line": 221,
@@ -6348,7 +6348,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Keep attacking."
   },
   {
    "id": 156,
@@ -6357,7 +6357,7 @@
    "speakers": [
     2
    ],
-   "en": "This ship will attack as well.",
+   "en": "Атакуем и с корабля.",
    "refs": [
     {
      "line": 222,
@@ -6398,7 +6398,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "This ship will attack as well."
   },
   {
    "id": 157,
@@ -6407,7 +6407,7 @@
    "speakers": [
     2
    ],
-   "en": "Support the Hiryu Custom.",
+   "en": "Прикрыть «Хирю Кай».",
    "refs": [
     {
      "line": 223,
@@ -6430,7 +6430,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Support the Hiryu Custom."
   },
   {
    "id": 158,
@@ -6439,7 +6439,7 @@
    "speakers": [
     2
    ],
-   "en": "Follow the Hiryu Custom.",
+   "en": "За «Хирю Кай».",
    "refs": [
     {
      "line": 224,
@@ -6462,7 +6462,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Follow the Hiryu Custom."
   },
   {
    "id": 159,
@@ -6471,7 +6471,7 @@
    "speakers": [
     2
    ],
-   "en": "Support the Kurogane.",
+   "en": "Прикрыть «Курогане».",
    "refs": [
     {
      "line": 225,
@@ -6494,7 +6494,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Support the Kurogane."
   },
   {
    "id": 160,
@@ -6503,7 +6503,7 @@
    "speakers": [
     2
    ],
-   "en": "Follow the Kurogane.",
+   "en": "За «Курогане».",
    "refs": [
     {
      "line": 226,
@@ -6526,7 +6526,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Follow the Kurogane."
   },
   {
    "id": 161,
@@ -6535,7 +6535,7 @@
    "speakers": [
     2
    ],
-   "en": "Defend our allies.",
+   "en": "Защитить своих.",
    "refs": [
     {
      "line": 227,
@@ -6558,7 +6558,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Defend our allies."
   },
   {
    "id": 162,
@@ -6567,7 +6567,7 @@
    "speakers": [
     2
    ],
-   "en": "Move forward and take the hit with this ship.",
+   "en": "Вперёд, примем удар кораблём.",
    "refs": [
     {
      "line": 228,
@@ -6590,7 +6590,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Move forward and take the hit with this ship."
   },
   {
    "id": 163,
@@ -6599,7 +6599,7 @@
    "speakers": [
     2
    ],
-   "en": "Have our allies fall back.",
+   "en": "Отвести своих.",
    "refs": [
     {
      "line": 229,
@@ -6622,7 +6622,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Have our allies fall back."
   },
   {
    "id": 164,
@@ -6631,7 +6631,7 @@
    "speakers": [
     2
    ],
-   "en": "Defend the Hiryu Custom.",
+   "en": "Защитить «Хирю Кай».",
    "refs": [
     {
      "line": 230,
@@ -6654,7 +6654,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Defend the Hiryu Custom."
   },
   {
    "id": 165,
@@ -6663,7 +6663,7 @@
    "speakers": [
     2
    ],
-   "en": "Defend the Kurogane.",
+   "en": "Защитить «Курогане».",
    "refs": [
     {
      "line": 231,
@@ -6686,7 +6686,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Defend the Kurogane."
   },
   {
    "id": 166,
@@ -6695,7 +6695,7 @@
    "speakers": [
     2
    ],
-   "en": "Attack the target again.",
+   "en": "Атаковать цель повторно.",
    "refs": [
     {
      "line": 238,
@@ -6718,7 +6718,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Attack the target again."
   },
   {
    "id": 167,
@@ -6727,7 +6727,7 @@
    "speakers": [
     2
    ],
-   "en": "AA Machine Gun, open fire!",
+   "en": "Зенитные пулемёты — огонь!",
    "refs": [
     {
      "line": 243,
@@ -6750,7 +6750,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "AA Machine Gun, open fire!"
   },
   {
    "id": 168,
@@ -6759,7 +6759,7 @@
    "speakers": [
     2
    ],
-   "en": "Gun turrets, commence firing!",
+   "en": "Пулемёты — огонь!",
    "refs": [
     {
      "line": 244,
@@ -6782,7 +6782,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Gun turrets, commence firing!"
   },
   {
    "id": 169,
@@ -6791,7 +6791,7 @@
    "speakers": [
     2
    ],
-   "en": "AAW auto, open fire!",
+   "en": "AAW авто — огонь!",
    "refs": [
     {
      "line": 245,
@@ -6814,7 +6814,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "AAW auto, open fire!"
   },
   {
    "id": 170,
@@ -6823,7 +6823,7 @@
    "speakers": [
     2
    ],
-   "en": "Anti-air intercept, AAW full auto!",
+   "en": "ПВО, AAW полный автомат!",
    "refs": [
     {
      "line": 246,
@@ -6846,7 +6846,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Anti-air intercept, AAW full auto!"
   },
   {
    "id": 171,
@@ -6855,7 +6855,7 @@
    "speakers": [
     3
    ],
-   "en": "STF torpedoes, stand by!",
+   "en": "Торпеды STF — готовность!",
    "refs": [
     {
      "line": 247,
@@ -6878,7 +6878,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "STF torpedoes, stand by!"
   },
   {
    "id": 172,
@@ -6887,7 +6887,7 @@
    "speakers": [
     2
    ],
-   "en": "Tubes 1 and 3, fire!",
+   "en": "1-й, 3-й — пли!",
    "refs": [
     {
      "line": 248,
@@ -6910,7 +6910,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Tubes 1 and 3, fire!"
   },
   {
    "id": 173,
@@ -6919,7 +6919,7 @@
    "speakers": [
     5
    ],
-   "en": "Illuminator link!",
+   "en": "Связь с иллюминатором!",
    "refs": [
     {
      "line": 249,
@@ -6942,7 +6942,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Illuminator link!"
   },
   {
    "id": 174,
@@ -6951,7 +6951,7 @@
    "speakers": [
     2
    ],
-   "en": "Torpedoes, tubes 1 and 3, fire!",
+   "en": "Торпеды, 1-я, 3-я — пли!",
    "refs": [
     {
      "line": 250,
@@ -6974,7 +6974,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Torpedoes, tubes 1 and 3, fire!"
   },
   {
    "id": 175,
@@ -6983,7 +6983,7 @@
    "speakers": [
     5
    ],
-   "en": "Target in range!",
+   "en": "Цель в зоне досягаемости!",
    "refs": [
     {
      "line": 251,
@@ -7060,7 +7060,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target in range!"
   },
   {
    "id": 176,
@@ -7069,7 +7069,7 @@
    "speakers": [
     2
    ],
-   "en": "Torpedoes 1 and 5, fire!",
+   "en": "Торпеды, 1-я, 5-я — пли!",
    "refs": [
     {
      "line": 252,
@@ -7092,7 +7092,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Torpedoes 1 and 5, fire!"
   },
   {
    "id": 177,
@@ -7101,7 +7101,7 @@
    "speakers": [
     2
    ],
-   "en": "Forward secondary guns 1 through 4, fire!",
+   "en": "Передние вспомогательные, с 1-го по 4-й — пли!",
    "refs": [
     {
      "line": 254,
@@ -7124,7 +7124,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Forward secondary guns 1 through 4, fire!"
   },
   {
    "id": 178,
@@ -7133,7 +7133,7 @@
    "speakers": [
     2
    ],
-   "en": "Port and starboard secondary guns, fire!",
+   "en": "Вспомогательные обоих бортов — пли!",
    "refs": [
     {
      "line": 256,
@@ -7156,7 +7156,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Port and starboard secondary guns, fire!"
   },
   {
    "id": 179,
@@ -7165,7 +7165,7 @@
    "speakers": [
     5
    ],
-   "en": "Forward secondary guns, relative measurement set!",
+   "en": "Носовые вспомогательные орудия, наводка выверена!",
    "refs": [
     {
      "line": 257,
@@ -7188,7 +7188,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Forward secondary guns, relative measurement set!"
   },
   {
    "id": 180,
@@ -7197,7 +7197,7 @@
    "speakers": [
     2
    ],
-   "en": "1 through 4, fire!",
+   "en": "С 1-го по 4-й — пли!",
    "refs": [
     {
      "line": 258,
@@ -7220,7 +7220,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1 through 4, fire!"
   },
   {
    "id": 181,
@@ -7229,7 +7229,7 @@
    "speakers": [
     7
    ],
-   "en": "Steel 2 to all units!/　We're firing our Main Cannon!",
+   "en": "«Стил-2» — всем машинам!/　Корабль открывает огонь из главного калибра!",
    "refs": [
     {
      "line": 259,
@@ -7252,7 +7252,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Steel 2 to all units!/　We're firing our Main Cannon!"
   },
   {
    "id": 182,
@@ -7261,7 +7261,7 @@
    "speakers": [
     2
    ],
-   "en": "Main cannons 1 and 2! Fire!",
+   "en": "Главный калибр, 1-й, 2-й! Пли!",
    "refs": [
     {
      "line": 260,
@@ -7302,7 +7302,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Main cannons 1 and 2! Fire!"
   },
   {
    "id": 183,
@@ -7311,7 +7311,7 @@
    "speakers": [
     2
    ],
-   "en": "Main cannons 1 and 2, fire!",
+   "en": "1-е, 2-е главные — пли!",
    "refs": [
     {
      "line": 262,
@@ -7334,7 +7334,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Main cannons 1 and 2, fire!"
   },
   {
    "id": 184,
@@ -7343,7 +7343,7 @@
    "speakers": [
     5
    ],
-   "en": "Range data confirmed! Relative speed matched!",
+   "en": "Данные дальномера — подтверждены!/　Относительная скорость выверена!",
    "refs": [
     {
      "line": 263,
@@ -7366,7 +7366,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Range data confirmed! Relative speed matched!"
   },
   {
    "id": 185,
@@ -7375,7 +7375,7 @@
    "speakers": [
     5
    ],
-   "en": "Upper shock cannons,/　relative ranging set!",
+   "en": "Верхние ударные орудия, наводка выверена!",
    "refs": [
     {
      "line": 265,
@@ -7398,7 +7398,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Upper shock cannons,/　relative ranging set!"
   },
   {
    "id": 186,
@@ -7407,7 +7407,7 @@
    "speakers": [
     2
    ],
-   "en": "1 and 2! Fire!",
+   "en": "1-й, 2-й! Пли!",
    "refs": [
     {
      "line": 266,
@@ -7430,7 +7430,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1 and 2! Fire!"
   },
   {
    "id": 187,
@@ -7439,7 +7439,7 @@
    "speakers": [
     3
    ],
-   "en": "Bow Tronium Buster Cannon,/　moving to final sequence!",
+   "en": "Носовая троний-бастер-пушка —/　переход к финальной последовательности!",
    "refs": [
     {
      "line": 267,
@@ -7462,7 +7462,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Bow Tronium Buster Cannon,/　moving to final sequence!"
   },
   {
    "id": 188,
@@ -7471,7 +7471,7 @@
    "speakers": [
     5
    ],
-   "en": "Ranging complete! Clear to release FEB!",
+   "en": "Дальнометрия окончена! FEB — открывайте!",
    "refs": [
     {
      "line": 268,
@@ -7494,7 +7494,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ranging complete! Clear to release FEB!"
   },
   {
    "id": 189,
@@ -7503,7 +7503,7 @@
    "speakers": [
     7
    ],
-   "en": "Confirmed all mobile units clear of the line of fire!",
+   "en": "Все машины ударной группы ушли с линии огня!",
    "refs": [
     {
      "line": 269,
@@ -7526,7 +7526,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Confirmed all mobile units clear of the line of fire!"
   },
   {
    "id": 190,
@@ -7535,7 +7535,7 @@
    "speakers": [
     5
    ],
-   "en": "Firing in 10 seconds!",
+   "en": "До выстрела 10 секунд!",
    "refs": [
     {
      "line": 270,
@@ -7576,7 +7576,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Firing in 10 seconds!"
   },
   {
    "id": 191,
@@ -7585,7 +7585,7 @@
    "speakers": [
     3
    ],
-   "en": "Booster beam capacitors, open!/　Final safety lock, released!",
+   "en": "Повышающие лучевые конденсаторы — открыть!/　Последний предохранитель — снять!",
    "refs": [
     {
      "line": 271,
@@ -7626,7 +7626,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Booster beam capacitors, open!/　Final safety lock, released!"
   },
   {
    "id": 192,
@@ -7636,7 +7636,7 @@
     3,
     7
    ],
-   "en": "All hands, brace for impact and flash!",
+   "en": "Всем — защита от удара и вспышки!",
    "refs": [
     {
      "line": 272,
@@ -7713,7 +7713,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "All hands, brace for impact and flash!"
   },
   {
    "id": 193,
@@ -7722,7 +7722,7 @@
    "speakers": [
     5
    ],
-   "en": "Firing in 5 seconds! 3! 2! 1!",
+   "en": "До выстрела 5 секунд! 3! 2! 1!",
    "refs": [
     {
      "line": 274,
@@ -7763,7 +7763,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Firing in 5 seconds! 3! 2! 1!"
   },
   {
    "id": 194,
@@ -7772,7 +7772,7 @@
    "speakers": [
     2
    ],
-   "en": "Fire!!",
+   "en": "Пли!",
    "refs": [
     {
      "line": 275,
@@ -7813,7 +7813,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Fire!!"
   },
   {
    "id": 195,
@@ -7822,7 +7822,7 @@
    "speakers": [
     7
    ],
-   "en": "Steel 2 to all units!/　Buster Cannon firing in 20 seconds!",
+   "en": "«Стил-2» — всем машинам!/　До выстрела Бастер-пушки 20 секунд!",
    "refs": [
     {
      "line": 276,
@@ -7845,7 +7845,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Steel 2 to all units!/　Buster Cannon firing in 20 seconds!"
   },
   {
    "id": 196,
@@ -7854,7 +7854,7 @@
    "speakers": [
     3
    ],
-   "en": "Gravity brakes on standby!",
+   "en": "Гравитационный тормоз — готовность!",
    "refs": [
     {
      "line": 277,
@@ -7877,7 +7877,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Gravity brakes on standby!"
   },
   {
    "id": 197,
@@ -7886,7 +7886,7 @@
    "speakers": [
     7
    ],
-   "en": "All mobile units have evacuated the line of fire!",
+   "en": "Все машины ударной группы покинули линию огня!",
    "refs": [
     {
      "line": 278,
@@ -7909,7 +7909,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "All mobile units have evacuated the line of fire!"
   }
  ]
 }

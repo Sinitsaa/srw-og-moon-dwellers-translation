@@ -37,36 +37,36 @@
   {
    "x": 5,
    "y": 6,
-   "text": "● Machines and pilots can each equip 3 {o|Abilities}. Change them with the Intermission {o|\"Ability\"} command. If 3 or more of the same Ability are among the 6 slots of a machine and its main pilot, you get an Ability effect, such as more damage or a higher hit rate.",
+   "text": "● Машине и пилоту можно установить по 3 {o|способности}. Они меняются командой интермиссии {o|«Способности»}. Если среди 6 ячеек машины и её основного пилота 3 и больше одинаковых способностей, действует их эффект: например, больше урон или выше шанс попадания.",
    "h": 120
   },
   {
    "x": 5,
    "y": 137,
-   "text": "{i:ex} {i:t1} x 3 gives you {i:t2} (melee weapon damage +5%).",
+   "text": "{i:ex} {i:t1} ×3 дают {i:t2} (урон ближнего оружия +5%).",
    "lh": 34
   },
   {
    "x": 5,
    "y": 182,
-   "text": "● For a Twin Unit, the 12 slots of both machines and their 2 main pilots count, and both machines get the Ability effect.",
+   "text": "● У пары считаются 12 ячеек обеих машин и двух основных пилотов, а эффект получают обе машины.",
    "h": 50
   },
   {
    "x": 5,
    "y": 242,
-   "text": "● Abilities are bought and sold with {o|\"AP\"}, earned in battle, using the Intermission {o|\"Buy Abilities\"} and {o|\"Sell Abilities\"} commands.",
+   "text": "● Способности покупаются и продаются за {o|«AP»}, полученные в боях, командами интермиссии {o|«Покупка способностей»} и {o|«Продажа способностей»}.",
    "h": 50
   },
   {
    "x": 45,
    "y": 311,
-   "text": "{y|Notes on Equipping Abilities}"
+   "text": "{y|Установка способностей}"
   },
   {
    "x": 45,
    "y": 341,
-   "text": "If an Ability totals fewer than 3, it is wasted. If it totals 4 or more, any beyond 3 are wasted.",
+   "text": "Если одинаковых способностей меньше 3, они пропадают зря. Всё, что сверх 3, тоже не действует.",
    "h": 50
   }
  ]

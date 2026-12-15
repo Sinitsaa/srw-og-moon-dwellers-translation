@@ -642,42 +642,42 @@
   {
    "id": 19,
    "pool": "B",
-   "en": "1. Reduce the Raftclans Aurun to #0 HP or less.",
+   "en": "1. Снизить HP Рафтклэнс Аурун до #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Reduce the Raftclans Aurun to #0 HP or less."
   },
   {
    "id": 20,
    "pool": "B",
-   "en": "1. Ally ship downed.",
+   "en": "1. Сбит наш носитель.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Ally ship downed."
   },
   {
    "id": 21,
    "pool": "B",
-   "en": "2. Touya is shot down.",
+   "en": "2. Потеря Тои.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "2. Touya is shot down."
   },
   {
    "id": 22,
    "pool": "B",
-   "en": "- Shoot down Volrent.",
+   "en": "- Сбить Вольрент.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Shoot down Volrent."
   },
   {
    "id": 23,
    "pool": "B",
-   "en": "  Note: The Volrent retreats at #1 HP or less.",
+   "en": "Вольрент отступит при HP #1 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "  Note: The Volrent retreats at #1 HP or less."
   },
   {
    "id": 24,
@@ -962,18 +962,18 @@
   {
    "id": 64,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 65,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

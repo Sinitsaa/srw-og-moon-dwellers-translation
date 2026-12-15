@@ -23,33 +23,33 @@
   {
    "x": 5,
    "y": 6,
-   "text": "● A {o|Normal Attack} uses Normal Attack Weapons and comes in 2 forms: Focused Attack and Single Attack.",
+   "text": "● {o|Обычная атака} выполняется оружием обычной атаки и бывает 2 видов: Фокус и Раздельная атака.",
    "h": 50
   },
   {
    "x": 28,
    "y": 62,
-   "text": "{G|Focused Attack}"
+   "text": "{G|Фокус}"
   },
   {
    "x": 28,
    "y": 88,
-   "text": "• Concentrates the attack on 1 machine in the target unit."
+   "text": "• Атака сосредоточена на 1 машине в отряде цели."
   },
   {
    "x": 28,
    "y": 208,
-   "text": "{G|Single Attack}"
+   "text": "{G|Раздельная атака}"
   },
   {
    "x": 28,
    "y": 234,
-   "text": "• The 2 machines of the attacking Twin Unit each attack a different machine in the target unit."
+   "text": "• 2 машины атакующей пары бьют по разным машинам отряда цели."
   },
   {
    "x": 5,
    "y": 362,
-   "text": "● Normal Attacks can be met with a Support Attack (Attack Again) and Support Defense."
+   "text": "● На обычную атаку можно ответить Поддержкой атакой (Второй атакой) и Прикрытием."
   }
  ]
 }

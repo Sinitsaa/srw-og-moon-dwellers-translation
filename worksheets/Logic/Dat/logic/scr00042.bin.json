@@ -593,26 +593,26 @@
   {
    "id": 12,
    "pool": "B",
-   "en": "1. Defeat Arounzer \"Floraga\".",
+   "en": "1. Сбить Араунзер «Флорага».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Defeat Arounzer \"Floraga\"."
   },
   {
    "id": 13,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 14,
    "pool": "B",
-   "en": "- Defeat all enemies except Arounzer \"Floraga\" within #0 turns.",
+   "en": "- К концу хода #0 сбить всех врагов, кроме Араунзера «Флорага».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Defeat all enemies except Arounzer \"Floraga\" within #0 turns."
   },
   {
    "id": 15,
@@ -638,10 +638,10 @@
   {
    "id": 18,
    "pool": "B",
-   "en": "1. Defeat Arounzer \"Floraga\".",
+   "en": "1. Сбить Араунзер «Флорага».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat Arounzer \"Floraga\"."
   },
   {
    "id": 19,
@@ -842,9 +842,9 @@
   {
    "id": 47,
    "pool": "B",
-   "en": "",
+   "en": "Восст. EN",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 48,
@@ -1423,9 +1423,9 @@
   {
    "id": 130,
    "pool": "B",
-   "en": "",
+   "en": "Восст. EN",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 131,
@@ -1661,18 +1661,18 @@
   {
    "id": 164,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 165,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

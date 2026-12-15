@@ -565,42 +565,42 @@
   {
    "id": 8,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 9,
    "pool": "B",
-   "en": "1. Hiryu Custom sunk.",
+   "en": "1. Потеря «Хирю Кай».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hiryu Custom sunk."
   },
   {
    "id": 10,
    "pool": "B",
-   "en": "2. Leonysis Harga or Leonysis Varga is shot down.",
+   "en": "2. Потеря Леонисис Харга или Леонисис Варга.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Leonysis Harga or Leonysis Varga is shot down."
   },
   {
    "id": 11,
    "pool": "B",
-   "en": "- Meet the victory conditions with Leonysis Harga and Leonysis Varga at #0+ HP.",
+   "en": "- Победить, сохранив HP Леонисис Харга и Леонисис Варга не ниже #0.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Meet the victory conditions with Leonysis Harga and Leonysis Varga at #0+ HP."
   },
   {
    "id": 12,
    "pool": "B",
-   "en": "  Note: Repair Modules, Spirit Commands, etc. can't be used on Leonysis Harga or Leonysis Varga.",
+   "en": "К Леонисис Харга и Леонисис Варга нельзя применять ремонтный модуль, команды духа и т. п.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "  Note: Repair Modules, Spirit Commands, etc. can't be used on Leonysis Harga or Leonysis Varga."
   },
   {
    "id": 13,
@@ -703,10 +703,10 @@
   {
    "id": 27,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

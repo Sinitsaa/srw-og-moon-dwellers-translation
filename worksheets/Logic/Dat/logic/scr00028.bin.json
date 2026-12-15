@@ -607,34 +607,34 @@
   {
    "id": 14,
    "pool": "B",
-   "en": "1. Reduce the Gyanonia Ogre to #0 HP or less.",
+   "en": "1. Снизить HP Гьянония Огр до #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Reduce the Gyanonia Ogre to #0 HP or less."
   },
   {
    "id": 15,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 16,
    "pool": "B",
-   "en": "2. Akimi is shot down.",
+   "en": "2. Потеря Акими.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Akimi is shot down."
   },
   {
    "id": 17,
    "pool": "B",
-   "en": "- Clear the map without losing any NPC units (Stork, Cylion, Relion).",
+   "en": "- Пройти карту без потерь среди NPC (Сторк, Сайлион, Релион).",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Clear the map without losing any NPC units (Stork, Cylion, Relion)."
   },
   {
    "id": 18,
@@ -667,18 +667,18 @@
   {
    "id": 22,
    "pool": "B",
-   "en": "1. Ally ship downed.",
+   "en": "1. Сбит наш носитель.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Ally ship downed."
   },
   {
    "id": 23,
    "pool": "B",
-   "en": "2. Akimi is shot down.",
+   "en": "2. Потеря Акими.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "2. Akimi is shot down."
   },
   {
    "id": 24,
@@ -788,10 +788,10 @@
   {
    "id": 39,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

@@ -586,34 +586,34 @@
   {
    "id": 11,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 12,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 13,
    "pool": "B",
-   "en": "2. Arieil or Alchemie is shot down.",
+   "en": "2. Потеря Ариэль или Альфими.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Arieil or Alchemie is shot down."
   },
   {
    "id": 14,
    "pool": "B",
-   "en": "- Shoot down #1+ enemies in #0 turns.",
+   "en": "- К концу хода #0 сбить не менее #1 врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- Shoot down #1+ enemies in #0 turns."
   },
   {
    "id": 15,
@@ -660,10 +660,10 @@
   {
    "id": 21,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 22,
@@ -892,18 +892,18 @@
   {
    "id": 54,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 55,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

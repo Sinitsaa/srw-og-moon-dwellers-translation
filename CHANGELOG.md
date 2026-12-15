@@ -1,18 +1,20 @@
-# Changelog
+# История изменений
 
-## v0.1 (beta, unreleased)
+## 1.0 — 15.12.2026
 
-- All 77,271 translatable strings in English: story, battle quotes, data tables, menus, EBOOT messages, terrain names.
-- Proportional font: a 14-word EBOOT patch at the localisation-hook calls; ä and ü drawn into the font; full-width
-  spaces keep their width.
-- Name glossary: 1,451 names with one English form each (`glossary/md_names.tsv`).
-- Installer that builds from your own dump (`Install.bat` / `install.py`), with an uninstaller.
-- Picture text in English: stage title cards, battle HUD labels, map badges, backlog and combine sprites, tutorial
-  banners and the 15 tutorial summary pages.
-- Help text and tutorial dialogue use the menu's command names (Suspend Save, Single Attack, Focused Attack, Separate).
-- Fixed a crash when the first enemy phase began: the EBOOT patch no longer writes inside game code.
-- Consistency: 解散 is Disband, ド根性 is Guts, Support Defense, a space before skill levels (Counter Lv8), startle
-  marks written "...!", Alistair Lynx; voice-actor names romanised.
-- Installer: fixed "No module named 'Crypto'" when pip installed pycryptodome/pillow per user (the tools ran with
-  `python -I`, which skips the user site-packages).
-- Known gaps: the screenshots inside the tutorial summary pages still show the Japanese interface; no human edit pass yet.
+Первая версия русского перевода.
+
+- Переведены сюжетные сцены всех маршрутов, боевые реплики, сообщения и условия этапов, меню и окна, справка,
+  энциклопедии (пилоты, машины, словарь), Q&A, исторические архивы, обучение и его итоговые страницы, трофеи.
+- Шрифт игры дополнен кириллицей и знаками « » „ — – №; цифры, скобки и двоеточие приведены к русскому набору.
+- Перерисованы надписи на картинках: титульное меню, заголовки окон, баннеры «ФАЗА ИГРОКА / ВРАГА / КОМП»,
+  «КОНЕЦ ИГРЫ», «ЗАГРУЗКА», значки команд духа и сред, подписи боя, всплывающие надписи короткой анимации боя
+  (ПОПАЛ, МИМО, Контратака, щиты, понижения).
+- Термины интерфейса согласованы с принятыми в русском сообществе SRW: Мораль, БЛЖ/ДЛН/ТЧН/УКЛ/ЗАЩ/НВК,
+  Мобильность, Точность, Перемещение, Адаптивность, Пара.
+- Пунктуация приведена к русской норме (`!..`, `?..`, `?!..`).
+- Мастерская перевода (`editor`) для правки, проверки и быстрой установки изменений.
+- Установщик собирает перевод из вашей копии игры; `Uninstall.bat` возвращает оригинал.
+- В игре проверены первые 14 этапов (оба стартовых маршрута).
+
+Основано на английском патче evilgouki, v0.1 beta.

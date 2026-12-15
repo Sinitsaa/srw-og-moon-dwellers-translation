@@ -586,34 +586,34 @@
   {
    "id": 11,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 12,
    "pool": "B",
-   "en": "1. Ally ship downed.",
+   "en": "1. Сбит наш корабль.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Ally ship downed."
   },
   {
    "id": 13,
    "pool": "B",
-   "en": "2. The Hagane fails to reach the map's east edge in #0 turns.",
+   "en": "2. «Хагане» не достиг восточного края карты к концу хода #0.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. The Hagane fails to reach the map's east edge in #0 turns."
   },
   {
    "id": 14,
    "pool": "B",
-   "en": "- The Hagane reaches the east edge without taking a hit.",
+   "en": "- Довести «Хагане» до восточного края без атак врага.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- The Hagane reaches the east edge without taking a hit."
   },
   {
    "id": 15,
@@ -660,10 +660,10 @@
   {
    "id": 21,
    "pool": "B",
-   "en": "1. Hiryu Custom sunk.",
+   "en": "1. Потеря «Хирю Кай».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hiryu Custom sunk."
   },
   {
    "id": 22,
@@ -696,18 +696,18 @@
   {
    "id": 26,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 27,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

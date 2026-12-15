@@ -9,14 +9,14 @@ LDBI (talk / dialogue):
   0x08 u32 0   0x0C u32 string_count (includes string 0 = "")
   0x10 u32 1   0x14 u32 offset of string offset table
   0x18 u32 0x30  0x1C u32 offset of section 2 (0x1A80 bytes, constant)
-  0x20 u32 n3    0x24 u32 offset of section 3 (4 + n3 * 132 bytes)
+  0x20 u32 n3    0x24 u32 offset of section 3 (4 + n3 * command size)
   0x28 u32 n4    0x2C u32 offset of section 4 (4 + n4 * 12 bytes)
   0x30..0x80 little-endian editor metadata, kept verbatim
   0x80 string pool: string_count NUL-terminated UTF-8 strings, first is ""
   offset table: string_count u32 ABSOLUTE file offsets
   pool and table are zero-padded to a 128-byte boundary, and always get at
   least one byte of padding (a full 128-byte block when already aligned).
-  Section 3 records hold the dialogue commands: words 1..3 are string
+  Section 3 records (132 bytes in 2nd OG, 196 in Moon Dwellers) hold the dialogue commands: words 1..3 are string
   indices (speaker label "[ＤＭ]-name", line text ...). Section 4 is the
   cast list (type, 2n, name string index).
 
@@ -136,22 +136,85 @@ def ldbi_build(orig, entries):
     return bytes(hdr) + bytes(pool) + tab + orig[p["off2"]:]
 
 
-def ldbi_speakers(data):
-    """Map dialogue string index -> speaker-name string index.
+def ldbi_record_size(data):
+    """Detect the 132-byte 2nd OG or 196-byte Moon Dwellers command record.
 
-    Section 3 records (132 bytes) hold, at word 2, the speaker's display name
-    and at word 3 the line spoken (confirmed on ls000/ls001)."""
+    Section 4 follows the command array with less than 128 bytes of padding.
+    The version word is shared by the two games and cannot select the layout.
+    """
     p = ldbi_parse(data)
+    count = struct.unpack_from(">I", data, 0x20)[0]
+    if not count:
+        return None
+    candidates = [size for size in (132, 196)
+                  if 0 <= p["off4"] - (p["off3"] + 4 + count * size) < 128]
+    if len(candidates) != 1:
+        raise ValueError("unsupported or ambiguous LDBI command layout: %s" % candidates)
+    return candidates[0]
+
+
+def ldbi_speaker_refs(data, name_ids=None, text_ids=None):
+    """Map a text index to every referring speaker-name index.
+
+    Pass worksheet name and text ids to exclude control/editor records whose numeric
+    operands also happen to be valid pool indices. Shared dialogue strings
+    retain all speakers; display labels are not pilot ids.
+    """
+    p = ldbi_parse(data)
+    size = ldbi_record_size(data)
+    if size is None:
+        return {}
     n3 = struct.unpack_from(">I", data, 0x20)[0]
-    o3 = p["off3"]
-    count = p["count"]
     out = {}
     for r in range(n3):
-        w = struct.unpack_from(">33I", data, o3 + 4 + r * 132)
-        spk, line = w[2], w[3]
-        if 0 < spk < count and 0 < line < count:
-            out.setdefault(line, spk)
-    return out
+        spk, line = struct.unpack_from(">2I", data, p["off3"] + 4 + r * size + 8)
+        if not (0 < spk < p["count"] and 0 < line < p["count"]):
+            continue
+        if name_ids is not None and spk not in name_ids:
+            continue
+        if text_ids is not None and line not in text_ids:
+            continue
+        out.setdefault(line, set()).add(spk)
+    return {line: tuple(sorted(speakers)) for line, speakers in out.items()}
+
+
+def ldbi_speakers(data, name_ids=None, text_ids=None):
+    """Return only unambiguous text-to-speaker pairs for legacy callers.
+
+    Use ldbi_speaker_refs when a line can be shared by multiple speakers.
+    """
+    return {line: speakers[0]
+            for line, speakers in ldbi_speaker_refs(data, name_ids, text_ids).items()
+            if len(speakers) == 1}
+
+
+def ldbi_location_refs(data):
+    """Return pool-index -> command indices for single-line location banners.
+
+    In the observed LDBI banner records, word 1 is the location string,
+    words 2..4 are 60, 0, 100, and the remaining operands are zero.
+    Word 0 is not a pool index. Validate the referenced source text as well;
+    dialogue strings and internal resource keys are not location labels.
+    Worksheet kind is insufficient: long locations can be classified as text.
+    """
+    parsed = ldbi_parse(data)
+    size = ldbi_record_size(data)
+    if size is None:
+        return {}
+    count = struct.unpack_from('>I', data, 0x20)[0]
+    result = {}
+    for index in range(count):
+        offset = parsed['off3'] + 4 + index * size
+        label, duration, zero, scale = struct.unpack_from('>4I', data, offset + 4)
+        if (duration, zero, scale) != (60, 0, 100) or any(data[offset + 20:offset + size]):
+            continue
+        if not 0 < label < parsed['count']:
+            continue
+        text = parsed['strings'][label].strip()
+        if not text or text.startswith(('「', '（', '(', '[', '［', 'Dat/')):
+            continue
+        result.setdefault(label, []).append(index)
+    return {key: tuple(value) for key, value in result.items()}
 
 
 # ---------------------------------------------------------------- LOGO

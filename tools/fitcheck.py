@@ -25,7 +25,8 @@ advances that the build generates (tools/fttf.py make_proportional).
 
 Usage: fitcheck.py [--font PATH] [--only FORMAT] [--max N] [--no-glossary] [--json OUT]
   --json writes every error as {path, id, kind, msg} (used by translate_batch.py retry).
-  bytes: an EBOOT string longer than its in-place byte budget.
+  bytes: an EBOOT string longer than its in-place byte budget that cannot
+      be moved to the new segment ("movable" false, see eboot_strings.py mark).
 Exit status 1 when there are errors.
 """
 import collections
@@ -36,10 +37,12 @@ import os
 import re
 import struct
 import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import workdir as _workdir  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEFAULT_FONT = os.path.join(os.path.expanduser("~"), "srwmd-work", "ext", "Common", "Dat", "Font", "font.bin")
+DEFAULT_FONT = os.path.join(_workdir.WORK, "ext", "Common", "Dat", "Font", "font.bin")
 TAG = re.compile(r"<[^<>]*>")
 FMT_TAG = re.compile(r"<(?:/[^<>]*|[^<>]*=[^<>]*)>")
 PRINTF = re.compile(r"%[-+#0]?\d*(?:\.\d+)?[hl]?[diouxXfcs]")
@@ -49,7 +52,7 @@ LABEL_PX = 160   # Japanese width of a 5-character label
 # Library pages (encyclopedia text) are assumed to scroll: English may use up
 # to 1.6x the Japanese line count. To verify in game.
 SCROLLING = ("KeyWordData.dat", "UnitDictionaryData.dat", "PilotDictionaryData.dat",
-             "Archive_OG", "Roll_01_cnv", "Telop_")   # archive recaps and the intro crawl scroll too
+             "Archive_OG", "Archive_2OG", "Roll_01_cnv", "Telop_")   # archive recaps and the intro crawl scroll too
 
 
 def width_limit(fmt, jp_px):
@@ -78,6 +81,10 @@ def page_width(path, ws, fmt):
 def line_limit(fmt, path, jp_lines, kind=None):
     if fmt in DIALOGUE:
         return 3
+    # The dictionary list already uses two-line English titles (e.g. the
+    # Earth Federation Army). Russian titles use the same list cells.
+    if kind == "name" and "KeyWordData.dat" in path:
+        return max(2, jp_lines)
     if jp_lines <= 1 and kind != "text":
         return 1            # one-line names and labels stay one line
     if any(name in path for name in SCROLLING):
@@ -284,7 +291,7 @@ def main(argv):
             if e.get("keep"):
                 report("keep", path, e, "kept entry has a translation")
                 continue
-            if fmt == "ELF" and len(en.encode("utf-8")) > e.get("budget", 1 << 30):
+            if fmt == "ELF" and not e.get("movable") and len(en.encode("utf-8")) > e.get("budget", 1 << 30):
                 report("bytes", path, e, "%d bytes > %d (replaced in place)" % (len(en.encode("utf-8")), e["budget"]))
             # Formatting tags (<W=28>, </C>, ...) must match exactly. Keyword
             # tags (<ラ・ギアス>) may appear fewer times in English, never new

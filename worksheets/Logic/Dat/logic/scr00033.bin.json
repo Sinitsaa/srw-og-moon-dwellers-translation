@@ -572,26 +572,26 @@
   {
    "id": 9,
    "pool": "B",
-   "en": "1. Serena reaches the target point.",
+   "en": "1. Серена достигла указанной точки.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Serena reaches the target point."
   },
   {
    "id": 10,
    "pool": "B",
-   "en": "1. Serena is defeated.",
+   "en": "1. Потеря Серены.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Serena is defeated."
   },
   {
    "id": 11,
    "pool": "B",
-   "en": "- Win within #0 turns.",
+   "en": "- Победить к концу хода #0.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- Win within #0 turns."
   },
   {
    "id": 12,
@@ -701,18 +701,18 @@
   {
    "id": 27,
    "pool": "B",
-   "en": "1. Turn #0 begins.",
+   "en": "1. Начало хода #0.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Turn #0 begins."
   },
   {
    "id": 28,
    "pool": "B",
-   "en": "1. Serena is defeated.",
+   "en": "1. Потеря Серены.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Serena is defeated."
   },
   {
    "id": 29,
@@ -808,18 +808,18 @@
   {
    "id": 42,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 43,
    "pool": "B",
-   "en": "1. All allies are defeated.",
+   "en": "1. Потеря всех союзников.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. All allies are defeated."
   },
   {
    "id": 44,
@@ -838,18 +838,18 @@
   {
    "id": 46,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 47,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

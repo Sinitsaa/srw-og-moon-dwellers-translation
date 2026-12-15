@@ -15,7 +15,7 @@
    "speakers": [
     47
    ],
-   "en": "There... I'll take that...",
+   "en": "Вот здесь... заберу...",
    "refs": [
     {
      "line": 0,
@@ -56,7 +56,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "There... I'll take that..."
   },
   {
    "id": 1,
@@ -65,7 +65,7 @@
    "speakers": [
     47
    ],
-   "en": "That position... is a bad one.",
+   "en": "Эта позиция... плохая.",
    "refs": [
     {
      "line": 1,
@@ -142,7 +142,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That position... is a bad one."
   },
   {
    "id": 2,
@@ -151,7 +151,7 @@
    "speakers": [
     47
    ],
-   "en": "Keep... the change.",
+   "en": "Сдачи... не надо.",
    "refs": [
     {
      "line": 2,
@@ -192,7 +192,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Keep... the change."
   },
   {
    "id": 3,
@@ -201,7 +201,7 @@
    "speakers": [
     47
    ],
-   "en": "Here I go...",
+   "en": "Иду...",
    "refs": [
     {
      "line": 3,
@@ -260,7 +260,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Here I go..."
   },
   {
    "id": 4,
@@ -269,7 +269,7 @@
    "speakers": [
     47
    ],
-   "en": "Well then, shall we begin?",
+   "en": "Ну, начнём.",
    "refs": [
     {
      "line": 4,
@@ -292,7 +292,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Well then, shall we begin?"
   },
   {
    "id": 5,
@@ -301,7 +301,7 @@
    "speakers": [
     47
    ],
-   "en": "I'll be going first.",
+   "en": "Я хожу первой.",
    "refs": [
     {
      "line": 5,
@@ -324,7 +324,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll be going first."
   },
   {
    "id": 6,
@@ -333,7 +333,7 @@
    "speakers": [
     47
    ],
-   "en": "The bell has rung.",
+   "en": "Гонг прозвучал.",
    "refs": [
     {
      "line": 6,
@@ -356,7 +356,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The bell has rung."
   },
   {
    "id": 7,
@@ -365,7 +365,7 @@
    "speakers": [
     47
    ],
-   "en": "I'll hit you...",
+   "en": "Попаду...",
    "refs": [
     {
      "line": 7,
@@ -442,7 +442,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll hit you..."
   },
   {
    "id": 8,
@@ -451,7 +451,7 @@
    "speakers": [
     47
    ],
-   "en": "That's mine...",
+   "en": "Заберу...",
    "refs": [
     {
      "line": 8,
@@ -510,7 +510,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That's mine..."
   },
   {
    "id": 9,
@@ -519,7 +519,7 @@
    "speakers": [
     47
    ],
-   "en": "Well then, here I go...",
+   "en": "Что ж, иду...",
    "refs": [
     {
      "line": 9,
@@ -542,7 +542,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Well then, here I go..."
   },
   {
    "id": 10,
@@ -551,7 +551,7 @@
    "speakers": [
     47
    ],
-   "en": "I can't be your playmate.",
+   "en": "Я не стану вам товарищем по играм.",
    "refs": [
     {
      "line": 12,
@@ -574,7 +574,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't be your playmate."
   },
   {
    "id": 11,
@@ -583,7 +583,7 @@
    "speakers": [
     47
    ],
-   "en": "You'll get more than burned.",
+   "en": "Ожогом тут не обойдётся.",
    "refs": [
     {
      "line": 13,
@@ -606,7 +606,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You'll get more than burned."
   },
   {
    "id": 12,
@@ -615,7 +615,7 @@
    "speakers": [
     47
    ],
-   "en": "Glory and ruin are two sides of the same coin.",
+   "en": "Слава и падение — две стороны одного.",
    "refs": [
     {
      "line": 14,
@@ -638,7 +638,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Glory and ruin are two sides of the same coin."
   },
   {
    "id": 13,
@@ -647,7 +647,7 @@
    "speakers": [
     47
    ],
-   "en": "Then you truly won't be able to go back.",
+   "en": "Так вы уже никогда не вернётесь.",
    "refs": [
     {
      "line": 15,
@@ -670,7 +670,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Then you truly won't be able to go back."
   },
   {
    "id": 14,
@@ -679,7 +679,7 @@
    "speakers": [
     47
    ],
-   "en": "You have doubts, don't you?",
+   "en": "Вы колеблетесь.",
    "refs": [
     {
      "line": 16,
@@ -702,7 +702,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You have doubts, don't you?"
   },
   {
    "id": 15,
@@ -711,7 +711,7 @@
    "speakers": [
     47
    ],
-   "en": "The thorn is lodged in your heart.",
+   "en": "Шип застрял в вашем сердце.",
    "refs": [
     {
      "line": 17,
@@ -734,7 +734,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The thorn is lodged in your heart."
   },
   {
    "id": 16,
@@ -743,7 +743,7 @@
    "speakers": [
     47
    ],
-   "en": "Are you satisfied with how you are now...?",
+   "en": "Вас устраивает то, что есть сейчас?..",
    "refs": [
     {
      "line": 18,
@@ -766,7 +766,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Are you satisfied with how you are now...?"
   },
   {
    "id": 17,
@@ -775,7 +775,7 @@
    "speakers": [
     47
    ],
-   "en": "I'll be passing through, if you please.",
+   "en": "Позвольте пройти.",
    "refs": [
     {
      "line": 19,
@@ -798,7 +798,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll be passing through, if you please."
   },
   {
    "id": 18,
@@ -807,7 +807,7 @@
    "speakers": [
     47
    ],
-   "en": "There are people calling for you...",
+   "en": "Вас зовут люди...",
    "refs": [
     {
      "line": 20,
@@ -830,7 +830,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "There are people calling for you..."
   },
   {
    "id": 19,
@@ -839,7 +839,7 @@
    "speakers": [
     47
    ],
-   "en": "You can't be a gatekeeper.",
+   "en": "Привратником вам не стать.",
    "refs": [
     {
      "line": 21,
@@ -862,7 +862,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You can't be a gatekeeper."
   },
   {
    "id": 20,
@@ -871,7 +871,7 @@
    "speakers": [
     47
    ],
-   "en": "You're only being manipulated by fate, too...",
+   "en": "Вами тоже всего лишь управляет судьба...",
    "refs": [
     {
      "line": 22,
@@ -894,7 +894,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You're only being manipulated by fate, too..."
   },
   {
    "id": 21,
@@ -903,7 +903,7 @@
    "speakers": [
     47
    ],
-   "en": "Money doesn't solve everything, you know.",
+   "en": "Не всё решается деньгами.",
    "refs": [
     {
      "line": 23,
@@ -926,7 +926,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Money doesn't solve everything, you know."
   },
   {
    "id": 22,
@@ -935,7 +935,7 @@
    "speakers": [
     47
    ],
-   "en": "Somehow, your vibe is easy to match.",
+   "en": "С вами почему-то легко попасть в ритм.",
    "refs": [
     {
      "line": 24,
@@ -958,7 +958,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Somehow, your vibe is easy to match."
   },
   {
    "id": 23,
@@ -967,7 +967,7 @@
    "speakers": [
     47
    ],
-   "en": "You have a heart, yet you'd throw it away?",
+   "en": "У вас есть сердце — и вы от него отказываетесь?",
    "refs": [
     {
      "line": 25,
@@ -990,7 +990,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You have a heart, yet you'd throw it away?"
   },
   {
    "id": 24,
@@ -999,7 +999,7 @@
    "speakers": [
     47
    ],
-   "en": "You don't hold the Key to the Gate.",
+   "en": "В ваших руках нет «Ключа» от «Врат».",
    "refs": [
     {
      "line": 26,
@@ -1022,7 +1022,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You don't hold the Key to the Gate."
   },
   {
    "id": 25,
@@ -1031,7 +1031,7 @@
    "speakers": [
     47
    ],
-   "en": "Getting too fat isn't good for you.",
+   "en": "Слишком толстеть нехорошо.",
    "refs": [
     {
      "line": 27,
@@ -1054,7 +1054,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Getting too fat isn't good for you."
   },
   {
    "id": 26,
@@ -1063,7 +1063,7 @@
    "speakers": [
     47
    ],
-   "en": "Let's have a magic contest.",
+   "en": "Устроим состязание фокусников.",
    "refs": [
     {
      "line": 28,
@@ -1086,7 +1086,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Let's have a magic contest."
   },
   {
    "id": 27,
@@ -1095,7 +1095,7 @@
    "speakers": [
     47
    ],
-   "en": "I remember that one.",
+   "en": "Это мне знакомо.",
    "refs": [
     {
      "line": 29,
@@ -1118,7 +1118,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I remember that one."
   },
   {
    "id": 28,
@@ -1127,7 +1127,7 @@
    "speakers": [
     47
    ],
-   "en": "There won't be a second time.",
+   "en": "Второго раза не будет.",
    "refs": [
     {
      "line": 30,
@@ -1150,7 +1150,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "There won't be a second time."
   },
   {
    "id": 29,
@@ -1159,7 +1159,7 @@
    "speakers": [
     47
    ],
-   "en": "It's best not to get close.",
+   "en": "Подходить к нему не стоит.",
    "refs": [
     {
      "line": 31,
@@ -1182,7 +1182,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It's best not to get close."
   },
   {
    "id": 30,
@@ -1191,7 +1191,7 @@
    "speakers": [
     47
    ],
-   "en": "I won't become a puppet.",
+   "en": "Я не стану марионеткой.",
    "refs": [
     {
      "line": 32,
@@ -1214,7 +1214,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't become a puppet."
   },
   {
    "id": 31,
@@ -1223,7 +1223,7 @@
    "speakers": [
     47
    ],
-   "en": "So you've been manipulated too.",
+   "en": "Вами тоже управляют.",
    "refs": [
     {
      "line": 33,
@@ -1246,7 +1246,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "So you've been manipulated too."
   },
   {
    "id": 32,
@@ -1255,7 +1255,7 @@
    "speakers": [
     47
    ],
-   "en": "What a shiny, pretty body you have.",
+   "en": "Какое блестящее, красивое тело.",
    "refs": [
     {
      "line": 34,
@@ -1278,7 +1278,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What a shiny, pretty body you have."
   },
   {
    "id": 33,
@@ -1287,7 +1287,7 @@
    "speakers": [
     47
    ],
-   "en": "First, I'll cut off the tail.",
+   "en": "Сначала отрежу хвост.",
    "refs": [
     {
      "line": 35,
@@ -1310,7 +1310,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "First, I'll cut off the tail."
   },
   {
    "id": 34,
@@ -1319,7 +1319,7 @@
    "speakers": [
     47
    ],
-   "en": "You look like Person-Lichkeit.",
+   "en": "Он похож на Перзайна Лихкайта.",
    "refs": [
     {
      "line": 36,
@@ -1342,7 +1342,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You look like Person-Lichkeit."
   },
   {
    "id": 35,
@@ -1351,7 +1351,7 @@
    "speakers": [
     47
    ],
-   "en": "You may look like Person, but we can't be friends.",
+   "en": "Хоть и похож на Перзайна — друзьями нам не быть.",
    "refs": [
     {
      "line": 37,
@@ -1374,7 +1374,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You may look like Person, but we can't be friends."
   },
   {
    "id": 36,
@@ -1383,7 +1383,7 @@
    "speakers": [
     47
    ],
-   "en": "We've only just met, yet I feel/　as though I already knew you.",
+   "en": "Мы встретились впервые,/　а мне кажется, я вас знала.",
    "refs": [
     {
      "line": 38,
@@ -1406,7 +1406,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We've only just met, yet I feel/　as though I already knew you."
   },
   {
    "id": 37,
@@ -1415,7 +1415,7 @@
    "speakers": [
     47
    ],
-   "en": "Perhaps... we share the same roots.",
+   "en": "Корни у нас... может, общие.",
    "refs": [
     {
      "line": 39,
@@ -1438,7 +1438,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Perhaps... we share the same roots."
   },
   {
    "id": 38,
@@ -1447,7 +1447,7 @@
    "speakers": [
     47
    ],
-   "en": "I'll be your opponent.",
+   "en": "Вашим противником буду я.",
    "refs": [
     {
      "line": 40,
@@ -1470,7 +1470,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll be your opponent."
   },
   {
    "id": 39,
@@ -1479,7 +1479,7 @@
    "speakers": [
     47
    ],
-   "en": "I won't let you go any further.",
+   "en": "Дальше я не пропущу.",
    "refs": [
     {
      "line": 41,
@@ -1502,7 +1502,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't let you go any further."
   },
   {
    "id": 40,
@@ -1511,7 +1511,7 @@
    "speakers": [
     47
    ],
-   "en": "The way home is over there, Fury.",
+   "en": "Выход вон там, Фьюри.",
    "refs": [
     {
      "line": 42,
@@ -1534,7 +1534,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The way home is over there, Fury."
   },
   {
    "id": 41,
@@ -1543,7 +1543,7 @@
    "speakers": [
     47
    ],
-   "en": "Fury, your wish won't come true.",
+   "en": "Фьюри, ваше желание не сбудется.",
    "refs": [
     {
      "line": 43,
@@ -1566,7 +1566,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Fury, your wish won't come true."
   },
   {
    "id": 42,
@@ -1575,7 +1575,7 @@
    "speakers": [
     47
    ],
-   "en": "I'll pull the thorns out cleanly.",
+   "en": "Шипы я аккуратно выдерну.",
    "refs": [
     {
      "line": 44,
@@ -1598,7 +1598,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll pull the thorns out cleanly."
   },
   {
    "id": 43,
@@ -1607,7 +1607,7 @@
    "speakers": [
     47
    ],
-   "en": "You feel like someone I know.",
+   "en": "Вы похожи на одного знакомого.",
    "refs": [
     {
      "line": 45,
@@ -1630,7 +1630,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You feel like someone I know."
   },
   {
    "id": 44,
@@ -1639,7 +1639,7 @@
    "speakers": [
     47
    ],
-   "en": "Let's run away, quickly.",
+   "en": "Давайте скорее убежим.",
    "refs": [
     {
      "line": 46,
@@ -1662,7 +1662,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Let's run away, quickly."
   },
   {
    "id": 45,
@@ -1671,7 +1671,7 @@
    "speakers": [
     47
    ],
-   "en": "Such a big scythe... Person can't lose to that.",
+   "en": "Большая коса... Перзайну нельзя отставать.",
    "refs": [
     {
      "line": 47,
@@ -1694,7 +1694,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Such a big scythe... Person can't lose to that."
   },
   {
    "id": 46,
@@ -1703,7 +1703,7 @@
    "speakers": [
     47
    ],
-   "en": "That is a mass of malice...",
+   "en": "Это сгусток злых помыслов...",
    "refs": [
     {
      "line": 48,
@@ -1744,7 +1744,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That is a mass of malice..."
   },
   {
    "id": 47,
@@ -1753,7 +1753,7 @@
    "speakers": [
     47
    ],
-   "en": "There's no end to them here.",
+   "en": "Здесь им конца не будет.",
    "refs": [
     {
      "line": 49,
@@ -1794,7 +1794,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "There's no end to them here."
   },
   {
    "id": 48,
@@ -1803,7 +1803,7 @@
    "speakers": [
     47
    ],
-   "en": "That's something different from the Einst or Ruina...",
+   "en": "Это нечто иное, не Айнст и не Руина...",
    "refs": [
     {
      "line": 50,
@@ -1844,7 +1844,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That's something different from the Einst or Ruina..."
   },
   {
    "id": 49,
@@ -1853,7 +1853,7 @@
    "speakers": [
     46
    ],
-   "en": "It's an enemy all the same, that's how it is.",
+   "en": "Врагом он от этого быть не перестаёт, вот так.",
    "refs": [
     {
      "line": 51,
@@ -1894,7 +1894,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It's an enemy all the same, that's how it is."
   },
   {
    "id": 50,
@@ -1903,7 +1903,7 @@
    "speakers": [
     46
    ],
-   "en": "Don't slip up, Alchemie.",
+   "en": "Не оплошай, Альфими.",
    "refs": [
     {
      "line": 52,
@@ -1962,7 +1962,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't slip up, Alchemie."
   },
   {
    "id": 51,
@@ -1971,7 +1971,7 @@
    "speakers": [
     47
    ],
-   "en": "I know.",
+   "en": "Я понимаю.",
    "refs": [
     {
      "line": 53,
@@ -2030,7 +2030,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I know."
   },
   {
    "id": 52,
@@ -2039,7 +2039,7 @@
    "speakers": [
     46
    ],
-   "en": "This is a sensation I can't get used to.",
+   "en": "Никак не привыкну к этому ощущению.",
    "refs": [
     {
      "line": 54,
@@ -2098,7 +2098,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "This is a sensation I can't get used to."
   },
   {
    "id": 53,
@@ -2107,7 +2107,7 @@
    "speakers": [
     47
    ],
-   "en": "There's no need to be afraid.",
+   "en": "Бояться не нужно.",
    "refs": [
     {
      "line": 55,
@@ -2166,7 +2166,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "There's no need to be afraid."
   },
   {
    "id": 54,
@@ -2175,7 +2175,7 @@
    "speakers": [
     47
    ],
-   "en": "Let's go, Axel.",
+   "en": "Иду, Аксель.",
    "refs": [
     {
      "line": 56,
@@ -2234,7 +2234,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Let's go, Axel."
   },
   {
    "id": 55,
@@ -2243,7 +2243,7 @@
    "speakers": [
     46
    ],
-   "en": "Right. I'll leave it to you.",
+   "en": "Да, поручаю.",
    "refs": [
     {
      "line": 57,
@@ -2302,7 +2302,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Right. I'll leave it to you."
   },
   {
    "id": 56,
@@ -2311,7 +2311,7 @@
    "speakers": [
     47
    ],
-   "en": "I'm not the same as you anymore...",
+   "en": "Я теперь не такая, как вы...",
    "refs": [
     {
      "line": 68,
@@ -2334,7 +2334,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'm not the same as you anymore..."
   },
   {
    "id": 57,
@@ -2343,7 +2343,7 @@
    "speakers": [
     47
    ],
-   "en": "We can't leave that alone.",
+   "en": "Оставлять это нельзя.",
    "refs": [
     {
      "line": 69,
@@ -2366,7 +2366,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We can't leave that alone."
   },
   {
    "id": 58,
@@ -2375,7 +2375,7 @@
    "speakers": [
     47
    ],
-   "en": "What a half-formed existence...",
+   "en": "Половинчатое существо...",
    "refs": [
     {
      "line": 70,
@@ -2398,7 +2398,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What a half-formed existence..."
   },
   {
    "id": 59,
@@ -2407,7 +2407,7 @@
    "speakers": [
     47
    ],
-   "en": "So they get stronger when they Combine.",
+   "en": "Слившись, они становятся сильнее.",
    "refs": [
     {
      "line": 71,
@@ -2466,7 +2466,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "So they get stronger when they Combine."
   },
   {
    "id": 60,
@@ -2475,7 +2475,7 @@
    "speakers": [
     47
    ],
-   "en": "A Lamaris King, so to speak.",
+   "en": "Так сказать, король ламарисов.",
    "refs": [
     {
      "line": 80,
@@ -2498,7 +2498,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A Lamaris King, so to speak."
   },
   {
    "id": 61,
@@ -2507,7 +2507,7 @@
    "speakers": [
     47
    ],
-   "en": "Even that is still half-formed...",
+   "en": "И всё равно ещё половинчатое...",
    "refs": [
     {
      "line": 81,
@@ -2530,7 +2530,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Even that is still half-formed..."
   },
   {
    "id": 62,
@@ -2539,7 +2539,7 @@
    "speakers": [
     47
    ],
-   "en": "Even after growing that big,/　something is still missing...",
+   "en": "Даже такой большой —/　ему всё ещё чего-то не хватает...",
    "refs": [
     {
      "line": 82,
@@ -2562,7 +2562,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Even after growing that big,/　something is still missing..."
   },
   {
    "id": 63,
@@ -2571,7 +2571,7 @@
    "speakers": [
     47
    ],
-   "en": "You've grown up so grand...",
+   "en": "Каким вы стали внушительным...",
    "refs": [
     {
      "line": 83,
@@ -2594,7 +2594,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You've grown up so grand..."
   },
   {
    "id": 64,
@@ -2603,7 +2603,7 @@
    "speakers": [
     47
    ],
-   "en": "What you're seeking now is...",
+   "en": "То, чего вы сейчас ищете...",
    "refs": [
     {
      "line": 84,
@@ -2626,7 +2626,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What you're seeking now is..."
   },
   {
    "id": 65,
@@ -2635,7 +2635,7 @@
    "speakers": [
     47
    ],
-   "en": "What is it you want to do...?/　What is your true wish?",
+   "en": "Чего вы хотите?../　Каково ваше настоящее желание?",
    "refs": [
     {
      "line": 85,
@@ -2658,7 +2658,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What is it you want to do...?/　What is your true wish?"
   },
   {
    "id": 66,
@@ -2667,7 +2667,7 @@
    "speakers": [
     47
    ],
-   "en": "It's a problem if you stay there.",
+   "en": "Вы здесь очень мешаете.",
    "refs": [
     {
      "line": 86,
@@ -2690,7 +2690,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It's a problem if you stay there."
   },
   {
    "id": 67,
@@ -2699,7 +2699,7 @@
    "speakers": [
     47
    ],
-   "en": "What I've received... I must return.",
+   "en": "Что получила... надо вернуть.",
    "refs": [
     {
      "line": 87,
@@ -2722,7 +2722,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "What I've received... I must return."
   },
   {
    "id": 68,
@@ -2731,7 +2731,7 @@
    "speakers": [
     47
    ],
-   "en": "A woman always repays her debts.../　Repays... her debts...?",
+   "en": "Женщина верна долгу... Долгу... верна?..",
    "refs": [
     {
      "line": 88,
@@ -2754,7 +2754,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "A woman always repays her debts.../　Repays... her debts...?"
   },
   {
    "id": 69,
@@ -2763,7 +2763,7 @@
    "speakers": [
     47
    ],
-   "en": "There's... no second time.",
+   "en": "Второго раза... не будет.",
    "refs": [
     {
      "line": 89,
@@ -2786,7 +2786,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "There's... no second time."
   },
   {
    "id": 70,
@@ -2795,7 +2795,7 @@
    "speakers": [
     47
    ],
-   "en": "...Shall we... make a bet...?",
+   "en": "...Поставим... на кон?..",
    "refs": [
     {
      "line": 90,
@@ -2818,7 +2818,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "...Shall we... make a bet...?"
   },
   {
    "id": 71,
@@ -2827,7 +2827,7 @@
    "speakers": [
     47
    ],
-   "en": "Let me thank you...",
+   "en": "Отблагодарю...",
    "refs": [
     {
      "line": 91,
@@ -2850,7 +2850,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Let me thank you..."
   },
   {
    "id": 72,
@@ -2859,7 +2859,7 @@
    "speakers": [
     47
    ],
-   "en": "See... you're in range.",
+   "en": "Вот... вы в зоне досягаемости.",
    "refs": [
     {
      "line": 92,
@@ -2882,7 +2882,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "See... you're in range."
   },
   {
    "id": 73,
@@ -2891,7 +2891,7 @@
    "speakers": [
     47
    ],
-   "en": "Your destination has already been decided, you know?",
+   "en": "Ваш путь уже предрешён, правда?",
    "refs": [
     {
      "line": 93,
@@ -2914,7 +2914,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your destination has already been decided, you know?"
   },
   {
    "id": 74,
@@ -2923,7 +2923,7 @@
    "speakers": [
     47
    ],
-   "en": "Payback, double over, as they say.",
+   "en": "Так сказать, вдвойне.",
    "refs": [
     {
      "line": 94,
@@ -2946,7 +2946,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Payback, double over, as they say."
   },
   {
    "id": 75,
@@ -2955,7 +2955,7 @@
    "speakers": [
     47
    ],
-   "en": "I'll chase you wherever you go.",
+   "en": "Буду гнаться за вами куда угодно.",
    "refs": [
     {
      "line": 95,
@@ -2978,7 +2978,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll chase you wherever you go."
   },
   {
    "id": 76,
@@ -2987,7 +2987,7 @@
    "speakers": [
     47
    ],
-   "en": "Kyosuke... Kyo...suke...?",
+   "en": "Кёске... Кё...ске?..",
    "refs": [
     {
      "line": 96,
@@ -3010,7 +3010,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kyosuke... Kyo...suke...?"
   },
   {
    "id": 77,
@@ -3019,7 +3019,7 @@
    "speakers": [
     47
    ],
-   "en": "Not yet...",
+   "en": "Ещё нет...",
    "refs": [
     {
      "line": 97,
@@ -3042,7 +3042,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Not yet..."
   },
   {
    "id": 78,
@@ -3051,7 +3051,7 @@
    "speakers": [
     47
    ],
-   "en": "Pierced...?! I can still... move...",
+   "en": "Прямое?!.. Ещё... двигаюсь...",
    "refs": [
     {
      "line": 98,
@@ -3092,7 +3092,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Pierced...?! I can still... move..."
   },
   {
    "id": 79,
@@ -3101,7 +3101,7 @@
    "speakers": [
     47
    ],
-   "en": "That power... is dangerous.",
+   "en": "Эта сила... опасна.",
    "refs": [
     {
      "line": 99,
@@ -3124,7 +3124,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That power... is dangerous."
   },
   {
    "id": 80,
@@ -3133,7 +3133,7 @@
    "speakers": [
     47
    ],
-   "en": "It's growing stronger...?",
+   "en": "Сила растёт?..",
    "refs": [
     {
      "line": 100,
@@ -3156,7 +3156,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "It's growing stronger...?"
   },
   {
    "id": 81,
@@ -3165,7 +3165,7 @@
    "speakers": [
     47
    ],
-   "en": "I can still keep you company...",
+   "en": "Я ещё могу с вами сражаться...",
    "refs": [
     {
      "line": 101,
@@ -3188,7 +3188,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I can still keep you company..."
   },
   {
    "id": 82,
@@ -3197,7 +3197,7 @@
    "speakers": [
     47
    ],
-   "en": "This... calls for more than double payback.",
+   "en": "Тут вдвойне не обойтись.",
    "refs": [
     {
      "line": 102,
@@ -3220,7 +3220,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "This... calls for more than double payback."
   },
   {
    "id": 83,
@@ -3229,7 +3229,7 @@
    "speakers": [
     46
    ],
-   "en": "...That's not like you, Alchemie.",
+   "en": "...Не похоже на тебя, Альфими.",
    "refs": [
     {
      "line": 103,
@@ -3288,7 +3288,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...That's not like you, Alchemie."
   },
   {
    "id": 84,
@@ -3297,7 +3297,7 @@
    "speakers": [
     47
    ],
-   "en": "I think so too.",
+   "en": "Я и сама так думаю.",
    "refs": [
     {
      "line": 104,
@@ -3356,7 +3356,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I think so too."
   },
   {
    "id": 85,
@@ -3365,7 +3365,7 @@
    "speakers": [
     47
    ],
-   "en": "You can't drink my blood, you know?",
+   "en": "Мою кровь вам не выпить.",
    "refs": [
     {
      "line": 107,
@@ -3388,7 +3388,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You can't drink my blood, you know?"
   },
   {
    "id": 86,
@@ -3397,7 +3397,7 @@
    "speakers": [
     47
    ],
-   "en": "I won't be beaten, Lamaris...",
+   "en": "Не одолеете, ламарис...",
    "refs": [
     {
      "line": 108,
@@ -3420,7 +3420,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't be beaten, Lamaris..."
   },
   {
    "id": 87,
@@ -3429,7 +3429,7 @@
    "speakers": [
     47
    ],
-   "en": "It's no use trying to absorb Person.",
+   "en": "Пытаться поглотить Перзайна бесполезно.",
    "refs": [
     {
      "line": 109,
@@ -3470,7 +3470,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It's no use trying to absorb Person."
   },
   {
    "id": 88,
@@ -3479,7 +3479,7 @@
    "speakers": [
     47
    ],
-   "en": "That... rather stings.",
+   "en": "Довольно... чувствительно.",
    "refs": [
     {
      "line": 113,
@@ -3502,7 +3502,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That... rather stings."
   },
   {
    "id": 89,
@@ -3511,7 +3511,7 @@
    "speakers": [
     47
    ],
-   "en": "Float like a butterfly, sting like a.../　...Oh. I've been hit...",
+   "en": "Порхать как бабочка, жалить как пчела.../　...ой, в меня попали...",
    "refs": [
     {
      "line": 114,
@@ -3534,7 +3534,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Float like a butterfly, sting like a.../　...Oh. I've been hit..."
   },
   {
    "id": 90,
@@ -3543,7 +3543,7 @@
    "speakers": [
     47
    ],
-   "en": "It's not that I was careless...",
+   "en": "Я не расслаблялась...",
    "refs": [
     {
      "line": 115,
@@ -3566,7 +3566,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "It's not that I was careless..."
   },
   {
    "id": 91,
@@ -3575,7 +3575,7 @@
    "speakers": [
     47
    ],
-   "en": "That... rather hurts.",
+   "en": "Довольно... больно.",
    "refs": [
     {
      "line": 116,
@@ -3598,7 +3598,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That... rather hurts."
   },
   {
    "id": 92,
@@ -3607,7 +3607,7 @@
    "speakers": [
     47
    ],
-   "en": "I don't care for this kind of violence.",
+   "en": "Такая ярость мне не по вкусу.",
    "refs": [
     {
      "line": 118,
@@ -3630,7 +3630,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I don't care for this kind of violence."
   },
   {
    "id": 93,
@@ -3639,7 +3639,7 @@
    "speakers": [
     46
    ],
-   "en": "Seems we're still fine.",
+   "en": "Похоже, пока проблем нет.",
    "refs": [
     {
      "line": 119,
@@ -3734,7 +3734,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Seems we're still fine."
   },
   {
    "id": 94,
@@ -3743,7 +3743,7 @@
    "speakers": [
     47
    ],
-   "en": "I'd like you to praise Person.",
+   "en": "Похвалите, пожалуйста, Перзайна.",
    "refs": [
     {
      "line": 120,
@@ -3838,7 +3838,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'd like you to praise Person."
   },
   {
    "id": 95,
@@ -3847,7 +3847,7 @@
    "speakers": [
     47
    ],
-   "en": "I have no intention of amusing you.",
+   "en": "Развлекать вас я не собираюсь.",
    "refs": [
     {
      "line": 123,
@@ -3870,7 +3870,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have no intention of amusing you."
   },
   {
    "id": 96,
@@ -3879,7 +3879,7 @@
    "speakers": [
     47
    ],
-   "en": "...The momentum of youth, I see.",
+   "en": "...Напор молодости.",
    "refs": [
     {
      "line": 124,
@@ -3902,7 +3902,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...The momentum of youth, I see."
   },
   {
    "id": 97,
@@ -3911,7 +3911,7 @@
    "speakers": [
     47
    ],
-   "en": "You're not serious, are you?",
+   "en": "Вы ведь не всерьёз.",
    "refs": [
     {
      "line": 125,
@@ -3934,7 +3934,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You're not serious, are you?"
   },
   {
    "id": 98,
@@ -3943,7 +3943,7 @@
    "speakers": [
     47
    ],
-   "en": "What is this odd feeling...?",
+   "en": "Что это за странное чувство?..",
    "refs": [
     {
      "line": 126,
@@ -3966,7 +3966,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What is this odd feeling...?"
   },
   {
    "id": 99,
@@ -3975,7 +3975,7 @@
    "speakers": [
     47
    ],
-   "en": "...If you stay like that, the Gate will swallow you.",
+   "en": "...Так вас поглотят «Врата», правда?",
    "refs": [
     {
      "line": 127,
@@ -3998,7 +3998,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...If you stay like that, the Gate will swallow you."
   },
   {
    "id": 100,
@@ -4007,7 +4007,7 @@
    "speakers": [
     47
    ],
-   "en": "...I couldn't see through the trick.",
+   "en": "...Не разгадала фокуса.",
    "refs": [
     {
      "line": 128,
@@ -4030,7 +4030,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...I couldn't see through the trick."
   },
   {
    "id": 101,
@@ -4039,7 +4039,7 @@
    "speakers": [
     47
    ],
-   "en": "...Should I shine a bright light on you?",
+   "en": "...Может, посветить на вас ярким светом?",
    "refs": [
     {
      "line": 129,
@@ -4062,7 +4062,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...Should I shine a bright light on you?"
   },
   {
    "id": 102,
@@ -4071,7 +4071,7 @@
    "speakers": [
     47
    ],
-   "en": "You were after the humans from the very start...?!",
+   "en": "Вы с самого начала людей?!..",
    "refs": [
     {
      "line": 130,
@@ -4094,7 +4094,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You were after the humans from the very start...?!"
   },
   {
    "id": 103,
@@ -4103,7 +4103,7 @@
    "speakers": [
     47
    ],
-   "en": "...What a sharp thorn.",
+   "en": "...Острый шип.",
    "refs": [
     {
      "line": 131,
@@ -4126,7 +4126,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...What a sharp thorn."
   },
   {
    "id": 104,
@@ -4135,7 +4135,7 @@
    "speakers": [
     47
    ],
-   "en": "I won't be tainted by the likes of you.",
+   "en": "Я не окрашусь в ваш цвет.",
    "refs": [
     {
      "line": 132,
@@ -4194,7 +4194,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't be tainted by the likes of you."
   },
   {
    "id": 105,
@@ -4203,7 +4203,7 @@
    "speakers": [
     47
    ],
-   "en": "Fused malice is dangerous.",
+   "en": "Слившиеся злые помыслы опасны.",
    "refs": [
     {
      "line": 139,
@@ -4244,7 +4244,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Fused malice is dangerous."
   },
   {
    "id": 106,
@@ -4253,7 +4253,7 @@
    "speakers": [
     47
    ],
-   "en": "The malice is growing even stronger...",
+   "en": "Злые помыслы ещё сильнее...",
    "refs": [
     {
      "line": 143,
@@ -4276,7 +4276,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The malice is growing even stronger..."
   },
   {
    "id": 107,
@@ -4285,7 +4285,7 @@
    "speakers": [
     47
    ],
-   "en": "...What is it you want to become?",
+   "en": "...Кем вы хотите стать?",
    "refs": [
     {
      "line": 144,
@@ -4308,7 +4308,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...What is it you want to become?"
   },
   {
    "id": 108,
@@ -4317,7 +4317,7 @@
    "speakers": [
     47
    ],
-   "en": "Things aren't... going well.",
+   "en": "Не... выходит.",
    "refs": [
     {
      "line": 145,
@@ -4340,7 +4340,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Things aren't... going well."
   },
   {
    "id": 109,
@@ -4349,7 +4349,7 @@
    "speakers": [
     47
    ],
-   "en": "...That startled me a little.",
+   "en": "...Немножко удивилась.",
    "refs": [
     {
      "line": 146,
@@ -4372,7 +4372,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "...That startled me a little."
   },
   {
    "id": 110,
@@ -4381,7 +4381,7 @@
    "speakers": [
     47
    ],
-   "en": "I'm still all right.",
+   "en": "Ещё всё в порядке.",
    "refs": [
     {
      "line": 147,
@@ -4404,7 +4404,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'm still all right."
   },
   {
    "id": 111,
@@ -4413,7 +4413,7 @@
    "speakers": [
     47
    ],
-   "en": "I dislike... noise.",
+   "en": "Шума... не люблю.",
    "refs": [
     {
      "line": 148,
@@ -4454,7 +4454,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I dislike... noise."
   },
   {
    "id": 112,
@@ -4463,7 +4463,7 @@
    "speakers": [
     47
    ],
-   "en": "Is that... all?",
+   "en": "Уже... всё?",
    "refs": [
     {
      "line": 149,
@@ -4504,7 +4504,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Is that... all?"
   },
   {
    "id": 113,
@@ -4513,7 +4513,7 @@
    "speakers": [
     47
    ],
-   "en": "Roughness isn't nice, you know?",
+   "en": "Грубость — нехорошо.",
    "refs": [
     {
      "line": 150,
@@ -4536,7 +4536,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Roughness isn't nice, you know?"
   },
   {
    "id": 114,
@@ -4545,7 +4545,7 @@
    "speakers": [
     47
    ],
-   "en": "I'd rather do the chasing than be chased.",
+   "en": "Мне больше нравится догонять, чем убегать.",
    "refs": [
     {
      "line": 151,
@@ -4568,7 +4568,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'd rather do the chasing than be chased."
   },
   {
    "id": 115,
@@ -4577,7 +4577,7 @@
    "speakers": [
     47
    ],
-   "en": "Axel, are you all right?",
+   "en": "Аксель, вы в порядке?",
    "refs": [
     {
      "line": 152,
@@ -4636,7 +4636,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Axel, are you all right?"
   },
   {
    "id": 116,
@@ -4645,7 +4645,7 @@
    "speakers": [
     46
    ],
-   "en": "Yeah. Dodge the next one, would you?",
+   "en": "Да, в следующий раз уворачивайся.",
    "refs": [
     {
      "line": 153,
@@ -4704,7 +4704,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Yeah. Dodge the next one, would you?"
   },
   {
    "id": 117,
@@ -4713,7 +4713,7 @@
    "speakers": [
     47
    ],
-   "en": "I won't give you the screams you like.",
+   "en": "Крика, который вам по душе, я не издам.",
    "refs": [
     {
      "line": 156,
@@ -4736,7 +4736,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't give you the screams you like."
   },
   {
    "id": 118,
@@ -4745,7 +4745,7 @@
    "speakers": [
     47
    ],
-   "en": "You lack experience.",
+   "en": "Опыта не хватает.",
    "refs": [
     {
      "line": 157,
@@ -4768,7 +4768,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You lack experience."
   },
   {
    "id": 119,
@@ -4777,7 +4777,7 @@
    "speakers": [
     47
    ],
-   "en": "Grudges and spite alone won't do.",
+   "en": "Одними обидами и злобой ничего не выйдет.",
    "refs": [
     {
      "line": 158,
@@ -4800,7 +4800,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Grudges and spite alone won't do."
   },
   {
    "id": 120,
@@ -4809,7 +4809,7 @@
    "speakers": [
     47
    ],
-   "en": "You're actually a kind person, aren't you?",
+   "en": "А вы, оказывается, добрый.",
    "refs": [
     {
      "line": 159,
@@ -4832,7 +4832,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You're actually a kind person, aren't you?"
   },
   {
    "id": 121,
@@ -4841,7 +4841,7 @@
    "speakers": [
     47
    ],
-   "en": "The black thorns aren't much after all.",
+   "en": "Чёрные шипы — тоже ничего особенного.",
    "refs": [
     {
      "line": 160,
@@ -4864,7 +4864,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The black thorns aren't much after all."
   },
   {
    "id": 122,
@@ -4873,7 +4873,7 @@
    "speakers": [
     47
    ],
-   "en": "What goes around comes around... You'll learn soon.",
+   "en": "Что посеешь... скоро узнаете.",
    "refs": [
     {
      "line": 161,
@@ -4914,7 +4914,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What goes around comes around... You'll learn soon."
   },
   {
    "id": 123,
@@ -4923,7 +4923,7 @@
    "speakers": [
     47
    ],
-   "en": "I've seen your magic now.",
+   "en": "Ваш фокус я видела.",
    "refs": [
     {
      "line": 163,
@@ -4946,7 +4946,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I've seen your magic now."
   },
   {
    "id": 124,
@@ -4955,7 +4955,7 @@
    "speakers": [
     47
    ],
-   "en": "It doesn't matter to you what I am, does it?",
+   "en": "Значит, кто я — неважно.",
    "refs": [
     {
      "line": 164,
@@ -4978,7 +4978,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It doesn't matter to you what I am, does it?"
   },
   {
    "id": 125,
@@ -4987,7 +4987,7 @@
    "speakers": [
     47
    ],
-   "en": "These thorns don't hurt so much.",
+   "en": "Не очень-то больный шип.",
    "refs": [
     {
      "line": 165,
@@ -5010,7 +5010,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "These thorns don't hurt so much."
   },
   {
    "id": 126,
@@ -5019,7 +5019,7 @@
    "speakers": [
     47
    ],
-   "en": "I don't want to be friends with you.",
+   "en": "Не хочу с вами дружить.",
    "refs": [
     {
      "line": 166,
@@ -5042,7 +5042,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I don't want to be friends with you."
   },
   {
    "id": 127,
@@ -5051,7 +5051,7 @@
    "speakers": [
     47
    ],
-   "en": "You can't swallow me, you know?",
+   "en": "Меня не поглотить.",
    "refs": [
     {
      "line": 167,
@@ -5110,7 +5110,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You can't swallow me, you know?"
   },
   {
    "id": 128,
@@ -5119,7 +5119,7 @@
    "speakers": [
     47
    ],
-   "en": "Just like Jetzt.",
+   "en": "Прямо как Йецт.",
    "refs": [
     {
      "line": 172,
@@ -5142,7 +5142,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Just like Jetzt."
   },
   {
    "id": 129,
@@ -5151,7 +5151,7 @@
    "speakers": [
     47
    ],
-   "en": "That won't hit me. Farewell...",
+   "en": "Это не попадёт. Всего доброго...",
    "refs": [
     {
      "line": 173,
@@ -5174,7 +5174,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That won't hit me. Farewell..."
   },
   {
    "id": 130,
@@ -5183,7 +5183,7 @@
    "speakers": [
     47
    ],
-   "en": "Float like a butterfly, sting like a bee.",
+   "en": "Порхать как бабочка, жалить как пчела.",
    "refs": [
     {
      "line": 174,
@@ -5206,7 +5206,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Float like a butterfly, sting like a bee."
   },
   {
    "id": 131,
@@ -5215,7 +5215,7 @@
    "speakers": [
     47
    ],
-   "en": "If I move early...",
+   "en": "Если двинуться пораньше...",
    "refs": [
     {
      "line": 175,
@@ -5238,7 +5238,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "If I move early..."
   },
   {
    "id": 132,
@@ -5247,7 +5247,7 @@
    "speakers": [
     47
    ],
-   "en": "That movement... I can read it...",
+   "en": "Эти движения... я их знаю...",
    "refs": [
     {
      "line": 176,
@@ -5288,7 +5288,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That movement... I can read it..."
   },
   {
    "id": 133,
@@ -5297,7 +5297,7 @@
    "speakers": [
     47
    ],
-   "en": "Things won't go the way you want.",
+   "en": "По-вашему не будет.",
    "refs": [
     {
      "line": 177,
@@ -5320,7 +5320,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Things won't go the way you want."
   },
   {
    "id": 134,
@@ -5329,7 +5329,7 @@
    "speakers": [
     47
    ],
-   "en": "I dodged it just for you.",
+   "en": "Я увернулась ради вас.",
    "refs": [
     {
      "line": 178,
@@ -5424,7 +5424,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I dodged it just for you."
   },
   {
    "id": 135,
@@ -5433,7 +5433,7 @@
    "speakers": [
     46
    ],
-   "en": "Would it have hit if I hadn't been aboard?",
+   "en": "Не будь меня в машине — попало бы?",
    "refs": [
     {
      "line": 179,
@@ -5528,7 +5528,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Would it have hit if I hadn't been aboard?"
   },
   {
    "id": 136,
@@ -5537,7 +5537,7 @@
    "speakers": [
     47
    ],
-   "en": "It's no use aiming at me, Fury.",
+   "en": "Целиться бесполезно, Фьюри.",
    "refs": [
     {
      "line": 182,
@@ -5560,7 +5560,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It's no use aiming at me, Fury."
   },
   {
    "id": 137,
@@ -5569,7 +5569,7 @@
    "speakers": [
     47
    ],
-   "en": "Thorns won't pierce me.",
+   "en": "Шип не вонзился.",
    "refs": [
     {
      "line": 183,
@@ -5610,7 +5610,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Thorns won't pierce me."
   },
   {
    "id": 138,
@@ -5619,7 +5619,7 @@
    "speakers": [
     47
    ],
-   "en": "It's no use trying to possess me.",
+   "en": "Вселяться в меня бесполезно.",
    "refs": [
     {
      "line": 184,
@@ -5660,7 +5660,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It's no use trying to possess me."
   },
   {
    "id": 139,
@@ -5669,7 +5669,7 @@
    "speakers": [
     47
    ],
-   "en": "You won't catch me anymore.",
+   "en": "Вы меня больше не поймаете.",
    "refs": [
     {
      "line": 185,
@@ -5692,7 +5692,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You won't catch me anymore."
   },
   {
    "id": 140,
@@ -5701,7 +5701,7 @@
    "speakers": [
     47
    ],
-   "en": "The folly of youth, I see.",
+   "en": "Молодо-зелено.",
    "refs": [
     {
      "line": 186,
@@ -5724,7 +5724,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The folly of youth, I see."
   },
   {
    "id": 141,
@@ -5733,7 +5733,7 @@
    "speakers": [
     47
    ],
-   "en": "I can see you're impatient.",
+   "en": "Я вижу вашу спешку.",
    "refs": [
     {
      "line": 187,
@@ -5774,7 +5774,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can see you're impatient."
   },
   {
    "id": 142,
@@ -5783,7 +5783,7 @@
    "speakers": [
     47
    ],
-   "en": "You can't obtain the Gate.",
+   "en": "«Врата» вам не достанутся.",
    "refs": [
     {
      "line": 188,
@@ -5824,7 +5824,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You can't obtain the Gate."
   },
   {
    "id": 143,
@@ -5833,7 +5833,7 @@
    "speakers": [
     47
    ],
-   "en": "Too bad...",
+   "en": "Не повезло...",
    "refs": [
     {
      "line": 189,
@@ -5874,7 +5874,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Too bad..."
   },
   {
    "id": 144,
@@ -5883,7 +5883,7 @@
    "speakers": [
     47
    ],
-   "en": "Good girl, Person.",
+   "en": "Перзайн, хороший мальчик.",
    "refs": [
     {
      "line": 190,
@@ -5906,7 +5906,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Good girl, Person."
   },
   {
    "id": 145,
@@ -5915,7 +5915,7 @@
    "speakers": [
     47
    ],
-   "en": "Now that you're bigger, you can't turn so sharply.",
+   "en": "Выросли — и стали неповоротливы.",
    "refs": [
     {
      "line": 197,
@@ -5974,7 +5974,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Now that you're bigger, you can't turn so sharply."
   },
   {
    "id": 146,
@@ -5983,7 +5983,7 @@
    "speakers": [
     47
    ],
-   "en": "So you are wavering, after all.",
+   "en": "Всё-таки вы колеблетесь.",
    "refs": [
     {
      "line": 202,
@@ -6006,7 +6006,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "So you are wavering, after all."
   },
   {
    "id": 147,
@@ -6015,7 +6015,7 @@
    "speakers": [
     47
    ],
-   "en": "A woman's heart is complicated.",
+   "en": "Женское сердце — сложная штука.",
    "refs": [
     {
      "line": 204,
@@ -6038,7 +6038,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A woman's heart is complicated."
   },
   {
    "id": 148,
@@ -6047,7 +6047,7 @@
    "speakers": [
     47
    ],
-   "en": "You don't know how to treat a lady.",
+   "en": "С женщинами вы обращаться не умеете.",
    "refs": [
     {
      "line": 205,
@@ -6070,7 +6070,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You don't know how to treat a lady."
   },
   {
    "id": 149,
@@ -6079,7 +6079,7 @@
    "speakers": [
     47
    ],
-   "en": "Your aim isn't as precise as Excellen's.",
+   "en": "Целитесь не так точно, как Экселлен.",
    "refs": [
     {
      "line": 206,
@@ -6102,7 +6102,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your aim isn't as precise as Excellen's."
   },
   {
    "id": 150,
@@ -6111,7 +6111,7 @@
    "speakers": [
     47
    ],
-   "en": "Person was red to begin with.",
+   "en": "Перзайн изначально красный.",
    "refs": [
     {
      "line": 207,
@@ -6134,7 +6134,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Person was red to begin with."
   },
   {
    "id": 151,
@@ -6143,7 +6143,7 @@
    "speakers": [
     47
    ],
-   "en": "What happens twice won't happen a third time.",
+   "en": "Ни второго, ни третьего раза не будет.",
    "refs": [
     {
      "line": 209,
@@ -6166,7 +6166,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What happens twice won't happen a third time."
   },
   {
    "id": 152,
@@ -6175,7 +6175,7 @@
    "speakers": [
     47
    ],
-   "en": "Is the magic show over?",
+   "en": "Фокусы закончились?",
    "refs": [
     {
      "line": 210,
@@ -6198,7 +6198,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Is the magic show over?"
   },
   {
    "id": 153,
@@ -6207,7 +6207,7 @@
    "speakers": [
     47
    ],
-   "en": "You don't talk much, do you?",
+   "en": "Вы немногословны.",
    "refs": [
     {
      "line": 211,
@@ -6230,7 +6230,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You don't talk much, do you?"
   },
   {
    "id": 154,
@@ -6239,7 +6239,7 @@
    "speakers": [
     47
    ],
-   "en": "We may look alike, but we can't be friends.",
+   "en": "Хоть и похожи — друзьями нам не быть.",
    "refs": [
     {
      "line": 212,
@@ -6262,7 +6262,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We may look alike, but we can't be friends."
   },
   {
    "id": 155,
@@ -6271,7 +6271,7 @@
    "speakers": [
     47
    ],
-   "en": "I wonder why... Seeing XN-L makes me feel uneasy.",
+   "en": "Отчего-то... при виде XN-L мне неспокойно.",
    "refs": [
     {
      "line": 213,
@@ -6294,7 +6294,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I wonder why... Seeing XN-L makes me feel uneasy."
   },
   {
    "id": 156,
@@ -6303,7 +6303,7 @@
    "speakers": [
     47
    ],
-   "en": "How dazzling...",
+   "en": "Ослепительно...",
    "refs": [
     {
      "line": 216,
@@ -6326,7 +6326,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "How dazzling..."
   },
   {
    "id": 157,
@@ -6335,7 +6335,7 @@
    "speakers": [
     47
    ],
-   "en": "Flicker... flicker...",
+   "en": "Мерцает... мерцает...",
    "refs": [
     {
      "line": 217,
@@ -6358,7 +6358,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Flicker... flicker..."
   },
   {
    "id": 158,
@@ -6367,7 +6367,7 @@
    "speakers": [
     47
    ],
-   "en": "Goodbye...",
+   "en": "Прощайте...",
    "refs": [
     {
      "line": 218,
@@ -6390,7 +6390,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Goodbye..."
   },
   {
    "id": 159,
@@ -6399,7 +6399,7 @@
    "speakers": [
     47
    ],
-   "en": "I can't... do anything...?",
+   "en": "Ничего... не сделать?..",
    "refs": [
     {
      "line": 221,
@@ -6458,7 +6458,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I can't... do anything...?"
   },
   {
    "id": 160,
@@ -6467,7 +6467,7 @@
    "speakers": [
     47
    ],
-   "en": "Not... strong enough...?",
+   "en": "Сил... не хватает?..",
    "refs": [
     {
      "line": 222,
@@ -6508,7 +6508,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Not... strong enough...?"
   },
   {
    "id": 161,
@@ -6517,7 +6517,7 @@
    "speakers": [
     47
    ],
-   "en": "I can't... lay a hand on them...?",
+   "en": "Не дотянуться?..",
    "refs": [
     {
      "line": 223,
@@ -6558,7 +6558,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I can't... lay a hand on them...?"
   },
   {
    "id": 162,
@@ -6567,7 +6567,7 @@
    "speakers": [
     47
    ],
-   "en": "Yes... I'll support you.",
+   "en": "Да... прикрываю.",
    "refs": [
     {
      "line": 228,
@@ -6590,7 +6590,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Yes... I'll support you."
   },
   {
    "id": 163,
@@ -6599,7 +6599,7 @@
    "speakers": [
     47
    ],
-   "en": "What a fine position.",
+   "en": "Хорошая позиция.",
    "refs": [
     {
      "line": 229,
@@ -6622,7 +6622,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "What a fine position."
   },
   {
    "id": 164,
@@ -6631,7 +6631,7 @@
    "speakers": [
     47
    ],
-   "en": "Please save some for me too.",
+   "en": "Оставьте и мне немножко.",
    "refs": [
     {
      "line": 230,
@@ -6654,7 +6654,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Please save some for me too."
   },
   {
    "id": 165,
@@ -6663,7 +6663,7 @@
    "speakers": [
     47
    ],
-   "en": "Please take me on as well.",
+   "en": "Сразитесь и со мной, пожалуйста.",
    "refs": [
     {
      "line": 231,
@@ -6686,7 +6686,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Please take me on as well."
   },
   {
    "id": 166,
@@ -6695,7 +6695,7 @@
    "speakers": [
     47
    ],
-   "en": "Kyosuke... I'm coming too.",
+   "en": "Кёске... я тоже иду.",
    "refs": [
     {
      "line": 232,
@@ -6718,7 +6718,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kyosuke... I'm coming too."
   },
   {
    "id": 167,
@@ -6727,7 +6727,7 @@
    "speakers": [
     47
    ],
-   "en": "Excellen... I'll leave the rest to you.",
+   "en": "Экселлен... дальше доверяю вам.",
    "refs": [
     {
      "line": 233,
@@ -6750,7 +6750,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Excellen... I'll leave the rest to you."
   },
   {
    "id": 168,
@@ -6759,7 +6759,7 @@
    "speakers": [
     47
    ],
-   "en": "Axel... allow me to assist you.",
+   "en": "Аксель... помогу.",
    "refs": [
     {
      "line": 234,
@@ -6782,7 +6782,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Axel... allow me to assist you."
   },
   {
    "id": 169,
@@ -6791,7 +6791,7 @@
    "speakers": [
     47
    ],
-   "en": "Axel... we're always together.",
+   "en": "Аксель... всегда вместе.",
    "refs": [
     {
      "line": 235,
@@ -6814,7 +6814,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Axel... we're always together."
   },
   {
    "id": 170,
@@ -6823,7 +6823,7 @@
    "speakers": [
     47
    ],
-   "en": "Allow me to assist the \"Key.\"",
+   "en": "Помогу «Ключу».",
    "refs": [
     {
      "line": 236,
@@ -6882,7 +6882,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Allow me to assist the \"Key.\""
   },
   {
    "id": 171,
@@ -6891,7 +6891,7 @@
    "speakers": [
     47
    ],
-   "en": "Haken, I'll help you.",
+   "en": "Хакен, помогу вам.",
    "refs": [
     {
      "line": 239,
@@ -6914,7 +6914,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Haken, I'll help you."
   },
   {
    "id": 172,
@@ -6923,7 +6923,7 @@
    "speakers": [
     47
    ],
-   "en": "Pardon my intrusion...",
+   "en": "Простите за беспокойство...",
    "refs": [
     {
      "line": 240,
@@ -6946,7 +6946,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Pardon my intrusion..."
   },
   {
    "id": 173,
@@ -6955,7 +6955,7 @@
    "speakers": [
     47
    ],
-   "en": "Please step back...",
+   "en": "Отойдите, пожалуйста...",
    "refs": [
     {
      "line": 241,
@@ -6978,7 +6978,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Please step back..."
   },
   {
    "id": 174,
@@ -6987,7 +6987,7 @@
    "speakers": [
     47
    ],
-   "en": "I want you to look at me.",
+   "en": "Посмотрите на меня.",
    "refs": [
     {
      "line": 242,
@@ -7010,7 +7010,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I want you to look at me."
   },
   {
    "id": 175,
@@ -7019,7 +7019,7 @@
    "speakers": [
     47
    ],
-   "en": "I'll do my part here.",
+   "en": "Здесь я постараюсь.",
    "refs": [
     {
      "line": 243,
@@ -7042,7 +7042,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll do my part here."
   },
   {
    "id": 176,
@@ -7051,7 +7051,7 @@
    "speakers": [
     47
    ],
-   "en": "Axel... no reckless stunts, please.",
+   "en": "Аксель... безрассудство нельзя.",
    "refs": [
     {
      "line": 244,
@@ -7074,7 +7074,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Axel... no reckless stunts, please."
   },
   {
    "id": 177,
@@ -7083,7 +7083,7 @@
    "speakers": [
     47
    ],
-   "en": "You and I... were one and the same, yes?",
+   "en": "Мы с вами... ведь были одним целым.",
    "refs": [
     {
      "line": 245,
@@ -7106,7 +7106,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You and I... were one and the same, yes?"
   },
   {
    "id": 178,
@@ -7115,7 +7115,7 @@
    "speakers": [
     47
    ],
-   "en": "Haken, no looking away.",
+   "en": "Хакен, не отвлекайтесь.",
    "refs": [
     {
      "line": 246,
@@ -7138,7 +7138,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Haken, no looking away."
   },
   {
    "id": 179,
@@ -7147,7 +7147,7 @@
    "speakers": [
     47
    ],
-   "en": "All at once... here I go.",
+   "en": "Всех сразу... иду.",
    "refs": [
     {
      "line": 247,
@@ -7188,7 +7188,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "All at once... here I go."
   },
   {
    "id": 180,
@@ -7197,7 +7197,7 @@
    "speakers": [
     47
    ],
-   "en": "That position... is very bad for you.",
+   "en": "Эта позиция... очень плохая.",
    "refs": [
     {
      "line": 248,
@@ -7238,7 +7238,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That position... is very bad for you."
   },
   {
    "id": 181,
@@ -7247,7 +7247,7 @@
    "speakers": [
     47
    ],
-   "en": "Once more.",
+   "en": "Ещё разок.",
    "refs": [
     {
      "line": 251,
@@ -7270,7 +7270,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Once more."
   },
   {
    "id": 182,
@@ -7279,7 +7279,7 @@
    "speakers": [
     47
    ],
-   "en": "How lucky.",
+   "en": "Повезло.",
    "refs": [
     {
      "line": 252,
@@ -7302,7 +7302,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "How lucky."
   },
   {
    "id": 183,
@@ -7311,7 +7311,7 @@
    "speakers": [
     47
    ],
-   "en": "This is self-support.",
+   "en": "Сама себе поддержка.",
    "refs": [
     {
      "line": 253,
@@ -7334,7 +7334,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "This is self-support."
   },
   {
    "id": 184,
@@ -7343,7 +7343,7 @@
    "speakers": [
     47
    ],
-   "en": "That formation... is mine.",
+   "en": "Этот строй... заберу.",
    "refs": [
     {
      "line": 264,
@@ -7366,7 +7366,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That formation... is mine."
   },
   {
    "id": 185,
@@ -7375,7 +7375,7 @@
    "speakers": [
     47
    ],
-   "en": "So bright...",
+   "en": "Ослепительно...",
    "refs": [
     {
      "line": 265,
@@ -7416,7 +7416,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "So bright..."
   },
   {
    "id": 186,
@@ -7425,7 +7425,7 @@
    "speakers": [
     47
    ],
-   "en": "With this...",
+   "en": "Этим...",
    "refs": [
     {
      "line": 267,
@@ -7448,7 +7448,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "With this..."
   },
   {
    "id": 187,
@@ -7457,7 +7457,7 @@
    "speakers": [
     47
    ],
-   "en": "Now you'll disappear.",
+   "en": "Исчезните.",
    "refs": [
     {
      "line": 268,
@@ -7480,7 +7480,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Now you'll disappear."
   },
   {
    "id": 188,
@@ -7489,7 +7489,7 @@
    "speakers": [
     47
    ],
-   "en": "I can see it...",
+   "en": "Вижу...",
    "refs": [
     {
      "line": 269,
@@ -7512,7 +7512,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I can see it..."
   },
   {
    "id": 189,
@@ -7521,7 +7521,7 @@
    "speakers": [
     47
    ],
-   "en": "Your fate...",
+   "en": "Ваша судьба...",
    "refs": [
     {
      "line": 270,
@@ -7544,7 +7544,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Your fate..."
   },
   {
    "id": 190,
@@ -7553,7 +7553,7 @@
    "speakers": [
     47
    ],
-   "en": "And this... is the end.",
+   "en": "Этим... всё кончено.",
    "refs": [
     {
      "line": 271,
@@ -7576,7 +7576,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "And this... is the end."
   },
   {
    "id": 191,
@@ -7585,7 +7585,7 @@
    "speakers": [
     47
    ],
-   "en": "Are you... prepared?",
+   "en": "Вы... готовы?",
    "refs": [
     {
      "line": 272,
@@ -7608,7 +7608,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Are you... prepared?"
   },
   {
    "id": 192,
@@ -7617,7 +7617,7 @@
    "speakers": [
     47
    ],
-   "en": "Farewell...",
+   "en": "Прощайте...",
    "refs": [
     {
      "line": 273,
@@ -7640,7 +7640,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Farewell..."
   },
   {
    "id": 193,
@@ -7649,7 +7649,7 @@
    "speakers": [
     47
    ],
-   "en": "Quick and easy... quick and easy... here I go.",
+   "en": "Хрусть... хрусть... иду.",
    "refs": [
     {
      "line": 274,
@@ -7672,7 +7672,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Quick and easy... quick and easy... here I go."
   },
   {
    "id": 194,
@@ -7681,7 +7681,7 @@
    "speakers": [
     47
    ],
-   "en": "Gently... gently... I'll do it.",
+   "en": "Нежно... нежно... сделаю.",
    "refs": [
     {
      "line": 275,
@@ -7704,7 +7704,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Gently... gently... I'll do it."
   },
   {
    "id": 195,
@@ -7713,7 +7713,7 @@
    "speakers": [
     47
    ],
-   "en": "To your body... and your soul...",
+   "en": "И тело ваше... и душу...",
    "refs": [
     {
      "line": 276,
@@ -7736,7 +7736,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "To your body... and your soul..."
   }
  ]
 }

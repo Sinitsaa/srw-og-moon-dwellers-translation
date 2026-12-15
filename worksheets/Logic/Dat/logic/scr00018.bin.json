@@ -565,34 +565,34 @@
   {
    "id": 8,
    "pool": "B",
-   "en": "1. Destroy all enemies but Crystal Dragoon.",
+   "en": "1. Сбить всех, кроме Кристального Драгуна.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Destroy all enemies but Crystal Dragoon."
   },
   {
    "id": 9,
    "pool": "B",
-   "en": "1. Hiryu Custom sunk.",
+   "en": "1. Потеря «Хирю Кай».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hiryu Custom sunk."
   },
   {
    "id": 10,
    "pool": "B",
-   "en": "2. Kota or Shoko is shot down.",
+   "en": "2. Потеря Коты или Шоко.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Kota or Shoko is shot down."
   },
   {
    "id": 11,
    "pool": "B",
-   "en": "- Deal #0 or more damage to the Crystal Dragoon in a single battle.",
+   "en": "- За один бой нанести Кристальному Драгуну не менее #0 урона.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Deal #0 or more damage to the Crystal Dragoon in a single battle."
   },
   {
    "id": 12,
@@ -653,26 +653,26 @@
   {
    "id": 20,
    "pool": "B",
-   "en": "1. Destroy all enemies but Skull Knight and Crystal Dragoon.",
+   "en": "1. Сбить всех, кроме Рыцаря-черепа, Кристального Драгуна.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Destroy all enemies but Skull Knight and Crystal Dragoon."
   },
   {
    "id": 21,
    "pool": "B",
-   "en": "1. Ally ship downed.",
+   "en": "1. Сбит наш носитель.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Ally ship downed."
   },
   {
    "id": 22,
    "pool": "B",
-   "en": "2. Kota or Shoko is shot down.",
+   "en": "2. Потеря Коты или Шоко.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "2. Kota or Shoko is shot down."
   },
   {
    "id": 23,
@@ -719,26 +719,26 @@
   {
    "id": 29,
    "pool": "B",
-   "en": "Obtained Replace Weapon: Neo Chakram Shooter.@Obtained Replace Weapon: Hyper Beam Rifle S.@Obtained Replace Weapon: Boost Hammer.",
+   "en": "Получено сменное оружие: «Нео-чакрам-шутер».@Получено сменное оружие: «Гипер-лучевая винтовка S».@Получено сменное оружие: «Буст-молот».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained Replace Weapon: Neo Chakram Shooter.@Obtained Replace Weapon: Hyper Beam Rifle S.@Obtained Replace Weapon: Boost Hammer."
   },
   {
    "id": 30,
    "pool": "B",
-   "en": "Obtained Replace Weapon: Shishioh Blade.@Obtained Replace Weapon: Energy Drain.@Obtained Replace Weapon: Weapon Breaker.",
+   "en": "Получено сменное оружие: «Клинок Шишио».@Получено сменное оружие: «Энергодрейн».@Получено сменное оружие: «Оружелом».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained Replace Weapon: Shishioh Blade.@Obtained Replace Weapon: Energy Drain.@Obtained Replace Weapon: Weapon Breaker."
   },
   {
    "id": 31,
    "pool": "B",
-   "en": "Obtained unit: RyuKoOh.@Obtained unit: Fairlion Type-S.@Obtained unit: Grungust Type 2.",
+   "en": "Получена машина: Рюкоо.@Получена машина: Феарион Тип S.@Получена машина: Грунгаст Тип 2.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained unit: RyuKoOh.@Obtained unit: Fairlion Type-S.@Obtained unit: Grungust Type 2."
   },
   {
    "id": 32,
@@ -876,10 +876,10 @@
   {
    "id": 51,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   }
  ]
 }

@@ -22,7 +22,7 @@ import sys
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-FONT_DIR = r"C:\Windows\Fonts"
+FONT_DIR = os.environ.get("SRW_FONT_DIR") or next((d for d in (r"C:\Windows\Fonts", os.path.expanduser("~/mnt/Fonts")) if os.path.isdir(d)), r"C:\Windows\Fonts")
 
 
 def load_dds(path):

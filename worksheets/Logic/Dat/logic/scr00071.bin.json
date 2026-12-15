@@ -544,26 +544,26 @@
   {
    "id": 5,
    "pool": "B",
-   "en": "1. Reduce MP Huckebein Mk-II (Jua-Mu)'s HP to #0 or less.",
+   "en": "1. Снизить HP Серийного Хюккебайна Mk-II (Джуа-Му) до #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Reduce MP Huckebein Mk-II (Jua-Mu)'s HP to #0 or less."
   },
   {
    "id": 6,
    "pool": "B",
-   "en": "1. Calvina is shot down.",
+   "en": "1. Потеря Кальвины.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Calvina is shot down."
   },
   {
    "id": 7,
    "pool": "B",
-   "en": "- Calvina defeats #2 or more enemies by player phase of turn #1.",
+   "en": "- К концу фазы игрока хода #1 сбить Кальвиной не менее #2 врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Calvina defeats #2 or more enemies by player phase of turn #1."
   },
   {
    "id": 8,
@@ -589,10 +589,10 @@
   {
    "id": 11,
    "pool": "B",
-   "en": "1. Any ally unit is destroyed.",
+   "en": "1. Потеря любой союзной машины.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Any ally unit is destroyed."
   },
   {
    "id": 12,
@@ -618,10 +618,10 @@
   {
    "id": 15,
    "pool": "B",
-   "en": "Obtained Replace Parts: Gunner Parts (Exbein Gunner Type R).@Obtained Replace Parts: Boxer Parts (Exbein Boxer Type L).",
+   "en": "Получены сменные детали: Ганнер-модуль (Эксбайн Ганнер Тип R).@Получены сменные детали: Боксер-модуль (Эксбайн Боксер Тип L).",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained Replace Parts: Gunner Parts (Exbein Gunner Type R).@Obtained Replace Parts: Boxer Parts (Exbein Boxer Type L)."
   },
   {
    "id": 16,
@@ -661,18 +661,18 @@
   {
    "id": 21,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 22,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

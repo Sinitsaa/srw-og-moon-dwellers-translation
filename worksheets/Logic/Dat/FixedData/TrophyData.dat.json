@@ -78,10 +78,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "OGMD Master",
+   "en": "Мастер OGMD",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "OGMD Master"
   },
   {
    "id": 1,
@@ -100,10 +100,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Obtain all trophies.",
+   "en": "Получить все трофеи.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Obtain all trophies."
   },
   {
    "id": 2,
@@ -164,10 +164,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "EX Hard Mode Clear",
+   "en": "EX Hard пройден",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "EX Hard Mode Clear"
   },
   {
    "id": 5,
@@ -186,10 +186,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Clear the game on EX Hard Mode.",
+   "en": "Пройти игру в режиме EX Hard.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Clear the game on EX Hard Mode."
   },
   {
    "id": 6,
@@ -250,10 +250,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Special Mode Clear",
+   "en": "Особый режим пройден",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Special Mode Clear"
   },
   {
    "id": 9,
@@ -272,10 +272,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Clear the game on Special Mode.",
+   "en": "Пройти игру в особом режиме.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Clear the game on Special Mode."
   },
   {
    "id": 10,
@@ -336,10 +336,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Completionist",
+   "en": "Неутомимый игрок",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Completionist"
   },
   {
    "id": 13,
@@ -358,10 +358,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Clear the game 3 times on any mode.",
+   "en": "Пройти игру 3 раза в любых режимах.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Clear the game 3 times on any mode."
   },
   {
    "id": 14,
@@ -422,10 +422,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "All SR Points Obtained",
+   "en": "Все очки SR",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "All SR Points Obtained"
   },
   {
    "id": 17,
@@ -444,10 +444,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Earn the SR Point on every stage.",
+   "en": "Получить очки SR на всех этапах.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Earn the SR Point on every stage."
   },
   {
    "id": 18,
@@ -508,10 +508,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "1,000 Kills Achieved!",
+   "en": "Сбито 1000!",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1,000 Kills Achieved!"
   },
   {
    "id": 21,
@@ -530,10 +530,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Allies shoot down 1,000+ enemies.",
+   "en": "Сбить в сумме 1000 врагов или больше.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Allies shoot down 1,000+ enemies."
   },
   {
    "id": 22,
@@ -594,10 +594,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Scenario Complete",
+   "en": "Сюжет полностью открыт",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Scenario Complete"
   },
   {
    "id": 25,
@@ -616,10 +616,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Reveal every stage on the Scenario Chart.",
+   "en": "Открыть все этапы на схеме сценария.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Reveal every stage on the Scenario Chart."
   },
   {
    "id": 26,
@@ -680,10 +680,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Game Cleared",
+   "en": "Игра пройдена",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Game Cleared"
   },
   {
    "id": 29,
@@ -702,10 +702,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Clear the game.",
+   "en": "Пройти игру.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Clear the game."
   },
   {
    "id": 30,
@@ -766,10 +766,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Only One Crash",
+   "en": "Сокрушительный удар",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Only One Crash"
   },
   {
    "id": 33,
@@ -788,10 +788,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Deal 100,000+ damage to an enemy in one battle.",
+   "en": "Нанести одному врагу 100000+ урона за бой.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Deal 100,000+ damage to an enemy in one battle."
   },
   {
    "id": 34,
@@ -852,10 +852,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ace of Aces",
+   "en": "Лучший ас",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ace of Aces"
   },
   {
    "id": 37,
@@ -874,10 +874,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Have any ally pilot reach 200 or more kills.",
+   "en": "Сбить не менее 200 врагов одним союзным пилотом.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Have any ally pilot reach 200 or more kills."
   },
   {
    "id": 38,
@@ -938,10 +938,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "It Happens",
+   "en": "Бывает и такое",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It Happens"
   },
   {
    "id": 41,
@@ -960,10 +960,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Bring an enemy to under 10 HP.",
+   "en": "Оставить врагу 1–9 HP в бою.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Bring an enemy to under 10 HP."
   },
   {
    "id": 42,
@@ -1024,10 +1024,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Relentless Rush",
+   "en": "Шквал ударов",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Relentless Rush"
   },
   {
    "id": 45,
@@ -1046,10 +1046,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Use Combination Attacks 10+ times in one turn.",
+   "en": "Применить комбо-атаку 10+ раз за ход.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Use Combination Attacks 10+ times in one turn."
   },
   {
    "id": 46,
@@ -1110,10 +1110,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Replace Weapons Complete",
+   "en": "Всё сменное оружие",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Replace Weapons Complete"
   },
   {
    "id": 49,
@@ -1132,10 +1132,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "View the Replace Weapons list with all 53 weapons filled in.",
+   "en": "Просмотреть полностью заполненный список сменного оружия (53 вида).",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "View the Replace Weapons list with all 53 weapons filled in."
   },
   {
    "id": 50,
@@ -1196,10 +1196,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "New PTX Team",
+   "en": "Новый отряд PTX",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "New PTX Team"
   },
   {
    "id": 53,
@@ -1218,10 +1218,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Raise Irm, Ryoto, Rio and Ing all to level 50 or higher.",
+   "en": "Довести уровни Ирма, Рёто, Рио и Инга до 50 или выше.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raise Irm, Ryoto, Rio and Ing all to level 50 or higher."
   },
   {
    "id": 54,
@@ -1282,10 +1282,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "500 Kills!",
+   "en": "Сбито 500!",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "500 Kills!"
   },
   {
    "id": 57,
@@ -1304,10 +1304,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Allies shoot down 500+ enemies.",
+   "en": "Сбить в сумме 500 врагов или больше.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Allies shoot down 500+ enemies."
   },
   {
    "id": 58,
@@ -1368,10 +1368,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Beginner's Mark",
+   "en": "Знак новичка",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Beginner's Mark"
   },
   {
    "id": 61,
@@ -1390,10 +1390,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Clear the Guidance Scenario.",
+   "en": "Пройти обучающий сценарий.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Clear the Guidance Scenario."
   },
   {
    "id": 62,
@@ -1454,10 +1454,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Live Fire",
+   "en": "В бой!",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Live Fire"
   },
   {
    "id": 65,
@@ -1476,10 +1476,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Clear the scenario's first stage.",
+   "en": "Пройти первый этап сюжета.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Clear the scenario's first stage."
   },
   {
    "id": 66,
@@ -1540,10 +1540,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "SR Point Earned",
+   "en": "Очки SR получены",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "SR Point Earned"
   },
   {
    "id": 69,
@@ -1562,10 +1562,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Earn an SR Point.",
+   "en": "Получить очки SR.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Earn an SR Point."
   },
   {
    "id": 70,
@@ -1626,10 +1626,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Time to Rest",
+   "en": "Время отдыха",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Time to Rest"
   },
   {
    "id": 73,
@@ -1648,10 +1648,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "View exit message.",
+   "en": "Увидеть фразу выхода.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "View exit message."
   },
   {
    "id": 74,
@@ -1712,10 +1712,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Fully Upgraded",
+   "en": "Полное улучшение",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Fully Upgraded"
   },
   {
    "id": 77,
@@ -1734,10 +1734,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Fully upgrade any unit.",
+   "en": "Улучшить машину на 100%.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Fully upgrade any unit."
   },
   {
    "id": 78,
@@ -1798,10 +1798,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ace Pilot",
+   "en": "Пилот-ас",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ace Pilot"
   },
   {
    "id": 81,
@@ -1820,10 +1820,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Make any ally pilot an Ace Pilot (50+ kills).",
+   "en": "Сделать любого союзного пилота асом (не менее 50 сбитых).",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Make any ally pilot an Ace Pilot (50+ kills)."
   },
   {
    "id": 82,
@@ -1884,10 +1884,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "One-Man Army",
+   "en": "Один за тысячу",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "One-Man Army"
   },
   {
    "id": 85,
@@ -1906,10 +1906,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Have one ally pilot destroy 15 or more enemies in one stage.",
+   "en": "Одним союзным пилотом сбить не менее 15 врагов за этап.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Have one ally pilot destroy 15 or more enemies in one stage."
   },
   {
    "id": 86,
@@ -1970,10 +1970,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "In One Fell Swoop!?",
+   "en": "Всех разом?!",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "In One Fell Swoop!?"
   },
   {
    "id": 89,
@@ -1992,10 +1992,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Hit 10+ enemies with one MAP weapon.",
+   "en": "Атаковать 10+ врагов разом из MAP-оружия.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hit 10+ enemies with one MAP weapon."
   },
   {
    "id": 90,
@@ -2056,10 +2056,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Speed Demon",
+   "en": "Скороход",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Speed Demon"
   },
   {
    "id": 93,
@@ -2078,10 +2078,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Move 16+ squares at once.",
+   "en": "Переместиться на 16+ клеток.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Move 16+ squares at once."
   },
   {
    "id": 94,
@@ -2142,10 +2142,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Demoralized",
+   "en": "Утрата воли",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Demoralized"
   },
   {
    "id": 97,
@@ -2164,10 +2164,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Lower an enemy pilot's Will to 50.",
+   "en": "Снизить мораль врага до 50.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Lower an enemy pilot's Will to 50."
   },
   {
    "id": 98,
@@ -2228,10 +2228,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Unlucky",
+   "en": "Неудача",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Unlucky"
   },
   {
    "id": 101,
@@ -2250,10 +2250,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Fight with Spirit Command Luck active and let all enemies survive.",
+   "en": "Провести бой под действием «Удачи», оставив всех врагов в живых.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Fight with Spirit Command Luck active and let all enemies survive."
   },
   {
    "id": 102,
@@ -2314,10 +2314,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Out of Gas",
+   "en": "Без топлива",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Out of Gas"
   },
   {
    "id": 105,
@@ -2336,10 +2336,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "An ally unit's EN drops to 0.",
+   "en": "Обнулить EN союзной машины.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "An ally unit's EN drops to 0."
   },
   {
    "id": 106,
@@ -2400,10 +2400,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "A Real Twin Unit",
+   "en": "Настоящая пара",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A Real Twin Unit"
   },
   {
    "id": 109,
@@ -2422,10 +2422,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Pair two same-name units as a Twin Unit on the map.",
+   "en": "Создать на карте пару из одноимённых машин.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Pair two same-name units as a Twin Unit on the map."
   },
   {
    "id": 110,
@@ -2486,10 +2486,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "New York Reload",
+   "en": "Нью-йоркская перезарядка",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "New York Reload"
   },
   {
    "id": 113,
@@ -2508,10 +2508,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Sortie a unit with 2+ of the same Replace Weapon equipped and fight using that weapon.",
+   "en": "Вылететь на машине с 2 или более экземплярами одного сменного оружия и применить его в бою.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Sortie a unit with 2+ of the same Replace Weapon equipped and fight using that weapon."
   },
   {
    "id": 114,
@@ -2572,10 +2572,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Maximum Break",
+   "en": "Максимальный прорыв",
    "kind": "name",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Maximum Break"
   },
   {
    "id": 117,
@@ -2594,10 +2594,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Use Maximum Break.",
+   "en": "Провести Максимальный прорыв.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Use Maximum Break."
   },
   {
    "id": 118,
@@ -2658,10 +2658,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Pierce Faster Than Him",
+   "en": "Пронзи быстрее врага",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Pierce Faster Than Him"
   },
   {
    "id": 121,
@@ -2680,10 +2680,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Destroy an enemy unit with a Counter.",
+   "en": "Уничтожить группу «Контратакой».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Destroy an enemy unit with a Counter."
   },
   {
    "id": 122,
@@ -2744,10 +2744,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "A Veteran Captain's Poise",
+   "en": "Выдержка бывалого капитана",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A Veteran Captain's Poise"
   },
   {
    "id": 125,
@@ -2766,10 +2766,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ginto downs 2+ enemies at once.",
+   "en": "Гинто должен сбить 2+ врагов разом.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ginto downs 2+ enemies at once."
   },
   {
    "id": 126,
@@ -2830,10 +2830,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Akatsuki Siblings Fight On",
+   "en": "Брат и сестра Акацуки в бою",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The Akatsuki Siblings Fight On"
   },
   {
    "id": 129,
@@ -2852,10 +2852,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Akimi and Akemi shoot down 100+ enemies combined.",
+   "en": "Акими и Акеми: в сумме сбить 100+ врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Akimi and Akemi shoot down 100+ enemies combined."
   },
   {
    "id": 130,
@@ -2916,10 +2916,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Best Friends",
+   "en": "Дружная компания",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Best Friends"
   },
   {
    "id": 133,
@@ -2938,10 +2938,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Touya and Calvina both clear stages with each of Katia, Tenia and Melua as sub-pilot.",
+   "en": "Тоя и Кальвина должны пройти этапы с Катией, Тенией и Мелуа: каждый со всеми тремя доп. пилотами.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Touya and Calvina both clear stages with each of Katia, Tenia and Melua as sub-pilot."
   },
   {
    "id": 134,
@@ -3002,10 +3002,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Don't Fall for Me, Okay?",
+   "en": "Не влюбляйся, ладно?",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't Fall for Me, Okay?"
   },
   {
    "id": 137,
@@ -3024,10 +3024,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Haken uses Support Defense for a female main pilot.",
+   "en": "Хакен: «Прикрытие» женщины (основного пилота).",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Haken uses Support Defense for a female main pilot."
   },
   {
    "id": 138,
@@ -3088,10 +3088,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Strongest Sisters",
+   "en": "Могучие сёстры",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Strongest Sisters"
   },
   {
    "id": 141,
@@ -3110,10 +3110,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Lamia sorties in Gespenst Haken and downs an enemy.",
+   "en": "Ламия должна вылететь на Гешпенсте Хакен и сбить врага.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Lamia sorties in Gespenst Haken and downs an enemy."
   },
   {
    "id": 142,
@@ -3174,10 +3174,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "100 Kills",
+   "en": "Сбито 100",
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "100 Kills"
   },
   {
    "id": 145,
@@ -3196,10 +3196,10 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Allies shoot down 100+ enemies.",
+   "en": "Сбить в сумме 100 врагов или больше.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Allies shoot down 100+ enemies."
   },
   {
    "id": 146,

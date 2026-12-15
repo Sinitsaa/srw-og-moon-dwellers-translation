@@ -1,0 +1,29 @@
+{
+ "texture": "General2d/Dat/Window/WindowToolData/Texture/tex_01.dds",
+ "tool": "exfont_text.py",
+ "note": "Window frame sheet; only the small TWIN tag is text.",
+ "font": "bahnschrift.ttf",
+ "labels": [
+  {
+   "box": [
+    215,
+    258,
+    270,
+    272
+   ],
+   "jp": "TWIN (tag)",
+   "en": "ПАРА",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "variation": "Bold"
+  }
+ ]
+}

@@ -551,26 +551,26 @@
   {
    "id": 6,
    "pool": "B",
-   "en": "1. Turn #0 begins.",
+   "en": "1. Начало хода #0.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Turn #0 begins."
   },
   {
    "id": 7,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 8,
    "pool": "B",
-   "en": "- Defeat #2+ enemies within #1 turns.",
+   "en": "- К концу хода #1 сбить не менее #2 врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- Defeat #2+ enemies within #1 turns."
   },
   {
    "id": 9,
@@ -610,10 +610,10 @@
   {
    "id": 14,
    "pool": "B",
-   "en": "1. Turn #0 begins.",
+   "en": "1. Начало хода #0.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Turn #0 begins."
   },
   {
    "id": 15,
@@ -639,18 +639,18 @@
   {
    "id": 18,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 19,
    "pool": "B",
-   "en": "2. Calvina is shot down.",
+   "en": "2. Потеря Кальвины.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "2. Calvina is shot down."
   },
   {
    "id": 20,
@@ -725,18 +725,18 @@
   {
    "id": 30,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 31,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

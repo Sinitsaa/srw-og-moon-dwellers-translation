@@ -1027,8 +1027,7 @@
     }
    ],
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 1,
@@ -1037,7 +1036,7 @@
    "speakers": [
     240
    ],
-   "en": "Cur...sed...",
+   "en": "Про... клят...",
    "refs": [
     {
      "line": 4,
@@ -1096,7 +1095,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Cur...sed..."
   },
   {
    "id": 2,
@@ -1105,7 +1104,7 @@
    "speakers": [
     240
    ],
-   "en": "Wrong...form...",
+   "en": "Неверная... форма...",
    "refs": [
     {
      "line": 5,
@@ -1164,7 +1163,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Wrong...form..."
   },
   {
    "id": 3,
@@ -1173,7 +1172,7 @@
    "speakers": [
     240
    ],
-   "en": "Silence...",
+   "en": "Тишина...",
    "refs": [
     {
      "line": 6,
@@ -1232,7 +1231,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Silence..."
   },
   {
    "id": 4,
@@ -1241,7 +1240,7 @@
    "speakers": [
     240
    ],
-   "en": "I will...stop...it...",
+   "en": "Остано... влю...",
    "refs": [
     {
      "line": 7,
@@ -1300,7 +1299,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I will...stop...it..."
   },
   {
    "id": 5,
@@ -1309,7 +1308,7 @@
    "speakers": [
     240
    ],
-   "en": "Evolution...transcendence...",
+   "en": "Эволюция... Превосхождение...",
    "refs": [
     {
      "line": 8,
@@ -1368,7 +1367,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Evolution...transcendence..."
   },
   {
    "id": 6,
@@ -1377,7 +1376,7 @@
    "speakers": [
     22
    ],
-   "en": "This...evolution...",
+   "en": "Эта... эволюция...",
    "refs": [
     {
      "line": 11,
@@ -1436,7 +1435,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "This...evolution..."
   },
   {
    "id": 7,
@@ -1445,7 +1444,7 @@
    "speakers": [
     22
    ],
-   "en": "I can't...let it...be used...",
+   "en": "Не... позволю... использовать... себя...",
    "refs": [
     {
      "line": 12,
@@ -1504,7 +1503,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't...let it...be used..."
   },
   {
    "id": 8,
@@ -1513,7 +1512,7 @@
    "speakers": [
     22
    ],
-   "en": "A-At this rate...",
+   "en": "Е-если... так дальше...",
    "refs": [
     {
      "line": 13,
@@ -1572,7 +1571,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A-At this rate..."
   },
   {
    "id": 9,
@@ -1581,7 +1580,7 @@
    "speakers": [
     22
    ],
-   "en": "I have...to stop it...",
+   "en": "Надо... остановить...",
    "refs": [
     {
      "line": 14,
@@ -1640,7 +1639,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have...to stop it..."
   },
   {
    "id": 10,
@@ -1649,7 +1648,7 @@
    "speakers": [
     22
    ],
-   "en": "A-Arieil...",
+   "en": "А-Ариэль...",
    "refs": [
     {
      "line": 15,
@@ -1672,7 +1671,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A-Arieil..."
   },
   {
    "id": 11,
@@ -1681,7 +1680,7 @@
    "speakers": [
     22
    ],
-   "en": "Ari...eil...you...",
+   "en": "Ари... эль... ты...",
    "refs": [
     {
      "line": 16,
@@ -1704,7 +1703,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ari...eil...you..."
   },
   {
    "id": 12,
@@ -1713,7 +1712,7 @@
    "speakers": [
     22
    ],
-   "en": "M-My...will...",
+   "en": "М-моя... воля...",
    "refs": [
     {
      "line": 22,
@@ -1736,7 +1735,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "M-My...will..."
   },
   {
    "id": 13,
@@ -1745,7 +1744,7 @@
    "speakers": [
     22
    ],
-   "en": "Sto...p...",
+   "en": "Остано... вись...",
    "refs": [
     {
      "line": 23,
@@ -1768,7 +1767,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Sto...p..."
   },
   {
    "id": 14,
@@ -1777,7 +1776,7 @@
    "speakers": [
     22
    ],
-   "en": "Control...Ares...",
+   "en": "Под контроль... Ареса...",
    "refs": [
     {
      "line": 24,
@@ -1800,7 +1799,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Control...Ares..."
   },
   {
    "id": 15,
@@ -1867,8 +1866,7 @@
     }
    ],
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 16,
@@ -1877,7 +1875,7 @@
    "speakers": [
     240
    ],
-   "en": "O-Ooohaaagh...!",
+   "en": "О-о-о-а-а-а!..",
    "refs": [
     {
      "line": 28,
@@ -1900,7 +1898,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "O-Ooohaaagh...!"
   },
   {
    "id": 17,
@@ -1909,7 +1907,7 @@
    "speakers": [
     22
    ],
-   "en": "I-I can't fall... not here...!!",
+   "en": "Я-я... не могу... здесь!..",
    "refs": [
     {
      "line": 29,
@@ -1932,7 +1930,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I-I can't fall... not here...!!"
   },
   {
    "id": 18,
@@ -1999,8 +1997,7 @@
     }
    ],
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 19,
@@ -2009,7 +2006,7 @@
    "speakers": [
     240
    ],
-   "en": "The future...unseen...",
+   "en": "Будущее... Не видно...",
    "refs": [
     {
      "line": 34,
@@ -2032,7 +2029,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The future...unseen..."
   },
   {
    "id": 20,
@@ -2041,7 +2038,7 @@
    "speakers": [
     240
    ],
-   "en": "Cannot...reach...",
+   "en": "Не... достать...",
    "refs": [
     {
      "line": 35,
@@ -2064,7 +2061,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Cannot...reach..."
   },
   {
    "id": 21,
@@ -2073,7 +2070,7 @@
    "speakers": [
     240
    ],
-   "en": "This...is not...the end...",
+   "en": "Ещё... не конец...",
    "refs": [
     {
      "line": 36,
@@ -2096,7 +2093,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "This...is not...the end..."
   },
   {
    "id": 22,
@@ -2105,7 +2102,7 @@
    "speakers": [
     240
    ],
-   "en": "Creation...obstructed...",
+   "en": "Творение... Пресечь...",
    "refs": [
     {
      "line": 37,
@@ -2128,7 +2125,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Creation...obstructed..."
   },
   {
    "id": 23,
@@ -2137,7 +2134,7 @@
    "speakers": [
     22
    ],
-   "en": "I-I will...Ares...",
+   "en": "Н-непременно... Ареса...",
    "refs": [
     {
      "line": 40,
@@ -2160,7 +2157,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I-I will...Ares..."
   },
   {
    "id": 24,
@@ -2169,7 +2166,7 @@
    "speakers": [
     22
    ],
-   "en": "Ngh... So close...",
+   "en": "Гх... ещё чуть-чуть...",
    "refs": [
     {
      "line": 41,
@@ -2192,7 +2189,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh... So close..."
   },
   {
    "id": 25,
@@ -2201,7 +2198,7 @@
    "speakers": [
     22
    ],
-   "en": "I-Into...my power...",
+   "en": "М-моей... силой...",
    "refs": [
     {
      "line": 42,
@@ -2224,7 +2221,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I-Into...my power..."
   },
   {
    "id": 26,
@@ -2233,7 +2230,7 @@
    "speakers": [
     22
    ],
-   "en": "Y-Your...voice... I...",
+   "en": "Т-твой... голос... я...",
    "refs": [
     {
      "line": 43,
@@ -2256,7 +2253,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Y-Your...voice... I..."
   },
   {
    "id": 27,
@@ -2323,8 +2320,7 @@
     }
    ],
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 28,
@@ -2333,7 +2329,7 @@
    "speakers": [
     240
    ],
-   "en": "Evolution...a mistake...",
+   "en": "Эволюция... Ошибка...",
    "refs": [
     {
      "line": 48,
@@ -2356,7 +2352,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Evolution...a mistake..."
   },
   {
    "id": 29,
@@ -2365,7 +2361,7 @@
    "speakers": [
     240
    ],
-   "en": "I deny it...",
+   "en": "Не признаю...",
    "refs": [
     {
      "line": 49,
@@ -2388,7 +2384,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I deny it..."
   },
   {
    "id": 30,
@@ -2397,7 +2393,7 @@
    "speakers": [
     240
    ],
-   "en": "Cannot...be stopped...",
+   "en": "Не... остановить...",
    "refs": [
     {
      "line": 50,
@@ -2420,7 +2416,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Cannot...be stopped..."
   },
   {
    "id": 31,
@@ -2429,7 +2425,7 @@
    "speakers": [
     240
    ],
-   "en": "Resist...",
+   "en": "Сопротивляться...",
    "refs": [
     {
      "line": 51,
@@ -2452,7 +2448,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Resist..."
   },
   {
    "id": 32,
@@ -2461,7 +2457,7 @@
    "speakers": [
     22
    ],
-   "en": "Ngh, ugh...!",
+   "en": "Гх... у-у!..",
    "refs": [
     {
      "line": 54,
@@ -2484,7 +2480,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh, ugh...!"
   },
   {
    "id": 33,
@@ -2493,7 +2489,7 @@
    "speakers": [
     22
    ],
-   "en": "Ugh, nngh...!",
+   "en": "Ух... гх!..",
    "refs": [
     {
      "line": 55,
@@ -2516,7 +2512,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ugh, nngh...!"
   },
   {
    "id": 34,
@@ -2525,7 +2521,7 @@
    "speakers": [
     22
    ],
-   "en": "I-I'll...take it...back...!",
+   "en": "В-верну... себе!..",
    "refs": [
     {
      "line": 56,
@@ -2548,7 +2544,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I-I'll...take it...back...!"
   },
   {
    "id": 35,
@@ -2557,7 +2553,7 @@
    "speakers": [
     22
    ],
-   "en": "A-Arieil... This power...",
+   "en": "А-Ариэль... эта сила...",
    "refs": [
     {
      "line": 57,
@@ -2580,7 +2576,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A-Arieil... This power..."
   },
   {
    "id": 36,
@@ -2647,8 +2643,7 @@
     }
    ],
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 37,
@@ -2657,7 +2652,7 @@
    "speakers": [
     240
    ],
-   "en": "Disturbing...space...",
+   "en": "Вселенная... Внести разлад...",
    "refs": [
     {
      "line": 62,
@@ -2680,7 +2675,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Disturbing...space..."
   },
   {
    "id": 38,
@@ -2689,7 +2684,7 @@
    "speakers": [
     240
    ],
-   "en": "Ancient...thing...",
+   "en": "Древнее... существо...",
    "refs": [
     {
      "line": 63,
@@ -2712,7 +2707,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ancient...thing..."
   },
   {
    "id": 39,
@@ -2721,7 +2716,7 @@
    "speakers": [
     240
    ],
-   "en": "It...touched...",
+   "en": "Кос... нулось...",
    "refs": [
     {
      "line": 64,
@@ -2744,7 +2739,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It...touched..."
   },
   {
    "id": 40,
@@ -2753,7 +2748,7 @@
    "speakers": [
     240
    ],
-   "en": "Shallow...",
+   "en": "Неглубоко...",
    "refs": [
     {
      "line": 65,
@@ -2776,7 +2771,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Shallow..."
   },
   {
    "id": 41,
@@ -2785,7 +2780,7 @@
    "speakers": [
     22
    ],
-   "en": "I-I... I want to live...",
+   "en": "Я-я... чтобы жить...",
    "refs": [
     {
      "line": 68,
@@ -2808,7 +2803,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I-I... I want to live..."
   },
   {
    "id": 42,
@@ -2817,7 +2812,7 @@
    "speakers": [
     22
    ],
-   "en": "C-Control...",
+   "en": "К-контроль...",
    "refs": [
     {
      "line": 69,
@@ -2840,7 +2835,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "C-Control..."
   },
   {
    "id": 43,
@@ -2849,7 +2844,7 @@
    "speakers": [
     22
    ],
-   "en": "I-If I stay here...",
+   "en": "Е-если... остаться здесь...",
    "refs": [
     {
      "line": 70,
@@ -2872,7 +2867,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I-If I stay here..."
   },
   {
    "id": 44,
@@ -2881,7 +2876,7 @@
    "speakers": [
     22
    ],
-   "en": "You...are...",
+   "en": "Ты... меня...",
    "refs": [
     {
      "line": 71,
@@ -2904,7 +2899,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You...are..."
   },
   {
    "id": 45,
@@ -2913,7 +2908,7 @@
    "speakers": [
     240
    ],
-   "en": "Futile...",
+   "en": "Бесполезно...",
    "refs": [
     {
      "line": 76,
@@ -2954,7 +2949,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Futile..."
   },
   {
    "id": 46,
@@ -2963,7 +2958,7 @@
    "speakers": [
     240
    ],
-   "en": "Shatter...!",
+   "en": "Раздроблю!..",
    "refs": [
     {
      "line": 127,
@@ -3004,7 +2999,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Shatter...!"
   },
   {
    "id": 47,
@@ -3013,7 +3008,7 @@
    "speakers": [
     240
    ],
-   "en": "Scatter...!",
+   "en": "Разлетись!..",
    "refs": [
     {
      "line": 130,
@@ -3054,7 +3049,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Scatter...!"
   },
   {
    "id": 48,
@@ -3063,7 +3058,7 @@
    "speakers": [
     240
    ],
-   "en": "Pierce...thy life...!",
+   "en": "Пронзить... жизнь!..",
    "refs": [
     {
      "line": 132,
@@ -3104,7 +3099,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Pierce...thy life...!"
   },
   {
    "id": 49,
@@ -3113,7 +3108,7 @@
    "speakers": [
     240
    ],
-   "en": "Stab...pierce...!",
+   "en": "Про... нзить!..",
    "refs": [
     {
      "line": 134,
@@ -3154,7 +3149,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Stab...pierce...!"
   },
   {
    "id": 50,
@@ -3163,7 +3158,7 @@
    "speakers": [
     240
    ],
-   "en": "Erase...!",
+   "en": "Стереть!..",
    "refs": [
     {
      "line": 137,
@@ -3204,7 +3199,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Erase...!"
   },
   {
    "id": 51,
@@ -3213,7 +3208,7 @@
    "speakers": [
     240
    ],
-   "en": "Burn...to ashes...!",
+   "en": "Выжечь... дотла!..",
    "refs": [
     {
      "line": 140,
@@ -3254,7 +3249,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Burn...to ashes...!"
   },
   {
    "id": 52,
@@ -3263,7 +3258,7 @@
    "speakers": [
     240
    ],
-   "en": "Dominate...!",
+   "en": "Власть!..",
    "refs": [
     {
      "line": 142,
@@ -3358,7 +3353,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Dominate...!"
   },
   {
    "id": 53,
@@ -3367,7 +3362,7 @@
    "speakers": [
     240
    ],
-   "en": "I see...",
+   "en": "Вижу...",
    "refs": [
     {
      "line": 147,
@@ -3408,7 +3403,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I see..."
   },
   {
    "id": 54,
@@ -3417,7 +3412,7 @@
    "speakers": [
     240
    ],
-   "en": "Thy life...",
+   "en": "Эта жизнь...",
    "refs": [
     {
      "line": 149,
@@ -3440,7 +3435,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Thy life..."
   },
   {
    "id": 55,
@@ -3449,7 +3444,7 @@
    "speakers": [
     240
    ],
-   "en": "I shall dominate...!!",
+   "en": "Подчиню!..",
    "refs": [
     {
      "line": 150,
@@ -3472,7 +3467,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I shall dominate...!!"
   }
  ]
 }

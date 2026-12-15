@@ -96,10 +96,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Prologue",
+   "en": "Пролог",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 1,
@@ -118,10 +117,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Sentinel Commander E-Selda flees with the Throne Unit Granteed to Ashurey Kreuzer on the Moon, but finds it already ravaged by mobile weapons.",
+   "en": "Глава Священной стражи Э-Сельда бежит на Тронной машине Грантид в «Ашури Кройцер» на Луне, но там всё уже разорено боевыми машинами.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 2,
@@ -142,8 +140,7 @@
    },
    "en": "Prologue OGMI",
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 3,
@@ -200,10 +197,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Common",
+   "en": "Общий",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 4,
@@ -283,10 +279,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Branch Scenario 1",
+   "en": "Сценарий ветвления 1",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 6,
@@ -305,10 +300,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ashurey Kreuzer on the Moon has been attacked. Returning there, Calvina, test pilot of the prototype Bellzelute, runs into an unknown unit.",
+   "en": "«Ашури Кройцер» на Луне подвергся нападению. Вернувшись туда, Кальвина, пилот-испытатель Бельзелюта, встречает неизвестную машину.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 7,
@@ -328,10 +322,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Soul Saber vs. Compati Kaiser",
+   "en": "Соул Сейбер vs Компати Кайзер",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 8,
@@ -350,10 +343,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Akimi and Akemi, siblings who test the Mighty Walker Soul Saber built by Mogami Heavy Industries, spar with the Compatible Kaiser.",
+   "en": "Акими и Акеми, испытатели Майти Уокера Соул Сейбер от Могами Хэви Индастриз, проводят учебный бой с Компатибл Кайзером.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 9,
@@ -381,10 +373,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Surface",
+   "en": "Земля",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 10,
@@ -443,10 +434,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Father, Son and Fate",
+   "en": "Отец, сын и судьба",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 12,
@@ -466,10 +456,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Touya boards Granteed with his visiting father Seldoa. With Kota's group they drive off the enemy, but his father soon passes away.",
+   "en": "Тоя садится в Грантид вместе с отцом Сельдоа. С отрядом Коты они отбивают врага, но вскоре отец умирает.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 13,
@@ -489,10 +478,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Puppet Trap",
+   "en": "Ловушка марионеток",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 14,
@@ -511,10 +499,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Federation troops sent to help attack Kota's group. Their controller is after the Compatible Kaiser.",
+   "en": "Посланные на помощь войска Федерации атакуют отряд Коты. Их хозяин охотится за Компатибл Кайзером.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 15,
@@ -534,10 +521,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Each Their Own Reasons",
+   "en": "У каждого свои причины",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 16,
@@ -556,10 +542,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Zovorg mobile weapons attack Mogami's offshore plant. To save their father Zuiun, Akimi and Akemi rush there with Kota's group.",
+   "en": "Машины Зоворга атакуют морской завод Могами. Чтобы спасти отца, Зуйуна, Акими и Акеми с отрядом Коты спешат туда.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 17,
@@ -579,10 +564,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Crystal Dragon",
+   "en": "Дракон-кристалл",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 18,
@@ -601,10 +585,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Crystal Dragoon, a Dark Brain remnant, raids Yakumo Base for the G-Compatible Kaiser. To escape the crisis, Touya boards Granteed.",
+   "en": "Кристальный Драгун из остатков Дарк Брейна налетает на базу Якумо ради G-Компатибл Кайзера. Чтобы выбраться, Тоя садится в Грантид.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 19,
@@ -624,10 +607,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gunner Guard",
+   "en": "Охрана ганнера",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 20,
@@ -646,10 +628,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "As Zovorg mobile weapons attack Izu Base, Akemi intercepts them in the Soul Saber GG.",
+   "en": "Машины Зоворга атакуют базу Изу, и Акеми перехватывает их на Соул Сейбере GG.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 21,
@@ -669,10 +650,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "White Lynx",
+   "en": "Белая Рысь",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 22,
@@ -691,10 +671,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At the ruins of Ashurey Kreuzer on the Moon, the Bellzelute fights troops posing as the Federation. The new PTX Team arrives to help.",
+   "en": "На руинах «Ашури Кройцер» Бельзелют бьётся с войсками под видом Федерации. На помощь приходит новая команда PTX.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 23,
@@ -721,10 +700,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Space",
+   "en": "Космос",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 24,
@@ -788,10 +766,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Unwelcome Return",
+   "en": "Снова незваные",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 26,
@@ -810,10 +787,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Zovorg mobile weapons attack the Steel Dragons on a shakedown cruise after reorganizing. The SRX and PTX Teams intercept.",
+   "en": "Машины Зоворга атакуют Стальных Драконов в обкаточном походе. Команды SRX и PTX идут на перехват.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 27,
@@ -833,10 +809,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Calamity from That Land",
+   "en": "Беда из той земли",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 28,
@@ -855,10 +830,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Among the foes attacking the Steel Dragons en route to the Cross Gate is a unit like one seen at Ashurey Kreuzer, and Calvina sorties. Suddenly, a shower of light pours from the Cross Gate onto Earth.",
+   "en": "Среди врагов, атакующих Стальных Драконов по пути к Крестовым Вратам, есть машина вроде той, что была у «Ашури Кройцер». Кальвина вылетает. Вдруг из Врат на Землю льётся поток света.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 29,
@@ -878,10 +852,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ghosts Revived",
+   "en": "Призраки восстали",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 30,
@@ -900,10 +873,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "A grotesque foe emerges from the Cross Gate: Ares Geist, thought lost inside the Adamatron.",
+   "en": "Из Крестовых Врат выходит уродливый враг — Арес Гайст, считавшийся поглощённым Адаматроном.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 31,
@@ -923,10 +895,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Sleeping Enemies",
+   "en": "Спящие враги",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 32,
@@ -945,10 +916,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Cross Gate Watch Fleet's AMs suddenly attack the Steel Dragons. Someone is controlling them.",
+   "en": "AM флота наблюдения за Вратами внезапно атакуют Стальных Драконов. Ими кто-то управляет.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 33,
@@ -968,10 +938,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ginto's Calculation",
+   "en": "Расчёт Гинто",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 34,
@@ -990,10 +959,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ordered back to Izu Base, the Steel Dragons descend to Earth, where enemies lie in wait, just as Ginto predicted.",
+   "en": "Отозванные на базу Изу Стальные Драконы спускаются на Землю, где их ждёт враг, как и предсказал Гинто.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 35,
@@ -1013,10 +981,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Common Scenario",
+   "en": "Общий сценарий",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 36,
@@ -1035,10 +1002,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Hiryu Custom is sent to survey an asteroid nearing Earth; the Hagane, to fight enemies in Japan.",
+   "en": "Хирю Кай летит изучать астероид у Земли, Хагане — сражаться с врагом в Японии.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 37,
@@ -1058,10 +1024,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Finest Prey",
+   "en": "Лучшая добыча",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 38,
@@ -1080,10 +1045,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Hagane rushes to Tokyo to fight enemies raiding the city. It drives them off, but with it away, someone appears at Izu Base.",
+   "en": "Хагане спешит в Токио отбить налёт на город. Враг отступает, но, пока корабля нет, на базе Изу кто-то появляется.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 39,
@@ -1103,10 +1067,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Shining Granteed",
+   "en": "Сияющий Грантид",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 40,
@@ -1125,10 +1088,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The sudden appearance of an unknown enemy, the Thorn, leaves Izu Base in peril. To save his friends, Touya boards Granteed once again.",
+   "en": "Внезапный враг, Торн, ставит базу Изу под угрозу. Чтобы спасти друзей, Тоя снова садится в Грантид.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 41,
@@ -1148,10 +1110,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Resonance",
+   "en": "Резонанс",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 42,
@@ -1170,10 +1131,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "As Zovorg mobile weapons appear at Izu Base right after, Josh sorties in the Geant Chevalier.",
+   "en": "Сразу после этого у базы Изу появляются машины Зоворга, и Джош вылетает на Жеан Шевалье.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 43,
@@ -1193,10 +1153,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Guardian Sword Shards",
+   "en": "Осколки меча-стража",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 44,
@@ -1215,10 +1174,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Attacking the Hiryu Custom during a long-range warp test is the Canis, a unit once used by the Gaia Savers.",
+   "en": "Хирю Кай на испытании дальнего варпа атакует Канис — машина, которой когда-то пользовались Гайя Сейверс.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 45,
@@ -1238,10 +1196,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Transition Route",
+   "en": "Маршрут перехода",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 46,
@@ -1260,10 +1217,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Warped to the 2nd relay point, the Hiryu Custom meets a likely Golaikunru ship and chases the fleeing foe.",
+   "en": "Перенесясь ко 2-й точке, Хирю Кай встречает корабль, похоже, Голайкунру, и гонится за ним.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 47,
@@ -1283,10 +1239,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gadisword",
+   "en": "Гадисорд",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 48,
@@ -1305,10 +1260,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Hiryu Custom is headed for Rabulpaila, an artificial body warped into the solar system. During peace talks with the alien Gadisword, Golaikunru forces suddenly attack.",
+   "en": "Хирю Кай летит к Рабулпайле — искусственному телу, перенесённому в Солнечную систему. На переговорах с инопланетным Гадисордом внезапно нападают силы Голайкунру.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 49,
@@ -1328,10 +1282,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Larseilam",
+   "en": "Ларсейлам",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 50,
@@ -1350,10 +1303,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Granteed vanishes in light emitted by the Thorn. The Kurogane's crew saves Touya and the others from being taken away.",
+   "en": "Грантид исчезает в свете Торна. Экипаж Курогане не даёт увезти Тою и остальных.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 51,
@@ -1373,10 +1325,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Night of Tragedy (Part 1)",
+   "en": "Ночь трагедии (часть 1)",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 52,
@@ -1395,10 +1346,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Axel and Alchemie visit Tokyo to study what the Cross Gate Burst rained onto Earth, and meet endlessly appearing Unknowns.",
+   "en": "Аксель и Альфими прибывают в Токио изучить последствия Прорыва Врат и встречают бесконечных Неизвестных.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 53,
@@ -1418,10 +1368,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Night of Tragedy (Part 2)",
+   "en": "Ночь трагедии (часть 2)",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 54,
@@ -1440,10 +1389,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Endless Unknowns combine and corner the Steel Dragons, but Captain Ginto's plan lets them wipe out the Unknowns.",
+   "en": "Бесконечные Неизвестные сливаются и загоняют Стальных Драконов в угол, но план капитана Гинто позволяет их уничтожить.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 55,
@@ -1463,10 +1411,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Steel Dragons Head West",
+   "en": "Стальные Драконы идут на запад",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 56,
@@ -1485,10 +1432,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Steel Dragons head to Osaka to hunt Lamaris, but Zovorg mobile weapons under someone's control block the way.",
+   "en": "Стальные Драконы идут в Осаку охотиться на Ламарис, но путь преграждают управляемые кем-то машины Зоворга.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 57,
@@ -1508,10 +1454,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Wicked Clown",
+   "en": "Коварный шут",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 58,
@@ -1530,10 +1475,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Michiru Hanaten faces the Lamaris in Osaka with the Steel Dragons. Then Debudedabide, a Dark Brain Army remnant, appears.",
+   "en": "Мичиру Ханатен с Драконами бьётся с Ламарис в Осаке. Тут появляется Дебудедабиде из остатков армии Дарк Брейна.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 59,
@@ -1553,10 +1497,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Taipei Rush",
+   "en": "Прорыв в Тайбэй",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 60,
@@ -1575,10 +1518,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Enemy forces await the Steel Dragons in Taipei on their Lamaris hunt. Calvina is shocked to see among them one who should have died at Ashurey on the Moon.",
+   "en": "В Тайбэе Драконов ждут враги. Кальвина потрясена: среди них тот, кто должен был погибнуть в «Ашури» на Луне.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 61,
@@ -1598,10 +1540,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "A Name Thought Forgotten",
+   "en": "Забытое прозвище",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 62,
@@ -1620,10 +1561,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "In Taipei, the Steel Dragons meet enemies led by a gray Thorn. Calvina learns its pilot is Al-Van, her lover Ally, thought dead.",
+   "en": "В Тайбэе Драконов встречают враги во главе с серым Торном. Кальвина узнаёт, что пилот — Ал-Ван, её возлюбленный Элли, считавшийся мёртвым.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 63,
@@ -1643,10 +1583,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Hook & Blade",
+   "en": "Крюк и клинок",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 64,
@@ -1665,10 +1604,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Rätsel and Rishu join. Sänger returns. Haken joins.",
+   "en": "К отряду: Рэтцель, Ришу, Зенгер, Хакен.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 65,
@@ -1688,10 +1626,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Skull Knight",
+   "en": "Рыцарь-череп",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 66,
@@ -1710,10 +1647,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Steel Dragons fight the returning Crystal Dragoon, and Skull Knight of the Dark Brain Army seizes the chance to attack the Hiryu Custom. To the rescue comes the Hagane, now fitted with a space warp device.",
+   "en": "Драконы бьются с Кристальным Драгуном, а Рыцарь-череп атакует Хирю Кай. На помощь приходит Хагане с варп-установкой.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 67,
@@ -1733,10 +1669,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Runaway Ghost",
+   "en": "Беглый призрак",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 68,
@@ -1755,10 +1690,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dr. Kenzou Kobayashi theorizes that willpower can wipe out the Lamaris. His operation proves him right, but then Ares Geist appears again.",
+   "en": "Доктор Кензо Кобаяши считает, что волей можно уничтожить Ламарис. Операция это подтверждает, но снова появляется Арес Гайст.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 69,
@@ -1778,10 +1712,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Serendipity",
+   "en": "Счастливая случайность",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 70,
@@ -1800,10 +1733,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Golaikunru targets the Steel Dragons. The crew suspects it's after the Drift Wing aboard the Hagane.",
+   "en": "Голайкунру охотится на Стальных Драконов. Экипаж подозревает, что цель — Дрифт Винг на борту Хагане.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 71,
@@ -1823,10 +1755,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gilliam's Gambit",
+   "en": "Ход Гиллиама",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 72,
@@ -1845,10 +1776,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Steel Dragons hunt Lamaris in India. The Fury appear to retake Granteed, but fail thanks to Gilliam's quick wits.",
+   "en": "Драконы охотятся на Ламарис в Индии. Фьюри пытаются вернуть Грантид, но смекалка Гиллиама их останавливает.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 73,
@@ -1868,10 +1798,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Performers",
+   "en": "Артисты",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 74,
@@ -1890,10 +1819,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Two Gadisword units seek contact with the Steel Dragons. Golaikunru forces chase them to the Hiryu Custom.",
+   "en": "Две машины Гадисорда ищут связи с Драконами. Силы Голайкунру гонятся за ними до Хирю Кай.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 75,
@@ -1913,10 +1841,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Branch Scenario 2",
+   "en": "Сценарий ветвления 2",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 76,
@@ -1935,10 +1862,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "With signs that Gadisword and Golaikunru are in league, the Hagane joins Operation Triumph to free Paris, and the Hiryu Custom heads for Karachi, where Lamaris gather.",
+   "en": "Похоже, Гадисорд и Голайкунру заодно. Хагане участвует в операции «Триумф» по освобождению Парижа, а Хирю Кай летит в Карачи, где собираются Ламарис.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 77,
@@ -1958,10 +1884,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Masked Infiltrator",
+   "en": "Скрытый в маске",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 78,
@@ -1980,10 +1905,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "A survey team at an object that fell in Southern Europe Army territory goes missing; the Hagane warps in. Ing senses unknown forces lurking.",
+   "en": "Исследователи упавшего на юге Европы объекта пропадают. Хагане прибывает варпом. Инг чувствует затаившиеся силы.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 79,
@@ -2004,10 +1928,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "To Paris",
+   "en": "В Париж",
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 80,
@@ -2027,10 +1950,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "United Front",
+   "en": "Единый фронт",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 81,
@@ -2049,10 +1971,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Crystal Dragoon and Lamaris appear at Aviano Base. Sieg and Sally board the Leonysis to survive and repel them with the arriving Hagane.",
+   "en": "На базе Авиано появляются Кристальный Драгун и Ламарис. Зиг и Салли садятся в Леонисис и с подоспевшим Хагане отбиваются.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 82,
@@ -2072,10 +1993,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Operation Triumph",
+   "en": "Операция «Триумф»",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 83,
@@ -2094,10 +2014,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Hagane joins Operation Triumph to free Paris, but Debudedabide appears and tries to carry off a Lamaris Kaana.",
+   "en": "Хагане участвует в операции «Триумф», но Дебудедабиде пытается унести Ламарис Каану.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 84,
@@ -2117,10 +2036,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Two Decoys",
+   "en": "Две приманки",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 85,
@@ -2139,10 +2057,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Skull Knight and Lamaris appear at Hindan Base in India. When the crew wonders why no Lamaris Kaana form, Alchemie says malice isn't stagnant here.",
+   "en": "На базе Хиндан в Индии появляются Рыцарь-череп и Ламарис. Почему нет Ламарис Каана? Альфими говорит, что злоба здесь не застаивается.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 86,
@@ -2163,10 +2080,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "To Karachi",
+   "en": "В Карачи",
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 87,
@@ -2186,10 +2102,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Liberation of Karachi",
+   "en": "Освобождение Карачи",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 88,
@@ -2208,10 +2123,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Hiryu Custom rushes to Karachi, Pakistan, to face Debudedabide and the Lamaris. Debudedabide tries to carry off a Lamaris Kaana.",
+   "en": "Хирю Кай спешит в Карачи против Дебудедабиде и Ламарис. Дебудедабиде пытается унести Ламарис Каану.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 89,
@@ -2231,10 +2145,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Soul of Al-Van",
+   "en": "Истинные намерения Ал-Вана",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 90,
@@ -2253,10 +2166,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Al-Van's Fury unit confronts the Hiryu Custom to retake Granteed. He tells Calvina he had no part in the Ashurey attack, but...",
+   "en": "Ал-Ван на машине фьюри хочет вернуть Грантид. Он говорит Кальвине, что непричастен к нападению на «Ашури», но...",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 91,
@@ -2276,10 +2188,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Jua-Mu's Charge",
+   "en": "Натиск Джуа-Му",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 92,
@@ -2298,10 +2209,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Fairy unit appear before the Steel Dragons hunting Lamaris in Berlin. Cornered by Calvina, Jua-Mu unleashes the Raftclans' power and wrecks the Bellzelute.",
+   "en": "Отряд Фейри встречает Драконов в Берлине. Загнанный Кальвиной, Джуа-Му раскрывает силу Рафтклэнса и разбивает Бельзелют.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 93,
@@ -2321,10 +2231,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Bait The Trap",
+   "en": "Наживка для ловушки",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 94,
@@ -2343,10 +2252,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Steel Dragons fight Debudedabide and his Lamaris. To shield the Drift Wing from Gadisword forces exploiting the chaos, the Hagane withdraws, but...",
+   "en": "Драконы бьются с Дебудедабиде и Ламарис. Чтобы уберечь Дрифт Винг от Гадисорда, Хагане отступает, но...",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 95,
@@ -2366,10 +2274,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Soul of the Sword, Transcendent",
+   "en": "Душа меча, превзошедший",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 96,
@@ -2388,10 +2295,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gadisword forces raid the withdrawn Hagane. Saving it from certain doom is the Super Soul Saber, powered up with the Saber Booster.",
+   "en": "Гадисорд нападает на отступивший Хагане. От гибели его спасает Супер Соул Сейбер, усиленный Сейбер-бустером.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 97,
@@ -2411,10 +2317,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Where Hope Lies",
+   "en": "Где живёт надежда",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 98,
@@ -2433,10 +2338,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Debudedabide appears in Shinjuku and the Steel Dragons rush there, but two Raftclans show up and take Granteed. Calvina gives chase in the upgraded, evolved Bellzelute Brigandi, but beating So-Des costs her the trail.",
+   "en": "В Шинджуку появляется Дебудедабиде, но два Рафтклэнса уводят Грантид. Кальвина гонится за ними на Бельзелюте Бриганди, но, победив Со-Деса, теряет след.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 99,
@@ -2456,10 +2360,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Branch Scenario 3",
+   "en": "Сценарий ветвления 3",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 100,
@@ -2478,10 +2381,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Steel Dragons to the Garden of Baral; Kurogane team to the Moon.",
+   "en": "Стальные Драконы — к Саду Барала, Курогане — на Луну.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 101,
@@ -2501,10 +2403,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Barrier of Sand",
+   "en": "Барьер на песке",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 102,
@@ -2523,10 +2424,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "At the Garden of Baral ruins, the Steel Dragons are blocked by Yokijin under Madnet's control. The Hagane tries to break the ruins' barrier with the Tronium Buster Cannon.",
+   "en": "У руин Сада Барала путь преграждают Ёкиджины Мэднета. Хагане пытается пробить барьер трониевой бастер-пушкой.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 103,
@@ -2548,10 +2448,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "To Garden of Baral",
+   "en": "К Саду Барала",
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 104,
@@ -2571,10 +2470,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Monument of Malice (Part 1)",
+   "en": "Монумент злобы (часть 1)",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 105,
@@ -2593,10 +2491,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The barrier at the Garden of Baral ruins falls, revealing a pyramid. The Steel Dragons defeat Debudedabide and try to enter it.",
+   "en": "Барьер руин Сада Барала падает, открывая пирамиду. Драконы побеждают Дебудедабиде и пытаются войти.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 106,
@@ -2616,10 +2513,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Monument of Malice (Part 2)",
+   "en": "Монумент злобы (часть 2)",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 107,
@@ -2638,10 +2534,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Inside the pyramid, the Hiryu Custom finds a device holding a Lamaris Kaana. A giant Lamaris emerges from it, only to be carried off by Crystal Dragoon and Skull Knight.",
+   "en": "В пирамиде Хирю Кай находит устройство с Ламарис Кааной. Из него выходит гигантская Ламарис, но её уносят Кристальный Драгун и Рыцарь-череп.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 108,
@@ -2661,10 +2556,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Burning Grass",
+   "en": "Горящая трава",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 109,
@@ -2683,10 +2577,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Serena and Albada of Team Jelba, the 5th Special Ops PT Unit, meet an unknown enemy where a mystery object fell. Albada dies so Serena can escape, and Serena is badly hurt.",
+   "en": "Серена и Альбада из команды Джельба встречают неизвестного врага на месте падения объекта. Альбада гибнет, спасая Серену, она тяжело ранена.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 110,
@@ -2706,10 +2599,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Ruler of Space",
+   "en": "Повелитель пространства",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 111,
@@ -2728,10 +2620,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Jua-Mu attacks the Kurogane team with Larseilam, freezing units in the stasis field. Two Excellence Gunstrikers with Time Flow Engines come to their comrades' rescue.",
+   "en": "Джуа-Му атакует Курогане Ларсейламом, замораживая машины. На помощь приходят два Экселланс Ганстрайкера с двигателями времени.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 112,
@@ -2753,10 +2644,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "To the Moon",
+   "en": "На Луну",
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 113,
@@ -2776,10 +2666,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Vort and Fairy",
+   "en": "Ворт и Фейри",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 114,
@@ -2798,10 +2687,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Vort's unit nears the Kurogane on its way to the Moon. Seeing the Gyanonia Ogre's true power, Akimi and Akemi feel their unit lacks power.",
+   "en": "Отряд Ворта приближается к Курогане на пути к Луне. Увидев силу Гьянонии Огр, Акими и Акеми понимают, что их машине её не хватает.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 115,
@@ -2821,10 +2709,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Imperial Blade",
+   "en": "Клинок императоров",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 116,
@@ -2843,10 +2730,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Granteed suddenly activates and appears before Touya with Shana-Mia. Fu-Ruu invokes Larseilam to capture it, but Granteed transforms into the Granteed Dracodeus.",
+   "en": "Грантид внезапно оживает и появляется перед Тоей с Шаной-Миа. Фу-Ру применяет Ларсейлам, но Грантид становится Грантидом Дракодеусом.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 117,
@@ -2866,10 +2752,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Confuse the Enemy",
+   "en": "Сбить врага с толку",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 118,
@@ -2888,10 +2773,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Kurogane team detects a gravity quake: Golaikunru forces heading for a colony in the L4 area.",
+   "en": "Курогане засекает гравитационный толчок: силы Голайкунру идут к колонии в районе L4.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 119,
@@ -2911,10 +2795,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Hollow Soul",
+   "en": "Пустая душа",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 120,
@@ -2933,10 +2816,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Endlich Geist appears before the Steel Dragons. Arieil moves in to save Duban. It seems to respond to her, but only for a moment before Skull Knight suddenly appears and carries Endlich Geist off.",
+   "en": "Перед Драконами появляется Эндлих Гайст. Ариэль пытается спасти Дубана, и машина будто откликается, но Рыцарь-череп уносит её.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 121,
@@ -2956,10 +2838,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Shana-Mia's Words",
+   "en": "Слова Шаны-Мии",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 122,
@@ -2978,10 +2859,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Shana-Mia resolves to confront Gu-Landon to restore peace. Meanwhile, Fury forces attack the Hagane to take Shana-Mia back.",
+   "en": "Шана-Миа решает встретиться с Гу-Ландоном ради мира. Тем временем фьюри атакуют Хагане, чтобы вернуть её.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 123,
@@ -3000,10 +2880,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "People Drawn Together",
+   "en": "Притягивающие друг друга",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 124,
@@ -3022,10 +2901,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "A mystery unit tries to capture Ing, who sortied on sensing the enemy. Viletta suspects it was from the Ze Balmary Empire.",
+   "en": "Неизвестная машина пытается схватить Инга, почуявшего врага. Виллетта подозревает Империю Зе Балмари.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 125,
@@ -3046,8 +2924,7 @@
    },
    "en": "Golar Golem",
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 126,
@@ -3067,10 +2944,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Return from Silent Death",
+   "en": "Возвращение из тихой смерти",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 127,
@@ -3089,10 +2965,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Steel Dragons face Golaikunru forces after the Cross Gate. Its energy surges, and out come Masaki and company, who should be in La Gias.",
+   "en": "Драконы бьются с Голайкунру за Крестовыми Вратами. Врата вспыхивают, и из них выходят Масаки и другие, которые должны быть в Ла Гиасе.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 128,
@@ -3145,10 +3020,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dummy",
+   "en": "Пусто",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 129,
@@ -3168,10 +3042,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "7 Minutes to Evacuation",
+   "en": "7 минут на отступление",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 130,
@@ -3190,10 +3063,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Rabulpaila warps right above the Cross Gate and deploys forces to seize the area. To save the imperiled Steel Dragons, Captain Ginto orders a retreat without permission.",
+   "en": "Рабулпайла переносится прямо к Крестовым Вратам. Чтобы спасти Драконов, капитан Гинто самовольно приказывает отступить.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 131,
@@ -3212,10 +3084,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Offered Vessel of Malice",
+   "en": "Принесённый в жертву сосуд злобы",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 132,
@@ -3234,10 +3105,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Crystal Dragoon nears the Steel Dragons and summons Lamaris. The revived Debudedabide vanishes with the fused Lamaris Kaana.",
+   "en": "Кристальный Драгун призывает Ламарис. Воскресший Дебудедабиде исчезает со слитой Ламарис Кааной.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 133,
@@ -3259,8 +3129,7 @@
    },
    "en": "DB Three Generals Battle (Temp)",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 134,
@@ -3279,10 +3148,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Hagane on the Brink",
+   "en": "Хагане на грани",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 135,
@@ -3301,10 +3169,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "The Super Soul Saber, powered up by the Siebe Drive, drives off Vort as he tries to stop the Steel Dragons, but Herluga orders the huge Zemon Mortar fired at the Hagane.",
+   "en": "Супер Соул Сейбер с двигателем Зибе отгоняет Ворта, но Херлуга приказывает выстрелить по Хагане огромной Земон-мортирой.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 136,
@@ -3325,8 +3192,7 @@
    },
    "en": "Rabulpaila Battle 1 (Temp)",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 137,
@@ -3346,10 +3212,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Whirlwind of Blood",
+   "en": "Кровавый вихрь",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 138,
@@ -3368,10 +3233,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dodging the Zemon Mortar by warping, the Hagane nears Rabulpaila. Once the Steel Dragons beat the escorts, Herluga appears in her own Arounzer \"Floraga\".",
+   "en": "Уйдя варпом от Земон-мортиры, Хагане подходит к Рабулпайле. Когда эскорт разбит, Херлуга выходит на своём Араунзере «Флорага».",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 139,
@@ -3390,10 +3254,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gatekeeper of White Light",
+   "en": "Страж ворот белого света",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 140,
@@ -3412,10 +3275,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "After a fierce battle, Arounzer \"Floraga\" falls to the Steel Dragons and Rabulpaila agrees to disarm. But the Fury mothership Gaw-La Furia warps in and fires its huge bow Orgone Cannon at Rabulpaila.",
+   "en": "«Флорага» повержена, Рабулпайла соглашается разоружиться. Но корабль фьюри Гау-Ра Фурия выходит из варпа и бьёт по Рабулпайле носовой оргонной пушкой.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 141,
@@ -3436,8 +3298,7 @@
    },
    "en": "Floraga Showdown (Temp)",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 142,
@@ -3456,10 +3317,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "When Swords Cross",
+   "en": "Когда скрещиваются мечи",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 143,
@@ -3478,10 +3338,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Gu-Landon raises Gaw-La Furia from the Moon to retake Shana-Mia and the Granteed Dracodeus, the \"keys\" to controlling the Cross Gate. After defeating Fu-Ruu, the Hagane tries to storm Gaw-La Furia.",
+   "en": "Гу-Ландон поднимает Гау-Ра Фурию с Луны, чтобы вернуть Шану-Миа и Грантид Дракодеус — «ключи» к Крестовым Вратам. Победив Фу-Ру, Хагане идёт на штурм.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 144,
@@ -3502,8 +3361,7 @@
    },
    "en": "Gaw-La Furia Battle 1 (Temp)",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 145,
@@ -3522,10 +3380,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Coldhearted World (Part 1)",
+   "en": "Холодный мир (часть 1)",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 146,
@@ -3544,10 +3401,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Jua-Mu awaits the Steel Dragons inside Gaw-La Furia. Al-Van appears and chooses to fight alongside Calvina.",
+   "en": "Внутри Гау-Ра Фурии Драконов ждёт Джуа-Му. Появляется Ал-Ван и встаёт на сторону Кальвины.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 147,
@@ -3568,8 +3424,7 @@
    },
    "en": "Gaw-La Furia Battle 2 (Temp)",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 148,
@@ -3588,10 +3443,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Coldhearted World (Part 2)",
+   "en": "Холодный мир (часть 2)",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 149,
@@ -3610,10 +3464,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Reaching the heart of Gaw-La Furia, the Steel Dragons fight a fierce battle against Gu-Landon's Emperor Unit Zee-Gadin. He was the one who broke Fabula Foresse's seal and let Ruina in.",
+   "en": "В сердце Гау-Ра Фурии Драконы бьются с Гу-Ландоном на императорской машине Зи-Гадин. Это он сломал печать Фабулы Форессе и впустил Руину.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 150,
@@ -3634,8 +3487,7 @@
    },
    "en": "Zee-Gadin Battle (Temp)",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 151,
@@ -3654,10 +3506,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Demon Castle Appears",
+   "en": "Замок демонов",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 152,
@@ -3676,10 +3527,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Dark Brain's Three Generals' huge battleship appears in Cross Gate Space. Defeating Crystal Dragoon, who tries to stall them, the Steel Dragons chase Skull Knight's group to the Gate.",
+   "en": "Огромный линкор трёх генералов Дарк Брейна выходит у Крестовых Врат. Победив Кристального Драгуна, Драконы гонятся за Рыцарем-черепом к Вратам.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 153,
@@ -3698,10 +3548,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Two Pillars of Battle",
+   "en": "Два бога битвы",
    "kind": "name",
-   "keep": false,
-   "en_src": "canon"
+   "keep": false
   },
   {
    "id": 154,
@@ -3720,10 +3569,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Contrary to Skull Knight's plan to revive Dark Brain, out of the Cross Gate comes Roa's old mothership. But XN-L, damaged fighting Dark Brain, has gone berserk, bent on wiping out intelligent life that breeds negative thoughts.",
+   "en": "Вместо Дарк Брейна из Врат выходит старый корабль Роа. Но XN-L, повреждённый в бою с Дарк Брейном, обезумел и хочет истребить разумную жизнь, рождающую злобу.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 155,
@@ -3744,8 +3592,7 @@
    },
    "en": "XN-L (Zanel) Showdown (Temp)",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 156,
@@ -3764,10 +3611,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Sentinel Commander E-Selda flees with the Throne Unit Granteed to Ashurey Kreuzer on the Moon, but finds it already in ruins.",
+   "en": "Глава Священной стражи Э-Сельда бежит на Тронной машине Грантид в «Ашури Кройцер» на Луне, но там уже руины.",
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 157,
@@ -3789,8 +3635,7 @@
    },
    "en": "????????",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 158,
@@ -3832,10 +3677,9 @@
     "type": "variable",
     "note": "Variable-length; offsets are recomputed on build. Limits: 65535 code points per line, 65535 bytes of text per entry. No on-screen width limit is encoded in the file."
    },
-   "en": "Guidance",
+   "en": "Обучение",
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 160,

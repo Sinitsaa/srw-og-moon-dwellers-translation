@@ -544,9 +544,9 @@
   {
    "id": 5,
    "pool": "B",
-   "en": "",
+   "en": "Восст. EN",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 6,
@@ -558,26 +558,26 @@
   {
    "id": 7,
    "pool": "B",
-   "en": "1. Ganjar is defeated.",
+   "en": "1. Сбить Ганджар.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Ganjar is defeated."
   },
   {
    "id": 8,
    "pool": "B",
-   "en": "1. E-Selda is shot down.",
+   "en": "1. Потеря Э-Сельды.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. E-Selda is shot down."
   },
   {
    "id": 9,
    "pool": "B",
-   "en": "- Shoot down #1+ Rest Rails within #0 turns.",
+   "en": "- К концу хода #0 сбить не менее #1 «Рест Рейл».",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Shoot down #1+ Rest Rails within #0 turns."
   },
   {
    "id": 10,
@@ -603,18 +603,18 @@
   {
    "id": 13,
    "pool": "B",
-   "en": "1. Ganjar is defeated.",
+   "en": "1. Сбить Ганджар.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Ganjar is defeated."
   },
   {
    "id": 14,
    "pool": "B",
-   "en": "1. Any ally unit is destroyed.",
+   "en": "1. Потеря любой союзной машины.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Any ally unit is destroyed."
   },
   {
    "id": 15,
@@ -668,18 +668,18 @@
   {
    "id": 22,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 23,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

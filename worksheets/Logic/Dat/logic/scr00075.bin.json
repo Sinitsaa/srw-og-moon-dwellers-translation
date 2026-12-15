@@ -551,34 +551,34 @@
   {
    "id": 6,
    "pool": "B",
-   "en": "1. Reduce all enemies' HP to #0 or less.",
+   "en": "1. HP всех врагов — не выше #0.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Reduce all enemies' HP to #0 or less."
   },
   {
    "id": 7,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 8,
    "pool": "B",
-   "en": "2. Any enemy unit is defeated.",
+   "en": "2. Сбит любой враг.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "2. Any enemy unit is defeated."
   },
   {
    "id": 9,
    "pool": "B",
-   "en": "- Achieve victory within #1 turns.",
+   "en": "- Победить к концу хода #1.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Achieve victory within #1 turns."
   },
   {
    "id": 10,
@@ -611,10 +611,10 @@
   {
    "id": 14,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

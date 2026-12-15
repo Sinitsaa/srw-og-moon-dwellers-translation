@@ -15,7 +15,7 @@
    "speakers": [
     255
    ],
-   "en": "Engage...",
+   "en": "Вступаю в бой...",
    "refs": [
     {
      "line": 0,
@@ -38,7 +38,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Engage..."
   },
   {
    "id": 1,
@@ -47,7 +47,7 @@
    "speakers": [
     255
    ],
-   "en": "The enemy... will be destroyed.",
+   "en": "Враг... будет уничтожен.",
    "refs": [
     {
      "line": 1,
@@ -142,7 +142,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "The enemy... will be destroyed."
   },
   {
    "id": 2,
@@ -151,7 +151,7 @@
    "speakers": [
     255
    ],
-   "en": "I will carry out my assigned mission.",
+   "en": "Выполню порученное задание.",
    "refs": [
     {
      "line": 2,
@@ -228,7 +228,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I will carry out my assigned mission."
   },
   {
    "id": 3,
@@ -237,7 +237,7 @@
    "speakers": [
     255
    ],
-   "en": "Commencing attack.",
+   "en": "Начинаю атаку.",
    "refs": [
     {
      "line": 3,
@@ -278,7 +278,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Commencing attack."
   },
   {
    "id": 4,
@@ -287,7 +287,7 @@
    "speakers": [
     255
    ],
-   "en": "If it's an enemy... I'll defeat it.",
+   "en": "Если это враг... уничтожу.",
    "refs": [
     {
      "line": 4,
@@ -346,7 +346,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "If it's an enemy... I'll defeat it."
   },
   {
    "id": 5,
@@ -355,7 +355,7 @@
    "speakers": [
     255
    ],
-   "en": "You're the one who...",
+   "en": "Ты... того человека...",
    "refs": [
     {
      "line": 5,
@@ -378,7 +378,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You're the one who..."
   },
   {
    "id": 6,
@@ -387,7 +387,7 @@
    "speakers": [
     255
    ],
-   "en": "That strange feeling earlier... You...",
+   "en": "То странное чувство... Ты...",
    "refs": [
     {
      "line": 6,
@@ -410,7 +410,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That strange feeling earlier... You..."
   },
   {
    "id": 7,
@@ -419,7 +419,7 @@
    "speakers": [
     255
    ],
-   "en": "Counterattacking.",
+   "en": "Контратакую.",
    "refs": [
     {
      "line": 7,
@@ -442,7 +442,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Counterattacking."
   },
   {
    "id": 8,
@@ -451,7 +451,7 @@
    "speakers": [
     255
    ],
-   "en": "Commencing counterattack.",
+   "en": "Начинаю ответный удар.",
    "refs": [
     {
      "line": 8,
@@ -474,7 +474,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Commencing counterattack."
   },
   {
    "id": 9,
@@ -483,7 +483,7 @@
    "speakers": [
     255
    ],
-   "en": "The target remains the same.",
+   "en": "Цель прежняя.",
    "refs": [
     {
      "line": 9,
@@ -506,7 +506,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "The target remains the same."
   },
   {
    "id": 10,
@@ -515,7 +515,7 @@
    "speakers": [
     255
    ],
-   "en": "Ngh! Any more and...!",
+   "en": "Кх! Ещё немного, и!..",
    "refs": [
     {
      "line": 10,
@@ -538,7 +538,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh! Any more and...!"
   },
   {
    "id": 11,
@@ -547,7 +547,7 @@
    "speakers": [
     255
    ],
-   "en": "I can't... withdraw yet.",
+   "en": "Ещё... не могу отступить.",
    "refs": [
     {
      "line": 11,
@@ -570,7 +570,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't... withdraw yet."
   },
   {
    "id": 12,
@@ -579,7 +579,7 @@
    "speakers": [
     255
    ],
-   "en": "Hold on, Valk Ben...!",
+   "en": "Держись, Вальк Бен!..",
    "refs": [
     {
      "line": 12,
@@ -602,7 +602,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Hold on, Valk Ben...!"
   },
   {
    "id": 13,
@@ -611,7 +611,7 @@
    "speakers": [
     255
    ],
-   "en": "I've been cornered...!",
+   "en": "Загнали в угол!..",
    "refs": [
     {
      "line": 13,
@@ -634,7 +634,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I've been cornered...!"
   },
   {
    "id": 14,
@@ -643,7 +643,7 @@
    "speakers": [
     255
    ],
-   "en": "...I can't let it end here...!",
+   "en": "...Не могу... закончить всё здесь!..",
    "refs": [
     {
      "line": 14,
@@ -666,7 +666,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...I can't let it end here...!"
   },
   {
    "id": 15,
@@ -675,7 +675,7 @@
    "speakers": [
     255
    ],
-   "en": "I... your existence...!",
+   "en": "Я... твоё существование!..",
    "refs": [
     {
      "line": 15,
@@ -698,7 +698,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I... your existence...!"
   },
   {
    "id": 16,
@@ -707,7 +707,7 @@
    "speakers": [
     255
    ],
-   "en": "A direct hit...!",
+   "en": "Прямое попадание!..",
    "refs": [
     {
      "line": 16,
@@ -730,7 +730,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "A direct hit...!"
   },
   {
    "id": 17,
@@ -739,7 +739,7 @@
    "speakers": [
     255
    ],
-   "en": "They outwitted me...!",
+   "en": "Меня перехитрили!..",
    "refs": [
     {
      "line": 17,
@@ -762,7 +762,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "They outwitted me...!"
   },
   {
    "id": 18,
@@ -771,7 +771,7 @@
    "speakers": [
     255
    ],
-   "en": "I have to deflect it better...!",
+   "en": "Нужно лучше отводить удары!..",
    "refs": [
     {
      "line": 18,
@@ -794,7 +794,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have to deflect it better...!"
   },
   {
    "id": 19,
@@ -803,7 +803,7 @@
    "speakers": [
     255
    ],
-   "en": "A good attack...!",
+   "en": "Хорошая атака!..",
    "refs": [
     {
      "line": 19,
@@ -826,7 +826,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A good attack...!"
   },
   {
    "id": 20,
@@ -835,7 +835,7 @@
    "speakers": [
     255
    ],
-   "en": "Stay away from me.../　But why do I feel that way?",
+   "en": "Не связывайся со мной.../　Но почему я так думаю?",
    "refs": [
     {
      "line": 20,
@@ -894,7 +894,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Stay away from me.../　But why do I feel that way?"
   },
   {
    "id": 21,
@@ -903,7 +903,7 @@
    "speakers": [
     255
    ],
-   "en": "That sensation... is gone now...",
+   "en": "То чувство... уже исчезло...",
    "refs": [
     {
      "line": 21,
@@ -926,7 +926,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That sensation... is gone now..."
   },
   {
    "id": 22,
@@ -935,7 +935,7 @@
    "speakers": [
     255
    ],
-   "en": "...Your aim is accurate.",
+   "en": "...Точно целишься.",
    "refs": [
     {
      "line": 22,
@@ -976,7 +976,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...Your aim is accurate."
   },
   {
    "id": 23,
@@ -985,7 +985,7 @@
    "speakers": [
     255
    ],
-   "en": "No problem. Continuing combat.",
+   "en": "Проблем нет. Продолжаю бой.",
    "refs": [
     {
      "line": 23,
@@ -1026,7 +1026,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "No problem. Continuing combat."
   },
   {
    "id": 24,
@@ -1035,7 +1035,7 @@
    "speakers": [
     255
    ],
-   "en": "Updating target data.",
+   "en": "Обновляю данные о цели.",
    "refs": [
     {
      "line": 24,
@@ -1076,7 +1076,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Updating target data."
   },
   {
    "id": 25,
@@ -1085,7 +1085,7 @@
    "speakers": [
     255
    ],
-   "en": "...Is that all?",
+   "en": "...И это всё?",
    "refs": [
     {
      "line": 25,
@@ -1126,7 +1126,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...Is that all?"
   },
   {
    "id": 26,
@@ -1135,7 +1135,7 @@
    "speakers": [
     255
    ],
-   "en": "If this weren't a mission, you...",
+   "en": "Если бы не задание, ты бы...",
    "refs": [
     {
      "line": 26,
@@ -1176,7 +1176,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If this weren't a mission, you..."
   },
   {
    "id": 27,
@@ -1185,7 +1185,7 @@
    "speakers": [
     255
    ],
-   "en": "You won't hit me.",
+   "en": "Не попадёшь.",
    "refs": [
     {
      "line": 27,
@@ -1226,7 +1226,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You won't hit me."
   },
   {
    "id": 28,
@@ -1235,7 +1235,7 @@
    "speakers": [
     255
    ],
-   "en": "Don't take it personally.",
+   "en": "Без обид.",
    "refs": [
     {
      "line": 28,
@@ -1276,7 +1276,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't take it personally."
   },
   {
    "id": 29,
@@ -1285,7 +1285,7 @@
    "speakers": [
     255
    ],
-   "en": "Just as I predicted.",
+   "en": "Всё по моему прогнозу.",
    "refs": [
     {
      "line": 30,
@@ -1308,7 +1308,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Just as I predicted."
   },
   {
    "id": 30,
@@ -1317,7 +1317,7 @@
    "speakers": [
     255
    ],
-   "en": "Continuing the mission.",
+   "en": "Продолжаю задание.",
    "refs": [
     {
      "line": 31,
@@ -1358,7 +1358,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Continuing the mission."
   },
   {
    "id": 31,
@@ -1367,7 +1367,7 @@
    "speakers": [
     255
    ],
-   "en": "That trick won't work.",
+   "en": "Этот приём не пройдёт.",
    "refs": [
     {
      "line": 38,
@@ -1408,7 +1408,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That trick won't work."
   },
   {
    "id": 32,
@@ -1417,7 +1417,7 @@
    "speakers": [
     255
    ],
-   "en": "I have no choice but to fall back.",
+   "en": "Остаётся лишь отступить.",
    "refs": [
     {
      "line": 43,
@@ -1458,7 +1458,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have no choice but to fall back."
   },
   {
    "id": 33,
@@ -1467,7 +1467,7 @@
    "speakers": [
     255
    ],
-   "en": "Wherever you go, I'll find you soon enough...!",
+   "en": "Куда ни беги, я тебя мигом найду!..",
    "refs": [
     {
      "line": 44,
@@ -1490,7 +1490,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Wherever you go, I'll find you soon enough...!"
   },
   {
    "id": 34,
@@ -1499,7 +1499,7 @@
    "speakers": [
     255
    ],
-   "en": "Requesting support...!",
+   "en": "Нужна поддержка!..",
    "refs": [
     {
      "line": 46,
@@ -1540,7 +1540,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Requesting support...!"
   },
   {
    "id": 35,
@@ -1549,7 +1549,7 @@
    "speakers": [
     255
    ],
-   "en": "I won't let things go your way.",
+   "en": "По-твоему не будет.",
    "refs": [
     {
      "line": 47,
@@ -1572,7 +1572,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't let things go your way."
   },
   {
    "id": 36,
@@ -1581,7 +1581,7 @@
    "speakers": [
     255
    ],
-   "en": "I can still go...!",
+   "en": "Ещё можно!..",
    "refs": [
     {
      "line": 55,
@@ -1604,7 +1604,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I can still go...!"
   },
   {
    "id": 37,
@@ -1613,7 +1613,7 @@
    "speakers": [
     255
    ],
-   "en": "There...!",
+   "en": "Вот ты где!..",
    "refs": [
     {
      "line": 60,
@@ -1672,7 +1672,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "There...!"
   },
   {
    "id": 38,
@@ -1681,7 +1681,7 @@
    "speakers": [
     255
    ],
-   "en": "Take this!",
+   "en": "Получай!",
    "refs": [
     {
      "line": 62,
@@ -1704,7 +1704,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take this!"
   },
   {
    "id": 39,
@@ -1713,7 +1713,7 @@
    "speakers": [
     255
    ],
-   "en": "I'll cut you down!",
+   "en": "Рассеку!",
    "refs": [
     {
      "line": 63,
@@ -1736,7 +1736,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll cut you down!"
   },
   {
    "id": 40,
@@ -1745,7 +1745,7 @@
    "speakers": [
     255
    ],
-   "en": "Go down...!",
+   "en": "Падай!..",
    "refs": [
     {
      "line": 65,
@@ -1768,7 +1768,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Go down...!"
   },
   {
    "id": 41,
@@ -1777,7 +1777,7 @@
    "speakers": [
     255
    ],
-   "en": "You won't escape.",
+   "en": "Не уйдёшь.",
    "refs": [
     {
      "line": 66,
@@ -1800,7 +1800,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You won't escape."
   },
   {
    "id": 42,
@@ -1809,7 +1809,7 @@
    "speakers": [
     255
    ],
-   "en": "Go!",
+   "en": "Вперёд!",
    "refs": [
     {
      "line": 67,
@@ -1832,7 +1832,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Go!"
   },
   {
    "id": 43,
@@ -1841,7 +1841,7 @@
    "speakers": [
     255
    ],
-   "en": "Shatter to pieces!",
+   "en": "Разлетись на куски!",
    "refs": [
     {
      "line": 68,
@@ -1864,7 +1864,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Shatter to pieces!"
   },
   {
    "id": 44,
@@ -1873,7 +1873,7 @@
    "speakers": [
     255
    ],
-   "en": "Shoot!",
+   "en": "Огонь!",
    "refs": [
     {
      "line": 69,
@@ -1896,7 +1896,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Shoot!"
   }
  ]
 }

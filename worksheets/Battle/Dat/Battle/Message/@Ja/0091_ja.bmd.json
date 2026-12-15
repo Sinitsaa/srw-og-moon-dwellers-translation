@@ -15,7 +15,7 @@
    "speakers": [
     91
    ],
-   "en": "At this range!",
+   "en": "С этой дистанции!",
    "refs": [
     {
      "line": 0,
@@ -92,7 +92,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "At this range!"
   },
   {
    "id": 1,
@@ -101,7 +101,7 @@
    "speakers": [
     91
    ],
-   "en": "Here I come!",
+   "en": "Начинаю атаку!",
    "refs": [
     {
      "line": 1,
@@ -160,7 +160,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Here I come!"
   },
   {
    "id": 2,
@@ -169,7 +169,7 @@
    "speakers": [
     91
    ],
-   "en": "I'll strike first!",
+   "en": "Ударю первым!",
    "refs": [
     {
      "line": 2,
@@ -192,7 +192,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll strike first!"
   },
   {
    "id": 3,
@@ -201,7 +201,7 @@
    "speakers": [
     91
    ],
-   "en": "Whoever gets in range goes down first!",
+   "en": "Кто войдёт в зону огня, того и прикончу!",
    "refs": [
     {
      "line": 3,
@@ -224,7 +224,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Whoever gets in range goes down first!"
   },
   {
    "id": 4,
@@ -233,7 +233,7 @@
    "speakers": [
     91
    ],
-   "en": "We're forcing our way through!",
+   "en": "Прорываемся с боем!",
    "refs": [
     {
      "line": 4,
@@ -274,7 +274,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We're forcing our way through!"
   },
   {
    "id": 5,
@@ -283,7 +283,7 @@
    "speakers": [
     91
    ],
-   "en": "Like hell I'm ending here!",
+   "en": "Не могу я здесь погибнуть!",
    "refs": [
     {
      "line": 5,
@@ -360,7 +360,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Like hell I'm ending here!"
   },
   {
    "id": 6,
@@ -369,7 +369,7 @@
    "speakers": [
     91
    ],
-   "en": "If I take down the commander's unit...!",
+   "en": "Если снять командирскую машину!..",
    "refs": [
     {
      "line": 6,
@@ -392,7 +392,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If I take down the commander's unit...!"
   },
   {
    "id": 7,
@@ -401,7 +401,7 @@
    "speakers": [
     91
    ],
-   "en": "You're not getting away!",
+   "en": "Не уйдёшь!",
    "refs": [
     {
      "line": 7,
@@ -442,7 +442,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You're not getting away!"
   },
   {
    "id": 8,
@@ -451,7 +451,7 @@
    "speakers": [
     91
    ],
-   "en": "Now it's my turn!",
+   "en": "Теперь наш ход!",
    "refs": [
     {
      "line": 8,
@@ -474,7 +474,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Now it's my turn!"
   },
   {
    "id": 9,
@@ -483,7 +483,7 @@
    "speakers": [
     91
    ],
-   "en": "I can't afford a single slip-up!",
+   "en": "Нельзя допустить ни одной ошибки!",
    "refs": [
     {
      "line": 9,
@@ -506,7 +506,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't afford a single slip-up!"
   },
   {
    "id": 10,
@@ -515,7 +515,7 @@
    "speakers": [
     91
    ],
-   "en": "Gotta thin their numbers somehow...!",
+   "en": "Нужно хоть как-то сократить их число!..",
    "refs": [
     {
      "line": 10,
@@ -538,7 +538,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Gotta thin their numbers somehow...!"
   },
   {
    "id": 11,
@@ -547,7 +547,7 @@
    "speakers": [
     91
    ],
-   "en": "You got lured in, pal!",
+   "en": "Это тебе устроили ловушку!",
    "refs": [
     {
      "line": 11,
@@ -570,7 +570,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You got lured in, pal!"
   },
   {
    "id": 12,
@@ -579,7 +579,7 @@
    "speakers": [
     91
    ],
-   "en": "I'll crush whoever takes the bait!",
+   "en": "Кто клюнет, того и раздавлю!",
    "refs": [
     {
      "line": 12,
@@ -602,7 +602,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll crush whoever takes the bait!"
   },
   {
    "id": 13,
@@ -611,7 +611,7 @@
    "speakers": [
     91
    ],
-   "en": "Gwaaaah!!",
+   "en": "А-а-а-а!!!",
    "refs": [
     {
      "line": 13,
@@ -652,7 +652,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Gwaaaah!!"
   },
   {
    "id": 14,
@@ -661,7 +661,7 @@
    "speakers": [
     91
    ],
-   "en": "Ugh! Gah...!!",
+   "en": "У-угх! Кха!..",
    "refs": [
     {
      "line": 14,
@@ -684,7 +684,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ugh! Gah...!!"
   },
   {
    "id": 15,
@@ -693,7 +693,7 @@
    "speakers": [
     91
    ],
-   "en": "Ngh! Th-This is...!!",
+   "en": "Угх! В-вот это!..",
    "refs": [
     {
      "line": 15,
@@ -716,7 +716,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh! Th-This is...!!"
   },
   {
    "id": 16,
@@ -725,7 +725,7 @@
    "speakers": [
     91
    ],
-   "en": "Hold together, please, Gespenst!!",
+   "en": "Прошу, держись, Гешпенст!",
    "refs": [
     {
      "line": 16,
@@ -748,7 +748,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Hold together, please, Gespenst!!"
   },
   {
    "id": 17,
@@ -757,7 +757,7 @@
    "speakers": [
     91
    ],
-   "en": "Damage control's almost at its limit...!",
+   "en": "Система борьбы за живучесть почти на пределе!..",
    "refs": [
     {
      "line": 17,
@@ -780,7 +780,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Damage control's almost at its limit...!"
   },
   {
    "id": 18,
@@ -789,7 +789,7 @@
    "speakers": [
     91
    ],
-   "en": "Not yet! I can't kick the bucket yet!",
+   "en": "Ещё нет! Мне пока нельзя подыхать!",
    "refs": [
     {
      "line": 18,
@@ -812,7 +812,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Not yet! I can't kick the bucket yet!"
   },
   {
    "id": 19,
@@ -821,7 +821,7 @@
    "speakers": [
     91
    ],
-   "en": "Ngggh! Not until Serena gets away...!!",
+   "en": "Гх-х! Пока Серена не уйдёт!..",
    "refs": [
     {
      "line": 19,
@@ -844,7 +844,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngggh! Not until Serena gets away...!!"
   },
   {
    "id": 20,
@@ -853,7 +853,7 @@
    "speakers": [
     91
    ],
-   "en": "And I've got nowhere left to go!",
+   "en": "Отступать-то некуда!",
    "refs": [
     {
      "line": 21,
@@ -876,7 +876,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "And I've got nowhere left to go!"
   },
   {
    "id": 21,
@@ -885,7 +885,7 @@
    "speakers": [
     91
    ],
-   "en": "Ngh! The thrusters' output!",
+   "en": "Кх! Тяга двигателей падает!",
    "refs": [
     {
      "line": 22,
@@ -908,7 +908,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh! The thrusters' output!"
   },
   {
    "id": 22,
@@ -917,7 +917,7 @@
    "speakers": [
     91
    ],
-   "en": "Slowing down in this situation is bad news!",
+   "en": "В такой ситуации терять скорость нельзя!",
    "refs": [
     {
      "line": 23,
@@ -940,7 +940,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Slowing down in this situation is bad news!"
   },
   {
    "id": 23,
@@ -949,7 +949,7 @@
    "speakers": [
     91
    ],
-   "en": "Damn it! By a bunch I don't even know?!",
+   "en": "Проклятье! От каких-то неизвестных!",
    "refs": [
     {
      "line": 24,
@@ -972,7 +972,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Damn it! By a bunch I don't even know?!"
   },
   {
    "id": 24,
@@ -981,7 +981,7 @@
    "speakers": [
     91
    ],
-   "en": "Who the hell is that guy?!",
+   "en": "Кто же этот противник?!",
    "refs": [
     {
      "line": 25,
@@ -1004,7 +1004,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Who the hell is that guy?!"
   },
   {
    "id": 25,
@@ -1013,7 +1013,7 @@
    "speakers": [
     91
    ],
-   "en": "No time to worry about scratches!",
+   "en": "Сейчас не до царапин!",
    "refs": [
     {
      "line": 26,
@@ -1036,7 +1036,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "No time to worry about scratches!"
   },
   {
    "id": 26,
@@ -1045,7 +1045,7 @@
    "speakers": [
     91
    ],
-   "en": "That's right, aim at me!",
+   "en": "Вот так, цельтесь в меня!",
    "refs": [
     {
      "line": 27,
@@ -1086,7 +1086,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That's right, aim at me!"
   },
   {
    "id": 27,
@@ -1095,7 +1095,7 @@
    "speakers": [
     91
    ],
-   "en": "Come on, take the bait!",
+   "en": "Ну же, клюньте на приманку!",
    "refs": [
     {
      "line": 28,
@@ -1136,7 +1136,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Come on, take the bait!"
   },
   {
    "id": 28,
@@ -1145,7 +1145,7 @@
    "speakers": [
     91
    ],
-   "en": "As long as I don't get surrounded, I'll manage!",
+   "en": "Если не дадим себя окружить, справимся!",
    "refs": [
     {
      "line": 29,
@@ -1186,7 +1186,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "As long as I don't get surrounded, I'll manage!"
   },
   {
    "id": 29,
@@ -1195,7 +1195,7 @@
    "speakers": [
     91
    ],
-   "en": "Tch, that one's tough!",
+   "en": "Тьфу, сильный противник!",
    "refs": [
     {
      "line": 30,
@@ -1218,7 +1218,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Tch, that one's tough!"
   },
   {
    "id": 30,
@@ -1227,7 +1227,7 @@
    "speakers": [
     91
    ],
-   "en": "I'll get away!",
+   "en": "Я уйду от погони!",
    "refs": [
     {
      "line": 31,
@@ -1250,7 +1250,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll get away!"
   },
   {
    "id": 31,
@@ -1259,7 +1259,7 @@
    "speakers": [
     91
    ],
-   "en": "I can't afford to get pinned down!",
+   "en": "Нельзя позволить им меня задержать!",
    "refs": [
     {
      "line": 32,
@@ -1318,7 +1318,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't afford to get pinned down!"
   },
   {
    "id": 32,
@@ -1327,7 +1327,7 @@
    "speakers": [
     91
    ],
-   "en": "Just dodging won't turn things around, but...!",
+   "en": "Одними уклонениями дело не поправишь, но!..",
    "refs": [
     {
      "line": 33,
@@ -1368,7 +1368,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Just dodging won't turn things around, but...!"
   },
   {
    "id": 33,
@@ -1377,7 +1377,7 @@
    "speakers": [
     91
    ],
-   "en": "Like hell I'll let them have their way!",
+   "en": "Не позволю им делать всё, что вздумается!",
    "refs": [
     {
      "line": 34,
@@ -1418,7 +1418,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Like hell I'll let them have their way!"
   },
   {
    "id": 34,
@@ -1427,7 +1427,7 @@
    "speakers": [
     91
    ],
-   "en": "That was close... That one's good!",
+   "en": "Чуть не попало... Знает своё дело!",
    "refs": [
     {
      "line": 37,
@@ -1450,7 +1450,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That was close... That one's good!"
   },
   {
    "id": 35,
@@ -1459,7 +1459,7 @@
    "speakers": [
     91
    ],
-   "en": "That won't work on me!",
+   "en": "Не берёт!",
    "refs": [
     {
      "line": 41,
@@ -1482,7 +1482,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That won't work on me!"
   },
   {
    "id": 36,
@@ -1491,7 +1491,7 @@
    "speakers": [
     91
    ],
-   "en": "Not that easily!",
+   "en": "Не так просто!",
    "refs": [
     {
      "line": 42,
@@ -1532,7 +1532,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Not that easily!"
   },
   {
    "id": 37,
@@ -1541,7 +1541,7 @@
    "speakers": [
     91
    ],
-   "en": "That won't work on me!",
+   "en": "Это тебе не поможет!",
    "refs": [
     {
      "line": 43,
@@ -1582,7 +1582,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That won't work on me!"
   },
   {
    "id": 38,
@@ -1591,7 +1591,7 @@
    "speakers": [
     91
    ],
-   "en": "I'll use everything I've got!",
+   "en": "В ход пойдёт всё!",
    "refs": [
     {
      "line": 44,
@@ -1614,7 +1614,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll use everything I've got!"
   },
   {
    "id": 39,
@@ -1623,7 +1623,7 @@
    "speakers": [
     91
    ],
-   "en": "Tch, I can't touch it.",
+   "en": "Тьфу, не достать.",
    "refs": [
     {
      "line": 49,
@@ -1646,7 +1646,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Tch, I can't touch it."
   },
   {
    "id": 40,
@@ -1655,7 +1655,7 @@
    "speakers": [
     91
    ],
-   "en": "Ngh, I can't counter?",
+   "en": "Кх, не могу ответить.",
    "refs": [
     {
      "line": 50,
@@ -1696,7 +1696,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh, I can't counter?"
   },
   {
    "id": 41,
@@ -1705,7 +1705,7 @@
    "speakers": [
     91
    ],
-   "en": "Damn it! Now of all times!",
+   "en": "Проклятье! И надо же сейчас!",
    "refs": [
     {
      "line": 51,
@@ -1728,7 +1728,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Damn it! Now of all times!"
   },
   {
    "id": 42,
@@ -1737,7 +1737,7 @@
    "speakers": [
     91
    ],
-   "en": "Where'd that one go?!",
+   "en": "Куда пропала цель?!",
    "refs": [
     {
      "line": 52,
@@ -1760,7 +1760,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Where'd that one go?!"
   },
   {
    "id": 43,
@@ -1769,7 +1769,7 @@
    "speakers": [
     91
    ],
-   "en": "Tch, I lost sight of it!",
+   "en": "Тьфу, потерял цель!",
    "refs": [
     {
      "line": 53,
@@ -1792,7 +1792,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Tch, I lost sight of it!"
   },
   {
    "id": 44,
@@ -1801,7 +1801,7 @@
    "speakers": [
     91
    ],
-   "en": "Dammit, I don't have time to dawdle!",
+   "en": "Да чтоб вас! Некогда мне мешкать!",
    "refs": [
     {
      "line": 54,
@@ -1824,7 +1824,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Dammit, I don't have time to dawdle!"
   },
   {
    "id": 45,
@@ -1833,7 +1833,7 @@
    "speakers": [
     91
    ],
-   "en": "Go on ahead, Serena!",
+   "en": "Уходи вперёд, Серена!",
    "refs": [
     {
      "line": 57,
@@ -1856,7 +1856,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Go on ahead, Serena!"
   },
   {
    "id": 46,
@@ -1865,7 +1865,7 @@
    "speakers": [
     91
    ],
-   "en": "Out of my way!",
+   "en": "Прочь оттуда!",
    "refs": [
     {
      "line": 58,
@@ -1906,7 +1906,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Out of my way!"
   },
   {
    "id": 47,
@@ -1915,7 +1915,7 @@
    "speakers": [
     91
    ],
-   "en": "Serena, what the hell are you doing?!",
+   "en": "Серена, ты что творишь?!",
    "refs": [
     {
      "line": 59,
@@ -1938,7 +1938,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Serena, what the hell are you doing?!"
   },
   {
    "id": 48,
@@ -1947,7 +1947,7 @@
    "speakers": [
     91
    ],
-   "en": "I'll scatter you all at once!",
+   "en": "Всех разом разметаю!",
    "refs": [
     {
      "line": 60,
@@ -1988,7 +1988,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll scatter you all at once!"
   },
   {
    "id": 49,
@@ -1997,7 +1997,7 @@
    "speakers": [
     91
    ],
-   "en": "I can still go!",
+   "en": "Я ещё могу!",
    "refs": [
     {
      "line": 67,
@@ -2020,7 +2020,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can still go!"
   },
   {
    "id": 50,
@@ -2029,7 +2029,7 @@
    "speakers": [
     91
    ],
-   "en": "I'll push right through!",
+   "en": "Так и продавлю!",
    "refs": [
     {
      "line": 68,
@@ -2052,7 +2052,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll push right through!"
   },
   {
    "id": 51,
@@ -2061,7 +2061,7 @@
    "speakers": [
     91
    ],
-   "en": "I'll just thin their numbers!",
+   "en": "Главное — сократить их число!",
    "refs": [
     {
      "line": 69,
@@ -2084,7 +2084,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll just thin their numbers!"
   },
   {
    "id": 52,
@@ -2093,7 +2093,7 @@
    "speakers": [
     91
    ],
-   "en": "Go down!",
+   "en": "Падай!",
    "refs": [
     {
      "line": 74,
@@ -2152,7 +2152,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Go down!"
   },
   {
    "id": 53,
@@ -2161,7 +2161,7 @@
    "speakers": [
     91
    ],
-   "en": "Eat this!",
+   "en": "Получай!",
    "refs": [
     {
      "line": 75,
@@ -2220,7 +2220,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Eat this!"
   },
   {
    "id": 54,
@@ -2229,7 +2229,7 @@
    "speakers": [
     91
    ],
-   "en": "Hyaah!",
+   "en": "Дэй!",
    "refs": [
     {
      "line": 80,
@@ -2252,7 +2252,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hyaah!"
   },
   {
    "id": 55,
@@ -2261,7 +2261,7 @@
    "speakers": [
     91
    ],
-   "en": "Haaah!",
+   "en": "Ха-а-а!",
    "refs": [
     {
      "line": 81,
@@ -2284,7 +2284,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Haaah!"
   },
   {
    "id": 56,
@@ -2293,7 +2293,7 @@
    "speakers": [
     91
    ],
-   "en": "Plasma Stake, active!",
+   "en": "Плазменный кол, активация!",
    "refs": [
     {
      "line": 82,
@@ -2334,7 +2334,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Plasma Stake, active!"
   },
   {
    "id": 57,
@@ -2343,7 +2343,7 @@
    "speakers": [
     91
    ],
-   "en": "Raaaagh!",
+   "en": "Уоооооо!",
    "refs": [
     {
      "line": 83,
@@ -2366,7 +2366,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Raaaagh!"
   },
   {
    "id": 58,
@@ -2375,7 +2375,7 @@
    "speakers": [
     91
    ],
-   "en": "Hyaah!!",
+   "en": "Сейя!",
    "refs": [
     {
      "line": 84,
@@ -2398,7 +2398,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hyaah!!"
   },
   {
    "id": 59,
@@ -2407,7 +2407,7 @@
    "speakers": [
     91
    ],
-   "en": "It's over!!",
+   "en": "Конец!",
    "refs": [
     {
      "line": 85,
@@ -2430,7 +2430,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "It's over!!"
   },
   {
    "id": 60,
@@ -2439,7 +2439,7 @@
    "speakers": [
     91
    ],
-   "en": "Get blown away!!",
+   "en": "Разлетись на куски!",
    "refs": [
     {
      "line": 87,
@@ -2462,7 +2462,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Get blown away!!"
   },
   {
    "id": 61,
@@ -2471,7 +2471,7 @@
    "speakers": [
     91
    ],
-   "en": "I'll break through here no matter what!",
+   "en": "Я прорвусь любой ценой!",
    "refs": [
     {
      "line": 88,
@@ -2494,7 +2494,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll break through here no matter what!"
   },
   {
    "id": 62,
@@ -2503,7 +2503,7 @@
    "speakers": [
     91
    ],
-   "en": "I'll hit you with everything at once!!",
+   "en": "Всажу всё разом!",
    "refs": [
     {
      "line": 89,
@@ -2526,7 +2526,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll hit you with everything at once!!"
   },
   {
    "id": 63,
@@ -2535,7 +2535,7 @@
    "speakers": [
     91
    ],
-   "en": "Raaaaah!!",
+   "en": "Дэ-ря-а-а-а!!!",
    "refs": [
     {
      "line": 90,
@@ -2558,7 +2558,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raaaaah!!"
   },
   {
    "id": 64,
@@ -2567,7 +2567,7 @@
    "speakers": [
     91
    ],
-   "en": "Take this!",
+   "en": "Вот тебе!",
    "refs": [
     {
      "line": 91,
@@ -2590,7 +2590,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take this!"
   },
   {
    "id": 65,
@@ -2599,7 +2599,7 @@
    "speakers": [
     91
    ],
-   "en": "Time to finish this!!",
+   "en": "Добиваю!",
    "refs": [
     {
      "line": 92,
@@ -2622,7 +2622,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Time to finish this!!"
   },
   {
    "id": 66,
@@ -2631,7 +2631,7 @@
    "speakers": [
     91
    ],
-   "en": "Slash Ripper, set!",
+   "en": "Слэш-риппер, на изготовку!",
    "refs": [
     {
      "line": 93,
@@ -2654,7 +2654,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Slash Ripper, set!"
   },
   {
    "id": 67,
@@ -2663,7 +2663,7 @@
    "speakers": [
     91
    ],
-   "en": "Go!",
+   "en": "Вперёд!",
    "refs": [
     {
      "line": 94,
@@ -2686,7 +2686,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Go!"
   },
   {
    "id": 68,
@@ -2695,7 +2695,7 @@
    "speakers": [
     91
    ],
-   "en": "I can't miss this! No way!",
+   "en": "Тут промахнуться нельзя! Ни за что!",
    "refs": [
     {
      "line": 95,
@@ -2718,7 +2718,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't miss this! No way!"
   },
   {
    "id": 69,
@@ -2727,7 +2727,7 @@
    "speakers": [
     91
    ],
-   "en": "You're mine!",
+   "en": "Есть!",
    "refs": [
     {
      "line": 96,
@@ -2750,7 +2750,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You're mine!"
   },
   {
    "id": 70,
@@ -2759,7 +2759,7 @@
    "speakers": [
     91
    ],
-   "en": "Take that!",
+   "en": "Ора!",
    "refs": [
     {
      "line": 98,
@@ -2782,7 +2782,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take that!"
   },
   {
    "id": 71,
@@ -2791,7 +2791,7 @@
    "speakers": [
     91
    ],
-   "en": "Hah!",
+   "en": "Эй!",
    "refs": [
     {
      "line": 99,
@@ -2814,7 +2814,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Hah!"
   },
   {
    "id": 72,
@@ -2823,7 +2823,7 @@
    "speakers": [
     91
    ],
-   "en": "Raaah!!",
+   "en": "Дэ-ря-а!!!",
    "refs": [
     {
      "line": 100,
@@ -2846,7 +2846,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raaah!!"
   }
  ]
 }

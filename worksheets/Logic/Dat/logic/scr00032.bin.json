@@ -586,34 +586,34 @@
   {
    "id": 11,
    "pool": "B",
-   "en": "1. Kota reaches the target point.",
+   "en": "1. Кота достиг указанной точки.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Kota reaches the target point."
   },
   {
    "id": 12,
    "pool": "B",
-   "en": "1. Kota destroyed.",
+   "en": "1. Потеря Коты.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Kota destroyed."
   },
   {
    "id": 13,
    "pool": "B",
-   "en": "2. Hiryu Custom lost.",
+   "en": "2. Потеря «Хирю Кай».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "2. Hiryu Custom lost."
   },
   {
    "id": 14,
    "pool": "B",
-   "en": "- Within #0 turns, cut Crystal Dragoon to #1 HP or less, then meet the victory condition.",
+   "en": "- К концу хода #0 снизить HP Кристального Драгуна до #1 или ниже, а затем победить.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Within #0 turns, cut Crystal Dragoon to #1 HP or less, then meet the victory condition."
   },
   {
    "id": 15,
@@ -674,26 +674,26 @@
   {
    "id": 23,
    "pool": "B",
-   "en": "1. Reduce Lamaris Ida's HP to #2 or less.",
+   "en": "1. Снизить HP Ламарис Ида до #2 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Reduce Lamaris Ida's HP to #2 or less."
   },
   {
    "id": 24,
    "pool": "B",
-   "en": "2. Reduce Crystal Dragoon's HP to #3 or less.",
+   "en": "2. Снизить HP Кристального Драгуна до #3 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Reduce Crystal Dragoon's HP to #3 or less."
   },
   {
    "id": 25,
    "pool": "B",
-   "en": "1. Hiryu Custom sunk.",
+   "en": "1. Потеря «Хирю Кай».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hiryu Custom sunk."
   },
   {
    "id": 26,
@@ -740,10 +740,10 @@
   {
    "id": 32,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 33,
@@ -881,18 +881,18 @@
   {
    "id": 52,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 53,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

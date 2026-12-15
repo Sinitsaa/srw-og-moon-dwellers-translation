@@ -558,42 +558,42 @@
   {
    "id": 7,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 8,
    "pool": "B",
-   "en": "<W=63>　</W>Note: The Crystal Dragoon retreats at #0 HP or less.",
+   "en": "<W=63>　</W>Кристальный Драгун отступит при HP #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "<W=63>　</W>Note: The Crystal Dragoon retreats at #0 HP or less."
   },
   {
    "id": 9,
    "pool": "B",
-   "en": "1. Sieg or Sally is shot down.",
+   "en": "1. Потеря Зига или Салли.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Sieg or Sally is shot down."
   },
   {
    "id": 10,
    "pool": "B",
-   "en": "- Clear the map before Relion or Heavy Barrelion shoots down an enemy.",
+   "en": "- Пройти карту раньше, чем Релион или Хэви Баррелион собьёт врага.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Clear the map before Relion or Heavy Barrelion shoots down an enemy."
   },
   {
    "id": 11,
    "pool": "B",
-   "en": "  Note: No SR Point is earned if an allied unit shoots down the Relion or Heavy Barrelion.",
+   "en": "Если союзники собьют Релион или Хэви Баррелион, очко SR не даётся.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "  Note: No SR Point is earned if an allied unit shoots down the Relion or Heavy Barrelion."
   },
   {
    "id": 12,
@@ -626,18 +626,18 @@
   {
    "id": 16,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 17,
    "pool": "B",
-   "en": "2. Sieg or Sally is shot down.",
+   "en": "2. Потеря Зига или Салли.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Sieg or Sally is shot down."
   },
   {
    "id": 18,
@@ -663,10 +663,10 @@
   {
    "id": 21,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 22,
@@ -741,10 +741,10 @@
   {
    "id": 32,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

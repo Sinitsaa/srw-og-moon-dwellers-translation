@@ -31,10 +31,12 @@ import filecmp
 import os
 import shutil
 import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import workdir as _workdir  # noqa: E402
 
 SERIAL = "BLJS10335"
 DEFAULT_RPCS3 = os.path.join(os.path.expanduser("~"), "RPCS3")
-DEFAULT_PRISTINE = os.path.join(os.path.expanduser("~"), "srwmd-work", "pristine", "USRDIR")
+DEFAULT_PRISTINE = os.path.join(_workdir.WORK, "pristine", "USRDIR")
 ARCHIVES = ["Logic", "Common", "General2d", "General3d", "Battle"]
 DISC = None  # --disc: the game's USRDIR when it is not in RPCS3's disc folder
 

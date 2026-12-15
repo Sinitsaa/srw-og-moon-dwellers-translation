@@ -642,34 +642,34 @@
   {
    "id": 19,
    "pool": "B",
-   "en": "1. Reduce Raig-Geios's HP to #0 or less.",
+   "en": "1. Снизить HP Райг-Гейоса до #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Reduce Raig-Geios's HP to #0 or less."
   },
   {
    "id": 20,
    "pool": "B",
-   "en": "2. Defeat all enemies but the Raig-Geios.",
+   "en": "2. Сбить всех, кроме Райг-Гейоса.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Defeat all enemies but the Raig-Geios."
   },
   {
    "id": 21,
    "pool": "B",
-   "en": "1. Hiryu Custom sunk.",
+   "en": "1. Потеря «Хирю Кай».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hiryu Custom sunk."
   },
   {
    "id": 22,
    "pool": "B",
-   "en": "- Clear the map with the Leonysis Harga, Leonysis Varga and Cupid all surviving.",
+   "en": "- Пройти карту, сохранив Леонисис Харга, Леонисис Варга и все Купидоны.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Clear the map with the Leonysis Harga, Leonysis Varga and Cupid all surviving."
   },
   {
    "id": 23,
@@ -716,10 +716,10 @@
   {
    "id": 29,
    "pool": "B",
-   "en": "Obtained the Vaisaga.@Obtained the Garmraid Blaze.",
+   "en": "Получена машина: Вайсага.@Получена машина: Гармрейд Блейз.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained the Vaisaga.@Obtained the Garmraid Blaze."
   },
   {
    "id": 30,
@@ -759,10 +759,10 @@
   {
    "id": 35,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

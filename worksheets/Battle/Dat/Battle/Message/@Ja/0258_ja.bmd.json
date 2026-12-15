@@ -344,7 +344,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "..."
   },
   {
    "id": 1,
@@ -353,7 +353,7 @@
    "speakers": [
     258
    ],
-   "en": "New order.",
+   "en": "Новый приказ.",
    "refs": [
     {
      "line": 1,
@@ -430,7 +430,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "New order."
   },
   {
    "id": 2,
@@ -439,7 +439,7 @@
    "speakers": [
     258
    ],
-   "en": "Fury's order.",
+   "en": "Приказ фьюри.",
    "refs": [
     {
      "line": 2,
@@ -534,7 +534,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Fury's order."
   },
   {
    "id": 3,
@@ -543,7 +543,7 @@
    "speakers": [
     258
    ],
-   "en": "Contact.",
+   "en": "Контакт.",
    "refs": [
     {
      "line": 3,
@@ -584,7 +584,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Contact."
   },
   {
    "id": 4,
@@ -593,7 +593,7 @@
    "speakers": [
     258
    ],
-   "en": "Order confirmed.",
+   "en": "Приказ подтверждён.",
    "refs": [
     {
      "line": 4,
@@ -670,7 +670,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Order confirmed."
   },
   {
    "id": 5,
@@ -679,7 +679,7 @@
    "speakers": [
     258
    ],
-   "en": "Action.",
+   "en": "Действие.",
    "refs": [
     {
      "line": 5,
@@ -756,7 +756,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Action."
   },
   {
    "id": 6,
@@ -765,7 +765,7 @@
    "speakers": [
     258
    ],
-   "en": "Accept.",
+   "en": "Принято.",
    "refs": [
     {
      "line": 6,
@@ -824,7 +824,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Accept."
   },
   {
    "id": 7,
@@ -833,7 +833,7 @@
    "speakers": [
     258
    ],
-   "en": "In range.",
+   "en": "В зоне поражения.",
    "refs": [
     {
      "line": 7,
@@ -874,7 +874,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "In range."
   },
   {
    "id": 8,
@@ -883,7 +883,7 @@
    "speakers": [
     258
    ],
-   "en": "Illuminator link.",
+   "en": "Связь с целеуказателем.",
    "refs": [
     {
      "line": 8,
@@ -906,7 +906,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Illuminator link."
   },
   {
    "id": 9,
@@ -915,7 +915,7 @@
    "speakers": [
     258
    ],
-   "en": "Prepare for anti-ship combat.",
+   "en": "Готовность к бою с кораблём.",
    "refs": [
     {
      "line": 11,
@@ -974,7 +974,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Prepare for anti-ship combat."
   },
   {
    "id": 10,
@@ -983,7 +983,7 @@
    "speakers": [
     258
    ],
-   "en": "Counterattack.",
+   "en": "Контратака.",
    "refs": [
     {
      "line": 15,
@@ -1006,7 +1006,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Counterattack."
   },
   {
    "id": 11,
@@ -1015,7 +1015,7 @@
    "speakers": [
     258
    ],
-   "en": "Reaction.",
+   "en": "Реакция.",
    "refs": [
     {
      "line": 16,
@@ -1038,7 +1038,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Reaction."
   },
   {
    "id": 12,
@@ -1047,7 +1047,7 @@
    "speakers": [
     258
    ],
-   "en": "Sequence restart.",
+   "en": "Перезапуск последовательности.",
    "refs": [
     {
      "line": 17,
@@ -1070,7 +1070,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sequence restart."
   },
   {
    "id": 13,
@@ -1079,7 +1079,7 @@
    "speakers": [
     258
    ],
-   "en": "Commencing counterattack.",
+   "en": "Начинаю ответный удар.",
    "refs": [
     {
      "line": 18,
@@ -1102,7 +1102,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Commencing counterattack."
   },
   {
    "id": 14,
@@ -1111,7 +1111,7 @@
    "speakers": [
     258
    ],
-   "en": "Target reacquired.",
+   "en": "Цель снова захвачена.",
    "refs": [
     {
      "line": 19,
@@ -1134,7 +1134,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target reacquired."
   },
   {
    "id": 15,
@@ -1143,7 +1143,7 @@
    "speakers": [
     258
    ],
-   "en": "Continuing mission.",
+   "en": "Продолжаю задание.",
    "refs": [
     {
      "line": 20,
@@ -1166,7 +1166,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Continuing mission."
   },
   {
    "id": 16,
@@ -1175,7 +1175,7 @@
    "speakers": [
     258
    ],
-   "en": "Memory erased... Shutting down.",
+   "en": "Память стёрта... Отключение функций.",
    "refs": [
     {
      "line": 22,
@@ -1198,7 +1198,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Memory erased... Shutting down."
   },
   {
    "id": 17,
@@ -1207,7 +1207,7 @@
    "speakers": [
     258
    ],
-   "en": "New order, delete.",
+   "en": "Новый приказ, удаление.",
    "refs": [
     {
      "line": 23,
@@ -1230,7 +1230,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "New order, delete."
   },
   {
    "id": 18,
@@ -1239,7 +1239,7 @@
    "speakers": [
     258
    ],
-   "en": "Memory, delete.",
+   "en": "Память, удаление.",
    "refs": [
     {
      "line": 24,
@@ -1262,7 +1262,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Memory, delete."
   },
   {
    "id": 19,
@@ -1271,7 +1271,7 @@
    "speakers": [
     258
    ],
-   "en": "Self-destructing after data transfer.",
+   "en": "Передача данных, затем самоуничтожение.",
    "refs": [
     {
      "line": 25,
@@ -1294,7 +1294,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Self-destructing after data transfer."
   },
   {
    "id": 20,
@@ -1303,7 +1303,7 @@
    "speakers": [
     258
    ],
-   "en": "Output dropping.../　Cutting power to damaged sections.",
+   "en": "Мощность падает.../　Отключаю питание повреждённых узлов.",
    "refs": [
     {
      "line": 26,
@@ -1326,7 +1326,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Output dropping.../　Cutting power to damaged sections."
   },
   {
    "id": 21,
@@ -1335,7 +1335,7 @@
    "speakers": [
     258
    ],
-   "en": "Damage control impossible.",
+   "en": "Контроль повреждений невозможен.",
    "refs": [
     {
      "line": 27,
@@ -1358,7 +1358,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Damage control impossible."
   },
   {
    "id": 22,
@@ -1367,7 +1367,7 @@
    "speakers": [
     258
    ],
-   "en": "Prioritizing power transfer/　to operational sections.",
+   "en": "Приоритетная подача питания/　на исправные узлы.",
    "refs": [
     {
      "line": 28,
@@ -1390,7 +1390,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Prioritizing power transfer/　to operational sections."
   },
   {
    "id": 23,
@@ -1399,7 +1399,7 @@
    "speakers": [
     258
    ],
-   "en": "MPD unable to respond.",
+   "en": "MPD, реакция невозможна.",
    "refs": [
     {
      "line": 29,
@@ -1422,7 +1422,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "MPD unable to respond."
   },
   {
    "id": 24,
@@ -1431,7 +1431,7 @@
    "speakers": [
     258
    ],
-   "en": "Shifting to alert level A.",
+   "en": "Переход на уровень тревоги A.",
    "refs": [
     {
      "line": 30,
@@ -1454,7 +1454,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Shifting to alert level A."
   },
   {
    "id": 25,
@@ -1463,7 +1463,7 @@
    "speakers": [
     258
    ],
-   "en": "Mission execution impaired.",
+   "en": "Выполнение задания затруднено.",
    "refs": [
     {
      "line": 31,
@@ -1486,7 +1486,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Mission execution impaired."
   },
   {
    "id": 26,
@@ -1495,7 +1495,7 @@
    "speakers": [
     258
    ],
-   "en": "High-alert target...",
+   "en": "Цель повышенной опасности...",
    "refs": [
     {
      "line": 32,
@@ -1518,7 +1518,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "High-alert target..."
   },
   {
    "id": 27,
@@ -1527,7 +1527,7 @@
    "speakers": [
     258
    ],
-   "en": "Combat continuation impaired.",
+   "en": "Продолжение боя затруднено.",
    "refs": [
     {
      "line": 33,
@@ -1550,7 +1550,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Combat continuation impaired."
   },
   {
    "id": 28,
@@ -1559,7 +1559,7 @@
    "speakers": [
     258
    ],
-   "en": "Recovery difficult...",
+   "en": "Восстановление затруднено...",
    "refs": [
     {
      "line": 34,
@@ -1582,7 +1582,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Recovery difficult..."
   },
   {
    "id": 29,
@@ -1591,7 +1591,7 @@
    "speakers": [
     258
    ],
-   "en": "Granteed, data updated.",
+   "en": "Грантид, данные обновлены.",
    "refs": [
     {
      "line": 35,
@@ -1632,7 +1632,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Granteed, data updated."
   },
   {
    "id": 30,
@@ -1641,7 +1641,7 @@
    "speakers": [
     258
    ],
-   "en": "Granteed Dracodeus, data updated.",
+   "en": "Грантид Дракодеус, данные обновлены.",
    "refs": [
     {
      "line": 36,
@@ -1682,7 +1682,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Granteed Dracodeus, data updated."
   },
   {
    "id": 31,
@@ -1691,7 +1691,7 @@
    "speakers": [
     258
    ],
-   "en": "Bellzelute, data updated.",
+   "en": "Бельзелют, данные обновлены.",
    "refs": [
     {
      "line": 37,
@@ -1732,7 +1732,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Bellzelute, data updated."
   },
   {
    "id": 32,
@@ -1741,7 +1741,7 @@
    "speakers": [
     258
    ],
-   "en": "Bellzelute Brigandi, data updated.",
+   "en": "Бельзелют Бриганди, данные обновлены.",
    "refs": [
     {
      "line": 38,
@@ -1782,7 +1782,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Bellzelute Brigandi, data updated."
   },
   {
    "id": 33,
@@ -1791,7 +1791,7 @@
    "speakers": [
     258
    ],
-   "en": "Damage control.",
+   "en": "Контроль повреждений.",
    "refs": [
     {
      "line": 40,
@@ -1814,7 +1814,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Damage control."
   },
   {
    "id": 34,
@@ -1823,7 +1823,7 @@
    "speakers": [
     258
    ],
-   "en": "Balancer, recovered.",
+   "en": "Балансир восстановлен.",
    "refs": [
     {
      "line": 41,
@@ -1846,7 +1846,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Balancer, recovered."
   },
   {
    "id": 35,
@@ -1855,7 +1855,7 @@
    "speakers": [
     258
    ],
-   "en": "Purging damaged armor.",
+   "en": "Сброс повреждённой брони.",
    "refs": [
     {
      "line": 42,
@@ -1878,7 +1878,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Purging damaged armor."
   },
   {
    "id": 36,
@@ -1887,7 +1887,7 @@
    "speakers": [
     258
    ],
-   "en": "Shifting to alert level B.",
+   "en": "Переход на уровень тревоги B.",
    "refs": [
     {
      "line": 43,
@@ -1910,7 +1910,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Shifting to alert level B."
   },
   {
    "id": 37,
@@ -1919,7 +1919,7 @@
    "speakers": [
     258
    ],
-   "en": "MPD, optimized.",
+   "en": "MPD, оптимизация.",
    "refs": [
     {
      "line": 44,
@@ -1942,7 +1942,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "MPD, optimized."
   },
   {
    "id": 38,
@@ -1951,7 +1951,7 @@
    "speakers": [
     258
    ],
-   "en": "Sequence corrected... Optimized.",
+   "en": "Коррекция последовательности... Оптимизация.",
    "refs": [
     {
      "line": 45,
@@ -1974,7 +1974,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sequence corrected... Optimized."
   },
   {
    "id": 39,
@@ -1983,7 +1983,7 @@
    "speakers": [
     258
    ],
-   "en": "Mission efficiency dropping.",
+   "en": "Эффективность выполнения задания падает.",
    "refs": [
     {
      "line": 46,
@@ -2006,7 +2006,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Mission efficiency dropping."
   },
   {
    "id": 40,
@@ -2015,7 +2015,7 @@
    "speakers": [
     258
    ],
-   "en": "Considering temporary withdrawal/　from the combat area.",
+   "en": "Рассматриваю временный выход/　из зоны боя.",
    "refs": [
     {
      "line": 47,
@@ -2038,7 +2038,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Considering temporary withdrawal/　from the combat area."
   },
   {
    "id": 41,
@@ -2047,7 +2047,7 @@
    "speakers": [
     258
    ],
-   "en": "Minor damage.",
+   "en": "Повреждения незначительны.",
    "refs": [
     {
      "line": 53,
@@ -2070,7 +2070,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Minor damage."
   },
   {
    "id": 42,
@@ -2079,7 +2079,7 @@
    "speakers": [
     258
    ],
-   "en": "Systems check... Combat can continue.",
+   "en": "Проверка узлов... Бой можно продолжать.",
    "refs": [
     {
      "line": 54,
@@ -2120,7 +2120,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Systems check... Combat can continue."
   },
   {
    "id": 43,
@@ -2129,7 +2129,7 @@
    "speakers": [
     258
    ],
-   "en": "Alert level C.",
+   "en": "Уровень тревоги C.",
    "refs": [
     {
      "line": 55,
@@ -2170,7 +2170,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Alert level C."
   },
   {
    "id": 44,
@@ -2179,7 +2179,7 @@
    "speakers": [
     258
    ],
-   "en": "MPD, reset.",
+   "en": "MPD, сброс.",
    "refs": [
     {
      "line": 56,
@@ -2220,7 +2220,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "MPD, reset."
   },
   {
    "id": 45,
@@ -2229,7 +2229,7 @@
    "speakers": [
     258
    ],
-   "en": "Data link. Transmitting to mothership.",
+   "en": "Канал данных. Передача на корабль-носитель.",
    "refs": [
     {
      "line": 57,
@@ -2252,7 +2252,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Data link. Transmitting to mothership."
   },
   {
    "id": 46,
@@ -2261,7 +2261,7 @@
    "speakers": [
     258
    ],
-   "en": "Continuing combat.",
+   "en": "Продолжаю бой.",
    "refs": [
     {
      "line": 58,
@@ -2302,7 +2302,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Continuing combat."
   },
   {
    "id": 47,
@@ -2311,7 +2311,7 @@
    "speakers": [
     258
    ],
-   "en": "No hindrance to mission execution.",
+   "en": "Помех для задания нет.",
    "refs": [
     {
      "line": 59,
@@ -2352,7 +2352,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "No hindrance to mission execution."
   },
   {
    "id": 48,
@@ -2361,7 +2361,7 @@
    "speakers": [
     258
    ],
-   "en": "No change to mission parameters.",
+   "en": "Задание без изменений.",
    "refs": [
     {
      "line": 60,
@@ -2384,7 +2384,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "No change to mission parameters."
   },
   {
    "id": 49,
@@ -2393,7 +2393,7 @@
    "speakers": [
     258
    ],
-   "en": "Damage: 0.",
+   "en": "Урон: 0.",
    "refs": [
     {
      "line": 63,
@@ -2470,7 +2470,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Damage: 0."
   },
   {
    "id": 50,
@@ -2479,7 +2479,7 @@
    "speakers": [
     258
    ],
-   "en": "No damage.",
+   "en": "Повреждений нет.",
    "refs": [
     {
      "line": 64,
@@ -2520,7 +2520,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "No damage."
   },
   {
    "id": 51,
@@ -2529,7 +2529,7 @@
    "speakers": [
     258
    ],
-   "en": "Evasion complete.",
+   "en": "Уклонение выполнено.",
    "refs": [
     {
      "line": 65,
@@ -2570,7 +2570,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Evasion complete."
   },
   {
    "id": 52,
@@ -2579,7 +2579,7 @@
    "speakers": [
     258
    ],
-   "en": "Next sequence.",
+   "en": "Следующая последовательность.",
    "refs": [
     {
      "line": 74,
@@ -2620,7 +2620,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Next sequence."
   },
   {
    "id": 53,
@@ -2629,7 +2629,7 @@
    "speakers": [
     258
    ],
-   "en": "Unable to counter.",
+   "en": "Ответный удар невозможен.",
    "refs": [
     {
      "line": 83,
@@ -2670,7 +2670,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Unable to counter."
   },
   {
    "id": 54,
@@ -2679,7 +2679,7 @@
    "speakers": [
     258
    ],
-   "en": "Position, reset.",
+   "en": "Сброс позиции.",
    "refs": [
     {
      "line": 84,
@@ -2702,7 +2702,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Position, reset."
   },
   {
    "id": 55,
@@ -2711,7 +2711,7 @@
    "speakers": [
     258
    ],
-   "en": "Sequence, reset.",
+   "en": "Сброс последовательности.",
    "refs": [
     {
      "line": 85,
@@ -2734,7 +2734,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sequence, reset."
   },
   {
    "id": 56,
@@ -2743,7 +2743,7 @@
    "speakers": [
     258
    ],
-   "en": "Out of range.",
+   "en": "Вне зоны поражения.",
    "refs": [
     {
      "line": 87,
@@ -2766,7 +2766,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Out of range."
   },
   {
    "id": 57,
@@ -2775,7 +2775,7 @@
    "speakers": [
     258
    ],
-   "en": "Unable to attack.",
+   "en": "Атака невозможна.",
    "refs": [
     {
      "line": 88,
@@ -2798,7 +2798,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Unable to attack."
   },
   {
    "id": 58,
@@ -2807,7 +2807,7 @@
    "speakers": [
     258
    ],
-   "en": "Target lost.",
+   "en": "Цель потеряна.",
    "refs": [
     {
      "line": 89,
@@ -2830,7 +2830,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target lost."
   },
   {
    "id": 59,
@@ -2839,7 +2839,7 @@
    "speakers": [
     258
    ],
-   "en": "Backup start.",
+   "en": "Запуск поддержки.",
    "refs": [
     {
      "line": 93,
@@ -2862,7 +2862,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Backup start."
   },
   {
    "id": 60,
@@ -2871,7 +2871,7 @@
    "speakers": [
     258
    ],
-   "en": "Follow attack.",
+   "en": "Атака поддержки.",
    "refs": [
     {
      "line": 94,
@@ -2894,7 +2894,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Follow attack."
   },
   {
    "id": 61,
@@ -2903,7 +2903,7 @@
    "speakers": [
     258
    ],
-   "en": "Continuing sequence.",
+   "en": "Продолжаю последовательность.",
    "refs": [
     {
      "line": 95,
@@ -2944,7 +2944,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Continuing sequence."
   },
   {
    "id": 62,
@@ -2953,7 +2953,7 @@
    "speakers": [
     258
    ],
-   "en": "Attack blocked.",
+   "en": "Атака предотвращена.",
    "refs": [
     {
      "line": 97,
@@ -2976,7 +2976,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Attack blocked."
   },
   {
    "id": 63,
@@ -2985,7 +2985,7 @@
    "speakers": [
     258
    ],
-   "en": "Covering allied unit.",
+   "en": "Прикрываю союзную машину.",
    "refs": [
     {
      "line": 98,
@@ -3008,7 +3008,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Covering allied unit."
   },
   {
    "id": 64,
@@ -3017,7 +3017,7 @@
    "speakers": [
     258
    ],
-   "en": "Fire.",
+   "en": "Огонь.",
    "refs": [
     {
      "line": 117,
@@ -3508,7 +3508,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Fire."
   },
   {
    "id": 65,
@@ -3517,7 +3517,7 @@
    "speakers": [
     258
    ],
-   "en": "Launching.",
+   "en": "Пуск.",
    "refs": [
     {
      "line": 118,
@@ -3972,7 +3972,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Launching."
   },
   {
    "id": 66,
@@ -3981,7 +3981,7 @@
    "speakers": [
     258
    ],
-   "en": "Energy charge.",
+   "en": "Зарядка энергии.",
    "refs": [
     {
      "line": 129,
@@ -4058,7 +4058,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Energy charge."
   },
   {
    "id": 67,
@@ -4067,7 +4067,7 @@
    "speakers": [
     258
    ],
-   "en": "Charge complete.",
+   "en": "Зарядка завершена.",
    "refs": [
     {
      "line": 131,
@@ -4090,7 +4090,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Charge complete."
   },
   {
    "id": 68,
@@ -4099,7 +4099,7 @@
    "speakers": [
     258
    ],
-   "en": "Target acquired.",
+   "en": "Цель захвачена.",
    "refs": [
     {
      "line": 133,
@@ -4284,7 +4284,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target acquired."
   },
   {
    "id": 69,
@@ -4293,7 +4293,7 @@
    "speakers": [
     258
    ],
-   "en": "Target in sight.",
+   "en": "Цель в прицеле.",
    "refs": [
     {
      "line": 135,
@@ -4424,7 +4424,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target in sight."
   },
   {
    "id": 70,
@@ -4433,7 +4433,7 @@
    "speakers": [
     258
    ],
-   "en": "Target locked.",
+   "en": "Цель захвачена.",
    "refs": [
     {
      "line": 139,
@@ -4546,7 +4546,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target locked."
   },
   {
    "id": 71,
@@ -4555,7 +4555,7 @@
    "speakers": [
     258
    ],
-   "en": "Attack sequence.",
+   "en": "Атакующая последовательность.",
    "refs": [
     {
      "line": 141,
@@ -4686,7 +4686,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Attack sequence."
   },
   {
    "id": 72,
@@ -4695,7 +4695,7 @@
    "speakers": [
     258
    ],
-   "en": "Barrel, set.",
+   "en": "Ствол, установка.",
    "refs": [
     {
      "line": 153,
@@ -4754,7 +4754,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Barrel, set."
   },
   {
    "id": 73,
@@ -4763,7 +4763,7 @@
    "speakers": [
     258
    ],
-   "en": "Barrel, active.",
+   "en": "Ствол активен.",
    "refs": [
     {
      "line": 155,
@@ -4822,7 +4822,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Barrel, active."
   },
   {
    "id": 74,
@@ -4831,7 +4831,7 @@
    "speakers": [
     258
    ],
-   "en": "Commencing attack.",
+   "en": "Начинаю атаку.",
    "refs": [
     {
      "line": 162,
@@ -4872,7 +4872,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Commencing attack."
   },
   {
    "id": 75,
@@ -4881,7 +4881,7 @@
    "speakers": [
     258
    ],
-   "en": "Sequence proceeding.",
+   "en": "Последовательность выполняется.",
    "refs": [
     {
      "line": 163,
@@ -4904,7 +4904,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Sequence proceeding."
   },
   {
    "id": 76,
@@ -4913,7 +4913,7 @@
    "speakers": [
     258
    ],
-   "en": "Deploying barrage.",
+   "en": "Заградительный огонь.",
    "refs": [
     {
      "line": 213,
@@ -4936,7 +4936,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Deploying barrage."
   },
   {
    "id": 77,
@@ -4945,7 +4945,7 @@
    "speakers": [
     258
    ],
-   "en": "Missile, launch.",
+   "en": "Ракета, пуск.",
    "refs": [
     {
      "line": 214,
@@ -4986,7 +4986,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Missile, launch."
   },
   {
    "id": 78,
@@ -4995,7 +4995,7 @@
    "speakers": [
     258
    ],
-   "en": "Main Cannon, fire.",
+   "en": "Главный калибр, огонь.",
    "refs": [
     {
      "line": 216,
@@ -5018,7 +5018,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Main Cannon, fire."
   }
  ]
 }

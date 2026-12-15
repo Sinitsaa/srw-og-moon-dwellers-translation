@@ -684,34 +684,34 @@
   {
    "id": 25,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 26,
    "pool": "B",
-   "en": "<W=63>　</W>Note: Zeranio retreats at #0 HP or less.",
+   "en": "<W=63>　</W>Зеранио отступит при HP #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "<W=63>　</W>Note: Zeranio retreats at #0 HP or less."
   },
   {
    "id": 27,
    "pool": "B",
-   "en": "1. Any ally except a Mass-Production Huckebein Mk-II is destroyed.",
+   "en": "1. Потеря любой союзной машины, кроме Серийного Хюккебайна Mk-II.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Any ally except a Mass-Production Huckebein Mk-II is destroyed."
   },
   {
    "id": 28,
    "pool": "B",
-   "en": "- Defeat all enemies but Zeranio within #1 turns.",
+   "en": "- К концу хода #1 сбить всех, кроме Зеранио.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Defeat all enemies but Zeranio within #1 turns."
   },
   {
    "id": 29,
@@ -751,10 +751,10 @@
   {
    "id": 34,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 35,
@@ -773,10 +773,10 @@
   {
    "id": 37,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 38,
@@ -830,18 +830,18 @@
   {
    "id": 45,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 46,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

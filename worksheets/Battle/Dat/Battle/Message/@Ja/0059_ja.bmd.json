@@ -15,7 +15,7 @@
    "speakers": [
     59
    ],
-   "en": "Target in range... Attacking.",
+   "en": "Цель в зоне досягаемости... атакую.",
    "refs": [
     {
      "line": 0,
@@ -38,7 +38,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Target in range... Attacking."
   },
   {
    "id": 1,
@@ -47,7 +47,7 @@
    "speakers": [
     59
    ],
-   "en": "Target acquired. Commencing attack.",
+   "en": "Цель захвачена. Начинаю атаку.",
    "refs": [
     {
      "line": 1,
@@ -70,7 +70,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Target acquired. Commencing attack."
   },
   {
    "id": 2,
@@ -79,7 +79,7 @@
    "speakers": [
     59
    ],
-   "en": "I'll stand in for Raul as best I can.",
+   "en": "Я заменю Рауля.",
    "refs": [
     {
      "line": 2,
@@ -156,7 +156,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll stand in for Raul as best I can."
   },
   {
    "id": 3,
@@ -165,7 +165,7 @@
    "speakers": [
     59
    ],
-   "en": "Target confirmed. Attacking.",
+   "en": "Цель подтверждена. Атакую.",
    "refs": [
     {
      "line": 3,
@@ -224,7 +224,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Target confirmed. Attacking."
   },
   {
    "id": 4,
@@ -233,7 +233,7 @@
    "speakers": [
     61
    ],
-   "en": "Roger!",
+   "en": "Принято!",
    "refs": [
     {
      "line": 4,
@@ -274,7 +274,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Roger!"
   },
   {
    "id": 5,
@@ -283,7 +283,7 @@
    "speakers": [
     59
    ],
-   "en": "I'll make the first move.",
+   "en": "Атакую первой.",
    "refs": [
     {
      "line": 5,
@@ -324,7 +324,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll make the first move."
   },
   {
    "id": 6,
@@ -335,7 +335,7 @@
     59,
     61
    ],
-   "en": "Understood.",
+   "en": "Поняла.",
    "refs": [
     {
      "line": 6,
@@ -448,7 +448,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Understood."
   },
   {
    "id": 7,
@@ -457,7 +457,7 @@
    "speakers": [
     60
    ],
-   "en": "Despinis, the enemy's coming.",
+   "en": "Деспинис, враг приближается.",
    "refs": [
     {
      "line": 7,
@@ -498,7 +498,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Despinis, the enemy's coming."
   },
   {
    "id": 8,
@@ -507,7 +507,7 @@
    "speakers": [
     59
    ],
-   "en": "Yes... Here I go.",
+   "en": "Да... иду.",
    "refs": [
     {
      "line": 8,
@@ -548,7 +548,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Yes... Here I go."
   },
   {
    "id": 9,
@@ -557,7 +557,7 @@
    "speakers": [
     59
    ],
-   "en": "That person's way of fighting is dangerous...",
+   "en": "Его манера боя опасна...",
    "refs": [
     {
      "line": 9,
@@ -580,7 +580,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That person's way of fighting is dangerous..."
   },
   {
    "id": 10,
@@ -589,7 +589,7 @@
    "speakers": [
     60
    ],
-   "en": "It moves differently from the/　Raftclans we've seen before...!",
+   "en": "Движения не такие,/　как у прежних Рафтклэнсов!..",
    "refs": [
     {
      "line": 10,
@@ -612,7 +612,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It moves differently from the/　Raftclans we've seen before...!"
   },
   {
    "id": 11,
@@ -621,7 +621,7 @@
    "speakers": [
     59
    ],
-   "en": "And I sense something ominous...",
+   "en": "И я чувствую в нём что-то зловещее...",
    "refs": [
     {
      "line": 11,
@@ -644,7 +644,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "And I sense something ominous..."
   },
   {
    "id": 12,
@@ -653,7 +653,7 @@
    "speakers": [
     59
    ],
-   "en": "The black Raftclans.../　We can't let our guard down...!",
+   "en": "Чёрный Рафтклэнс.../　расслабляться никак нельзя!..",
    "refs": [
     {
      "line": 12,
@@ -676,7 +676,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The black Raftclans.../　We can't let our guard down...!"
   },
   {
    "id": 13,
@@ -685,7 +685,7 @@
    "speakers": [
     61
    ],
-   "en": "To end the fight with the Fury...!",
+   "en": "Чтобы закончить войну с Фьюри!..",
    "refs": [
     {
      "line": 13,
@@ -708,7 +708,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "To end the fight with the Fury...!"
   },
   {
    "id": 14,
@@ -717,7 +717,7 @@
    "speakers": [
     59
    ],
-   "en": "I have to stop that person, no matter what...",
+   "en": "Этого человека надо остановить любой ценой...",
    "refs": [
     {
      "line": 14,
@@ -740,7 +740,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have to stop that person, no matter what..."
   },
   {
    "id": 15,
@@ -749,7 +749,7 @@
    "speakers": [
     59
    ],
-   "en": "However strong/　Zee-Gadin may be, I won't despair.../　for the sake of those who accepted me.",
+   "en": "Каким бы сильным ни был Зи-Гадин,/　я не отчаюсь.../　и ради тех, кто меня принял.",
    "refs": [
     {
      "line": 15,
@@ -772,7 +772,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "However strong/　Zee-Gadin may be, I won't despair.../　for the sake of those who accepted me."
   },
   {
    "id": 16,
@@ -781,7 +781,7 @@
    "speakers": [
     60
    ],
-   "en": "Mizuho, let's gather data on their machines.",
+   "en": "Мизухо, собираем данные их машин.",
    "refs": [
     {
      "line": 16,
@@ -804,7 +804,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Mizuho, let's gather data on their machines."
   },
   {
    "id": 17,
@@ -813,7 +813,7 @@
    "speakers": [
     61
    ],
-   "en": "Understood!",
+   "en": "Поняла!",
    "refs": [
     {
      "line": 17,
@@ -836,7 +836,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Understood!"
   },
   {
    "id": 18,
@@ -845,7 +845,7 @@
    "speakers": [
     59
    ],
-   "en": "Those people are just like me...",
+   "en": "Эти люди такие же, как я...",
    "refs": [
     {
      "line": 18,
@@ -868,7 +868,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Those people are just like me..."
   },
   {
    "id": 19,
@@ -877,7 +877,7 @@
    "speakers": [
     59
    ],
-   "en": "That person is enjoying the chaos...",
+   "en": "Этот человек наслаждается хаосом...",
    "refs": [
     {
      "line": 19,
@@ -900,7 +900,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That person is enjoying the chaos..."
   },
   {
    "id": 20,
@@ -909,7 +909,7 @@
    "speakers": [
     60
    ],
-   "en": "That machine has a lot of thrust./　Watch the relative speed and distance.",
+   "en": "Машина с большой тягой./　Следите за относительной скоростью и дистанцией.",
    "refs": [
     {
      "line": 20,
@@ -932,7 +932,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That machine has a lot of thrust./　Watch the relative speed and distance."
   },
   {
    "id": 21,
@@ -941,7 +941,7 @@
    "speakers": [
     60
    ],
-   "en": "We should assume its mobility/　is higher than Vort's machine.",
+   "en": "Подвижность, вероятно,/　выше, чем у машины Ворта.",
    "refs": [
     {
      "line": 22,
@@ -964,7 +964,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We should assume its mobility/　is higher than Vort's machine."
   },
   {
    "id": 22,
@@ -973,7 +973,7 @@
    "speakers": [
     59
    ],
-   "en": "Yes. I'll stay on my guard.",
+   "en": "Да. Буду начеку.",
    "refs": [
     {
      "line": 23,
@@ -996,7 +996,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Yes. I'll stay on my guard."
   },
   {
    "id": 23,
@@ -1005,7 +1005,7 @@
    "speakers": [
     60
    ],
-   "en": "I doubt that machine can hold out long like that.",
+   "en": "Вряд ли машина долго так продержится.",
    "refs": [
     {
      "line": 24,
@@ -1028,7 +1028,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I doubt that machine can hold out long like that."
   },
   {
    "id": 24,
@@ -1037,7 +1037,7 @@
    "speakers": [
     61
    ],
-   "en": "Yes, its output must have limits too.",
+   "en": "Да, у мощности тоже должен быть предел.",
    "refs": [
     {
      "line": 25,
@@ -1060,7 +1060,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Yes, its output must have limits too."
   },
   {
    "id": 25,
@@ -1069,7 +1069,7 @@
    "speakers": [
     59
    ],
-   "en": "If we don't stop that person soon,/　the door will be taken...!",
+   "en": "Если не остановить его скорее,/　дверь заберут!..",
    "refs": [
     {
      "line": 26,
@@ -1092,7 +1092,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If we don't stop that person soon,/　the door will be taken...!"
   },
   {
    "id": 26,
@@ -1101,7 +1101,7 @@
    "speakers": [
     59
    ],
-   "en": "I have to predict/　Debudedabide's movement patterns...",
+   "en": "Надо предсказать схему/　действий Дебудедабиде...",
    "refs": [
     {
      "line": 27,
@@ -1124,7 +1124,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have to predict/　Debudedabide's movement patterns..."
   },
   {
    "id": 27,
@@ -1133,7 +1133,7 @@
    "speakers": [
     59
    ],
-   "en": "I sense a deep darkness from Debudedabide...",
+   "en": "Я чувствую в Дебудедабиде глубокую тьму...",
    "refs": [
     {
      "line": 28,
@@ -1156,7 +1156,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I sense a deep darkness from Debudedabide..."
   },
   {
    "id": 28,
@@ -1165,7 +1165,7 @@
    "speakers": [
     61
    ],
-   "en": "You can't tell just by looking, but...",
+   "en": "С виду не поймёшь, но...",
    "refs": [
     {
      "line": 29,
@@ -1188,7 +1188,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You can't tell just by looking, but..."
   },
   {
    "id": 29,
@@ -1197,7 +1197,7 @@
    "speakers": [
     61
    ],
-   "en": "No life signs from the target!",
+   "en": "Признаков жизни от цели нет!",
    "refs": [
     {
      "line": 30,
@@ -1220,7 +1220,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "No life signs from the target!"
   },
   {
    "id": 30,
@@ -1229,7 +1229,7 @@
    "speakers": [
     61
    ],
-   "en": "Raji, about the skin samples...",
+   "en": "Радж, образец покрова...",
    "refs": [
     {
      "line": 32,
@@ -1252,7 +1252,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raji, about the skin samples..."
   },
   {
    "id": 31,
@@ -1261,7 +1261,7 @@
    "speakers": [
     60
    ],
-   "en": "I know, now isn't the time for that.",
+   "en": "Знаю, что сейчас не до этого.",
    "refs": [
     {
      "line": 33,
@@ -1284,7 +1284,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I know, now isn't the time for that."
   },
   {
    "id": 32,
@@ -1293,7 +1293,7 @@
    "speakers": [
     59
    ],
-   "en": "Crystal Dragoon locked./　Attacking with caution.",
+   "en": "Кристальный Драгун захвачен./　Атакую, сохраняя бдительность.",
    "refs": [
     {
      "line": 34,
@@ -1316,7 +1316,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Crystal Dragoon locked./　Attacking with caution."
   },
   {
    "id": 33,
@@ -1325,7 +1325,7 @@
    "speakers": [
     60
    ],
-   "en": "The greatest mystery of Skull Knight is...",
+   "en": "Главная загадка Рыцаря-черепа...",
    "refs": [
     {
      "line": 35,
@@ -1348,7 +1348,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The greatest mystery of Skull Knight is..."
   },
   {
    "id": 34,
@@ -1357,7 +1357,7 @@
    "speakers": [
     61
    ],
-   "en": "Why it speaks in Kansai dialect...?",
+   "en": "Почему кансайский говор... да?",
    "refs": [
     {
      "line": 36,
@@ -1380,7 +1380,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Why it speaks in Kansai dialect...?"
   },
   {
    "id": 35,
@@ -1389,7 +1389,7 @@
    "speakers": [
     60
    ],
-   "en": "No, that's not it.",
+   "en": "Нет, не так.",
    "refs": [
     {
      "line": 37,
@@ -1412,7 +1412,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "No, that's not it."
   },
   {
    "id": 36,
@@ -1421,7 +1421,7 @@
    "speakers": [
     59
    ],
-   "en": "That wave is dangerous.../　Just like Dark Brain...",
+   "en": "Эта волна опасна.../　та же, что у Дарк Брейна...",
    "refs": [
     {
      "line": 38,
@@ -1444,7 +1444,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That wave is dangerous.../　Just like Dark Brain..."
   },
   {
    "id": 37,
@@ -1453,7 +1453,7 @@
    "speakers": [
     59
    ],
-   "en": "The answer you've reached is wrong...",
+   "en": "Ответ, к которому ты пришёл, неверен...",
    "refs": [
     {
      "line": 39,
@@ -1476,7 +1476,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The answer you've reached is wrong..."
   },
   {
    "id": 38,
@@ -1485,7 +1485,7 @@
    "speakers": [
     60
    ],
-   "en": "So putting too much weight on/　efficiency is a problem too.",
+   "en": "Значит, чрезмерная погоня за эффективностью/　тоже проблема.",
    "refs": [
     {
      "line": 40,
@@ -1508,7 +1508,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "So putting too much weight on/　efficiency is a problem too."
   },
   {
    "id": 39,
@@ -1517,7 +1517,7 @@
    "speakers": [
     61
    ],
-   "en": "To be destroyed because of that...",
+   "en": "И из-за этого уничтожать...",
    "refs": [
     {
      "line": 41,
@@ -1540,7 +1540,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "To be destroyed because of that..."
   },
   {
    "id": 40,
@@ -1549,7 +1549,7 @@
    "speakers": [
     59
    ],
-   "en": "I can't accept that. Never...!",
+   "en": "Я не могу этого признать. Ни за что!..",
    "refs": [
     {
      "line": 42,
@@ -1572,7 +1572,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't accept that. Never...!"
   },
   {
    "id": 41,
@@ -1581,7 +1581,7 @@
    "speakers": [
     59
    ],
-   "en": "Rest Rail acquired. Attacking.",
+   "en": "Рест Рейл захвачен. Атакую.",
    "refs": [
     {
      "line": 43,
@@ -1604,7 +1604,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Rest Rail acquired. Attacking."
   },
   {
    "id": 42,
@@ -1613,7 +1613,7 @@
    "speakers": [
     59
    ],
-   "en": "Target: Rest Granche. Attacking.",
+   "en": "Цель — Рест Граншу. Атакую.",
    "refs": [
     {
      "line": 44,
@@ -1636,7 +1636,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Target: Rest Granche. Attacking."
   },
   {
    "id": 43,
@@ -1645,7 +1645,7 @@
    "speakers": [
     60
    ],
-   "en": "Despinis,/　watch out for the Geios series.",
+   "en": "Деспинис,/　осторожнее с серией Гейос.",
    "refs": [
     {
      "line": 45,
@@ -1686,7 +1686,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Despinis,/　watch out for the Geios series."
   },
   {
    "id": 44,
@@ -1695,7 +1695,7 @@
    "speakers": [
     59
    ],
-   "en": "Yes. Commencing attack.",
+   "en": "Да. Начинаю атаку.",
    "refs": [
     {
      "line": 46,
@@ -1736,7 +1736,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Yes. Commencing attack."
   },
   {
    "id": 45,
@@ -1745,7 +1745,7 @@
    "speakers": [
     61
    ],
-   "en": "Up ahead, a Thick Cylinder...!",
+   "en": "Впереди Сик Силиндер!..",
    "refs": [
     {
      "line": 49,
@@ -1768,7 +1768,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Up ahead, a Thick Cylinder...!"
   },
   {
    "id": 46,
@@ -1777,7 +1777,7 @@
    "speakers": [
     59
    ],
-   "en": "Locked on. Here I go.",
+   "en": "Захвачено. Иду.",
    "refs": [
     {
      "line": 50,
@@ -1800,7 +1800,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Locked on. Here I go."
   },
   {
    "id": 47,
@@ -1809,7 +1809,7 @@
    "speakers": [
     59
    ],
-   "en": "Big Shoulder confirmed. Attacking.",
+   "en": "Биг Шолдер подтверждён. Атакую.",
    "refs": [
     {
      "line": 51,
@@ -1832,7 +1832,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Big Shoulder confirmed. Attacking."
   },
   {
    "id": 48,
@@ -1841,7 +1841,7 @@
    "speakers": [
     59
    ],
-   "en": "White Horn locked. Attacking.",
+   "en": "Уайт Хорн захвачен. Атакую.",
    "refs": [
     {
      "line": 52,
@@ -1864,7 +1864,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "White Horn locked. Attacking."
   },
   {
    "id": 49,
@@ -1873,7 +1873,7 @@
    "speakers": [
     61
    ],
-   "en": "Despinis, the Raftclans...!",
+   "en": "Деспинис, Рафтклэнс!..",
    "refs": [
     {
      "line": 53,
@@ -1896,7 +1896,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Despinis, the Raftclans...!"
   },
   {
    "id": 50,
@@ -1905,7 +1905,7 @@
    "speakers": [
     59
    ],
-   "en": "Yes. I'll stay on my guard...!",
+   "en": "Да. Буду начеку!..",
    "refs": [
     {
      "line": 54,
@@ -1928,7 +1928,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Yes. I'll stay on my guard...!"
   },
   {
    "id": 51,
@@ -1937,7 +1937,7 @@
    "speakers": [
     60
    ],
-   "en": "Don't underestimate the Leonysis's mobility.",
+   "en": "Подвижность Леонисиса недооценивать нельзя.",
    "refs": [
     {
      "line": 55,
@@ -1978,7 +1978,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't underestimate the Leonysis's mobility."
   },
   {
    "id": 52,
@@ -1987,7 +1987,7 @@
    "speakers": [
     59
    ],
-   "en": "Yes, I'll be careful.",
+   "en": "Да, буду начеку.",
    "refs": [
     {
      "line": 56,
@@ -2028,7 +2028,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Yes, I'll be careful."
   },
   {
    "id": 53,
@@ -2037,7 +2037,7 @@
    "speakers": [
     59
    ],
-   "en": "Cupid acquired. Attacking.",
+   "en": "Купидон захвачен. Атакую.",
    "refs": [
     {
      "line": 59,
@@ -2060,7 +2060,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Cupid acquired. Attacking."
   },
   {
    "id": 54,
@@ -2069,7 +2069,7 @@
    "speakers": [
     59
    ],
-   "en": "Target, Gasbra. Commencing the attack.",
+   "en": "Цель — Гасбра. Начинаю атаку.",
    "refs": [
     {
      "line": 60,
@@ -2092,7 +2092,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Target, Gasbra. Commencing the attack."
   },
   {
    "id": 55,
@@ -2101,7 +2101,7 @@
    "speakers": [
     59
    ],
-   "en": "I have to erase the malice...",
+   "en": "Надо развеять злые помыслы...",
    "refs": [
     {
      "line": 61,
@@ -2142,7 +2142,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I have to erase the malice..."
   },
   {
    "id": 56,
@@ -2151,7 +2151,7 @@
    "speakers": [
     59
    ],
-   "en": "It's a sad existence, but...",
+   "en": "Они печальные существа, но...",
    "refs": [
     {
      "line": 62,
@@ -2192,7 +2192,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It's a sad existence, but..."
   },
   {
    "id": 57,
@@ -2201,7 +2201,7 @@
    "speakers": [
     59
    ],
-   "en": "Purifying the Lamaris...",
+   "en": "Очищение ламарисов...",
    "refs": [
     {
      "line": 63,
@@ -2242,7 +2242,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Purifying the Lamaris..."
   },
   {
    "id": 58,
@@ -2251,7 +2251,7 @@
    "speakers": [
     61
    ],
-   "en": "So that's the Ida Type...!",
+   "en": "Так это тип Ида!..",
    "refs": [
     {
      "line": 67,
@@ -2274,7 +2274,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "So that's the Ida Type...!"
   },
   {
    "id": 59,
@@ -2283,7 +2283,7 @@
    "speakers": [
     59
    ],
-   "en": "If we don't purify it soon, the darkness will return...",
+   "en": "Если не очистить их скорее, снова явится тьма...",
    "refs": [
     {
      "line": 68,
@@ -2306,7 +2306,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If we don't purify it soon, the darkness will return..."
   },
   {
    "id": 60,
@@ -2315,7 +2315,7 @@
    "speakers": [
     59
    ],
-   "en": "I'll keep it in check/　and help Arieil...",
+   "en": "Сдержу его движения/　и помогу Ариэль...",
    "refs": [
     {
      "line": 69,
@@ -2338,7 +2338,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll keep it in check/　and help Arieil..."
   },
   {
    "id": 61,
@@ -2347,7 +2347,7 @@
    "speakers": [
     59
    ],
-   "en": "If we don't move it out of there soon,/　Dark Brain will...",
+   "en": "Если не убрать его оттуда скорее,/　Дарк Брейн...",
    "refs": [
     {
      "line": 70,
@@ -2370,7 +2370,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If we don't move it out of there soon,/　Dark Brain will..."
   },
   {
    "id": 62,
@@ -2379,7 +2379,7 @@
    "speakers": [
     59
    ],
-   "en": "It's both a living thing and a machine...",
+   "en": "Это и живое существо, и машина...",
    "refs": [
     {
      "line": 71,
@@ -2402,7 +2402,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "It's both a living thing and a machine..."
   },
   {
    "id": 63,
@@ -2411,7 +2411,7 @@
    "speakers": [
     59
    ],
-   "en": "Counterattacking.",
+   "en": "Контратакую.",
    "refs": [
     {
      "line": 72,
@@ -2434,7 +2434,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Counterattacking."
   },
   {
    "id": 64,
@@ -2443,7 +2443,7 @@
    "speakers": [
     59
    ],
-   "en": "Before it gets away...",
+   "en": "Пока он не ушёл...",
    "refs": [
     {
      "line": 73,
@@ -2466,7 +2466,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Before it gets away..."
   },
   {
    "id": 65,
@@ -2475,7 +2475,7 @@
    "speakers": [
     59
    ],
-   "en": "Engaging.",
+   "en": "Отвечаю огнём.",
    "refs": [
     {
      "line": 74,
@@ -2498,7 +2498,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Engaging."
   },
   {
    "id": 66,
@@ -2507,7 +2507,7 @@
    "speakers": [
     59
    ],
-   "en": "If it's still there...",
+   "en": "Раз он ещё там...",
    "refs": [
     {
      "line": 75,
@@ -2530,7 +2530,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If it's still there..."
   },
   {
    "id": 67,
@@ -2539,7 +2539,7 @@
    "speakers": [
     59
    ],
-   "en": "Still in range...",
+   "en": "Ещё в зоне досягаемости...",
    "refs": [
     {
      "line": 76,
@@ -2562,7 +2562,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Still in range..."
   },
   {
    "id": 68,
@@ -2571,7 +2571,7 @@
    "speakers": [
     59
    ],
-   "en": "Oh no, it can't be!",
+   "en": "Ах, нет!",
    "refs": [
     {
      "line": 77,
@@ -2594,7 +2594,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Oh no, it can't be!"
   },
   {
    "id": 69,
@@ -2603,7 +2603,7 @@
    "speakers": [
     59
    ],
-   "en": "Ugh...!/　I can't lose the Rescue that Raul/　and Fiona entrusted to me...!",
+   "en": "Угх!../　Нельзя потерять Рескью,/　что доверили мне Рауль и Фиона!..",
    "refs": [
     {
      "line": 78,
@@ -2626,7 +2626,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ugh...!/　I can't lose the Rescue that Raul/　and Fiona entrusted to me...!"
   },
   {
    "id": 70,
@@ -2635,7 +2635,7 @@
    "speakers": [
     61
    ],
-   "en": "Kyaaah!/　Please! Hold on, Excellence!",
+   "en": "Кяааа!/　Прошу! Держись, Экселланс!",
    "refs": [
     {
      "line": 79,
@@ -2658,7 +2658,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Kyaaah!/　Please! Hold on, Excellence!"
   },
   {
    "id": 71,
@@ -2667,7 +2667,7 @@
    "speakers": [
     59
    ],
-   "en": "Mizuho, Raji, are you all right?!",
+   "en": "Мизухо, Радж, вы целы?!",
    "refs": [
     {
      "line": 80,
@@ -2690,7 +2690,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Mizuho, Raji, are you all right?!"
   },
   {
    "id": 72,
@@ -2699,7 +2699,7 @@
    "speakers": [
     61
    ],
-   "en": "Y-Yes...",
+   "en": "Д-да...",
    "refs": [
     {
      "line": 81,
@@ -2722,7 +2722,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Y-Yes..."
   },
   {
    "id": 73,
@@ -2731,7 +2731,7 @@
    "speakers": [
     60
    ],
-   "en": "If this weren't the Rescue Frame,/　we might not have held out.",
+   "en": "Не будь это спасательная рама,/　могли бы не выдержать.",
    "refs": [
     {
      "line": 82,
@@ -2754,7 +2754,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If this weren't the Rescue Frame,/　we might not have held out."
   },
   {
    "id": 74,
@@ -2763,7 +2763,7 @@
    "speakers": [
     60
    ],
-   "en": "Ngh...!/　Mizuho, we're launching the Ex Fairy!",
+   "en": "Кх, угх!../　Мизухо, выпускаем Эксфейри!",
    "refs": [
     {
      "line": 83,
@@ -2786,7 +2786,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh...!/　Mizuho, we're launching the Ex Fairy!"
   },
   {
    "id": 75,
@@ -2795,7 +2795,7 @@
    "speakers": [
     61
    ],
-   "en": "R-Roger!",
+   "en": "П-поняла!",
    "refs": [
     {
      "line": 84,
@@ -2818,7 +2818,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "R-Roger!"
   },
   {
    "id": 76,
@@ -2827,7 +2827,7 @@
    "speakers": [
     60
    ],
-   "en": "W-We managed to hold out...!",
+   "en": "К-кое-как выдержали!..",
    "refs": [
     {
      "line": 85,
@@ -2850,7 +2850,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "W-We managed to hold out...!"
   },
   {
    "id": 77,
@@ -2859,7 +2859,7 @@
    "speakers": [
     61
    ],
-   "en": "Yes, we won't go down that easily!",
+   "en": "Да, так просто нас не сбить!",
    "refs": [
     {
      "line": 86,
@@ -2882,7 +2882,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Yes, we won't go down that easily!"
   },
   {
    "id": 78,
@@ -2891,7 +2891,7 @@
    "speakers": [
     59
    ],
-   "en": "I mustn't be swallowed/　by that person's obsession...!",
+   "en": "Нельзя дать его одержимости/　меня поглотить!..",
    "refs": [
     {
      "line": 87,
@@ -2914,7 +2914,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I mustn't be swallowed/　by that person's obsession...!"
   },
   {
    "id": 79,
@@ -2923,7 +2923,7 @@
    "speakers": [
     59
    ],
-   "en": "A-At this rate, the gate will be affected too...!",
+   "en": "Т-так и на врата это повлияет!..",
    "refs": [
     {
      "line": 88,
@@ -2946,7 +2946,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A-At this rate, the gate will be affected too...!"
   },
   {
    "id": 80,
@@ -2955,7 +2955,7 @@
    "speakers": [
     59
    ],
-   "en": "We can't let Crystal Dragoon/　have its way any longer...",
+   "en": "Больше нельзя позволять/　Кристальному Драгуну хозяйничать...",
    "refs": [
     {
      "line": 89,
@@ -2996,7 +2996,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We can't let Crystal Dragoon/　have its way any longer..."
   },
   {
    "id": 81,
@@ -3005,7 +3005,7 @@
    "speakers": [
     61
    ],
-   "en": "Ngh...!/　H-How am I supposed to dodge that...!",
+   "en": "Кхх, угх!../　К-как от такого уклониться!..",
    "refs": [
     {
      "line": 90,
@@ -3046,7 +3046,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh...!/　H-How am I supposed to dodge that...!"
   },
   {
    "id": 82,
@@ -3055,7 +3055,7 @@
    "speakers": [
     60
    ],
-   "en": "There's always a point where you can evade./　Even against Debudedabide's attacks.",
+   "en": "Место для уклонения всегда есть./　Даже от атак Дебудедабиде.",
    "refs": [
     {
      "line": 91,
@@ -3096,7 +3096,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "There's always a point where you can evade./　Even against Debudedabide's attacks."
   },
   {
    "id": 83,
@@ -3105,7 +3105,7 @@
    "speakers": [
     60
    ],
-   "en": "It lives up to its boast/　of being an Emperor Unit...!",
+   "en": "Недаром он гордо зовёт её/　машиной императора!..",
    "refs": [
     {
      "line": 92,
@@ -3128,7 +3128,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It lives up to its boast/　of being an Emperor Unit...!"
   },
   {
    "id": 84,
@@ -3137,7 +3137,7 @@
    "speakers": [
     60
    ],
-   "en": "Ugh...!/　So this is the power of Kadum Hakam...!",
+   "en": "Угх!../　Так вот она, сила Кадум Хакам!..",
    "refs": [
     {
      "line": 93,
@@ -3160,7 +3160,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ugh...!/　So this is the power of Kadum Hakam...!"
   },
   {
    "id": 85,
@@ -3169,7 +3169,7 @@
    "speakers": [
     59
    ],
-   "en": "The Kaana Type did this much damage...!",
+   "en": "Тип Карна нанёс такие повреждения!..",
    "refs": [
     {
      "line": 94,
@@ -3210,7 +3210,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The Kaana Type did this much damage...!"
   },
   {
    "id": 86,
@@ -3219,7 +3219,7 @@
    "speakers": [
     59
    ],
-   "en": "Before all that swollen negativity/　calls forth the darkness...!",
+   "en": "Пока разбухшие злые помыслы не призвали тьму!..",
    "refs": [
     {
      "line": 95,
@@ -3242,7 +3242,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Before all that swollen negativity/　calls forth the darkness...!"
   },
   {
    "id": 87,
@@ -3251,7 +3251,7 @@
    "speakers": [
     59
    ],
-   "en": "Rearranging evasion patterns in real time...!",
+   "en": "Схема уклонения — перестройка RT!..",
    "refs": [
     {
      "line": 96,
@@ -3310,7 +3310,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Rearranging evasion patterns in real time...!"
   },
   {
    "id": 88,
@@ -3319,7 +3319,7 @@
    "speakers": [
     59
    ],
-   "en": "I couldn't dodge it...!",
+   "en": "Не увернулась!..",
    "refs": [
     {
      "line": 97,
@@ -3378,7 +3378,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I couldn't dodge it...!"
   },
   {
    "id": 89,
@@ -3387,7 +3387,7 @@
    "speakers": [
     59
    ],
-   "en": "Ngh... Raising the target's response priority.",
+   "en": "Кх... повышаю приоритет этой цели.",
    "refs": [
     {
      "line": 98,
@@ -3410,7 +3410,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh... Raising the target's response priority."
   },
   {
    "id": 90,
@@ -3419,7 +3419,7 @@
    "speakers": [
     60
    ],
-   "en": "Understood./　Leave damage control to us.",
+   "en": "Понял./　Борьбу за живучесть доверьте нам.",
    "refs": [
     {
      "line": 99,
@@ -3442,7 +3442,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Understood./　Leave damage control to us."
   },
   {
    "id": 91,
@@ -3451,7 +3451,7 @@
    "speakers": [
     61
    ],
-   "en": "The right fire suppressant sprayer is broken!",
+   "en": "Правое устройство распыления/　огнетушащего состава сломано!",
    "refs": [
     {
      "line": 100,
@@ -3474,7 +3474,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The right fire suppressant sprayer is broken!"
   },
   {
    "id": 92,
@@ -3483,7 +3483,7 @@
    "speakers": [
     60
    ],
-   "en": "Never mind the fighting,/　this will hinder our rescue operations.",
+   "en": "Бой — ладно,/　но спасательным работам это помешает.",
    "refs": [
     {
      "line": 101,
@@ -3506,7 +3506,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Never mind the fighting,/　this will hinder our rescue operations."
   },
   {
    "id": 93,
@@ -3515,7 +3515,7 @@
    "speakers": [
     60
    ],
-   "en": "Mizuho,/　let's activate the repair system.",
+   "en": "Мизухо,/　запускаем систему ремонта.",
    "refs": [
     {
      "line": 102,
@@ -3538,7 +3538,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Mizuho,/　let's activate the repair system."
   },
   {
    "id": 94,
@@ -3547,7 +3547,7 @@
    "speakers": [
     61
    ],
-   "en": "Y-Yes!",
+   "en": "Д-да!",
    "refs": [
     {
      "line": 103,
@@ -3570,7 +3570,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Y-Yes!"
   },
   {
    "id": 95,
@@ -3579,7 +3579,7 @@
    "speakers": [
     61
    ],
-   "en": "Th-This shaking...!",
+   "en": "Т-такая тряска!..",
    "refs": [
     {
      "line": 104,
@@ -3602,7 +3602,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Th-This shaking...!"
   },
   {
    "id": 96,
@@ -3611,7 +3611,7 @@
    "speakers": [
     60
    ],
-   "en": "Cleaning up the cabin will be a pain...",
+   "en": "Прибираться в кабине будет непросто...",
    "refs": [
     {
      "line": 105,
@@ -3634,7 +3634,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Cleaning up the cabin will be a pain..."
   },
   {
    "id": 97,
@@ -3643,7 +3643,7 @@
    "speakers": [
     61
    ],
-   "en": "The rescue pod's been hit!",
+   "en": "Попадание в спасательную капсулу!",
    "refs": [
     {
      "line": 106,
@@ -3666,7 +3666,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The rescue pod's been hit!"
   },
   {
    "id": 98,
@@ -3675,7 +3675,7 @@
    "speakers": [
     60
    ],
-   "en": "We can't detach that...!",
+   "en": "Отсоединять это нельзя!..",
    "refs": [
     {
      "line": 107,
@@ -3698,7 +3698,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We can't detach that...!"
   },
   {
    "id": 99,
@@ -3707,7 +3707,7 @@
    "speakers": [
     59
    ],
-   "en": "I can't let that person get near/　Raul or Fiona...!",
+   "en": "Нельзя подпустить его/　к Раулю и Фионе!..",
    "refs": [
     {
      "line": 108,
@@ -3730,7 +3730,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't let that person get near/　Raul or Fiona...!"
   },
   {
    "id": 100,
@@ -3739,7 +3739,7 @@
    "speakers": [
     60
    ],
-   "en": "Despinis, let's pull away/　from that Raftclans for now.",
+   "en": "Деспинис, давайте пока/　отойдём от того Рафтклэнса.",
    "refs": [
     {
      "line": 109,
@@ -3762,7 +3762,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Despinis, let's pull away/　from that Raftclans for now."
   },
   {
    "id": 101,
@@ -3771,7 +3771,7 @@
    "speakers": [
     59
    ],
-   "en": "Y-Yes.",
+   "en": "Д-да.",
    "refs": [
     {
      "line": 110,
@@ -3794,7 +3794,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Y-Yes."
   },
   {
    "id": 102,
@@ -3803,7 +3803,7 @@
    "speakers": [
     59
    ],
-   "en": "I can't give in to that person's ambition...!",
+   "en": "Нельзя склониться перед его амбициями!..",
    "refs": [
     {
      "line": 111,
@@ -3826,7 +3826,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't give in to that person's ambition...!"
   },
   {
    "id": 103,
@@ -3835,7 +3835,7 @@
    "speakers": [
     60
    ],
-   "en": "It seems this isn't some pleasure trip/　to the front lines...!",
+   "en": "Похоже, на передовую он вышел/　не ради забавы!..",
    "refs": [
     {
      "line": 112,
@@ -3858,7 +3858,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It seems this isn't some pleasure trip/　to the front lines...!"
   },
   {
    "id": 104,
@@ -3867,7 +3867,7 @@
    "speakers": [
     60
    ],
-   "en": "Despinis,/　we can't spend any more time on this.",
+   "en": "Деспинис,/　больше тянуть время нельзя.",
    "refs": [
     {
      "line": 113,
@@ -3890,7 +3890,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Despinis,/　we can't spend any more time on this."
   },
   {
    "id": 105,
@@ -3899,7 +3899,7 @@
    "speakers": [
     59
    ],
-   "en": "Y-Yes, I know...!",
+   "en": "Д-да, я понимаю!..",
    "refs": [
     {
      "line": 114,
@@ -3922,7 +3922,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Y-Yes, I know...!"
   },
   {
    "id": 106,
@@ -3931,7 +3931,7 @@
    "speakers": [
     60
    ],
-   "en": "So it's a small Zemon Mortar/　in itself...!",
+   "en": "Значит, она и сама —/　маленький Земон Мортар!..",
    "refs": [
     {
      "line": 115,
@@ -3954,7 +3954,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "So it's a small Zemon Mortar/　in itself...!"
   },
   {
    "id": 107,
@@ -3963,7 +3963,7 @@
    "speakers": [
     59
    ],
-   "en": "E-Even if we correct the mistake,/　the XN-L...!",
+   "en": "Д-даже если исправить ошибку,/　XN-L!..",
    "refs": [
     {
      "line": 119,
@@ -3986,7 +3986,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "E-Even if we correct the mistake,/　the XN-L...!"
   },
   {
    "id": 108,
@@ -3995,7 +3995,7 @@
    "speakers": [
     60
    ],
-   "en": "As expected, they're tough,/　the Geios series...!",
+   "en": "Серия Гейос/　всё-таки сильна!..",
    "refs": [
     {
      "line": 120,
@@ -4036,7 +4036,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "As expected, they're tough,/　the Geios series...!"
   },
   {
    "id": 109,
@@ -4045,7 +4045,7 @@
    "speakers": [
     59
    ],
-   "en": "I'll manage somehow...!",
+   "en": "Как-нибудь справлюсь!..",
    "refs": [
     {
      "line": 121,
@@ -4086,7 +4086,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll manage somehow...!"
   },
   {
    "id": 110,
@@ -4095,7 +4095,7 @@
    "speakers": [
     59
    ],
-   "en": "Ngh...!/　We have to hold back the Raftclans...!",
+   "en": "Кх!../　Надо задержать Рафтклэнс!..",
    "refs": [
     {
      "line": 124,
@@ -4118,7 +4118,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ngh...!/　We have to hold back the Raftclans...!"
   },
   {
    "id": 111,
@@ -4127,7 +4127,7 @@
    "speakers": [
     59
    ],
-   "en": "I'm sorry, I took a hit...",
+   "en": "Простите, в меня попали...",
    "refs": [
     {
      "line": 128,
@@ -4150,7 +4150,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'm sorry, I took a hit..."
   },
   {
    "id": 112,
@@ -4159,7 +4159,7 @@
    "speakers": [
     61
    ],
-   "en": "Damage check... This much is fine.",
+   "en": "Проверка повреждений... с этим всё в порядке.",
    "refs": [
     {
      "line": 129,
@@ -4182,7 +4182,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Damage check... This much is fine."
   },
   {
    "id": 113,
@@ -4191,7 +4191,7 @@
    "speakers": [
     60
    ],
-   "en": "Right foreleg thruster slightly damaged.../　Thrust down 8%.",
+   "en": "Дюза правой передней ноги слегка повреждена.../　тяга падает на 8%.",
    "refs": [
     {
      "line": 130,
@@ -4214,7 +4214,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Right foreleg thruster slightly damaged.../　Thrust down 8%."
   },
   {
    "id": 114,
@@ -4223,7 +4223,7 @@
    "speakers": [
     59
    ],
-   "en": "Understood... I'm sorry.",
+   "en": "Поняла... простите.",
    "refs": [
     {
      "line": 131,
@@ -4246,7 +4246,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Understood... I'm sorry."
   },
   {
    "id": 115,
@@ -4255,7 +4255,7 @@
    "speakers": [
     60
    ],
-   "en": "Upper container, right hatch damaged./　Let's purge it.",
+   "en": "Верхний контейнер, правый люк повреждён./　Сбросим его.",
    "refs": [
     {
      "line": 132,
@@ -4278,7 +4278,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Upper container, right hatch damaged./　Let's purge it."
   },
   {
    "id": 116,
@@ -4287,7 +4287,7 @@
    "speakers": [
     59
    ],
-   "en": "Faster than the other Raftclans...!",
+   "en": "Быстрее других Рафтклэнсов!..",
    "refs": [
     {
      "line": 134,
@@ -4310,7 +4310,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Faster than the other Raftclans...!"
   },
   {
    "id": 117,
@@ -4319,7 +4319,7 @@
    "speakers": [
     60
    ],
-   "en": "Despinis,/　don't play along with her stalling.",
+   "en": "Деспинис,/　не поддавайтесь её затягиванию.",
    "refs": [
     {
      "line": 135,
@@ -4378,7 +4378,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Despinis,/　don't play along with her stalling."
   },
   {
    "id": 118,
@@ -4387,7 +4387,7 @@
    "speakers": [
     59
    ],
-   "en": "Yes, I know.",
+   "en": "Да, я понимаю.",
    "refs": [
     {
      "line": 136,
@@ -4446,7 +4446,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Yes, I know."
   },
   {
    "id": 119,
@@ -4455,7 +4455,7 @@
    "speakers": [
     59
    ],
-   "en": "Seemingly whimsical, yet precise in aim...",
+   "en": "С виду прихоть, а прицел точный...",
    "refs": [
     {
      "line": 137,
@@ -4496,7 +4496,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Seemingly whimsical, yet precise in aim..."
   },
   {
    "id": 120,
@@ -4505,7 +4505,7 @@
    "speakers": [
     60
    ],
-   "en": "I doubt this is all/　Zee-Gadin can do, but...",
+   "en": "Не верится, что сила Зи-Гадина/　этим ограничивается...",
    "refs": [
     {
      "line": 139,
@@ -4528,7 +4528,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I doubt this is all/　Zee-Gadin can do, but..."
   },
   {
    "id": 121,
@@ -4537,7 +4537,7 @@
    "speakers": [
     59
    ],
-   "en": "Using the gate's power like that/　is very dangerous...",
+   "en": "Так использовать силу врат/　очень опасно...",
    "refs": [
     {
      "line": 140,
@@ -4560,7 +4560,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Using the gate's power like that/　is very dangerous..."
   },
   {
    "id": 122,
@@ -4569,7 +4569,7 @@
    "speakers": [
     59
    ],
-   "en": "I'm sorry, I couldn't dodge it.",
+   "en": "Простите, не увернулась.",
    "refs": [
     {
      "line": 141,
@@ -4592,7 +4592,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'm sorry, I couldn't dodge it."
   },
   {
    "id": 123,
@@ -4601,7 +4601,7 @@
    "speakers": [
     60
    ],
-   "en": "My analysis was off too.../　Debudedabide is troublesome.",
+   "en": "Мой анализ тоже был поверхностным.../　Неприятный противник этот Дебудедабиде.",
    "refs": [
     {
      "line": 142,
@@ -4624,7 +4624,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "My analysis was off too.../　Debudedabide is troublesome."
   },
   {
    "id": 124,
@@ -4633,7 +4633,7 @@
    "speakers": [
     60
    ],
-   "en": "Crystal Dragoon's movements/　are getting faster...!",
+   "en": "Кристальный Драгун/　двигается всё быстрее!..",
    "refs": [
     {
      "line": 143,
@@ -4656,7 +4656,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Crystal Dragoon's movements/　are getting faster...!"
   },
   {
    "id": 125,
@@ -4665,7 +4665,7 @@
    "speakers": [
     59
    ],
-   "en": "We have to deal with it...",
+   "en": "Надо справиться...",
    "refs": [
     {
      "line": 144,
@@ -4688,7 +4688,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We have to deal with it..."
   },
   {
    "id": 126,
@@ -4697,7 +4697,7 @@
    "speakers": [
     60
    ],
-   "en": "...Skull Knight doesn't seem/　to be taking this seriously.",
+   "en": "...Рыцарь-череп, похоже,/　не выкладывается в полную силу.",
    "refs": [
     {
      "line": 145,
@@ -4720,7 +4720,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "...Skull Knight doesn't seem/　to be taking this seriously."
   },
   {
    "id": 127,
@@ -4729,7 +4729,7 @@
    "speakers": [
     60
    ],
-   "en": "I wonder if that machine even has/　a concept of holding back...!",
+   "en": "Есть ли у этой машины/　вообще понятие «сдерживаться»!..",
    "refs": [
     {
      "line": 146,
@@ -4752,7 +4752,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I wonder if that machine even has/　a concept of holding back...!"
   },
   {
    "id": 128,
@@ -4761,7 +4761,7 @@
    "speakers": [
     60
    ],
-   "en": "Let's correct our data on that machine.",
+   "en": "Подправим данные той машины.",
    "refs": [
     {
      "line": 147,
@@ -4802,7 +4802,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Let's correct our data on that machine."
   },
   {
    "id": 129,
@@ -4811,7 +4811,7 @@
    "speakers": [
     59
    ],
-   "en": "Sorry, please do.",
+   "en": "Простите, прошу вас.",
    "refs": [
     {
      "line": 148,
@@ -4852,7 +4852,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Sorry, please do."
   },
   {
    "id": 130,
@@ -4861,7 +4861,7 @@
    "speakers": [
     59
    ],
-   "en": "I couldn't shake off the Raftclans...!",
+   "en": "Не оторвалась от Рафтклэнса!..",
    "refs": [
     {
      "line": 151,
@@ -4884,7 +4884,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I couldn't shake off the Raftclans...!"
   },
   {
    "id": 131,
@@ -4893,7 +4893,7 @@
    "speakers": [
     60
    ],
-   "en": "It can't be helped./　Its mobility is far beyond ours.",
+   "en": "Ничего не поделаешь./　У них подвижность намного выше.",
    "refs": [
     {
      "line": 152,
@@ -4916,7 +4916,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It can't be helped./　Its mobility is far beyond ours."
   },
   {
    "id": 132,
@@ -4925,7 +4925,7 @@
    "speakers": [
     60
    ],
-   "en": "Updating the data on the Gadisword machine.",
+   "en": "Обновляю данные машин Гадисорда.",
    "refs": [
     {
      "line": 153,
@@ -4948,7 +4948,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Updating the data on the Gadisword machine."
   },
   {
    "id": 133,
@@ -4957,7 +4957,7 @@
    "speakers": [
     59
    ],
-   "en": "Yes, please...",
+   "en": "Да, прошу вас...",
    "refs": [
     {
      "line": 154,
@@ -4980,7 +4980,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Yes, please..."
   },
   {
    "id": 134,
@@ -4989,7 +4989,7 @@
    "speakers": [
     60
    ],
-   "en": "Let's not let/　the Lamaris get any closer.",
+   "en": "Давайте больше/　не подпускать ламарисов.",
    "refs": [
     {
      "line": 155,
@@ -5012,7 +5012,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Let's not let/　the Lamaris get any closer."
   },
   {
    "id": 135,
@@ -5021,7 +5021,7 @@
    "speakers": [
     59
    ],
-   "en": "Yes...",
+   "en": "Да...",
    "refs": [
     {
      "line": 156,
@@ -5044,7 +5044,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Yes..."
   },
   {
    "id": 136,
@@ -5053,7 +5053,7 @@
    "speakers": [
     59
    ],
-   "en": "That Kaana Type, it's activating...",
+   "en": "Тот тип Карна активируется...",
    "refs": [
     {
      "line": 157,
@@ -5076,7 +5076,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That Kaana Type, it's activating..."
   },
   {
    "id": 137,
@@ -5085,7 +5085,7 @@
    "speakers": [
     59
    ],
-   "en": "You won't hit me.",
+   "en": "Не попадёте.",
    "refs": [
     {
      "line": 158,
@@ -5108,7 +5108,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You won't hit me."
   },
   {
    "id": 138,
@@ -5117,7 +5117,7 @@
    "speakers": [
     59
    ],
-   "en": "I can't take that.",
+   "en": "Под это попадать нельзя.",
    "refs": [
     {
      "line": 159,
@@ -5158,7 +5158,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't take that."
   },
   {
    "id": 139,
@@ -5167,7 +5167,7 @@
    "speakers": [
     60
    ],
-   "en": "You underestimated the Rescue Frame.",
+   "en": "Недооценили спасательную раму.",
    "refs": [
     {
      "line": 160,
@@ -5190,7 +5190,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You underestimated the Rescue Frame."
   },
   {
    "id": 140,
@@ -5199,7 +5199,7 @@
    "speakers": [
     59
    ],
-   "en": "If I move early, I can handle it.",
+   "en": "Если двигаться раньше — можно успеть.",
    "refs": [
     {
      "line": 161,
@@ -5222,7 +5222,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If I move early, I can handle it."
   },
   {
    "id": 141,
@@ -5231,7 +5231,7 @@
    "speakers": [
     59
    ],
-   "en": "Evaded.",
+   "en": "Уклонилась.",
    "refs": [
     {
      "line": 162,
@@ -5254,7 +5254,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Evaded."
   },
   {
    "id": 142,
@@ -5263,7 +5263,7 @@
    "speakers": [
     60
    ],
-   "en": "Keep it up like that.",
+   "en": "Так держать, пожалуйста.",
    "refs": [
     {
      "line": 163,
@@ -5286,7 +5286,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Keep it up like that."
   },
   {
    "id": 143,
@@ -5295,7 +5295,7 @@
    "speakers": [
     59
    ],
-   "en": "I can't be hit by the power flowing from the door...!",
+   "en": "Нельзя попасть под силу, что льётся из двери!..",
    "refs": [
     {
      "line": 166,
@@ -5336,7 +5336,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can't be hit by the power flowing from the door...!"
   },
   {
    "id": 144,
@@ -5345,7 +5345,7 @@
    "speakers": [
     60
    ],
-   "en": "Even Debudedabide's sorcery has patterns.",
+   "en": "И у чар Дебудедабиде есть схема.",
    "refs": [
     {
      "line": 167,
@@ -5386,7 +5386,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Even Debudedabide's sorcery has patterns."
   },
   {
    "id": 145,
@@ -5395,7 +5395,7 @@
    "speakers": [
     59
    ],
-   "en": "Yes, I'll dodge the next one too.",
+   "en": "Да, и в следующий раз увернусь.",
    "refs": [
     {
      "line": 168,
@@ -5436,7 +5436,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Yes, I'll dodge the next one too."
   },
   {
    "id": 146,
@@ -5445,7 +5445,7 @@
    "speakers": [
     60
    ],
-   "en": "Your aim is sloppy.",
+   "en": "Прицел слабоват.",
    "refs": [
     {
      "line": 169,
@@ -5486,7 +5486,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Your aim is sloppy."
   },
   {
    "id": 147,
@@ -5495,7 +5495,7 @@
    "speakers": [
     61
    ],
-   "en": "Even with four eyes...",
+   "en": "Ведь у него четыре глаза...",
    "refs": [
     {
      "line": 170,
@@ -5536,7 +5536,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Even with four eyes..."
   },
   {
    "id": 148,
@@ -5545,7 +5545,7 @@
    "speakers": [
     60
    ],
-   "en": "As expected, it's not/　as fast as the Raftclans.",
+   "en": "Всё-таки не так быстр,/　как Рафтклэнс.",
    "refs": [
     {
      "line": 171,
@@ -5586,7 +5586,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "As expected, it's not/　as fast as the Raftclans."
   },
   {
    "id": 149,
@@ -5595,7 +5595,7 @@
    "speakers": [
     61
    ],
-   "en": "Th-That was close...!",
+   "en": "О-опасно было!..",
    "refs": [
     {
      "line": 172,
@@ -5636,7 +5636,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Th-That was close...!"
   },
   {
    "id": 150,
@@ -5645,7 +5645,7 @@
    "speakers": [
     60
    ],
-   "en": "Let's hurry the analysis/　of the XN-L's attack patterns.",
+   "en": "Поскорее проанализируем/　схему атак XN-L.",
    "refs": [
     {
      "line": 173,
@@ -5686,7 +5686,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Let's hurry the analysis/　of the XN-L's attack patterns."
   },
   {
    "id": 151,
@@ -5695,7 +5695,7 @@
    "speakers": [
     60
    ],
-   "en": "We know the Zovorg machines' capabilities, after all.",
+   "en": "Характеристики машин Зоворга мы знаем.",
    "refs": [
     {
      "line": 174,
@@ -5772,7 +5772,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We know the Zovorg machines' capabilities, after all."
   },
   {
    "id": 152,
@@ -5781,7 +5781,7 @@
    "speakers": [
     60
    ],
-   "en": "We can't afford to be caught in that barrage.",
+   "en": "Попадать под обстрел нельзя.",
    "refs": [
     {
      "line": 176,
@@ -5822,7 +5822,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "We can't afford to be caught in that barrage."
   },
   {
    "id": 153,
@@ -5831,7 +5831,7 @@
    "speakers": [
     61
    ],
-   "en": "I dodged the Raftclans' attack...!",
+   "en": "Увернулась от атаки Рафтклэнса!..",
    "refs": [
     {
      "line": 177,
@@ -5872,7 +5872,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I dodged the Raftclans' attack...!"
   },
   {
    "id": 154,
@@ -5881,7 +5881,7 @@
    "speakers": [
     60
    ],
-   "en": "Well done, Despinis.",
+   "en": "Вот это Деспинис.",
    "refs": [
     {
      "line": 178,
@@ -5922,7 +5922,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Well done, Despinis."
   },
   {
    "id": 155,
@@ -5931,7 +5931,7 @@
    "speakers": [
     60
    ],
-   "en": "Something that big.../　can't make fine movements, it seems.",
+   "en": "С такими размерами.../　тонких движений, видимо, не сделать.",
    "refs": [
     {
      "line": 179,
@@ -5972,7 +5972,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Something that big.../　can't make fine movements, it seems."
   },
   {
    "id": 156,
@@ -5981,7 +5981,7 @@
    "speakers": [
     59
    ],
-   "en": "It moved just as predicted.",
+   "en": "Движения были предсказуемы.",
    "refs": [
     {
      "line": 180,
@@ -6004,7 +6004,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It moved just as predicted."
   },
   {
    "id": 157,
@@ -6013,7 +6013,7 @@
    "speakers": [
     59
    ],
-   "en": "Even the Rescue can dodge that.",
+   "en": "Даже на Рескью можно увернуться.",
    "refs": [
     {
      "line": 181,
@@ -6036,7 +6036,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Even the Rescue can dodge that."
   },
   {
    "id": 158,
@@ -6045,7 +6045,7 @@
    "speakers": [
     59
    ],
-   "en": "Evaded in time.",
+   "en": "Уклонение — успела.",
    "refs": [
     {
      "line": 182,
@@ -6068,7 +6068,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Evaded in time."
   },
   {
    "id": 159,
@@ -6077,7 +6077,7 @@
    "speakers": [
     61
    ],
-   "en": "Thank goodness...",
+   "en": "Как хорошо...",
    "refs": [
     {
      "line": 183,
@@ -6100,7 +6100,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Thank goodness..."
   },
   {
    "id": 160,
@@ -6109,7 +6109,7 @@
    "speakers": [
     60
    ],
-   "en": "Without data from the other Raftclans,/　that would've been close.",
+   "en": "Не будь данных других Рафтклэнсов —/　было бы опасно.",
    "refs": [
     {
      "line": 191,
@@ -6132,7 +6132,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Without data from the other Raftclans,/　that would've been close."
   },
   {
    "id": 161,
@@ -6141,7 +6141,7 @@
    "speakers": [
     59
    ],
-   "en": "That won't work.",
+   "en": "Это не пройдёт.",
    "refs": [
     {
      "line": 203,
@@ -6182,7 +6182,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That won't work."
   },
   {
    "id": 162,
@@ -6191,7 +6191,7 @@
    "speakers": [
     59
    ],
-   "en": "Please give up.",
+   "en": "Сдавайтесь, пожалуйста.",
    "refs": [
     {
      "line": 204,
@@ -6250,7 +6250,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Please give up."
   },
   {
    "id": 163,
@@ -6259,7 +6259,7 @@
    "speakers": [
     59
    ],
-   "en": "No need to dodge...",
+   "en": "И без уклонения...",
    "refs": [
     {
      "line": 205,
@@ -6300,7 +6300,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "No need to dodge..."
   },
   {
    "id": 164,
@@ -6309,7 +6309,7 @@
    "speakers": [
     59
    ],
-   "en": "I can block that.",
+   "en": "Это можно отразить.",
    "refs": [
     {
      "line": 206,
@@ -6350,7 +6350,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can block that."
   },
   {
    "id": 165,
@@ -6359,7 +6359,7 @@
    "speakers": [
     59
    ],
-   "en": "It doesn't work.",
+   "en": "Не действует.",
    "refs": [
     {
      "line": 207,
@@ -6400,7 +6400,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It doesn't work."
   },
   {
    "id": 166,
@@ -6409,7 +6409,7 @@
    "speakers": [
     59
    ],
-   "en": "It won't reach the Rescue.",
+   "en": "До Рескью не достаёт.",
    "refs": [
     {
      "line": 208,
@@ -6468,7 +6468,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It won't reach the Rescue."
   },
   {
    "id": 167,
@@ -6477,7 +6477,7 @@
    "speakers": [
     59
    ],
-   "en": "This can't go on...!",
+   "en": "Так нельзя!..",
    "refs": [
     {
      "line": 218,
@@ -6518,7 +6518,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "This can't go on...!"
   },
   {
    "id": 168,
@@ -6527,7 +6527,7 @@
    "speakers": [
     59
    ],
-   "en": "I need to resupply...",
+   "en": "Надо пополнить запасы...",
    "refs": [
     {
      "line": 219,
@@ -6550,7 +6550,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I need to resupply..."
   },
   {
    "id": 169,
@@ -6559,7 +6559,7 @@
    "speakers": [
     59
    ],
-   "en": "I lost it...",
+   "en": "Цель потеряна...",
    "refs": [
     {
      "line": 220,
@@ -6582,7 +6582,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I lost it..."
   },
   {
    "id": 170,
@@ -6591,7 +6591,7 @@
    "speakers": [
     59
    ],
-   "en": "From our side too...",
+   "en": "Я тоже...",
    "refs": [
     {
      "line": 222,
@@ -6614,7 +6614,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "From our side too..."
   },
   {
    "id": 171,
@@ -6623,7 +6623,7 @@
    "speakers": [
     59
    ],
-   "en": "I'll provide support.",
+   "en": "Прикрываю.",
    "refs": [
     {
      "line": 223,
@@ -6646,7 +6646,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll provide support."
   },
   {
    "id": 172,
@@ -6655,7 +6655,7 @@
    "speakers": [
     59
    ],
-   "en": "Now I can go...",
+   "en": "Сейчас — получится...",
    "refs": [
     {
      "line": 224,
@@ -6678,7 +6678,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Now I can go..."
   },
   {
    "id": 173,
@@ -6687,7 +6687,7 @@
    "speakers": [
     59
    ],
-   "en": "Leave the rest to us.",
+   "en": "Дальше доверьтесь нам.",
    "refs": [
     {
      "line": 225,
@@ -6710,7 +6710,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Leave the rest to us."
   },
   {
    "id": 174,
@@ -6719,7 +6719,7 @@
    "speakers": [
     59
    ],
-   "en": "Backing you up.",
+   "en": "Поддерживаю.",
    "refs": [
     {
      "line": 226,
@@ -6760,7 +6760,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Backing you up."
   },
   {
    "id": 175,
@@ -6769,7 +6769,7 @@
    "speakers": [
     59
    ],
-   "en": "Raul, I'll cover you.",
+   "en": "Рауль, прикрываю.",
    "refs": [
     {
      "line": 227,
@@ -6792,7 +6792,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raul, I'll cover you."
   },
   {
    "id": 176,
@@ -6801,7 +6801,7 @@
    "speakers": [
     59
    ],
-   "en": "If I follow Raul...!",
+   "en": "Следом за Раулем!..",
    "refs": [
     {
      "line": 228,
@@ -6824,7 +6824,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If I follow Raul...!"
   },
   {
    "id": 177,
@@ -6833,7 +6833,7 @@
    "speakers": [
     59
    ],
-   "en": "An Excellence Combination, then.",
+   "en": "Комбинация Экселлансов.",
    "refs": [
     {
      "line": 229,
@@ -6874,7 +6874,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "An Excellence Combination, then."
   },
   {
    "id": 178,
@@ -6883,7 +6883,7 @@
    "speakers": [
     59
    ],
-   "en": "Fiona, please go on ahead.",
+   "en": "Фиона, идите вперёд.",
    "refs": [
     {
      "line": 230,
@@ -6906,7 +6906,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Fiona, please go on ahead."
   },
   {
    "id": 179,
@@ -6915,7 +6915,7 @@
    "speakers": [
     59
    ],
-   "en": "Fiona, I'll cover you.",
+   "en": "Фиона, прикрываю.",
    "refs": [
     {
      "line": 231,
@@ -6938,7 +6938,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Fiona, I'll cover you."
   },
   {
    "id": 180,
@@ -6947,7 +6947,7 @@
    "speakers": [
     59
    ],
-   "en": "Leave the rest to me, Touya.",
+   "en": "Дальше доверьтесь мне, Тоя.",
    "refs": [
     {
      "line": 233,
@@ -6970,7 +6970,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Leave the rest to me, Touya."
   },
   {
    "id": 181,
@@ -6979,7 +6979,7 @@
    "speakers": [
     59
    ],
-   "en": "I'll back up Calvina...!",
+   "en": "Поддержу Кальвину!..",
    "refs": [
     {
      "line": 234,
@@ -7002,7 +7002,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll back up Calvina...!"
   },
   {
    "id": 182,
@@ -7011,7 +7011,7 @@
    "speakers": [
     59
    ],
-   "en": "I'll support you, Akimi.",
+   "en": "Прикрываю, Акими.",
    "refs": [
     {
      "line": 235,
@@ -7034,7 +7034,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll support you, Akimi."
   },
   {
    "id": 183,
@@ -7043,7 +7043,7 @@
    "speakers": [
     59
    ],
-   "en": "Right behind you, Akemi.",
+   "en": "Иду следом, Акеми.",
    "refs": [
     {
      "line": 236,
@@ -7066,7 +7066,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Right behind you, Akemi."
   },
   {
    "id": 184,
@@ -7075,7 +7075,7 @@
    "speakers": [
     59
    ],
-   "en": "I'll protect you...!",
+   "en": "Я защищу!..",
    "refs": [
     {
      "line": 237,
@@ -7098,7 +7098,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll protect you...!"
   },
   {
    "id": 185,
@@ -7107,7 +7107,7 @@
    "speakers": [
     59
    ],
-   "en": "The Rescue can take it...!",
+   "en": "Рескью выдержит!..",
    "refs": [
     {
      "line": 238,
@@ -7130,7 +7130,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The Rescue can take it...!"
   },
   {
    "id": 186,
@@ -7139,7 +7139,7 @@
    "speakers": [
     59
    ],
-   "en": "I'll take the hit...!",
+   "en": "Приму удар на себя!..",
    "refs": [
     {
      "line": 239,
@@ -7162,7 +7162,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll take the hit...!"
   },
   {
    "id": 187,
@@ -7171,7 +7171,7 @@
    "speakers": [
     59
    ],
-   "en": "Please, get away quickly...!",
+   "en": "Скорее бегите!..",
    "refs": [
     {
      "line": 240,
@@ -7194,7 +7194,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Please, get away quickly...!"
   },
   {
    "id": 188,
@@ -7203,7 +7203,7 @@
    "speakers": [
     59
    ],
-   "en": "At times like this, I have to be useful...",
+   "en": "В такие моменты надо быть полезной...",
    "refs": [
     {
      "line": 241,
@@ -7226,7 +7226,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "At times like this, I have to be useful..."
   },
   {
    "id": 189,
@@ -7235,7 +7235,7 @@
    "speakers": [
     59
    ],
-   "en": "I won't let you...!",
+   "en": "Не позволю!..",
    "refs": [
     {
      "line": 242,
@@ -7258,7 +7258,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I won't let you...!"
   },
   {
    "id": 190,
@@ -7267,7 +7267,7 @@
    "speakers": [
     59
    ],
-   "en": "Raul, please fall back...!",
+   "en": "Рауль, отходите!..",
    "refs": [
     {
      "line": 243,
@@ -7290,7 +7290,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Raul, please fall back...!"
   },
   {
    "id": 191,
@@ -7299,7 +7299,7 @@
    "speakers": [
     59
    ],
-   "en": "I'll protect Fiona...!",
+   "en": "Я защищу Фиону!..",
    "refs": [
     {
      "line": 244,
@@ -7322,7 +7322,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll protect Fiona...!"
   },
   {
    "id": 192,
@@ -7331,7 +7331,7 @@
    "speakers": [
     59
    ],
-   "en": "Touya, please get away...!",
+   "en": "Тоя, бегите!..",
    "refs": [
     {
      "line": 245,
@@ -7354,7 +7354,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Touya, please get away...!"
   },
   {
    "id": 193,
@@ -7363,7 +7363,7 @@
    "speakers": [
     59
    ],
-   "en": "Calvina, please fall back...!",
+   "en": "Кальвина, отходите!..",
    "refs": [
     {
      "line": 246,
@@ -7386,7 +7386,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Calvina, please fall back...!"
   },
   {
    "id": 194,
@@ -7395,7 +7395,7 @@
    "speakers": [
     59
    ],
-   "en": "Akimi's being targeted...!",
+   "en": "Целятся в Акими!..",
    "refs": [
     {
      "line": 247,
@@ -7418,7 +7418,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Akimi's being targeted...!"
   },
   {
    "id": 195,
@@ -7427,7 +7427,7 @@
    "speakers": [
     59
    ],
-   "en": "Akemi, get away, quickly...!",
+   "en": "Акеми, скорее уходите!..",
    "refs": [
     {
      "line": 248,
@@ -7450,7 +7450,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Akemi, get away, quickly...!"
   },
   {
    "id": 196,
@@ -7459,7 +7459,7 @@
    "speakers": [
     59
    ],
-   "en": "Pursuing.",
+   "en": "Преследую.",
    "refs": [
     {
      "line": 257,
@@ -7482,7 +7482,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Pursuing."
   },
   {
    "id": 197,
@@ -7491,7 +7491,7 @@
    "speakers": [
     59
    ],
-   "en": "There it is.",
+   "en": "Вот где.",
    "refs": [
     {
      "line": 261,
@@ -7550,7 +7550,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "There it is."
   },
   {
    "id": 198,
@@ -7559,7 +7559,7 @@
    "speakers": [
     59
    ],
-   "en": "Firing.",
+   "en": "Стреляю.",
    "refs": [
     {
      "line": 262,
@@ -7636,7 +7636,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Firing."
   },
   {
    "id": 199,
@@ -7645,7 +7645,7 @@
    "speakers": [
     59
    ],
-   "en": "This should do it...!",
+   "en": "Этим!..",
    "refs": [
     {
      "line": 263,
@@ -7704,7 +7704,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "This should do it...!"
   },
   {
    "id": 200,
@@ -7713,7 +7713,7 @@
    "speakers": [
     59
    ],
-   "en": "Waste Smasher, fire.",
+   "en": "Уэйст-смэшер, огонь.",
    "refs": [
     {
      "line": 268,
@@ -7736,7 +7736,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Waste Smasher, fire."
   },
   {
    "id": 201,
@@ -7745,7 +7745,7 @@
    "speakers": [
     61
    ],
-   "en": "Charge complete!",
+   "en": "Заряд готов!",
    "refs": [
     {
      "line": 271,
@@ -7768,7 +7768,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Charge complete!"
   },
   {
    "id": 202,
@@ -7777,7 +7777,7 @@
    "speakers": [
     59
    ],
-   "en": "Firing in rapid-fire mode.",
+   "en": "Огонь в режиме очереди.",
    "refs": [
     {
      "line": 272,
@@ -7800,7 +7800,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Firing in rapid-fire mode."
   },
   {
    "id": 203,
@@ -7809,7 +7809,7 @@
    "speakers": [
     59
    ],
-   "en": "Smasher, rapid-fire mode.",
+   "en": "Смэшер, режим очереди.",
    "refs": [
     {
      "line": 273,
@@ -7832,7 +7832,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Smasher, rapid-fire mode."
   },
   {
    "id": 204,
@@ -7841,7 +7841,7 @@
    "speakers": [
     59
    ],
-   "en": "Firing.",
+   "en": "Огонь.",
    "refs": [
     {
      "line": 274,
@@ -7864,7 +7864,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Firing."
   },
   {
    "id": 205,
@@ -7873,7 +7873,7 @@
    "speakers": [
     59
    ],
-   "en": "Rapid-fire mode, set.",
+   "en": "Режим очереди, установка.",
    "refs": [
     {
      "line": 275,
@@ -7896,7 +7896,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Rapid-fire mode, set."
   },
   {
    "id": 206,
@@ -7905,7 +7905,7 @@
    "speakers": [
     59
    ],
-   "en": "Using the Gigant Crusher.",
+   "en": "Применяю Гигант-крашер.",
    "refs": [
     {
      "line": 277,
@@ -7928,7 +7928,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Using the Gigant Crusher."
   },
   {
    "id": 207,
@@ -7938,7 +7938,7 @@
     59,
     61
    ],
-   "en": "Switching to high-speed maneuver mode!",
+   "en": "Переход в высокоскоростной режим!",
    "refs": [
     {
      "line": 279,
@@ -7979,7 +7979,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Switching to high-speed maneuver mode!"
   },
   {
    "id": 208,
@@ -7988,7 +7988,7 @@
    "speakers": [
     59
    ],
-   "en": "I'm going to charge. Ready?",
+   "en": "Иду в атаку. Можно?",
    "refs": [
     {
      "line": 281,
@@ -8011,7 +8011,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'm going to charge. Ready?"
   },
   {
    "id": 209,
@@ -8020,7 +8020,7 @@
    "speakers": [
     60
    ],
-   "en": "Right.",
+   "en": "Да.",
    "refs": [
     {
      "line": 282,
@@ -8043,7 +8043,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Right."
   },
   {
    "id": 210,
@@ -8052,7 +8052,7 @@
    "speakers": [
     61
    ],
-   "en": "Frame, mode change!",
+   "en": "Рама, смена режима!",
    "refs": [
     {
      "line": 283,
@@ -8075,7 +8075,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Frame, mode change!"
   },
   {
    "id": 211,
@@ -8084,7 +8084,7 @@
    "speakers": [
     60
    ],
-   "en": "Crusher Arm, deploying field!",
+   "en": "Крушащая рука, развёртывание поля!",
    "refs": [
     {
      "line": 284,
@@ -8107,7 +8107,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Crusher Arm, deploying field!"
   },
   {
    "id": 212,
@@ -8116,7 +8116,7 @@
    "speakers": [
     59
    ],
-   "en": "Forcing our way through!",
+   "en": "Прорываюсь!",
    "refs": [
     {
      "line": 285,
@@ -8157,7 +8157,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Forcing our way through!"
   },
   {
    "id": 213,
@@ -8166,7 +8166,7 @@
    "speakers": [
     60
    ],
-   "en": "Deploying the field!",
+   "en": "Развёртываю поле!",
    "refs": [
     {
      "line": 287,
@@ -8189,7 +8189,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Deploying the field!"
   },
   {
    "id": 214,
@@ -8198,7 +8198,7 @@
    "speakers": [
     59
    ],
-   "en": "Breaking through!",
+   "en": "Пробиваю насквозь!",
    "refs": [
     {
      "line": 288,
@@ -8239,7 +8239,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Breaking through!"
   }
  ]
 }

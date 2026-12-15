@@ -4,3243 +4,2838 @@
  "strings": [
   {
    "id": 0,
-   "en": "OOB@No Go",
+   "en": "Вне зоны@No Go",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 1,
-   "en": "Space@",
+   "en": "Космос@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 2,
-   "en": "Space@Strat.",
+   "en": "Космос@Strat.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 3,
-   "en": "Space@Earth 1",
+   "en": "Космос@Earth 1",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 4,
-   "en": "Space@Earth 2",
+   "en": "Космос@Earth 2",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 5,
-   "en": "Space@Earth 3",
+   "en": "Космос@Earth 3",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 6,
-   "en": "Space@Moon 1",
+   "en": "Космос@Moon 1",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 7,
-   "en": "Space@Moon 2",
+   "en": "Космос@Moon 2",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 8,
-   "en": "Space@Moon 3",
+   "en": "Космос@Moon 3",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 10,
-   "en": "Space@Heaven Christmas",
+   "en": "Космос@Heaven Christmas",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 12,
-   "en": "Space@Cross Gate",
+   "en": "Космос@Cross Gate",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 14,
-   "en": "Space@Final Stage",
+   "en": "Космос@Final Stage",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 16,
-   "en": "Space@Rabulpaila (Near)",
+   "en": "Космос@Rabulpaila (Near)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 17,
-   "en": "Space@Rabulpaila (Far)",
+   "en": "Космос@Rabulpaila (Far)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 19,
-   "en": "Space@Gaw-La Furia (Near)",
+   "en": "Космос@Gaw-La Furia (Near)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 20,
-   "en": "Space@Gaw-La Furia (Far)",
+   "en": "Космос@Gaw-La Furia (Far)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 22,
-   "en": "Space@Strat., Gaw-La (Near)",
+   "en": "Космос@Strat., Gaw-La (Near)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 23,
-   "en": "Space@Strat., Gaw-La (Far)",
+   "en": "Космос@Strat., Gaw-La (Far)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 25,
-   "en": "Space@Execs' Ship (Nr)",
+   "en": "Космос@Execs' Ship (Nr)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 26,
-   "en": "Space@Execs' Ship (Far)",
+   "en": "Космос@Execs' Ship (Far)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 30,
-   "en": "Junk@",
+   "en": "Хлам@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 31,
-   "en": "Debris@Earth 2",
+   "en": "Обломки@Earth 2",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 32,
-   "en": "Wreckage@Earth 3",
+   "en": "Обломки@Earth 3",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 33,
-   "en": "Debris@Moon 2",
+   "en": "Обломки@Moon 2",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 34,
-   "en": "Debris@Moon 3",
+   "en": "Обломки@Moon 3",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 36,
-   "en": "Wreckage@Heaven Christmas",
+   "en": "Обломки@Heaven Christmas",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 40,
-   "en": "Shoal@",
+   "en": "Мель@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 41,
-   "en": "Shoal@Earth 2",
+   "en": "Мель@Earth 2",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 42,
-   "en": "Shoal Zone@Earth 3",
+   "en": "Мелководье@Earth 3",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 43,
-   "en": "Shoal@Moon 2",
+   "en": "Мель@Moon 2",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 44,
-   "en": "Shoal@Moon 3",
+   "en": "Мель@Moon 3",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 46,
-   "en": "Shoal Zone@Heaven Christmas",
+   "en": "Мелководье@Heaven Christmas",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 50,
-   "en": "Cross Gate@",
+   "en": "Врата@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 51,
-   "en": "Cross Gate@Final Stage",
+   "en": "Врата@Final Stage",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 52,
-   "en": "Cross Gate@No Entry",
+   "en": "Врата@No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 53,
-   "en": "Cross Gate@Final Stage. No Entry",
+   "en": "Врата@Final Stage. No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 58,
-   "en": "Rabulpaila@Rocky Area",
+   "en": "Рабулпайла@Rocky Area",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 59,
-   "en": "Rabulpaila@Grounds",
+   "en": "Рабулпайла@Grounds",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 60,
-   "en": "Rabulpaila@Facility",
+   "en": "Рабулпайла@Facility",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 61,
-   "en": "Generator Block@Rabulpaila",
+   "en": "Генераторы@Rabulpaila",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 70,
-   "en": "Mn.@Flat",
+   "en": "Луна@Flat",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 71,
-   "en": "Crater@Moon, In",
+   "en": "Кратер@Moon, In",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 72,
-   "en": "Crater@Lunar, Rim",
+   "en": "Кратер@Lunar, Rim",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 73,
-   "en": "Crevasse@Moon, Fly Only",
+   "en": "Расселина@Moon, Fly Only",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 75,
-   "en": "Lunar Surface@Flat, Ashurey Co.",
+   "en": "Луна@Flat, Ashurey Co.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 76,
-   "en": "Ashurey Kreuzer@Wreckage",
+   "en": "Ашури Кройцер@Wreckage",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 77,
-   "en": "Ashurey Kreuzer@Grounds",
+   "en": "Ашури Кройцер@Grounds",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 78,
-   "en": "Ashurey Kreuzer@",
+   "en": "Ашури Кройцер@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 80,
-   "en": "Sea@Shlw",
+   "en": "Море@Shlw",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 81,
-   "en": "Sea@Dp.",
+   "en": "Море@Dp.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 82,
-   "en": "Lk.@Shlw",
+   "en": "Озеро@Shlw",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 83,
-   "en": "River@Town, No Flood",
+   "en": "Река@Town, No Flood",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 84,
-   "en": "River@Town, Euro, Floods",
+   "en": "Река@Town, Euro, Floods",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 86,
-   "en": "Sea@Deep, Sea Plant",
+   "en": "Море@Deep, Sea Plant",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 87,
-   "en": "Sea Plant@Grounds",
+   "en": "Завод@Grounds",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 88,
-   "en": "Sea Plant@Facility",
+   "en": "Завод@Facility",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 89,
-   "en": "Tower@Sea Plant, Flight Only",
+   "en": "Башня@Sea Plant, Flight Only",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 100,
-   "en": "Flat@Grs.",
+   "en": "Равнина@Grs.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 101,
-   "en": "Flat@Twn",
+   "en": "Равнина@Twn",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 102,
-   "en": "Flat@Cst.",
+   "en": "Равнина@Cst.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 103,
-   "en": "Wst.@",
+   "en": "Пуст.@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 104,
-   "en": "Wst.@Cst.",
+   "en": "Пуст.@Cst.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 105,
-   "en": "Cliff@Flat",
+   "en": "Утёс@Flat",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 106,
-   "en": "Cliff@Wst.",
+   "en": "Утёс@Wst.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 107,
-   "en": "Snd.@Flat",
+   "en": "Песок@Flat",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 108,
-   "en": "Snd.@Cst.",
+   "en": "Песок@Cst.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 109,
-   "en": "Dsrt@",
+   "en": "Пустыня@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 110,
-   "en": "Mtn.@Grs.",
+   "en": "Гора@Grs.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 111,
-   "en": "Mtn.@Wst.",
+   "en": "Гора@Wst.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 112,
-   "en": "Mtn.@Frst",
+   "en": "Гора@Frst",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 113,
-   "en": "Woods@Lt. Forest",
+   "en": "Роща@Lt. Forest",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 114,
-   "en": "Frst@",
+   "en": "Лес@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 115,
-   "en": "Frst@Twn",
+   "en": "Лес@Twn",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 118,
-   "en": "Rd.@Grs.",
+   "en": "Дор.@Grs.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 119,
-   "en": "Rd.@Wst.",
+   "en": "Дор.@Wst.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 120,
-   "en": "Road@Urban",
+   "en": "Дорога@Urban",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 121,
-   "en": "Road@Bldgs",
+   "en": "Дорога@Bldgs",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 122,
-   "en": "Viaduct@Rail/Hwy",
+   "en": "Виадук@Rail/Hwy",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 123,
-   "en": "Bldg@",
+   "en": "Здание@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 124,
-   "en": "Urban@Bldg/Fac.",
+   "en": "Город@Bldg/Fac.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 125,
-   "en": "Urban Area@Bldg Grounds",
+   "en": "Город@Bldg Grounds",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 128,
-   "en": "Plains@EU Town",
+   "en": "Равнина@EU Town",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 129,
-   "en": "Forest@EU Town",
+   "en": "Лес@EU Town",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 130,
-   "en": "Road@Urban, Euro",
+   "en": "Дорога@Urban, Euro",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 131,
-   "en": "Flat Ground@Urban, Euro",
+   "en": "Равнина@Urban, Euro",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 132,
-   "en": "Urban Area@Bldgs, Fac., Euro",
+   "en": "Город@Bldgs, Fac., Euro",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 133,
-   "en": "Urban Area@Bldg Grounds, Euro",
+   "en": "Город@Bldg Grounds, Euro",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 134,
-   "en": "Bridge@EU Town",
+   "en": "Мост@EU Town",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 137,
-   "en": "Plains@Grass, Asakusa",
+   "en": "Равнина@Grass, Asakusa",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 138,
-   "en": "Forest@Asakusa",
+   "en": "Лес@Asakusa",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 139,
-   "en": "Road@Senso-ji",
+   "en": "Дорога@Senso-ji",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 140,
-   "en": "Rd.@Asa.",
+   "en": "Дор.@Asa.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 141,
-   "en": "Viaduct@Rail/Hwy, Asakusa",
+   "en": "Виадук@Rail/Hwy, Asakusa",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 142,
-   "en": "Bridge@Asakusa",
+   "en": "Мост@Asakusa",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 143,
-   "en": "Building@Senso-ji",
+   "en": "Здание@Senso-ji",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 144,
-   "en": "Bldg@Asa.",
+   "en": "Здание@Asa.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 145,
-   "en": "Urban Area@Bldgs, Asakusa",
+   "en": "Город@Bldgs, Asakusa",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 146,
-   "en": "Urban Area@Bldg Lot, Asakusa",
+   "en": "Город@Bldg Lot, Asakusa",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 147,
-   "en": "Tmpl.@",
+   "en": "Храм@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 148,
-   "en": "Tmpl.@Lot",
+   "en": "Храм@Lot",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 151,
-   "en": "Flat Ground@City, Osaka",
+   "en": "Равнина@City, Osaka",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 152,
-   "en": "Road@Osaka",
+   "en": "Дорога@Osaka",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 153,
-   "en": "Viaduct@Rail/Hwy, Osaka",
+   "en": "Виадук@Rail/Hwy, Osaka",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 154,
-   "en": "Brdg@Osk.",
+   "en": "Мост@Osk.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 155,
-   "en": "High-Rise@Fly only, Osaka",
+   "en": "Высотка@Fly only, Osaka",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 156,
-   "en": "Bldg@Osk.",
+   "en": "Здание@Osk.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 157,
-   "en": "River@Town, No Flood, Osaka",
+   "en": "Река@Town, No Flood, Osaka",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 160,
-   "en": "Road@City, Taipei",
+   "en": "Дорога@City, Taipei",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 161,
-   "en": "Viaduct@Rail/Hwy, Taipei",
+   "en": "Виадук@Rail/Hwy, Taipei",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 162,
-   "en": "Urban Area@Bldg/Fac., Taipei",
+   "en": "Город@Bldg/Fac., Taipei",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 163,
-   "en": "Bldg@Tpe.",
+   "en": "Здание@Tpe.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 164,
-   "en": "Urban Area@Bldg Grounds, Taipei",
+   "en": "Город@Bldg Grounds, Taipei",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 167,
-   "en": "Road@Urban, Karachi, Pakistan",
+   "en": "Дорога@Urban, Karachi, Pakistan",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 168,
-   "en": "Urban Area@Bldgs, Fac., Karachi, Pakistan",
+   "en": "Город@Bldgs, Fac., Karachi, Pakistan",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 169,
-   "en": "Urban Area@Building Grounds, Karachi, Pakistan",
+   "en": "Город@Building Grounds, Karachi, Pakistan",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 172,
-   "en": "Road@Urban, Jakarta",
+   "en": "Дорога@Urban, Jakarta",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 173,
-   "en": "Bridge@Town, Jakarta",
+   "en": "Мост@Town, Jakarta",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 174,
-   "en": "Building@Jakarta",
+   "en": "Здание@Jakarta",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 175,
-   "en": "Urban Area@Bldgs, Fac., Jakarta",
+   "en": "Город@Bldgs, Fac., Jakarta",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 176,
-   "en": "Urban Area@Building Grounds, Jakarta",
+   "en": "Город@Building Grounds, Jakarta",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 177,
-   "en": "Pond@Town, No Flooding, Jakarta",
+   "en": "Пруд@Town, No Flooding, Jakarta",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 178,
-   "en": "River@Town, No Flooding, Jakarta",
+   "en": "Река@Town, No Flooding, Jakarta",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 181,
-   "en": "Road@Urban, India",
+   "en": "Дорога@Urban, India",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 182,
-   "en": "Bldg@India",
+   "en": "Здание@India",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 183,
-   "en": "Urban Area@Bldgs, Fac., India",
+   "en": "Город@Bldgs, Fac., India",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 184,
-   "en": "Urban Area@Building Grounds, India",
+   "en": "Город@Building Grounds, India",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 187,
-   "en": "Road@Urban, Berlin Suburbs",
+   "en": "Дорога@Urban, Berlin Suburbs",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 188,
-   "en": "Urban Area@Bldgs, Fac., Berlin Suburbs",
+   "en": "Город@Bldgs, Fac., Berlin Suburbs",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 189,
-   "en": "Urban Area@Building Grounds, Berlin Suburbs",
+   "en": "Город@Building Grounds, Berlin Suburbs",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 192,
-   "en": "Road@Urban, Berlin",
+   "en": "Дорога@Urban, Berlin",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 193,
-   "en": "Bridge@Town, Berlin",
+   "en": "Мост@Town, Berlin",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 194,
-   "en": "Urban Area@Bldgs, Fac., Berlin",
+   "en": "Город@Bldgs, Fac., Berlin",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 195,
-   "en": "Urban Area@Building Grounds, Berlin",
+   "en": "Город@Building Grounds, Berlin",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 196,
-   "en": "River@Town, Berlin, Floods",
+   "en": "Река@Town, Berlin, Floods",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 199,
-   "en": "Road@Urban, Paris",
+   "en": "Дорога@Urban, Paris",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 200,
-   "en": "Urban Area@Bldgs, Fac., Paris",
+   "en": "Город@Bldgs, Fac., Paris",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 201,
-   "en": "Urban Area@Bldg Grounds, Paris",
+   "en": "Город@Bldg Grounds, Paris",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 202,
-   "en": "Arc@Paris",
+   "en": "Арка@Paris",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 205,
-   "en": "Mansion",
+   "en": "Особняк",
    "budget": 63,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 220,
-   "en": "Tesla Reich Institute@Control Tower",
+   "en": "Ин-т Тесла Райх@Control Tower",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 221,
-   "en": "Lab@Tesla Inst.",
+   "en": "Лаб.@Tesla Inst.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 222,
-   "en": "Institute@Tesla, Grounds",
+   "en": "Институт@Tesla, Grounds",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 224,
-   "en": "Tower@Aviano Base",
+   "en": "Башня@Aviano Base",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 225,
-   "en": "Base Facility@Aviano Base",
+   "en": "База@Aviano Base",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 226,
-   "en": "Base@Aviano, Grounds",
+   "en": "База@Aviano, Grounds",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 228,
-   "en": "Tower@Izu Base",
+   "en": "Башня@Izu Base",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 229,
-   "en": "Facility@Izu Base",
+   "en": "Объект@Izu Base",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 230,
-   "en": "Base@Izu, Grounds",
+   "en": "База@Izu, Grounds",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 232,
-   "en": "Control Tower@Incirlik Base",
+   "en": "Штаб@Incirlik Base",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 233,
-   "en": "Base Facility@Incirlik Base",
+   "en": "База@Incirlik Base",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 234,
-   "en": "Base@Incirlik Base, Grounds",
+   "en": "База@Incirlik Base, Grounds",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 236,
-   "en": "Control Tower@Stuttgart Base",
+   "en": "Штаб@Stuttgart Base",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 237,
-   "en": "Base Facility@Stuttgart Base",
+   "en": "База@Stuttgart Base",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 238,
-   "en": "Base@Stuttgart Base, Grounds",
+   "en": "База@Stuttgart Base, Grounds",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 240,
-   "en": "Control Tower@Houston Base",
+   "en": "Штаб@Houston Base",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 241,
-   "en": "Base Facility@Houston Base",
+   "en": "База@Houston Base",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 242,
-   "en": "Base@Houston Base, Grounds",
+   "en": "База@Houston Base, Grounds",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 244,
-   "en": "Control Tower@Langley Base",
+   "en": "Штаб@Langley Base",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 245,
-   "en": "Base Facility@Langley Base",
+   "en": "База@Langley Base",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 246,
-   "en": "Base@Langley, Grounds",
+   "en": "База@Langley, Grounds",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 248,
-   "en": "Tower@Fed. Base 1",
+   "en": "Башня@Fed. Base 1",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 249,
-   "en": "Base Facility@Fed. Base 1",
+   "en": "База@Fed. Base 1",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 250,
-   "en": "Base@Fed Base 1 Lot",
+   "en": "База@Fed Base 1 Lot",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 252,
-   "en": "Tower@Fed. Base 2",
+   "en": "Башня@Fed. Base 2",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 253,
-   "en": "Base Facility@Fed. Base 2",
+   "en": "База@Fed. Base 2",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 254,
-   "en": "Base@Fed Base 2 Lot",
+   "en": "База@Fed Base 2 Lot",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 256,
-   "en": "Tower@Fed. Base 3",
+   "en": "Башня@Fed. Base 3",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 257,
-   "en": "Base Facility@Fed. Base 3",
+   "en": "База@Fed. Base 3",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 258,
-   "en": "Base@Fed Base 3 Lot",
+   "en": "База@Fed Base 3 Lot",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 260,
-   "en": "Tower@Fed. Base 4",
+   "en": "Башня@Fed. Base 4",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 261,
-   "en": "Base Facility@Fed. Base 4",
+   "en": "База@Fed. Base 4",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 262,
-   "en": "Base@Fed Base 4 Lot",
+   "en": "База@Fed Base 4 Lot",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 264,
-   "en": "Tower@Fed. Base 5",
+   "en": "Башня@Fed. Base 5",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 265,
-   "en": "Base Facility@Fed. Base 5",
+   "en": "База@Fed. Base 5",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 266,
-   "en": "Base@Fed Base 5 Lot",
+   "en": "База@Fed Base 5 Lot",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 268,
-   "en": "Control Tower@Grand Christmas",
+   "en": "Штаб@Grand Christmas",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 269,
-   "en": "Base Facility@Grand Christmas",
+   "en": "База@Grand Christmas",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 270,
-   "en": "Base@Grand Christmas, Grounds",
+   "en": "База@Grand Christmas, Grounds",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 271,
-   "en": "Crater@G.Christmas, Rim",
+   "en": "Кратер@G.Christmas, Rim",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 273,
-   "en": "Factory@Orleans Plant Lot",
+   "en": "Фабрика@Orleans Plant Lot",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 274,
-   "en": "Plant Facility@Orleans Plant",
+   "en": "Завод@Orleans Plant",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 276,
-   "en": "Control Tower@Hindan Base, India",
+   "en": "Штаб@Hindan Base, India",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 277,
-   "en": "Base Facility@Hindan Base, India",
+   "en": "База@Hindan Base, India",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 278,
-   "en": "Base@Hindan Base, India, Grounds",
+   "en": "База@Hindan Base, India, Grounds",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 280,
-   "en": "Tower@Taoyn",
+   "en": "Башня@Taoyn",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 281,
-   "en": "Facility@Taoyn",
+   "en": "Объект@Taoyn",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 282,
-   "en": "Base@Taoyuan Lot",
+   "en": "База@Taoyuan Lot",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 284,
-   "en": "Test Site Facility",
+   "en": "Полигон",
    "budget": 63,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 285,
-   "en": "Test@Lot",
+   "en": "Полигон@Lot",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 300,
-   "en": "Crater@Impact Site 1 Int.",
+   "en": "Кратер@Impact Site 1 Int.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 301,
-   "en": "Crater@Impact 1, Rim",
+   "en": "Кратер@Impact 1, Rim",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 302,
-   "en": "Wasteland@Impact 1",
+   "en": "Пустошь@Impact 1",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 305,
-   "en": "Wasteland@Lamaris Nest",
+   "en": "Пустошь@Lamaris Nest",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 306,
-   "en": "Lamaris Nest@Out, Enterable",
+   "en": "Гнездо@Out, Enterable",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 307,
-   "en": "Lamaris Nest@Out, No Entry",
+   "en": "Гнездо@Out, No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 308,
-   "en": "Lamaris Nest@Outer, Grounds",
+   "en": "Гнездо@Outer, Grounds",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 311,
-   "en": "Wall@Lamaris Nest Int., No Entry",
+   "en": "Стена@Lamaris Nest Int., No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 312,
-   "en": "Floor@Lamaris Nest Int.",
+   "en": "Пол@Lamaris Nest Int.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 313,
-   "en": "Culture Pod@Lamaris Nest Int.",
+   "en": "Капсула@Lamaris Nest Int.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 314,
-   "en": "Energy Line@Lamaris Nest Int.",
+   "en": "Энерголиния@Lamaris Nest Int.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 315,
-   "en": "Energy Tank@Lamaris Nest Int.",
+   "en": "Энергобак@Lamaris Nest Int.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 316,
-   "en": "Lamp@Lamaris Nest Int.",
+   "en": "Фонарь@Lamaris Nest Int.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 317,
-   "en": "Stairs@Lamaris Nest Int.",
+   "en": "Лестница@Lamaris Nest Int.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 320,
-   "en": "Wall@Gaw-La Furia, No Entry",
+   "en": "Стена@Gaw-La Furia, No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 321,
-   "en": "Floor@Gaw-La Furia, Core 1",
+   "en": "Пол@Gaw-La Furia, Core 1",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 322,
-   "en": "Pillar@Gaw-La Furia, No Entry",
+   "en": "Колонна@Gaw-La Furia, No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 323,
-   "en": "Floor@Gaw-La Furia, Core 2",
+   "en": "Пол@Gaw-La Furia, Core 2",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 324,
-   "en": "Stairs@Gaw-La Furia, Core 2",
+   "en": "Лестница@Gaw-La Furia, Core 2",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 325,
-   "en": "Floor@Gaw-La Furia, Catapult",
+   "en": "Пол@Gaw-La Furia, Catapult",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 326,
-   "en": "Catapult@Gaw-La Furia",
+   "en": "Катапульта@Gaw-La Furia",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 327,
-   "en": "Energy Tank@Gaw-La Furia",
+   "en": "Энергобак@Gaw-La Furia",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 328,
-   "en": "Altar@Gaw-La, Core 2.",
+   "en": "Алтарь@Gaw-La, Core 2.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 329,
-   "en": "Altar@Gaw-La, Core 2. No Entry",
+   "en": "Алтарь@Gaw-La, Core 2. No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 330,
-   "en": "Stairs@Gaw-La, Core 2. No Entry",
+   "en": "Лестница@Gaw-La, Core 2. No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 400,
-   "en": "Plains@Grass (Nt)",
+   "en": "Равнина@Grass (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 401,
-   "en": "Plains@Cst. (Nt)",
+   "en": "Равнина@Cst. (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 402,
-   "en": "Plains@Town (Nt)",
+   "en": "Равнина@Town (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 403,
-   "en": "Wst.@(Nt)",
+   "en": "Пуст.@(Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 404,
-   "en": "Wasteland@Cst. (Nt)",
+   "en": "Пустошь@Cst. (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 405,
-   "en": "Cliff@Plains (Nt)",
+   "en": "Утёс@Plains (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 406,
-   "en": "Cliff@Wst. (Nt)",
+   "en": "Утёс@Wst. (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 407,
-   "en": "Sand@Cst. (Nt)",
+   "en": "Песок@Cst. (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 408,
-   "en": "Mountain@Grass (Nt)",
+   "en": "Горы@Grass (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 409,
-   "en": "Mountain@Wst. (Nt)",
+   "en": "Горы@Wst. (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 410,
-   "en": "Mtn.@Wd. (Nt)",
+   "en": "Гора@Wd. (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 411,
-   "en": "Frst@(Nt)",
+   "en": "Лес@(Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 412,
-   "en": "Forest@Town (Nt)",
+   "en": "Лес@Town (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 415,
-   "en": "Road@Grass (Nt)",
+   "en": "Дорога@Grass (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 416,
-   "en": "Road@City (Night)",
+   "en": "Дорога@City (Night)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 417,
-   "en": "Viaduct@Rail/Hwy (Night)",
+   "en": "Виадук@Rail/Hwy (Night)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 418,
-   "en": "Bldg@(Nt)",
+   "en": "Здание@(Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 419,
-   "en": "Urban Area@Bldg/Fac. (Nt)",
+   "en": "Город@Bldg/Fac. (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 420,
-   "en": "Urban Area@Bldg Grounds (Night)",
+   "en": "Город@Bldg Grounds (Night)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 423,
-   "en": "Sea@Shl.(Nt)",
+   "en": "Море@Shl.(Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 424,
-   "en": "Sea@Dp. (Nt)",
+   "en": "Море@Dp. (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 427,
-   "en": "Control Tower@Izu Base (Nt)",
+   "en": "Штаб@Izu Base (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 428,
-   "en": "Base Facility@Izu Base (Nt)",
+   "en": "База@Izu Base (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 429,
-   "en": "Base@Izu, Grounds (Night)",
+   "en": "База@Izu, Grounds (Night)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 431,
-   "en": "Control Tower@Stuttgart Base (Night)",
+   "en": "Штаб@Stuttgart Base (Night)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 432,
-   "en": "Base Facility@Stuttgart Base (Night)",
+   "en": "База@Stuttgart Base (Night)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 433,
-   "en": "Base@Stuttgart Base, Grounds (Night)",
+   "en": "База@Stuttgart Base, Grounds (Night)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 435,
-   "en": "Control Tower@Langley Base (Night)",
+   "en": "Штаб@Langley Base (Night)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 436,
-   "en": "Base Facility@Langley Base (Night)",
+   "en": "База@Langley Base (Night)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 437,
-   "en": "Base@Langley Base, Grounds (Nt)",
+   "en": "База@Langley Base, Grounds (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 439,
-   "en": "Control Tower@Grand Christmas (Night)",
+   "en": "Штаб@Grand Christmas (Night)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 440,
-   "en": "Base Facility@Grand Christmas (Night)",
+   "en": "База@Grand Christmas (Night)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 441,
-   "en": "Base@Grand Christmas, Grounds (Night)",
+   "en": "База@Grand Christmas, Grounds (Night)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 442,
-   "en": "Crater@G. Christmas, Rim (Nt)",
+   "en": "Кратер@G. Christmas, Rim (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 444,
-   "en": "Tesla Reich Institute@Control Tower (Nt)",
+   "en": "Ин-т Тесла Райх@Control Tower (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 445,
-   "en": "Lab Facility@Tesla Inst. (Nt)",
+   "en": "Лаборатория@Tesla Inst. (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 446,
-   "en": "Institute@Tesla, Grounds (Nt)",
+   "en": "Институт@Tesla, Grounds (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 449,
-   "en": "Forest@Twn (Nt), Tokyo",
+   "en": "Лес@Twn (Nt), Tokyo",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 450,
-   "en": "Road@City (Nt), Tokyo",
+   "en": "Дорога@City (Nt), Tokyo",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 451,
-   "en": "Viaduct@Rail/Hwy (Night), Tokyo",
+   "en": "Виадук@Rail/Hwy (Night), Tokyo",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 452,
-   "en": "Building@(Nt), Tokyo",
+   "en": "Здание@(Nt), Tokyo",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 453,
-   "en": "Urban Area@Bldgs, Fac. (Nt), Tokyo",
+   "en": "Город@Bldgs, Fac. (Nt), Tokyo",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 454,
-   "en": "Urban Area@Bldg Lot (Night), Tokyo",
+   "en": "Город@Bldg Lot (Night), Tokyo",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 600,
-   "en": "Tomb@",
+   "en": "Гробница@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 601,
-   "en": "Chiyou@Stairs",
+   "en": "Чию@Stairs",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 602,
-   "en": "Pond@Mound (Low)",
+   "en": "Пруд@Mound (Low)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 603,
-   "en": "Pond@Mound (Low)",
+   "en": "Пруд@Mound (Low)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 604,
-   "en": "Fane@Tomb",
+   "en": "Святилище@Tomb",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 605,
-   "en": "Ice@",
+   "en": "Лёд@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 606,
-   "en": "Ice Field@Antarctic Ruins Lab",
+   "en": "Ледник@Antarctic Ruins Lab",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 607,
-   "en": "Ruins Lab@Antarctica",
+   "en": "Руины-лаб.@Antarctica",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 608,
-   "en": "Earth Cradle@Caved In (Night)",
+   "en": "Земная Колыбель@Caved In (Night)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 700,
-   "en": "Moat@Soltis Temple",
+   "en": "Ров@Soltis Temple",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 701,
-   "en": "Underground Lake@La Gias Cave, Inside",
+   "en": "Подз. озеро@La Gias Cave, Inside",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 702,
-   "en": "Sea@La Gias, Dp.",
+   "en": "Море@La Gias, Dp.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 703,
-   "en": "Sea@La Gias, Shl.",
+   "en": "Море@La Gias, Shl.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 704,
-   "en": "Lake@La Gias, Shl.",
+   "en": "Озеро@La Gias, Shl.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 705,
-   "en": "River@La Gias",
+   "en": "Река@La Gias",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 706,
-   "en": "Temple@La Gias Tmpl. Int.",
+   "en": "Храм@La Gias Tmpl. Int.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 707,
-   "en": "Temple@La Gias Tmpl., Hexagram",
+   "en": "Храм@La Gias Tmpl., Hexagram",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 708,
-   "en": "Abyss@La Gias Tmpl. Int.",
+   "en": "Бездна@La Gias Tmpl. Int.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 709,
-   "en": "Limestone Cave@La Gias Cave Interior",
+   "en": "Пещера@La Gias Cave Interior",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 710,
-   "en": "Wall@La Gias Cave, Inside, No Entry",
+   "en": "Стена@La Gias Cave, Inside, No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 711,
-   "en": "Temple@Volkruss Temple Int.",
+   "en": "Храм@Volkruss Temple Int.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 712,
-   "en": "Abyss@Volkruss Temple Int.",
+   "en": "Бездна@Volkruss Temple Int.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 713,
-   "en": "Temple@Volkruss Temple, No Entry",
+   "en": "Храм@Volkruss Temple, No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 714,
-   "en": "Plains@La Gias, Wst. (Grass)",
+   "en": "Равнина@La Gias, Wst. (Grass)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 715,
-   "en": "Plains@La Gias, Grass",
+   "en": "Равнина@La Gias, Grass",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 716,
-   "en": "Plains@La Gias, Coast",
+   "en": "Равнина@La Gias, Coast",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 717,
-   "en": "Waste@La Gias",
+   "en": "Пустошь@La Gias",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 718,
-   "en": "Wasteland@La Gias, Coast",
+   "en": "Пустошь@La Gias, Coast",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 719,
-   "en": "Cliff@La Gias, Waste",
+   "en": "Утёс@La Gias, Waste",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 720,
-   "en": "Sand@La Gias, Coast",
+   "en": "Песок@La Gias, Coast",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 721,
-   "en": "Forest@La Gias",
+   "en": "Лес@La Gias",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 722,
-   "en": "Mountain@La Gias, Grass",
+   "en": "Горы@La Gias, Grass",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 723,
-   "en": "Mountain@La Gias Frst",
+   "en": "Горы@La Gias Frst",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 724,
-   "en": "Mountain@La Gias, Waste",
+   "en": "Горы@La Gias, Waste",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 725,
-   "en": "Town@La Gias",
+   "en": "Посёлок@La Gias",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 726,
-   "en": "Solatis Temple@La Gias",
+   "en": "Храм Солатис@La Gias",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 727,
-   "en": "Solatis Temple@La Gias, No Entry",
+   "en": "Храм Солатис@La Gias, No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 728,
-   "en": "Spores@La Gias",
+   "en": "Споры@La Gias",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 729,
-   "en": "Spore Valley@La Gias, Stairs",
+   "en": "Долина спор@La Gias, Stairs",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 730,
-   "en": "Palace@La Gias",
+   "en": "Дворец@La Gias",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 731,
-   "en": "Town@La Gias, Road & Flat",
+   "en": "Посёлок@La Gias, Road & Flat",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 732,
-   "en": "Seb@La Gias",
+   "en": "Себ@La Gias",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 733,
-   "en": "Seb Temple@La Gias, No Entry",
+   "en": "Храм Себ@La Gias, No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 734,
-   "en": "Base@La Gias",
+   "en": "База@La Gias",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 735,
-   "en": "Cliff@La Gias, Grass",
+   "en": "Утёс@La Gias, Grass",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 736,
-   "en": "Spore Valley@La Gias, Waste",
+   "en": "Долина спор@La Gias, Waste",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 800,
-   "en": "Space@Strat., Barrier",
+   "en": "Космос@Strat., Barrier",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 801,
-   "en": "Upper Air@Baral Gdn",
+   "en": "Высь@Baral Gdn",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 802,
-   "en": "Wasteland@Baral Gdn",
+   "en": "Пустошь@Baral Gdn",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 803,
-   "en": "Temple@Baral Gdn, No Entry",
+   "en": "Храм@Baral Gdn, No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 804,
-   "en": "Plains@Baral Gdn",
+   "en": "Равнина@Baral Gdn",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 805,
-   "en": "Abyss@Desire, No Entry",
+   "en": "Бездна@Desire, No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 806,
-   "en": "Ruins@Desire Flr.",
+   "en": "Руины@Desire Flr.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 807,
-   "en": "Energy Tank@Desire",
+   "en": "Энергобак@Desire",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 808,
-   "en": "Wall@Desire, No Entry",
+   "en": "Стена@Desire, No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 809,
-   "en": "Abyss@Desire",
+   "en": "Бездна@Desire",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 810,
-   "en": "Ruins@Desire Flr., No Entry",
+   "en": "Руины@Desire Flr., No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 811,
-   "en": "Cross Gate@Desire, No Entry",
+   "en": "Врата@Desire, No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 812,
-   "en": "Fault Barrier Gen.@Magic Circle, Arctic",
+   "en": "Генер. барьера@Magic Circle, Arctic",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 813,
-   "en": "Space@Earth 1, Barrier",
+   "en": "Космос@Earth 1, Barrier",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 814,
-   "en": "Space@Earth 2, Barrier",
+   "en": "Космос@Earth 2, Barrier",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 815,
-   "en": "Shoal Zone@Earth 2, Barrier",
+   "en": "Мелководье@Earth 2, Barrier",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 816,
-   "en": "Wreckage@Earth 2, Barrier",
+   "en": "Обломки@Earth 2, Barrier",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 817,
-   "en": "Space@Earth 3, Barrier",
+   "en": "Космос@Earth 3, Barrier",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 818,
-   "en": "Shoal Zone@Earth 3, Barrier",
+   "en": "Мелководье@Earth 3, Barrier",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 819,
-   "en": "Wreckage@Earth 3, Barrier",
+   "en": "Обломки@Earth 3, Barrier",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 820,
-   "en": "Boundary@Final Stage",
+   "en": "Граница@Final Stage",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 821,
-   "en": "Crystal@Final Stage",
+   "en": "Кристалл@Final Stage",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 822,
-   "en": "Flat@(Dk)",
+   "en": "Равнина@(Dk)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 823,
-   "en": "Frst@(Dk)",
+   "en": "Лес@(Dk)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 824,
-   "en": "Wasteland@Cst. (Dk)",
+   "en": "Пустошь@Cst. (Dk)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 825,
-   "en": "Road@Plains (Dk)",
+   "en": "Дорога@Plains (Dk)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 826,
-   "en": "Plains@Cst. (Dk)",
+   "en": "Равнина@Cst. (Dk)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 827,
-   "en": "Cliff@Plains (Dk)",
+   "en": "Утёс@Plains (Dk)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 828,
-   "en": "Sand@Cst. (Dk)",
+   "en": "Песок@Cst. (Dk)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 829,
-   "en": "Base@Fed Base 4 Lot (Dk)",
+   "en": "База@Fed Base 4 Lot (Dk)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 830,
-   "en": "Base Facility@Fed. Base 4 (Dark)",
+   "en": "База@Fed. Base 4 (Dark)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 831,
-   "en": "Control Tower@Fed. Base 4 (Dark)",
+   "en": "Штаб@Fed. Base 4 (Dark)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 832,
-   "en": "Mtn.@Wd.(Dk)",
+   "en": "Гора@Wd.(Dk)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 833,
-   "en": "Sea@Dp. (Dk)",
+   "en": "Море@Dp. (Dk)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 834,
-   "en": "Sea@Shl.(Dk)",
+   "en": "Море@Shl.(Dk)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 835,
-   "en": "Ice@(Dk)",
+   "en": "Лёд@(Dk)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 836,
-   "en": "Lunar Surface@Flat, Barrier",
+   "en": "Луна@Flat, Barrier",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 837,
-   "en": "Crater@Lunar, Inside, Barrier",
+   "en": "Кратер@Lunar, Inside, Barrier",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 838,
-   "en": "Crater@Lunar, Rim, Barrier",
+   "en": "Кратер@Lunar, Rim, Barrier",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 839,
-   "en": "Moon Cradle@Barrier",
+   "en": "Лунная Колыбель@Barrier",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 840,
-   "en": "Lunar City@Barrier",
+   "en": "Лунный город@Barrier",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 841,
-   "en": "Lunar City@Lot, Barrier",
+   "en": "Лунный город@Lot, Barrier",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 900,
-   "en": "Space@Colony",
+   "en": "Космос@Colony",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 901,
-   "en": "Space@Clmna",
+   "en": "Космос@Clmna",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 902,
-   "en": "Colony@",
+   "en": "Колония@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 903,
-   "en": "Clmna@",
+   "en": "Колонна@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 904,
-   "en": "Lunar Surface@Moon Cradle",
+   "en": "Луна@Moon Cradle",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 905,
-   "en": "City@",
+   "en": "Город@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 906,
-   "en": "City@Grounds",
+   "en": "Город@Grounds",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 907,
-   "en": "Moon Cradle@",
+   "en": "Лунная Колыбель@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 908,
-   "en": "Lake@Baral Gdn",
+   "en": "Озеро@Baral Gdn",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 909,
-   "en": "Wst.@Mar.",
+   "en": "Пуст.@Mar.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 910,
-   "en": "Cliff@Mar., Wst.",
+   "en": "Утёс@Mar., Wst.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 911,
-   "en": "Crevasse@Mars, Fly Only",
+   "en": "Расселина@Mars, Fly Only",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 912,
-   "en": "Temple@Baral Gdn",
+   "en": "Храм@Baral Gdn",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 913,
-   "en": "Base Facility@Heaven Christmas Int.",
+   "en": "База@Heaven Christmas Int.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 914,
-   "en": "Energy Tank@Heaven Chris.",
+   "en": "Энергобак@Heaven Chris.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 915,
-   "en": "Wall@H. Christmas Int., No Entry",
+   "en": "Стена@H. Christmas Int., No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 916,
-   "en": "Base Facility@Fort A, Floor 1",
+   "en": "База@Fort A, Floor 1",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 917,
-   "en": "Base Facility@Fort A, Floor 2",
+   "en": "База@Fort A, Floor 2",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 918,
-   "en": "Energy Tank@Fortress A Int.",
+   "en": "Энергобак@Fortress A Int.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 919,
-   "en": "Wall@Fort A",
+   "en": "Стена@Fort A",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 920,
-   "en": "Base Facility@Fort B, Floor 1",
+   "en": "База@Fort B, Floor 1",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 921,
-   "en": "Base Facility@Fort B, Floor 2",
+   "en": "База@Fort B, Floor 2",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 922,
-   "en": "Energy Tank@Fortress B, Inside",
+   "en": "Энергобак@Fortress B, Inside",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 923,
-   "en": "Wall@Fort B",
+   "en": "Стена@Fort B",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 924,
-   "en": "Cross Gate@Desire",
+   "en": "Врата@Desire",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 925,
-   "en": "Ruins@Desire Flr. 2",
+   "en": "Руины@Desire Flr. 2",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 926,
-   "en": "Sea@Rift",
+   "en": "Море@Rift",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 927,
-   "en": "Lk.@Dp.",
+   "en": "Озеро@Dp.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 928,
-   "en": "Pool@",
+   "en": "Бассейн@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 929,
-   "en": "Rvr.@Grs.",
+   "en": "Река@Grs.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 930,
-   "en": "Rvr.@Wst.",
+   "en": "Река@Wst.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 931,
-   "en": "Lake@La Gias, Dp.",
+   "en": "Озеро@La Gias, Dp.",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 932,
-   "en": "Rd.@Port",
+   "en": "Дор.@Port",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 933,
-   "en": "Brdg@",
+   "en": "Мост@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 934,
-   "en": "Brdg@Twn",
+   "en": "Мост@Twn",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 935,
-   "en": "Tower@Fly Only",
+   "en": "Башня@Fly Only",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 936,
-   "en": "Flat@Urban",
+   "en": "Равнина@Urban",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 937,
-   "en": "Flat Ground@Harbor Complex",
+   "en": "Равнина@Harbor Complex",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 938,
-   "en": "Flat@Pier",
+   "en": "Равнина@Pier",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 939,
-   "en": "Port Facility@Complex",
+   "en": "Порт@Complex",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 940,
-   "en": "Port@Pier",
+   "en": "Порт@Pier",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 941,
-   "en": "Tower@Town, Fly Only",
+   "en": "Башня@Town, Fly Only",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 942,
-   "en": "Park@",
+   "en": "Парк@",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 943,
-   "en": "Ricsent Castle@Castle Grounds",
+   "en": "Замок Риксент@Castle Grounds",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 944,
-   "en": "Castle@Flight Only",
+   "en": "Замок@Flight Only",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 945,
-   "en": "Town@Ricsent",
+   "en": "Посёлок@Ricsent",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 946,
-   "en": "Castle Town@Ricsent, Grounds",
+   "en": "Город у замка@Ricsent, Grounds",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 947,
-   "en": "Rampart@Ricsent",
+   "en": "Вал@Ricsent",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 948,
-   "en": "Crevasse@Fly Only",
+   "en": "Расселина@Fly Only",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 949,
-   "en": "Facility@Harbor",
+   "en": "Объект@Harbor",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 950,
-   "en": "Base@Lot, Port",
+   "en": "База@Lot, Port",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 951,
-   "en": "Fault Barrier Gen.@No Entry",
+   "en": "Генер. барьера@No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 952,
-   "en": "Road@Wst. (Nt)",
+   "en": "Дорога@Wst. (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 953,
-   "en": "Brdg@(Nt)",
+   "en": "Мост@(Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 954,
-   "en": "Facility@Port (Nt)",
+   "en": "Объект@Port (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 955,
-   "en": "Base@Lot, Port (Nt)",
+   "en": "База@Lot, Port (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 956,
-   "en": "Wall@La Gias Temple Int., No Entry",
+   "en": "Стена@La Gias Temple Int., No Entry",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 957,
-   "en": "Woods@La Gias, Lt. Forest",
+   "en": "Роща@La Gias, Lt. Forest",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 958,
-   "en": "Sand@Plains (Nt)",
+   "en": "Песок@Plains (Nt)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 959,
-   "en": "Sand@Plains (Dk)",
+   "en": "Песок@Plains (Dk)",
    "budget": 63,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   }
  ]
 }

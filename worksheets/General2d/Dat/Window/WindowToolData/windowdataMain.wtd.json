@@ -9,1464 +9,1281 @@
    "en": "0000",
    "count": 12,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 1,
    "en": "〓〓〓〓〓",
    "count": 178,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 2,
-   "en": "Select Squad",
+   "en": "Выбор отряда",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 3,
-   "en": "Select Unit",
+   "en": "Выбор машины",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 4,
-   "en": "Select Pilot",
+   "en": "Выбор пилота",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 5,
-   "en": "Select Target",
+   "en": "Выбор цели",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 6,
-   "en": "[Search] Check Owned",
+   "en": "[Поиск] Наличие",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 7,
-   "en": "[Spirit Commands] Select",
+   "en": "[Команды духа] Выбор",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 8,
-   "en": "[Other Commands]",
+   "en": "[Прочие команды]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 9,
-   "en": "[System] Change Settings",
+   "en": "[Система] Настройки",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 10,
-   "en": "[System] Select Option",
+   "en": "[Система] Выбор пункта",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 11,
-   "en": "[Options] Select",
+   "en": "[Опции] Выбор",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 12,
-   "en": "[Options] System Setup",
+   "en": "[Опции] Система",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 13,
-   "en": "[Unit List]",
+   "en": "[Список машин]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 14,
-   "en": "[Pilot List]",
+   "en": "[Список пилотов]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 15,
-   "en": "[Transfer] Select Pilot",
+   "en": "[Пересадка] Выбор пилота",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 16,
-   "en": "[Transfer] Select Unit",
+   "en": "[Пересадка] Выбор машины",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 17,
-   "en": "[Parts] Select Unit",
+   "en": "[Детали] Выбор машины",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 18,
-   "en": "[Parts] Select Slot",
+   "en": "[Детали] Выбор слота",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 19,
-   "en": "[Parts] Select Part",
+   "en": "[Детали] Выбор детали",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 20,
-   "en": "[Parts] Select Removal",
+   "en": "[Детали] Что снять",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 21,
-   "en": "[Sortie] Select Squad",
+   "en": "[Вылет] Выбор отряда",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 22,
-   "en": "[Ability] Select Target",
+   "en": "[Способности] Выбор цели",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 23,
-   "en": "[Ability] Select Slot",
+   "en": "[Способности] Выбор слота",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 24,
-   "en": "[Ability] Select Ability",
+   "en": "[Способности] Выбор",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 25,
-   "en": "[Ability] Select Removal",
+   "en": "[Способности] Что снять",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 26,
-   "en": "[Search] Select Field",
+   "en": "[Поиск] Выбор поля",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 27,
-   "en": "[Search] Select Filter",
+   "en": "[Поиск] Выбор фильтра",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 28,
-   "en": "[Units Shot Down] Review",
+   "en": "[Сбитые машины] Обзор",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 29,
-   "en": "[Kill Counts] Details",
+   "en": "[Счёт сбитых] Подробно",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 30,
-   "en": "[Counter Settings] Select Unit",
+   "en": "[Контратака] Выбор машины",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 31,
-   "en": "[Quick Commands] Settings",
+   "en": "[Быстрые команды] Настройка",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 32,
-   "en": "[BGM] Select Item",
+   "en": "[BGM] Выбор пункта",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 33,
-   "en": "[BGM Setup] Target",
+   "en": "[BGM] Цель",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 34,
-   "en": "[BGM Select] Change",
+   "en": "[Выбор BGM] Смена",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 35,
-   "en": "[Upgrade] Set Levels",
+   "en": "[Улучшение] Уровни",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 36,
-   "en": "[Replace Weapon] Select Weapon",
+   "en": "[Смена оружия] Выбор оружия",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 37,
-   "en": "[Replace Wpn] Upgrade",
+   "en": "[Сменное] Улучшение",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 38,
-   "en": "[Replace Weapon] Select Unit",
+   "en": "[Смена оружия] Выбор машины",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 39,
-   "en": "[Replace Unit] Select Unit",
+   "en": "[Смена машины] Выбор",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 40,
-   "en": "[Upgrade] Select Unit",
+   "en": "[Улучшение] Машина",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 41,
-   "en": "[Sell Parts] Select Part",
+   "en": "[Продажа деталей] Выбор",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 42,
-   "en": "[Training] Select Pilot",
+   "en": "[Тренировка] Выбор пилота",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 43,
-   "en": "[Training] Select Item",
+   "en": "[Тренировка] Выбор пункта",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 44,
-   "en": "[Training] Set Increase",
+   "en": "[Тренировка] Прирост",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 45,
-   "en": "[Training] Select Skill",
+   "en": "[Тренировка] Выбор навыка",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 46,
-   "en": "[Training] Select Slot",
+   "en": "[Тренировка] Выбор слота",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 47,
-   "en": "[Transfer] Confirm",
+   "en": "[Пересадка] Подтверждение",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 48,
-   "en": "[Replacement Weapons] Select Weapon",
+   "en": "[Сменное оружие] Выбор",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 49,
-   "en": "[Replace] Select Part",
+   "en": "[Сменные детали] Выбор",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 50,
-   "en": "[Robot Guide] Units",
+   "en": "[Роботы] Выбор",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 51,
-   "en": "[Characters] Select Character",
+   "en": "[Персонажи] Выбор персонажа",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 52,
-   "en": "[Glossary] Select Term",
+   "en": "[Словарь] Выбор термина",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 53,
-   "en": "[Sound Select] Select BGM",
+   "en": "[Выбор звука] Выбор BGM",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 54,
-   "en": "[Robot Encyclopedia]",
+   "en": "[Энциклопедия роботов]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 55,
-   "en": "[Character Encyclopedia]",
+   "en": "[Энциклопедия персонажей]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 56,
-   "en": "[Q&A] Select Topic",
+   "en": "[Вопросы] Тема",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 57,
-   "en": "[Q&A] Select Query",
+   "en": "[Вопросы] Вопрос",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 58,
-   "en": "[Scenario Chart]",
+   "en": "[Схема сценария]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 59,
-   "en": "[Library]",
+   "en": "[Библиотека]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 60,
-   "en": "[System]",
+   "en": "[Система]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 61,
-   "en": "[Parts] Equipped",
+   "en": "[Детали] Оснащённые",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 62,
-   "en": "[Options] Library",
+   "en": "[Опции] Библиотека",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 63,
-   "en": "[Buy Abilities] Select Ability",
+   "en": "[Покупка способностей] Выбор",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 64,
-   "en": "[Sell Abilities] Select Ability",
+   "en": "[Продажа способностей] Выбор",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 65,
-   "en": "[Play End Message]",
+   "en": "[Финальное сообщение]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 66,
-   "en": "Allies: Select Unit",
+   "en": "Союзники: машина",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 67,
-   "en": "[Enemy Roster] Select Unit",
+   "en": "[Враги] Выбор машины",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 68,
-   "en": "3rd Army: Select Unit",
+   "en": "3-я армия: машина",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 69,
-   "en": "4th Army: Select Unit",
+   "en": "4-я армия: машина",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 70,
-   "en": "Neutral: Select Unit",
+   "en": "Нейтралы: машина",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 71,
-   "en": "Allies: Pick Squad",
+   "en": "Союзники: отряд",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 72,
-   "en": "[Enemy Roster] Select Squad",
+   "en": "[Враги] Выбор отряда",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 73,
-   "en": "3rd Army: Pick Squad",
+   "en": "3-я армия: отряд",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 74,
-   "en": "4th Army: Pick Squad",
+   "en": "4-я армия: отряд",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 75,
-   "en": "Neutral: Pick Squad",
+   "en": "Нейтралы: отряд",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 76,
-   "en": ":Switch Faction",
+   "en": ":Сторона",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 77,
-   "en": ":Select",
+   "en": ":Выбор",
    "count": 7,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 78,
-   "en": ":Deploy",
+   "en": ":Вылет",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 79,
    "en": "+",
    "count": 25,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 80,
-   "en": ":Enter Upgrade Level",
+   "en": ":Уровень улучшения",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 81,
-   "en": ":Confirm Sale",
+   "en": ":Продать",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 82,
-   "en": ":Alphabetical",
+   "en": ":По алфавиту",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 83,
-   "en": ":By Category",
+   "en": ":По категориям",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 84,
-   "en": ":Weapon (Join Sub)",
+   "en": ":Оружие (доп. уч.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 85,
-   "en": ": Buy",
+   "en": ": Купить",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 86,
-   "en": ":Confirm",
+   "en": ":Выбрать",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 87,
-   "en": ":Mark All",
+   "en": ":Отметить все",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 88,
    "en": ":--",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 89,
-   "en": ":Back",
+   "en": ":Назад",
    "count": 5,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 90,
-   "en": ":Custom Settings",
+   "en": ":Свои настройки",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 91,
-   "en": ":Abilities",
+   "en": ":Данные",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 92,
-   "en": ":Select from List",
+   "en": ":Выбор из списка",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 93,
-   "en": ":Weapon (Join Main)",
+   "en": ":Оружие (осн. уч.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 94,
-   "en": ":Reverse All Squads",
+   "en": ":Обратный порядок",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 95,
-   "en": ":Mark",
+   "en": ":Отметить",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 96,
-   "en": ":Change Weapon (Sub)",
+   "en": ":Оружие (доп.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 97,
-   "en": "[Sortie Prep] Prepare to sortie.",
+   "en": "[Подготовка] Подготовка к вылету.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 98,
-   "en": "[Sortie] Select a squad to reorder.",
+   "en": "[Вылет] Выберите отряд для перестановки.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 99,
-   "en": "[Sortie] Select a squad/position to swap.",
+   "en": "[Вылет] Выберите отряд/место для обмена.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 100,
-   "en": "Select squads to join the Maximum Break.",
+   "en": "Выберите отряды для Максимального прорыва.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 101,
    "en": "MMMMM",
    "count": 111,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 102,
-   "en": "[Repair] Select ally squad",
+   "en": "[Ремонт] Выберите отряд",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 103,
-   "en": "[Resupply] Select ally squad",
+   "en": "[Снабжение] Выберите отряд",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 104,
-   "en": "[Resupply] Select ally unit",
+   "en": "[Снабжение] Выберите машину",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 105,
-   "en": "[Retrieve] Select ally squad.",
+   "en": "[Подбор] Выберите отряд.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 106,
-   "en": "Replace",
+   "en": "Замена",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 107,
-   "en": "Combine",
+   "en": "Слияние",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 108,
-   "en": "Disband",
+   "en": "Роспуск",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 109,
-   "en": "Persuade",
+   "en": "Убедить",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 110,
-   "en": "Move",
+   "en": "Ход",
    "count": 19,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 111,
-   "en": "Attack",
+   "en": "Атака",
    "count": 8,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 112,
-   "en": "Air",
+   "en": "Воздух",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 113,
-   "en": "Burrow",
+   "en": "Под землю",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 114,
-   "en": "Transform",
+   "en": "Смена формы",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 115,
-   "en": "Separate",
+   "en": "Разделение",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 116,
-   "en": "Parts",
+   "en": "Детали",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 117,
-   "en": "Repair",
+   "en": "Ремонт",
    "count": 19,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 118,
-   "en": "Resupply",
+   "en": "Снабжение",
    "count": 19,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 119,
-   "en": "Main",
+   "en": "Основная",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 120,
-   "en": "Spirit",
+   "en": "Дух",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 121,
-   "en": "Stats",
+   "en": "Данные",
    "count": 9,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 122,
-   "en": "SR Points",
+   "en": "Очки SR",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 123,
    "en": "00",
    "count": 34,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 124,
-   "en": "Turn Count",
+   "en": "Ходов",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 125,
-   "en": "Funds",
+   "en": "Деньги",
    "count": 5,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 126,
    "en": "00,000,000",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 127,
-   "en": "Sortie Units",
+   "en": "Отряды на вылет",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 128,
-   "en": "%d Sq.",
+   "en": "%d отр.",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 129,
-   "en": "End Phase",
+   "en": "Конец фазы",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 130,
-   "en": "To Sortie Menu",
+   "en": "К вылету",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 131,
-   "en": "Units",
+   "en": "Машины",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 132,
-   "en": "Sortie",
+   "en": "Вылет",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 133,
-   "en": "Search",
+   "en": "Поиск",
    "count": 5,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 134,
-   "en": "Pilots",
+   "en": "Пилоты",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 135,
-   "en": "Unit List",
+   "en": "Отряды",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 136,
-   "en": "<C=00AAFFFF><W=25><H=25>Allies/</H></W></C><C=AA0033FF><W=19><H=19>Enemies</H></W></C>",
+   "en": "<C=00AAFFFF><W=25><H=25>Союзники/</H></W></C><C=AA0033FF><W=19><H=19>Враги</H></W></C>",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 137,
-   "en": "<C=0099CCFF><W=19><H=19>Allies</H></W></C><C=FF3333FF><W=25><H=25>/Enemies</H></W></C>",
+   "en": "<C=0099CCFF><W=19><H=19>Союзники</H></W></C><C=FF3333FF><W=25><H=25>/Враги</H></W></C>",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 138,
-   "en": "Unit Setup",
+   "en": "Состав отрядов",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 139,
-   "en": "<C=00AAFFFF>Allied Forces</C>",
+   "en": "<C=00AAFFFF>Союзные силы</C>",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 140,
-   "en": "<C=FF3333FF>Enemies</C>",
+   "en": "<C=FF3333FF>Враги</C>",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 141,
-   "en": "Objectives",
+   "en": "Цели операции",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 142,
-   "en": "Abilities",
+   "en": "Способности",
    "count": 18,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 143,
-   "en": "Battle Report",
+   "en": "Сводка боя",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 144,
-   "en": "Change Map Positions",
+   "en": "Расстановка на карте",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 145,
-   "en": "Options",
+   "en": "Опции",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 146,
-   "en": "View Map",
+   "en": "Смотреть карту",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 147,
-   "en": "System",
+   "en": "Система",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 148,
-   "en": "Suspend Save",
+   "en": "Быстрое сохранение",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 149,
-   "en": "Data Management",
+   "en": "Данные",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 150,
-   "en": "Next Map",
+   "en": "Следующая карта",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 151,
-   "en": "Stage %d",
+   "en": "Этап %d",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 152,
-   "en": "Final Stage",
+   "en": "Финал",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 153,
-   "en": "(%5d) Turns",
+   "en": "(%5d) ход.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 154,
-   "en": "EX Hard Mode",
+   "en": "Режим EX Hard",
    "count": 5,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 155,
-   "en": "Special Mode",
+   "en": "Особый режим",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 156,
-   "en": "Normal Mode",
+   "en": "Обычный режим",
    "count": 10,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 157,
-   "en": "Beginner's Mode",
+   "en": "Режим новичка",
    "count": 11,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 158,
-   "en": "%d Laps",
+   "en": "%d кругов",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 159,
-   "en": "Cleared to \"*****\"",
+   "en": "Пройдено до «*****»",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 160,
-   "en": "NEXT Sortie Units",
+   "en": "Далее: отряды на вылет",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 161,
-   "en": "Unit List",
+   "en": "Список машин",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 162,
-   "en": "Pilot List",
+   "en": "Список пилотов",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 163,
-   "en": "Save",
+   "en": "Сохранить",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 164,
-   "en": "<C=00ffffff>Save<W=15> </W><W=22><H=22>Date/</H></W></C><C=666666ff><W=18><H=18>Stage</W></H></C>",
+   "en": "<C=00ffffff>Сохранить<W=15> </W><W=22><H=22>Дата/</H></W></C><C=666666ff><W=18><H=18>Этап</W></H></C>",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 165,
-   "en": "<C=00ffffff>Save</C><W=15> </W><C=666666ff><W=18><H=18>Date</H></W></C><C=00ffffff><W=22><H=22>/Stage</H></W></C>",
+   "en": "<C=00ffffff>Сохранить</C><W=15> </W><C=666666ff><W=18><H=18>Дата</H></W></C><C=00ffffff><W=22><H=22>/Этап</H></W></C>",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 166,
-   "en": "Unit Equip",
+   "en": "Оснащение машин",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 167,
-   "en": "Upgrade Units/Weapons",
+   "en": "Улучшение машин/оружия",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 168,
-   "en": "Train Pilots",
+   "en": "Тренировка пилотов",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 169,
-   "en": "Load",
+   "en": "Загрузить",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 170,
-   "en": "<C=00ffffff>Load<W=15> </W><W=22><H=22>Date/</H></W><C=666666ff><W=18><H=18>Stage</W></H></C>",
+   "en": "<C=00ffffff>Загрузить<W=15> </W><W=22><H=22>Дата/</H></W><C=666666ff><W=18><H=18>Этап</W></H></C>",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 171,
-   "en": "<C=00ffffff>Load</C><W=15> </W><C=666666ff><W=18><H=18>Date</H></W></C><C=00ffffff><W=22><H=22>/Stage</H></W></C>",
+   "en": "<C=00ffffff>Загрузить</C><W=15> </W><C=666666ff><W=18><H=18>Дата</H></W></C><C=00ffffff><W=22><H=22>/Этап</H></W></C>",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 172,
-   "en": "Pilot Equip",
+   "en": "Оснащение пилотов",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 173,
-   "en": "Equip Parts",
+   "en": "Установка деталей",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 174,
-   "en": "Swap Pilots",
+   "en": "Пересадка",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 175,
-   "en": "Buy Abilities",
+   "en": "Покупка способностей",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 176,
-   "en": "Sell Parts",
+   "en": "Продажа деталей",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 177,
-   "en": "Replace Parts",
+   "en": "Сменные детали",
    "count": 5,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 178,
-   "en": "Sell Abilities",
+   "en": "Продажа способностей",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 179,
-   "en": "Replace Weapon",
+   "en": "Смена оружия",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 180,
-   "en": "Pilot",
+   "en": "Пилот",
    "count": 17,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 181,
-   "en": "Unit",
+   "en": "Машина",
    "count": 27,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 182,
-   "en": "Squad",
+   "en": "Отряд",
    "count": 18,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 183,
@@ -1487,56 +1304,49 @@
    "en": "00000",
    "count": 11,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 186,
    "en": "/",
    "count": 113,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 187,
-   "en": "Conserve EN/Ammo",
+   "en": "Экономить EN/боеприпасы",
    "count": 11,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 188,
    "en": "(<X=50>)</X>",
    "count": 38,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 189,
-   "en": "All Pilots: Default",
+   "en": "Всем пилотам: исходная",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 190,
-   "en": "Set All Units to Default BGM",
+   "en": "Всем машинам исходную BGM",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 191,
    "en": "♪",
    "count": 32,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 192,
@@ -1550,16 +1360,14 @@
    "en": "#",
    "count": 30,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 194,
    "en": "M",
    "count": 9,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 195,
@@ -1570,371 +1378,325 @@
   },
   {
    "id": 196,
-   "en": "[All Pilot Settings]",
+   "en": "[Все пилоты]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 197,
-   "en": "[All Unit Settings]",
+   "en": "[Все машины]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 198,
    "en": "HP/EN",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 199,
-   "en": "Pilot Information",
+   "en": "Сведения о пилоте",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 200,
-   "en": "Abilities/Special Skills",
+   "en": "Способности/навыки",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 201,
-   "en": "Movement Info",
+   "en": "Передвижение",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 202,
-   "en": "Max Attack Power",
+   "en": "Макс. сила атаки",
    "count": 5,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 203,
-   "en": "Pilot Level",
+   "en": "Уровень пилота",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 204,
-   "en": "Unit Stats 1",
+   "en": "Машина 1",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 205,
-   "en": "Unit Stats 2",
+   "en": "Машина 2",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 206,
-   "en": "Unit Abilities",
+   "en": "Способн. машины",
    "count": 10,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 207,
-   "en": "Ability 1",
+   "en": "Способн. 1",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 208,
-   "en": "Ability 2",
+   "en": "Способн. 2",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 209,
-   "en": "Special Skills",
+   "en": "Навыки",
    "count": 11,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 210,
-   "en": "Unit Stats",
+   "en": "Данные машины",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 211,
-   "en": "Spirit Cmds (Main)",
+   "en": "Команды духа (осн.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 212,
-   "en": "Spirit Commands (Sub)",
+   "en": "Команды духа (доп.)",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 213,
-   "en": "Unit Info",
+   "en": "Сведения о машине",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 214,
-   "en": "Upgrades",
+   "en": "Улучшения",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 215,
-   "en": "Search Field",
+   "en": "Поле поиска",
    "count": 7,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 216,
    "en": "[<X=195>]</X>",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 217,
    "en": "?",
    "count": 21,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 218,
    "en": "x",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 219,
    "en": "SP",
    "count": 53,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 220,
-   "en": "Will",
+   "en": "Мораль",
    "count": 22,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 221,
-   "en": "Kills",
+   "en": "Сбито",
    "count": 10,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 222,
-   "en": "Level",
+   "en": "Ур.",
    "count": 56,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 223,
-   "en": "Characters",
+   "en": "Персонажи",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 224,
-   "en": "Replace Weapons",
+   "en": "Сменное оружие",
    "count": 7,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 225,
-   "en": "Replaceable Parts",
+   "en": "Сменные детали",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 226,
    "en": "PP",
    "count": 29,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 227,
-   "en": "Remaining Weapon Gauge",
+   "en": "Остаток оружейной шкалы",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 228,
-   "en": "Equipped Parts",
+   "en": "Установленные детали",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 229,
-   "en": "Critical",
+   "en": "КРТ",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 230,
-   "en": "Accuracy",
+   "en": "ТЧН",
    "count": 19,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 231,
-   "en": "Range",
+   "en": "Дальность",
    "count": 5,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 232,
-   "en": "Attack",
+   "en": "Атака",
    "count": 16,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 233,
-   "en": "Attribute",
+   "en": "Свойство",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 234,
-   "en": "Type",
+   "en": "Тип",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 235,
-   "en": "Weapon Name",
+   "en": "Оружие",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 236,
-   "en": "Negates Barrier",
+   "en": "Игнор. барьер",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 237,
-   "en": "Pierces Barrier",
+   "en": "Пробой барьера",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 238,
-   "en": "Weakens Barrier",
+   "en": "Ослабл. барьера",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 239,
    "en": "----------",
    "count": 18,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 240,
    "en": "--------",
    "count": 9,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 241,
    "en": "(<X=60>)</X>",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 242,
@@ -1948,280 +1710,245 @@
    "en": ")",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 244,
-   "en": "Upgrade Level",
+   "en": "Уровень улучшения",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 245,
-   "en": "Special Effect 2",
+   "en": "Эффект 2",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 246,
-   "en": "Type",
+   "en": "Тип",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 247,
-   "en": "Special Effect 1",
+   "en": "Эффект 1",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 248,
-   "en": "Combo Attack",
+   "en": "Комбо-атака",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 249,
-   "en": "Friend/Foe ID",
+   "en": "Свой/чужой",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 250,
-   "en": "Terrain Ability",
+   "en": "Адаптивность",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 251,
-   "en": "W Gauge",
+   "en": "Шкала W",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 252,
-   "en": "Required Skill",
+   "en": "Нужен навык",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 253,
-   "en": "Required Will",
+   "en": "Нужна мораль",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 254,
-   "en": "EN Cost",
+   "en": "Расход EN",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 255,
-   "en": "Name",
+   "en": "Имя",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 256,
-   "en": "Ammo",
+   "en": "Боеприп.",
    "count": 13,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 257,
-   "en": "Category",
+   "en": "Категория",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 258,
-   "en": "Armor",
+   "en": "Броня",
    "count": 25,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 259,
-   "en": "Mobility",
+   "en": "Мобильность",
    "count": 19,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 260,
-   "en": "Targeting",
+   "en": "Точность",
    "count": 19,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 261,
-   "en": "Size",
+   "en": "Размер",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 262,
    "en": "HP",
    "count": 30,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 263,
    "en": "EN",
    "count": 42,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 264,
-   "en": "Enhancement Parts",
+   "en": "Детали",
    "count": 5,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 265,
-   "en": "Next",
+   "en": "Далее",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 266,
-   "en": "Melee",
+   "en": "БЛЖ",
    "count": 15,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 267,
-   "en": "Ranged",
+   "en": "ДЛН",
    "count": 15,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 268,
-   "en": "Skill",
+   "en": "НВК",
    "count": 13,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 269,
-   "en": "Defense",
+   "en": "ЗАЩ",
    "count": 20,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 270,
-   "en": "Evasion",
+   "en": "УКЛ",
    "count": 15,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 271,
-   "en": "Acc",
+   "en": "ТЧН",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 272,
-   "en": "Skl",
+   "en": "НВК",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 273,
-   "en": "Def",
+   "en": "ЗАЩ",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 274,
-   "en": "Eva",
+   "en": "УКЛ",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 275,
-   "en": "Mel",
+   "en": "БЛЖ",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 276,
-   "en": "Rng",
+   "en": "ДЛН",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 277,
-   "en": "Not yet learned",
+   "en": "Не изучено",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 278,
@@ -2232,923 +1959,808 @@
   },
   {
    "id": 279,
-   "en": "Twin Commands/SP",
+   "en": "Дух пары/SP",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 280,
-   "en": "Ace Bonus",
+   "en": "Бонус аса",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 281,
-   "en": "Spirit Commands/SP",
+   "en": "Команды духа/SP",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 282,
-   "en": "Next-Lv",
+   "en": "След. ур.",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 283,
-   "en": "Experience",
+   "en": "Опыт",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 284,
    "en": "100%",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 285,
-   "en": "Unit Upgrade Level",
+   "en": "Уровень улучшения",
    "count": 8,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 286,
-   "en": "Custom Bonus",
+   "en": "Бонус улучшения",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 287,
-   "en": "Type",
+   "en": "Тип",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 288,
-   "en": "▼Armor Level",
+   "en": "▼Броня, ур.",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 289,
-   "en": "▼Armor Level 1",
+   "en": "▼Броня, ур. 1",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 290,
-   "en": "▼Mobility Level",
+   "en": "▼Мобильн., ур.",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 291,
-   "en": "▼Mobility Level 1",
+   "en": "▼Мобильн., ур. 1",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 292,
-   "en": "▼Aim Level",
+   "en": "▼Точность, ур.",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 293,
-   "en": "▼Aim Level 1",
+   "en": "▼Точность, ур. 1",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 294,
-   "en": "▼Movement",
+   "en": "▼Перемещение",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 295,
-   "en": "▼Attack Level",
+   "en": "▼Атака, ур.",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 296,
-   "en": "▼Attack Level 1",
+   "en": "▼Атака, ур. 1",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 297,
-   "en": "▼Range",
+   "en": "▼Дальность",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 298,
-   "en": "▼Ability Level",
+   "en": "▼Способн., ур.",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 299,
-   "en": "▼Ability Level 1",
+   "en": "▼Способн., ур. 1",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 300,
-   "en": "INCAPACITATED",
+   "en": "НЕБОЕСПОСОБЕН",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 301,
-   "en": "SPIRITS SEALED",
+   "en": "ДУХ ЗАПЕЧАТАН",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 302,
    "en": "(<X=100>)</X>",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 303,
-   "en": "SP Cost",
+   "en": "Расход SP",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 304,
-   "en": "<X=15>(</X>%2d more squads)<X=10></X>",
+   "en": "<X=15>(</X>ещё %2d отр.)<X=10></X>",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 305,
-   "en": "Index",
+   "en": "Индекс",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 306,
-   "en": "Spirit Commands",
+   "en": "Команда духа",
    "count": 22,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 307,
-   "en": "Weapon Stats",
+   "en": "Данные оружия",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 308,
-   "en": "Unit Abilities",
+   "en": "Способн. машины",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 309,
-   "en": "Pilot Stats",
+   "en": "Данные пилота",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 310,
-   "en": "Unit Stats",
+   "en": "Данные машины",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 311,
-   "en": "Defense %",
+   "en": "Защита %",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 312,
-   "en": "Evasion %",
+   "en": "Уклонение %",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 313,
-   "en": "HP Recovery %",
+   "en": "Восст. HP %",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 314,
-   "en": "EN Recovery %",
+   "en": "Восст. EN %",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 315,
    "en": "+00%",
    "count": 8,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 316,
-   "en": "No Change",
+   "en": "Без изменений",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 317,
    "en": "±0%",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 318,
    "en": "[<X=180>]</X>",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 319,
-   "en": ": Command",
+   "en": ": Команда",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 320,
    "en": ":－－－",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 321,
-   "en": ":Main",
+   "en": ":Основная",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 322,
    "en": "000",
    "count": 60,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 323,
    "en": "???",
    "count": 47,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 324,
    "en": "000000",
    "count": 44,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 325,
    "en": "??????",
    "count": 46,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 326,
-   "en": "Mob",
+   "en": "Моб.",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 327,
-   "en": "Aim",
+   "en": "Точность",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 328,
-   "en": "Combat",
+   "en": "Бой",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 329,
    "en": "HP/MAX",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 330,
-   "en": "Ability (Unit)",
+   "en": "Способность (машина)",
    "count": 6,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 331,
-   "en": "Movement",
+   "en": "Перемещ.",
    "count": 19,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 332,
-   "en": "Normal",
+   "en": "Обычный",
    "count": 24,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 333,
    "en": "EN/MAX",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 334,
-   "en": "ALL",
+   "en": "ВСЕ",
    "count": 20,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 335,
-   "en": "Total",
+   "en": "Итого",
    "count": 13,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 336,
-   "en": "Ability (Squad)",
+   "en": "Способность (отряд)",
    "count": 12,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 337,
-   "en": "Support Attack",
+   "en": "Поддержка атакой",
    "count": 18,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 338,
-   "en": "Movement Type",
+   "en": "Тип передвижения",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 339,
-   "en": "Map",
+   "en": "Карта",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 340,
-   "en": "Support Defense",
+   "en": "Прикрытие",
    "count": 18,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 341,
-   "en": "Special",
+   "en": "Особое",
    "count": 15,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 342,
-   "en": "Partner",
+   "en": "Напарник",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 343,
-   "en": "Effect",
+   "en": "Эффект",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 344,
-   "en": "Skill Level",
+   "en": "Ур. навыка",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 345,
-   "en": "Repair Cost",
+   "en": "Ремонт",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 346,
-   "en": "Kills",
+   "en": "Сбито",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 347,
-   "en": "Counter Setting",
+   "en": "Контратака",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 348,
    "en": "BGM",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 349,
-   "en": "Number of Uses",
+   "en": "Использований",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 350,
-   "en": "Potency",
+   "en": "Сила",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 351,
    "en": "Ev",
    "count": 26,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 352,
-   "en": "Single Attack",
+   "en": "Одиночная атака",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 353,
-   "en": "Maximum Break",
+   "en": "Максимальный прорыв",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 354,
-   "en": "Combination Attack",
+   "en": "Комбинированная атака",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 355,
-   "en": "Double Attack",
+   "en": "Двойная атака",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 356,
-   "en": "Focused Attack",
+   "en": "Сосредоточ. атака",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 357,
-   "en": "Normal Attack",
+   "en": "Обычная атака",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 358,
    "en": "[<X=173>]</X>",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 359,
    "en": "\"〓〓〓〓〓\"",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 360,
-   "en": "\"Resupply\"",
+   "en": "«Снабжение»",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 361,
-   "en": "・Confirm",
+   "en": "・Выбрать",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 362,
-   "en": "・Change Target",
+   "en": "・Сменить цель",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 363,
-   "en": "・Defend",
+   "en": "・Защищаться",
    "count": 5,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 364,
-   "en": "・Change Weapon",
+   "en": "・Сменить оружие",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 365,
-   "en": "・Support Defense",
+   "en": "・Прикрыть",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 366,
-   "en": "・Support Attack",
+   "en": "・Поддержать атакой",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 367,
-   "en": "・Evade",
+   "en": "・Уклоняться",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 368,
-   "en": "・No Support Attack",
+   "en": "・Без поддержки атакой",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 369,
-   "en": "・No Support Defense",
+   "en": "・Без прикрытия",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 370,
-   "en": "・Don't Participate",
+   "en": "・Не участвовать",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 371,
-   "en": "Danger Level",
+   "en": "Опасность",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 372,
-   "en": "Deploy with this team?",
+   "en": "Вылетаем этим составом?",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 373,
-   "en": "Unavailable for these reasons:",
+   "en": "Недоступно по причинам:",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 374,
-   "en": "Choose a route.",
+   "en": "Выберите маршрут.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 375,
-   "en": "All right, all units, launch!",
+   "en": "Отлично, все на вылет!",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 376,
-   "en": "・Not Enough Ammo",
+   "en": "・Мало боеприпасов",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 377,
-   "en": "Reposition on the map.",
+   "en": "Расставить на карте.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 378,
-   "en": "・Not Enough EN",
+   "en": "・Мало EN",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 379,
-   "en": "No, hold on a second.",
+   "en": "Нет, подождите.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 380,
-   "en": "・Not Enough Will",
+   "en": "・Мало морали",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 381,
-   "en": "Return to the sortie prep screen.",
+   "en": "Вернуться к подготовке.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 382,
-   "en": "・Terrain Restriction",
+   "en": "・Ограничение адаптивности",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 383,
-   "en": "・Out of Range",
+   "en": "・Вне дальности",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 384,
-   "en": "・Can't Use After Moving",
+   "en": "・Нельзя после хода",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 385,
    "en": "- ----------------",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 386,
    "en": "- *****",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 387,
-   "en": "Yes",
+   "en": "Да",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 388,
-   "en": "Ground Route",
+   "en": "Наземный маршрут",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 389,
-   "en": "Route A",
+   "en": "Маршрут A",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 390,
-   "en": "No",
+   "en": "Нет",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 391,
-   "en": "Space Route",
+   "en": "Космический маршрут",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 392,
-   "en": "Route B",
+   "en": "Маршрут B",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 393,
-   "en": "Quit",
+   "en": "Прервать и выйти",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 394,
@@ -3159,1531 +2771,1340 @@
   },
   {
    "id": 395,
-   "en": "[Destroyed Unit Repair Costs]",
+   "en": "[Ремонт сбитых машин]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 396,
-   "en": "[Full Upgrade Bonus]",
+   "en": "[Бонус полн. улучшения]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 397,
-   "en": "Current Funds",
+   "en": "Текущие деньги",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 398,
-   "en": "Funds Earned",
+   "en": "Получено денег",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 399,
-   "en": "EXP Earned",
+   "en": "Получено опыта",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 400,
-   "en": "PP Earned",
+   "en": "Получено PP",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 401,
-   "en": "Bonuses Earned",
+   "en": "Получено бонусов",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 402,
-   "en": "AP Earned",
+   "en": "Получено AP",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 403,
-   "en": "Current AP",
+   "en": "Текущие AP",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 404,
    "en": "00000000",
    "count": 5,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 405,
-   "en": "[Mission Objective]",
+   "en": "[Цель операции]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 406,
-   "en": "[Battle Report]",
+   "en": "[Сводка боя]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 407,
-   "en": "Win Condition",
+   "en": "Условие победы",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 408,
-   "en": "Loss Condition",
+   "en": "Условие провала",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 409,
-   "en": "SR Point Requirements",
+   "en": "Условия очков SR",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 410,
-   "en": "SELECT-ROBOT",
+   "en": "ВЫБОР РОБОТА",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 411,
-   "en": "Action Settings",
+   "en": "Действия",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 412,
-   "en": "Auto-counter (　　: Manual).",
+   "en": "Автоконтратака (　　: вручную).",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 413,
-   "en": "Support Settings",
+   "en": "Поддержка",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 414,
-   "en": "Animations: OFF",
+   "en": "Анимация: ВЫКЛ",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 415,
-   "en": "Animations: ON",
+   "en": "Анимация: ВКЛ",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 416,
-   "en": "Start Battle",
+   "en": "Начать бой",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 417,
    "en": "%",
    "count": 22,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 418,
-   "en": "Supp. Atk",
+   "en": "Подд.атк",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 419,
    "en": "MB",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 420,
-   "en": "Combo",
+   "en": "Комбо",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 421,
-   "en": "Double",
+   "en": "Двойная",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 422,
-   "en": "Standby",
+   "en": "Ждать",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 423,
-   "en": "Supp. Def",
+   "en": "Прикр.",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 424,
    "en": "0",
    "count": 11,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 425,
-   "en": "＜Select a weapon to use＞",
+   "en": "＜Выберите оружие＞",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 426,
-   "en": "Manage units.",
+   "en": "Управление машинами.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 427,
-   "en": "View stats from unit list.",
+   "en": "Данные из списка машин.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 428,
-   "en": "Upgrade unit stats and weapon power.",
+   "en": "Улучшение машин и силы оружия.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 429,
-   "en": "Equip units with Parts.",
+   "en": "Установка деталей на машины.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 430,
-   "en": "Sell Parts.",
+   "en": "Продажа деталей.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 431,
-   "en": "Equip unit-only Replace Parts.",
+   "en": "Установка особых сменных деталей.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 432,
-   "en": "Equip Replace weapons.",
+   "en": "Установка сменного оружия.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 433,
-   "en": "Equip, buy and sell Abilities.",
+   "en": "Оснащение и торговля способностями.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 434,
-   "en": "Search unit abilities/traits.",
+   "en": "Поиск способностей машин.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 435,
-   "en": "Manage pilots.",
+   "en": "Управление пилотами.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 436,
-   "en": "View stats from pilot list.",
+   "en": "Данные из списка пилотов.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 437,
-   "en": "Upgrade pilot stats and learn skills.",
+   "en": "Развитие пилотов и изучение навыков.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 438,
-   "en": "Move pilots to other units.",
+   "en": "Пересадка пилотов в другие машины.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 439,
-   "en": "Search Spirit Commands and skills.",
+   "en": "Поиск команд духа и навыков.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 440,
-   "en": "Change squad formation.",
+   "en": "Изменение состава отрядов.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 441,
-   "en": "Change various game settings.",
+   "en": "Настройки игры.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 442,
-   "en": "Save or load.",
+   "en": "Сохранение и загрузка.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 443,
-   "en": "Save your game progress.",
+   "en": "Сохранить прогресс.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 444,
-   "en": "Load a saved game.",
+   "en": "Загрузить сохранение.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 445,
-   "en": "End the intermission.",
+   "en": "Завершить интермиссию.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 446,
-   "en": "Command unavailable",
+   "en": "Команда недоступна",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 447,
-   "en": "＜Select a unit or location＞",
+   "en": "＜Выберите машину или место＞",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 448,
-   "en": "＜Select a unit to move＞",
+   "en": "＜Какую машину переместить?＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 449,
-   "en": "＜Select destination (　　: Place)＞",
+   "en": "＜Выберите место (　　: поставить)＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 450,
-   "en": "＜Select destination (　　: Swap)＞",
+   "en": "＜Выберите место (　　: поменять)＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 451,
-   "en": "＜Select destination＞",
+   "en": "＜Выберите место＞",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 452,
-   "en": "＜Select a squad or slot to move＞",
+   "en": "＜Выберите отряд или ячейку＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 453,
-   "en": "＜Select a position to move to＞",
+   "en": "＜Выберите позицию＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 454,
-   "en": "＜Select a squad or slot to swap＞",
+   "en": "＜Выберите отряд/ячейку для обмена＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 455,
-   "en": "＜Select squads to skip in auto-form＞",
+   "en": "＜Отряды без автосостава＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 456,
-   "en": "＜Select squads to skip in compacting＞",
+   "en": "＜Отряды без сжатия＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 457,
-   "en": "＜Select Twin Units to disband＞",
+   "en": "＜Какие пары распустить?＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 458,
-   "en": "＜Select a unit or pilot＞",
+   "en": "＜Выберите машину или пилота＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 459,
-   "en": "＜Select Transform mode＞",
+   "en": "＜Выберите форму＞",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 460,
-   "en": "Select a target.",
+   "en": "Выберите цель.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 461,
-   "en": "Select main unit's action.",
+   "en": "Действие основной машины.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 462,
-   "en": "Select sub unit's action.",
+   "en": "Действие доп. машины.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 463,
-   "en": "Select the unit's action.",
+   "en": "Действие машины.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 464,
-   "en": "<X=47></X>(Use this combination?<X=20></X>Yes<X=14></X>/<X=8></X>No<X=5></X>)",
+   "en": "<X=47></X>(Такой состав?<X=20></X>Да<X=14></X>/<X=8></X>Нет<X=5></X>)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 465,
-   "en": "Equip Abilities on units.",
+   "en": "Способности для машин.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 466,
-   "en": "Equip Abilities on pilots.",
+   "en": "Способности для пилотов.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 467,
-   "en": "Buy Abilities.",
+   "en": "Покупка способностей.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 468,
-   "en": "Sell Abilities.",
+   "en": "Продажа способностей.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 469,
-   "en": "・Post-Battle BGM",
+   "en": "・BGM после боя",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 470,
-   "en": "・Cursor Movement Mode",
+   "en": "・Движение курсора",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 471,
-   "en": "・Vibration",
+   "en": "・Вибрация",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 472,
    "en": "????????",
    "count": 10,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 473,
-   "en": "・Battle BGM Type",
+   "en": "・Тип боевой BGM",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 474,
-   "en": "・Toggle Attribute Display",
+   "en": "・Показ свойств",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 475,
-   "en": "・Pilot/Unit BGM Select",
+   "en": "・BGM пилотов/машин",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 476,
-   "en": "・Will Display",
+   "en": "・Показ морали",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 477,
-   "en": "・Global BGM Selection",
+   "en": "・Общая BGM",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 478,
-   "en": "・Piece Movement Speed",
+   "en": "・Скорость фигур",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 479,
-   "en": "- Quick Command (<X=30>/</X><X=33>)</X>",
+   "en": "- Быстрая команда (<X=30>/</X><X=33>)</X>",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 480,
-   "en": "・Cursor Jump",
+   "en": "・Прыжок курсора",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 481,
-   "en": "・Auto Counterattack",
+   "en": "・Автоконтратака",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 482,
-   "en": "・BGM Volume",
+   "en": "・Громкость BGM",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 483,
-   "en": "・Default Animations",
+   "en": "・Анимация по умолч.",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 484,
-   "en": "・Remember Sort/Info",
+   "en": "・Запоминать сортировку",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 485,
-   "en": "・Default Support Defense",
+   "en": "・Прикрытие по умолч.",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 486,
-   "en": "・BGM Replacement",
+   "en": "・Замена BGM",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 487,
-   "en": "・Grid Display",
+   "en": "・Сетка",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 488,
-   "en": "- Twin Unit display toggle",
+   "en": "- Показ пар",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 489,
-   "en": "・Screen Rotation",
+   "en": "・Поворот экрана",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 490,
-   "en": "- Split-screen start line",
+   "en": "- Реплики при разделении",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 491,
    "en": "[<X=522>]</X>",
    "count": 9,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 492,
-   "en": "Fixed",
+   "en": "Фикс.",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 493,
-   "en": "Map",
+   "en": "Карта",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 494,
-   "en": "＜Robot Encyclopedia＞",
+   "en": "＜Энциклопедия роботов＞",
    "count": 5,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 495,
-   "en": "ON",
+   "en": "ВКЛ",
    "count": 16,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 496,
-   "en": "Switch",
+   "en": "Смена",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 497,
-   "en": "Screen",
+   "en": "Экран",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 498,
-   "en": "OFF",
+   "en": "ВЫКЛ",
    "count": 16,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 499,
-   "en": "＜Character Encyclopedia＞",
+   "en": "＜Энциклопедия персонажей＞",
    "count": 5,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 500,
-   "en": "Blink",
+   "en": "Мигание",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 501,
-   "en": "All",
+   "en": "Общая",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 502,
-   "en": "Attribute Color",
+   "en": "Цвет стороны",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 503,
-   "en": "＜Go to Settings＞",
+   "en": "＜К настройкам＞",
    "count": 9,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 504,
-   "en": "＜Glossary＞",
+   "en": "＜Словарь＞",
    "count": 5,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 505,
-   "en": "Slow",
+   "en": "Медленно",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 506,
-   "en": "＜Sound Select＞",
+   "en": "＜Выбор звука＞",
    "count": 5,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 507,
-   "en": "Fast",
+   "en": "Быстро",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 508,
-   "en": "Slide",
+   "en": "Плавно",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 509,
-   "en": "(Play End Message)",
+   "en": "(Финальное сообщение)",
    "count": 8,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 510,
-   "en": "Direct",
+   "en": "Сразу",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 511,
-   "en": "＜Scenario Chart＞",
+   "en": "＜Схема сценария＞",
    "count": 8,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 512,
-   "en": "Normal",
+   "en": "Обычно",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 513,
-   "en": "＜Strategy Q&A＞",
+   "en": "＜Вопросы и ответы＞",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 514,
-   "en": "Don't play lower",
+   "en": "Без нижней",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 515,
-   "en": "Enter",
+   "en": "Есть",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 516,
-   "en": "Don't Enter",
+   "en": "Нет",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 517,
-   "en": "Single",
+   "en": "Одна",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 518,
-   "en": "90-Degree Steps",
+   "en": "Шаг 90°",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 519,
-   "en": "Single (alternating)",
+   "en": "Одна (поочерёдно)",
    "count": 6,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 520,
-   "en": "Free",
+   "en": "Любой",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 521,
-   "en": "Two",
+   "en": "Две",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 522,
-   "en": "＜Adjust game system settings.＞",
+   "en": "＜Настройки игровой системы.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 523,
-   "en": "＜Keep BGM playing after battle animations end.＞",
+   "en": "＜BGM продолжает играть после боя.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 524,
-   "en": "＜Revert to map BGM after battle animations.＞",
+   "en": "＜После боя возвращается музыка карты.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 525,
-   "en": "＜Play the pilot's assigned BGM in battle animations.＞",
+   "en": "＜В бою играет BGM пилота.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 526,
-   "en": "＜Play the unit's assigned BGM in battle animations.＞",
+   "en": "＜В бою играет BGM машины.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 527,
-   "en": "＜Play the global BGM in battle animations.＞",
+   "en": "＜В бою играет общая BGM.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 528,
-   "en": "＜Set battle BGM in detail per pilot and unit.＞",
+   "en": "＜Боевая BGM для каждого пилота и машины.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 529,
-   "en": "＜Set battle BGM for all at once.＞",
+   "en": "＜Одна боевая BGM для всех.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 530,
-   "en": "＜Configure Quick Commands.＞",
+   "en": "＜Настройка быстрых команд.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 531,
-   "en": "＜Set counterattack actions.＞",
+   "en": "＜Действия при контратаке.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 532,
-   "en": "＜Play battle animations.＞",
+   "en": "＜Показывать анимацию боя.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 533,
-   "en": "＜Skip battle animations.＞",
+   "en": "＜Пропускать анимацию боя.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 534,
-   "en": "＜Use Support Defense when a unit can provide it.＞",
+   "en": "＜Прикрывать, если есть кому.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 535,
-   "en": "＜Never use Support Defense, even if a unit can.＞",
+   "en": "＜Никогда не прикрывать.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 536,
-   "en": "＜Show grid lines on the map.＞",
+   "en": "＜Показывать сетку на карте.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 537,
-   "en": "＜Hide grid lines on the map.＞",
+   "en": "＜Скрыть сетку на карте.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 538,
-   "en": "＜Rotate the screen in 90-degree steps.＞",
+   "en": "＜Поворот экрана шагом 90°.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 539,
-   "en": "＜Rotate the screen to any angle.＞",
+   "en": "＜Поворот экрана на любой угол.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 540,
-   "en": "＜Cursor moves along the map grid.＞",
+   "en": "＜Курсор движется по клеткам карты.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 541,
-   "en": "＜Cursor moves by screen direction.＞",
+   "en": "＜Курсор движется по сторонам экрана.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 542,
-   "en": "＜Display units normally.＞",
+   "en": "＜Обычный показ машин.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 543,
-   "en": "＜Units blink between normal and faction color.＞",
+   "en": "＜Машины мигают цветом стороны.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 544,
-   "en": "＜Display units in faction color.＞",
+   "en": "＜Машины в цвете стороны.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 545,
-   "en": "＜Show Will on units.＞",
+   "en": "＜Показывать мораль.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 546,
-   "en": "＜Hide Will on units.＞",
+   "en": "＜Скрыть мораль.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 547,
-   "en": "＜Set piece movement speed to slow.＞",
+   "en": "＜Фигуры двигаются медленно.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 548,
-   "en": "＜Set piece movement speed to fast.＞",
+   "en": "＜Фигуры двигаются быстро.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 549,
-   "en": "＜Cursor scrolls to its destination.＞",
+   "en": "＜Курсор плавно едет к цели.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 550,
-   "en": "＜Cursor jumps directly to its destination.＞",
+   "en": "＜Курсор сразу прыгает к цели.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 551,
-   "en": "＜Set the in-game BGM volume.＞",
+   "en": "＜Громкость музыки в игре.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 552,
-   "en": "＜Analog controller vibrates during play.＞",
+   "en": "＜Вибрация контроллера включена.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 553,
-   "en": "＜Analog controller does not vibrate.＞",
+   "en": "＜Вибрация контроллера выключена.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 554,
-   "en": "＜Save sort/sub-info positions.＞",
+   "en": "＜Запоминать сортировку и доп. инфо.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 555,
-   "en": "＜Don't save sort/sub-info positions.＞",
+   "en": "＜Не запоминать сортировку.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 556,
-   "en": "＜Browse the game data library.＞",
+   "en": "＜Просмотр библиотеки данных.＞",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 557,
-   "en": "View data on robots seen in the game.",
+   "en": "Данные о роботах из игры.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 558,
-   "en": "View data on characters seen in the game.",
+   "en": "Данные о персонажах из игры.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 559,
-   "en": "Read explanations of terms used in the game.",
+   "en": "Пояснения особых терминов игры.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 560,
-   "en": "Listen to the BGM used in the game.",
+   "en": "Музыка из игры.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 561,
-   "en": "Review the routes you've played.",
+   "en": "Пройденные маршруты.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 562,
-   "en": "Read strategy tips and trivia.",
+   "en": "Советы по игре и интересные факты.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 563,
-   "en": "Adjust game system settings.",
+   "en": "Настройки игровой системы.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 564,
-   "en": "(Shows only the main unit.)",
+   "en": "(Только основная машина.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 565,
-   "en": "(Shows the main and sub units in turn.)",
+   "en": "(Основная и доп. машины поочерёдно.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 566,
-   "en": "(Shows both units of the Twin Unit.)",
+   "en": "(Обе машины пары.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 567,
-   "en": "(When the battle animation screen is split top/bottom at the opening line, plays both opening lines.)",
+   "en": "(Если экран боя разделён при первой реплике, звучат обе реплики.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 568,
-   "en": "(When the battle animation screen is split top/bottom at the opening line, skips the lower one.)",
+   "en": "(Если экран боя разделён при первой реплике, нижняя пропускается.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 569,
-   "en": "(Sets the BGM to play in place of the default.)",
+   "en": "(BGM вместо стандартной.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 570,
-   "en": "Replay end messages you've already seen in the game.",
+   "en": "Повтор финальных сообщений, которые вы уже видели.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 571,
-   "en": "Quantity",
+   "en": "Кол-во",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 572,
-   "en": "Weapon Gauge",
+   "en": "Оружейная шкала",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 573,
-   "en": "Weapon",
+   "en": "Оружие",
    "count": 5,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 574,
    "en": "-------------",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 575,
-   "en": "All Parts",
+   "en": "Все детали",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 576,
-   "en": "None",
+   "en": "Нет",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 577,
-   "en": "None",
+   "en": "Нет",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 578,
    "en": "*",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 579,
    "en": "〓〓〓〓",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 580,
    "en": "????",
    "count": 6,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 581,
    "en": "----",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 582,
    "en": "000,000,000",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 583,
    "en": "-----",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 584,
    "en": "??",
    "count": 3,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 585,
    "en": "?????",
    "count": 3,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 586,
@@ -4697,8 +4118,7 @@
    "en": "0000000",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 588,
@@ -4712,8 +4132,7 @@
    "en": "???????",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 590,
@@ -4727,96 +4146,84 @@
    "en": "000%",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 592,
    "en": "－－－%",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 593,
    "en": "???%",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 594,
    "en": "+000",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 595,
    "en": "0-00",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 596,
    "en": "A",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 597,
    "en": "-",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 598,
    "en": "〓〓",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 599,
    "en": "--",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 600,
    "en": "LL",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 601,
    "en": "<X=30>+<X=22>=",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 602,
    "en": "MMMM",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 603,
@@ -4830,2136 +4237,1871 @@
    "en": "x",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 605,
    "en": " 000000",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 606,
    "en": "MIN",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 607,
    "en": "MAX",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 608,
    "en": "\"MMMMMMMMMM\"",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 609,
    "en": "\"－－\"",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 610,
-   "en": "Info 1",
+   "en": "Инфо 1",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 611,
-   "en": "Info 2",
+   "en": "Инфо 2",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 612,
-   "en": "Info 3",
+   "en": "Инфо 3",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 613,
-   "en": "Find pilots with the selected Spirit Command.",
+   "en": "Пилоты с выбранной командой духа.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 614,
-   "en": "Find units with the selected feature.",
+   "en": "Машины с выбранной способностью.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 615,
-   "en": "Find pilots with the selected skill.",
+   "en": "Пилоты с выбранным навыком.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 616,
-   "en": "Find units/pilots with the selected ability.",
+   "en": "Машины/пилоты с выбранной способностью.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 617,
-   "en": "Opens the End Phase command.",
+   "en": "Открывает «Конец фазы».",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 618,
-   "en": "Opens the Search command.",
+   "en": "Открывает «Поиск».",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 619,
-   "en": "Opens the Unit List command.",
+   "en": "Открывает «Отряды».",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 620,
-   "en": "Opens the Save command.",
+   "en": "Открывает «Сохранить».",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 621,
-   "en": "Hold to move the map cursor faster.",
+   "en": "Удерживайте для быстрого курсора.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 622,
-   "en": "Toggles the unit attribute display.",
+   "en": "Переключает показ свойств машин.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 623,
-   "en": "Toggles Will display on units.",
+   "en": "Переключает показ морали.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 624,
-   "en": "Changes the unit display.",
+   "en": "Меняет вид машин.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 625,
-   "en": "No Quick Command is set.",
+   "en": "Быстрая команда не задана.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 626,
-   "en": "Transforms the main unit if able.",
+   "en": "Трансформирует основную машину.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 627,
-   "en": "Shows the status window.",
+   "en": "Показывает окно состояния.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 628,
-   "en": "Opens the Spirit unit command.",
+   "en": "Открывает команду «Дух».",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 629,
-   "en": "Opens the Ability unit command.",
+   "en": "Открывает команду «Данные».",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 630,
-   "en": "Changes the unit's main machine.",
+   "en": "Меняет основную машину.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 631,
-   "en": "(Sets the BGM for the chosen pilot.)",
+   "en": "(BGM для выбранного пилота.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 632,
-   "en": "(Sets the BGM for the chosen unit.)",
+   "en": "(BGM для выбранной машины.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 633,
-   "en": "Raises the pilot's stats.",
+   "en": "Повышает характеристики пилота.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 634,
-   "en": "Target",
+   "en": "Цель",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 635,
-   "en": "Unit BGM",
+   "en": "BGM машины",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 636,
-   "en": "Pilot BGM",
+   "en": "BGM пилота",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 637,
-   "en": "Settings 1",
+   "en": "Настройки 1",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 638,
-   "en": "System Settings",
+   "en": "Системные настройки",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 639,
-   "en": "Stat Increase",
+   "en": "Рост характеристик",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 640,
-   "en": "Settings 2",
+   "en": "Настройки 2",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 641,
-   "en": "Library",
+   "en": "Библиотека",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 642,
-   "en": "Learn Skills",
+   "en": "Изучить навыки",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 643,
-   "en": "Remaining W Gauge",
+   "en": "Остаток шкалы W",
    "count": 7,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 644,
-   "en": "Fixed Weapons",
+   "en": "Встроенное",
    "count": 7,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 645,
-   "en": "Search 1",
+   "en": "Поиск 1",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 646,
-   "en": "Weapon Upgrades",
+   "en": "Улучшения оружия",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 647,
-   "en": "Replace Weapons",
+   "en": "Сменное оружие",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 648,
-   "en": "Search 2",
+   "en": "Поиск 2",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 649,
-   "en": "Shield",
+   "en": "Щит",
    "count": 7,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 650,
    "en": "MAP",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 651,
-   "en": "Continuous Atk.",
+   "en": "Серия атак",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 652,
-   "en": "Search 3",
+   "en": "Поиск 3",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 653,
-   "en": "Barrier",
+   "en": "Барьер",
    "count": 7,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 654,
-   "en": "Search 4",
+   "en": "Поиск 4",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 655,
-   "en": "Search 5",
+   "en": "Поиск 5",
    "count": 6,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 656,
-   "en": "Remaining",
+   "en": "Ост.",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 657,
-   "en": "<X=25>Left</X>",
+   "en": "<X=25>Ост.</X>",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 658,
-   "en": "Total",
+   "en": "Всего",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 659,
-   "en": "(Add a weapon)",
+   "en": "(Добавить оружие)",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 660,
-   "en": "[Remove]",
+   "en": "[Снять]",
    "count": 5,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 661,
-   "en": "[Send to Armory]",
+   "en": "[В арсенал]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 662,
-   "en": "Max Range",
+   "en": "Макс. дальность",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 663,
-   "en": "(Squad)",
+   "en": "(Отряд)",
    "count": 3,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 664,
-   "en": "Special Effect",
+   "en": "Доп. эффект",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 665,
-   "en": "Yes",
+   "en": "Есть",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 666,
    "en": "(<X=82>)</X>",
    "count": 3,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 667,
    "en": "(<X=220>)</X>",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 668,
    "en": "(<X=185>)</X>",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 669,
    "en": "(<X=46>)</X>",
    "count": 3,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 670,
-   "en": "Auto-Advance & Speed",
+   "en": "Автотекст и скорость",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 671,
-   "en": "Select",
+   "en": "Выбор",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 672,
-   "en": "Fast-Forward (Hold)",
+   "en": "Перемотка (удерж.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 673,
-   "en": "Advance (+　　Fast)",
+   "en": "Далее (+　　быстро)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 674,
-   "en": "Confirm",
+   "en": "Выбрать",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 675,
-   "en": "Exit",
+   "en": "Выход",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 676,
-   "en": "Pause (Hold)",
+   "en": "Пауза (удерж.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 677,
-   "en": "Backlog",
+   "en": "Журнал",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 678,
-   "en": "Slow Motion (Hold)",
+   "en": "Замедление (удерж.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 679,
-   "en": "Term Info (<C=00ffffff>Green Text</C>)",
+   "en": "Термин (<C=00ffffff>зелёный текст</C>)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 680,
-   "en": "+　　Skip lines",
+   "en": "+　　Пропуск реплик",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 681,
-   "en": "Chapter ( Prev/ Next)",
+   "en": "Глава ( пред./ след.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 682,
-   "en": "Turns Elapsed",
+   "en": "Прошло ходов",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 683,
-   "en": "Total Turns",
+   "en": "Всего ходов",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 684,
-   "en": "Total Funds",
+   "en": "Всего денег",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 685,
-   "en": "Forces",
+   "en": "Силы",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 686,
-   "en": "Total AP",
+   "en": "Всего AP",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 687,
    "en": "00,00,000",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 688,
-   "en": "Obtained",
+   "en": "Получено",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 689,
-   "en": "Not Obtained",
+   "en": "Не получено",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 690,
-   "en": "%d units",
+   "en": "%d маш.",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 691,
    "en": "(<X=34>)</X>",
    "count": 11,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 692,
-   "en": "Total Kills",
+   "en": "Всего сбито",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 693,
-   "en": "Times Downed",
+   "en": "Был сбит",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 694,
-   "en": "All Abilities",
+   "en": "Все способности",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 695,
-   "en": "Cursor on Map [Global Commands]",
+   "en": "Курсор на карте [Общие команды]",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 696,
-   "en": "Cursor on Unit [Unit Commands]",
+   "en": "Курсор на машине [Команды машины]",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 697,
-   "en": "<X=00></X>End Phase",
+   "en": "<X=00></X>Конец фазы",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 698,
-   "en": "<X=0></X>Search",
+   "en": "<X=0></X>Поиск",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 699,
-   "en": "<X=0></X>Squads",
+   "en": "<X=0></X>Отряды",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 700,
-   "en": "<X=0></X>Save",
+   "en": "<X=0></X>Сохранить",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 701,
-   "en": "<X=0></X>Faster cursor",
+   "en": "<X=0></X>Быстрый курсор",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 702,
-   "en": "<X=0></X>Affiliation",
+   "en": "<X=0></X>Свойства",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 703,
-   "en": "<X=0></X>Show Will",
+   "en": "<X=0></X>Мораль",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 704,
-   "en": "<X=0></X>Twin Unit display",
+   "en": "<X=0></X>Показ пар",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 705,
-   "en": "<X=0></X>None",
+   "en": "<X=0></X>Нет",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 706,
-   "en": "<X=00></X>Trans.",
+   "en": "<X=00></X>Форма",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 707,
-   "en": "<X=0></X>Status",
+   "en": "<X=0></X>Состояние",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 708,
-   "en": "<X=0></X>Spirit Cmds",
+   "en": "<X=0></X>Команды духа",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 709,
-   "en": "<X=0></X>Stats",
+   "en": "<X=0></X>Данные",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 710,
-   "en": "<X=0></X>Change Main Unit",
+   "en": "<X=0></X>Сменить осн. машину",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 711,
-   "en": "・Aggressively",
+   "en": "・Агрессивно",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 712,
-   "en": "・Set by Value",
+   "en": "・По значению",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 713,
-   "en": "・Balanced",
+   "en": "・Сбалансированно",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 714,
-   "en": "・Set by Percentage",
+   "en": "・По процентам",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 715,
-   "en": "・Cautiously",
+   "en": "・Осторожно",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 716,
-   "en": "- Save EN/ammo",
+   "en": "- Экономить EN/боеприпасы",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 717,
-   "en": "・Efficiently",
+   "en": "・Эффективно",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 718,
-   "en": "・Do Not Counter",
+   "en": "・Не контратаковать",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 719,
-   "en": "・Manual",
+   "en": "・Вручную",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 720,
-   "en": "No auto-counters; the player manually",
+   "en": "Без автоконтратаки: игрок сам",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 721,
-   "en": ": Adjust by 1",
+   "en": ": По 1",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 722,
-   "en": "Only if it may be destroyed",
+   "en": "Только при угрозе уничтожения",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 723,
-   "en": "Balanced counters.",
+   "en": "Взвешенная контратака.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 724,
-   "en": "Counters while minimizing damage.",
+   "en": "Контратака с минимальным уроном.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 725,
-   "en": "Counters in a balanced way, saving EN and ammo.",
+   "en": "Сбалансированно, экономя EN и боеприпасы.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 726,
-   "en": "When able to kill a lower-level enemy,",
+   "en": "Если можно сбить врага ниже уровнем,",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 727,
-   "en": "evades/guards, no counter.",
+   "en": "уклон./защита без ответа.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 728,
-   "en": "The player sets counters in detail.",
+   "en": "Игрок подробно настраивает контратаку.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 729,
-   "en": "Configures counterattack settings.",
+   "en": "Настройка контратаки.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 730,
-   "en": ": Adjust by 10",
+   "en": ": По 10",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 731,
-   "en": "Evades or defends.",
+   "en": "уклоняется или защищается.",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 732,
-   "en": ": Adjust by 100",
+   "en": ": По 100",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 733,
-   "en": ": Adjust by 1000",
+   "en": ": По 1000",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 734,
-   "en": "＜Random＞",
+   "en": "＜Случайно＞",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 735,
-   "en": "All Types",
+   "en": "Все типы",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 736,
-   "en": "Terrain",
+   "en": "Местность",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 737,
-   "en": "Cost",
+   "en": "Расход",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 738,
-   "en": "Earned",
+   "en": "Получено",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 739,
-   "en": "Base Attack",
+   "en": "Базовая атака",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 740,
-   "en": "Upgrade Bonus Available",
+   "en": "Бонус улучшения доступен",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 741,
-   "en": "Upgrade Bonus Acquired",
+   "en": "Бонус улучшения получен",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 742,
-   "en": "W Gauge Required",
+   "en": "Нужно шкалы W",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 743,
-   "en": "Maximum W Gauge",
+   "en": "Макс. шкала W",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 744,
-   "en": "Current PP",
+   "en": "Есть PP",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 745,
-   "en": "Total AP",
+   "en": "Всего AP",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 746,
-   "en": "Cost",
+   "en": "Цена",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 747,
-   "en": "W Gauge Used",
+   "en": "Шкала W занята",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 748,
-   "en": "Required PP",
+   "en": "Нужно PP",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 749,
-   "en": "AP before buying",
+   "en": "AP до покупки",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 750,
-   "en": "AP before selling",
+   "en": "AP до продажи",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 751,
-   "en": "Balance",
+   "en": "Остаток",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 752,
-   "en": "Total",
+   "en": "Сумма",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 753,
-   "en": "Remaining PP",
+   "en": "Осталось PP",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 754,
-   "en": "AP after buying",
+   "en": "AP после покупки",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 755,
-   "en": "AP after selling",
+   "en": "AP после продажи",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 756,
-   "en": "＜Add New＞",
+   "en": "＜Добавить＞",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 757,
-   "en": "Sale Price",
+   "en": "Цена продажи",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 758,
-   "en": "Buy AP",
+   "en": "AP покупки",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 759,
-   "en": "Sell AP",
+   "en": "AP продажи",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 760,
-   "en": "Unequipped",
+   "en": "Не установлено",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 761,
-   "en": "Owned",
+   "en": "Есть",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 762,
-   "en": "Upgrades",
+   "en": "Улучшения",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 763,
-   "en": "Qty to Sell",
+   "en": "Продать",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 764,
-   "en": "Qty",
+   "en": "Кол-во",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 765,
-   "en": "Subtotal",
+   "en": "Подытог",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 766,
-   "en": "Subtotal",
+   "en": "Подытог",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 767,
-   "en": "Terrain Ability [Air]",
+   "en": "Адаптивность [Воздух]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 768,
-   "en": "Terrain Ability [Land]",
+   "en": "Адаптивность [Земля]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 769,
-   "en": "Terrain Ability [Sea]",
+   "en": "Адаптивность [Вода]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 770,
-   "en": "Terrain Ability [Space]",
+   "en": "Адаптивность [Космос]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 771,
-   "en": "＜Unit Status＞",
+   "en": "＜Состояние машины＞",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 772,
    "en": "(     /    )",
    "count": 6,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 773,
-   "en": "Learned Skills",
+   "en": "Навыки",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 774,
-   "en": "Increase",
+   "en": "Прирост",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 775,
-   "en": "Learnable Skills",
+   "en": "Доступные навыки",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 776,
-   "en": "PP Cost",
+   "en": "Цена PP",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 777,
-   "en": "HIT",
+   "en": "ПОПАД.",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 778,
-   "en": "(No Support Attack)",
+   "en": "(Без поддержки атакой)",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 779,
-   "en": "(No Support Defense)",
+   "en": "(Без прикрытия)",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 780,
-   "en": "Glossary",
+   "en": "Словарь",
    "count": 7,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 781,
-   "en": "Details",
+   "en": "Описание",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 782,
    "en": "♪　*****",
    "count": 13,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 783,
-   "en": "Height",
+   "en": "Рост",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 784,
-   "en": "Nickname",
+   "en": "Прозвище",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 785,
-   "en": "Weight",
+   "en": "Вес",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 786,
-   "en": "Voice",
+   "en": "Голос",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 787,
-   "en": "Answer",
+   "en": "Ответ",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 788,
-   "en": "Choose an auto-organize method.",
+   "en": "Выберите способ автосостава.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 789,
-   "en": "Select a scenario to play.",
+   "en": "Выберите сценарий.",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 790,
-   "en": "Select a mode to play.",
+   "en": "Выберите режим.",
    "count": 3,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 791,
-   "en": "Select a story to view.",
+   "en": "Выберите историю.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 792,
-   "en": "Basic Order",
+   "en": "Базовый порядок",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 793,
-   "en": "Main Scenario",
+   "en": "Основной сценарий",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 794,
    "en": "Super Robot Wars OG",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 795,
-   "en": "Moves pilots to preset units and",
+   "en": "Пересаживает пилотов по схеме и",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 796,
-   "en": "Play the main game.",
+   "en": "Играть в основную игру.",
    "count": 4,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 797,
-   "en": "- Standard gameplay.",
+   "en": "- Обычная игра.",
    "count": 4,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 798,
-   "en": "View the story of Episode 1, \"Divine Wars.\"",
+   "en": "История эпизода 1 «Divine Wars».",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 799,
-   "en": "- <C=FF9900FF>Difficulty</C> <C=FF9900FF>changes</C> with SR Points earned.",
+   "en": "- <C=FF9900FF>Сложность</C> <C=FF9900FF>зависит</C> от очков SR.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 800,
-   "en": "- <C=FFCC00FF>Difficulty</C> <C=FFCC00FF>changes</C> with SR Points earned.",
+   "en": "- <C=FFCC00FF>Сложность</C> <C=FFCC00FF>зависит</C> от очков SR.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 801,
-   "en": "Organize your squads.",
+   "en": "Составляет отряды.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 802,
-   "en": "- Earning SR Points <C=FF9900FF>gets</C> you <C=FF9900FF>PP</C>.",
+   "en": "- За очки SR вы <C=FF9900FF>получаете</C> <C=FF9900FF>PP</C>.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 803,
-   "en": "- Earning SR Points <C=FFCC00FF>gets</C> you <C=FFCC00FF>PP</C>.",
+   "en": "- За очки SR вы <C=FFCC00FF>получаете</C> <C=FFCC00FF>PP</C>.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 804,
-   "en": "- Story branches <C=FF9900FF>don't depend on SR Points</C>.",
+   "en": "- Ветвления сюжета <C=FF9900FF>не зависят от очков SR</C>.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 805,
-   "en": "- Story branches <C=FFCC00FF>don't depend on SR Points</C>.",
+   "en": "- Ветвления сюжета <C=FFCC00FF>не зависят от очков SR</C>.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 806,
-   "en": "Balance Order",
+   "en": "Сбалансированный порядок",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 807,
-   "en": "Guidance Scenario",
+   "en": "Обучающий сценарий",
    "count": 4,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 808,
    "en": "Super Robot Wars OG2",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 809,
-   "en": "Based on Level, Move, type, etc.,",
+   "en": "По уровню, ходу, типу и т.д.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 810,
-   "en": "Learn the basics. 1 stage.",
+   "en": "Основы игры. 1 этап.",
    "count": 4,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 811,
-   "en": "- The <C=00FF00FF>opening flow</C> is slightly <C=00FF00FF>changed</C>.",
+   "en": "- <C=00FF00FF>Начало игры</C> немного <C=00FF00FF>изменено</C>.",
    "count": 4,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 812,
-   "en": "View the story of Episode 2, \"The Inspector.\"",
+   "en": "История эпизода 2 «The Inspector».",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 813,
-   "en": "- <C=00FF00FF>Difficulty</C> is always <C=00FF00FF>NORMAL</C>.",
+   "en": "- <C=00FF00FF>Сложность</C> всегда <C=00FF00FF>НОРМАЛЬНО</C>.",
    "count": 3,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 814,
-   "en": "builds a well-balanced squad.",
+   "en": "составляет ровные отряды.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 815,
-   "en": "- Earning SR Points <C=00FF00FF>gets</C> you extra <C=00FF00FF>funds</C>.",
+   "en": "- За очки SR вы <C=00FF00FF>получаете</C> ещё и <C=00FF00FF>деньги</C>.",
    "count": 4,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 816,
-   "en": "- Earning SR Points <C=00FF00FF>gets</C> you <C=00FF00FF>PP and funds</C>.",
+   "en": "- За очки SR вы <C=00FF00FF>получаете</C> <C=00FF00FF>PP и деньги</C>.",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 817,
-   "en": "- Story branches <C=00FF00FF>don't depend on SR Points</C>.",
+   "en": "- Ветвления сюжета <C=00FF00FF>не зависят от очков SR</C>.",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 818,
-   "en": "Archive",
+   "en": "Архив",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 819,
    "en": "Super Robot Wars OG Gaiden",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 820,
-   "en": "View stories from past titles.",
+   "en": "Истории прошлых игр.",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 821,
-   "en": "- Mech/weapon <C=FF0000FF>upgrades</C> & pilot <C=FF0000FF>training</C> <C=FF0000FF>disabled</C>.",
+   "en": "- <C=FF0000FF>Улучшение</C> машин и <C=FF0000FF>тренировка</C> пилотов <C=FF0000FF>отключены</C>.",
    "count": 4,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 822,
-   "en": "View the story of Episode 2.5, \"Unified Wisdom.\"",
+   "en": "История эпизода 2.5 «Unified Wisdom».",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 823,
-   "en": "- Ability <C=FF0000FF>buying</C> is <C=FF0000FF>disabled</C>.",
+   "en": "- <C=FF0000FF>Покупка</C> способностей <C=FF0000FF>отключена</C>.",
    "count": 4,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 824,
-   "en": "- <C=FF0000FF>Enemy units</C> are <C=FF0000FF>stronger</C>; <C=FF0000FF>difficulty</C> is always <C=FF0000FF>HARD</C>.",
+   "en": "- <C=FF0000FF>Враги</C> <C=FF0000FF>сильнее</C>, <C=FF0000FF>сложность</C> всегда <C=FF0000FF>СЛОЖНО</C>.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 825,
    "en": "2nd Super Robot Wars OG",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 826,
-   "en": "- Units and weapons <C=00FFFFFF>upgradable</C> up to <C=00FFFFFF>15 levels</C>.",
+   "en": "- Машины и оружие <C=00FFFFFF>улучшаются</C> до <C=00FFFFFF>15 уровней</C>.",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 827,
-   "en": "View the story of Episode 3, \"The Gaia Saver.\"",
+   "en": "История эпизода 3 «The Gaia Saver».",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 828,
-   "en": "- <C=00FFFFFF>Start with</C> <C=00FFFFFF>all Parts</C>.",
+   "en": "- <C=00FFFFFF>Сразу есть</C> <C=00FFFFFF>все детали</C>.",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 829,
-   "en": "- <C=00FFFFFF>Start with</C> <C=00FFFFFF>some Replaceable Weapons</C>.",
+   "en": "- <C=00FFFFFF>Сразу есть</C> <C=00FFFFFF>часть сменного оружия</C>.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 830,
    "en": "Super Robot Wars OG: Dark Prison",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 831,
-   "en": "View the side story of 2nd Super Robot Wars OG.",
+   "en": "Побочная история 2nd Super Robot Wars OG.",
    "count": 2,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 832,
-   "en": "- <C=66FFAAFF>Carries over each pilot's kills & PP</C> from clear data.",
+   "en": "- <C=66FFAAFF>Переносятся сбитые и PP пилотов</C> из пройденной игры.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 833,
-   "en": "- <C=66FFAAFF>Carries over funds & AP earned</C> in clear data.",
+   "en": "- <C=66FFAAFF>Переносятся деньги и AP</C> из пройденной игры.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 834,
-   "en": "(2nd: <C=66FFAAFF>50%</C>  3rd: <C=66FFAAFF>75%</C>  4th+: <C=66FFAAFF>100%</C>)",
+   "en": "(2-й круг: <C=66FFAAFF>50%</C>  3-й: <C=66FFAAFF>75%</C>  4-й+: <C=66FFAAFF>100%</C>)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 835,
-   "en": "(Check the routes you've played, except Beginner's Mode.)",
+   "en": "(Пройденные маршруты, кроме режима новичка.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 836,
-   "en": "(Check the routes you've played in Beginner's Mode.)",
+   "en": "(Пройденные маршруты в режиме новичка.)",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 837,
-   "en": "[Team Formation]",
+   "en": "[Состав отрядов]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 838,
-   "en": "[Assign] Select Unit",
+   "en": "[Добавить] Выбор машины",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 839,
-   "en": "[Sort Squads]",
+   "en": "[Сортировка отрядов]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 840,
-   "en": "[Balance Order]",
+   "en": "[Сбалансированный порядок]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 841,
-   "en": "[Close Gaps]",
+   "en": "[Сжать]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 842,
-   "en": "[Disband Team]",
+   "en": "[Распустить отряд]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 843,
-   "en": "【Basic Order】",
+   "en": "[Базовый порядок]",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 844,
-   "en": "Move Mode",
+   "en": "Перемещение",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 845,
-   "en": "Swap Mode",
+   "en": "Обмен",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 846,
    "en": "1",
    "count": 2,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 847,
-   "en": "(NEXT%2d)",
+   "en": "(ДАЛЕЕ %2d)",
    "count": 1,
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "(NEXT%2d)"
   },
   {
    "id": 848,
-   "en": "(EVENT)",
+   "en": "(СОБЫТИЕ)",
    "count": 1,
    "kind": "name",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "(EVENT)"
   },
   {
    "id": 849,
    "en": "\"MMMMM\"",
    "count": 6,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 850,
    "en": "『　　　　　　』",
    "count": 7,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 851,
-   "en": "：Support",
+   "en": "：Поддержка",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 852,
    "en": "：",
    "count": 3,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 853,
-   "en": "＜No Filter＞",
+   "en": "＜Без фильтра＞",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 854,
    "en": "\"MMMMMMM\"",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 855,
-   "en": "Auto Formation",
+   "en": "Автосостав",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 856,
-   "en": "Sort Teams",
+   "en": "Сортировка",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 857,
-   "en": "Close Gaps",
+   "en": "Сжать",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 858,
-   "en": "Reset All",
+   "en": "Всё заново",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 859,
-   "en": "Undo",
+   "en": "Отменить",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 860,
-   "en": "Assign",
+   "en": "Добавить",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 861,
    "en": "[<X=35><Y=2>/</X></Y><X=128>]</X>",
    "count": 5,
    "kind": "text",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 862,
    "en": "+00",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 863,
    "en": "-00",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 864,
-   "en": "：Toggle Setting",
+   "en": "：Сменить настройку",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 865,
-   "en": "：Toggle Priority",
+   "en": "：Сменить приоритет",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 866,
-   "en": "：Set Search Criteria",
+   "en": "：Условия поиска",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 867,
-   "en": ": Clear settings",
+   "en": ": Сбросить",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 868,
-   "en": "：Finish Setup",
+   "en": "：Готово",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 869,
-   "en": "Search Priority",
+   "en": "Приоритет поиска",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 870,
    "en": "1:",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 871,
@@ -6973,48 +6115,42 @@
    "en": "『　　　　　　　』",
    "count": 5,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 873,
    "en": "2:",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 874,
    "en": "3:",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 875,
    "en": "4:",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 876,
    "en": "5:",
    "count": 1,
    "kind": "name",
-   "keep": false,
-   "en_src": "ai"
+   "keep": false
   },
   {
    "id": 877,
-   "en": "Choose a route. Below: members joining the route at the cursor.",
+   "en": "Выберите маршрут. Внизу — участники маршрута под курсором.",
    "count": 1,
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   }
  ]
 }

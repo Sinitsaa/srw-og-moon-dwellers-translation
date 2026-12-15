@@ -572,42 +572,42 @@
   {
    "id": 9,
    "pool": "B",
-   "en": "1. Turn #0 begins.",
+   "en": "1. Начало хода #0.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Turn #0 begins."
   },
   {
    "id": 10,
    "pool": "B",
-   "en": "1. Ally ship downed.",
+   "en": "1. Сбит наш носитель.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Ally ship downed."
   },
   {
    "id": 11,
    "pool": "B",
-   "en": "2. #PN[#1] defeated.",
+   "en": "2. Потеря #PN[#1].",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. #PN[#1] defeated."
   },
   {
    "id": 12,
    "pool": "B",
-   "en": "- #PN[#1] battles Gyanonia Ogre and both survive.",
+   "en": "- Бой #PN[#1] с Гьянония Огр. Обе машины должны уцелеть.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- #PN[#1] battles Gyanonia Ogre and both survive."
   },
   {
    "id": 13,
    "pool": "B",
-   "en": "　Note: No SR Point is earned as the sub of a Twin Unit.",
+   "en": "Если машина — ведомая в паре, очко SR не даётся.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "　Note: No SR Point is earned as the sub of a Twin Unit."
   },
   {
    "id": 14,
@@ -675,34 +675,34 @@
   {
    "id": 23,
    "pool": "B",
-   "en": "- Hagane and Hiryu Custom reach the target point in #0 turns.",
+   "en": "- К концу хода #0 довести «Хагане» и «Хирю Кай» к целевой точке.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Hagane and Hiryu Custom reach the target point in #0 turns."
   },
   {
    "id": 24,
    "pool": "B",
-   "en": "1. The victory condition is not met within #0 turns.",
+   "en": "1. Условия победы не выполнены к концу хода #0.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. The victory condition is not met within #0 turns."
   },
   {
    "id": 25,
    "pool": "B",
-   "en": "2. Allied ship lost.",
+   "en": "2. Сбит наш носитель.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "2. Allied ship lost."
   },
   {
    "id": 26,
    "pool": "B",
-   "en": "3. #PN[#1] defeated.",
+   "en": "3. Потеря #PN[#1].",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "3. #PN[#1] defeated."
   },
   {
    "id": 27,
@@ -770,18 +770,18 @@
   {
    "id": 36,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 37,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

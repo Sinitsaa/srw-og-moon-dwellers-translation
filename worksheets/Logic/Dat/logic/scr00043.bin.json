@@ -642,34 +642,34 @@
   {
    "id": 19,
    "pool": "B",
-   "en": "1. Defeat Raftclans Fauneia.",
+   "en": "1. Сбить Рафтклэнс Фаунея.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Defeat Raftclans Fauneia."
   },
   {
    "id": 20,
    "pool": "B",
-   "en": "1. Hagane is sunk.",
+   "en": "1. Потеря «Хагане».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hagane is sunk."
   },
   {
    "id": 21,
    "pool": "B",
-   "en": "2. Touya is shot down.",
+   "en": "2. Потеря Тои.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "2. Touya is shot down."
   },
   {
    "id": 22,
    "pool": "B",
-   "en": "- Defeat Raftclans Fauneia within #0 turns.",
+   "en": "- К концу хода #0 сбить Рафтклэнс Фаунея.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Defeat Raftclans Fauneia within #0 turns."
   },
   {
    "id": 23,
@@ -793,10 +793,10 @@
   {
    "id": 40,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

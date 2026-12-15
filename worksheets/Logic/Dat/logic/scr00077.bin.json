@@ -586,66 +586,66 @@
   {
    "id": 11,
    "pool": "B",
-   "en": "1. Defend the Hiryu Custom for #0 turns and get all allies aboard it.",
+   "en": "1. До конца хода #0 оборонять «Хирю Кай» и погрузить на него всех союзников.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Defend the Hiryu Custom for #0 turns and get all allies aboard it."
   },
   {
    "id": 12,
    "pool": "B",
-   "en": "1. Any ally unit is destroyed.",
+   "en": "1. Потеря любой союзной машины.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Any ally unit is destroyed."
   },
   {
    "id": 13,
    "pool": "B",
-   "en": "2. Not all allies are aboard at the end of turn #0.",
+   "en": "2. К концу хода #0 не все союзники находятся на борту.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Not all allies are aboard at the end of turn #0."
   },
   {
    "id": 14,
    "pool": "B",
-   "en": "1. Keep the Hiryu Custom from taking hits for #0 turns and get all allies aboard it.",
+   "en": "1. До конца хода #0 уберечь «Хирю Кай» от попаданий и погрузить всех союзников.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Keep the Hiryu Custom from taking hits for #0 turns and get all allies aboard it."
   },
   {
    "id": 15,
    "pool": "B",
-   "en": "1. The Hiryu Custom takes damage.",
+   "en": "1. «Хирю Кай» получил урон.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. The Hiryu Custom takes damage."
   },
   {
    "id": 16,
    "pool": "B",
-   "en": "2. Any ally unit is destroyed.",
+   "en": "2. Потеря любой союзной машины.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "2. Any ally unit is destroyed."
   },
   {
    "id": 17,
    "pool": "B",
-   "en": "3. Not all allies are aboard at the end of turn #0.",
+   "en": "3. К концу хода #0 не все союзники находятся на борту.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "3. Not all allies are aboard at the end of turn #0."
   },
   {
    "id": 18,
    "pool": "B",
-   "en": "- Shoot down #1+ foes.",
+   "en": "- Сбить врагов: от #1.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Shoot down #1+ foes."
   },
   {
    "id": 19,
@@ -720,18 +720,18 @@
   {
    "id": 29,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 30,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

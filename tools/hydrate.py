@@ -19,6 +19,8 @@ import json
 import os
 import subprocess
 import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import workdir as _workdir  # noqa: E402
 import tempfile
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -107,7 +109,7 @@ def main(argv):
         print("wrote %d English-only worksheets" % strip(argv[2], argv[3]))
         return 0
     if len(argv) >= 2 and argv[1] in ("fill", "check"):
-        work = argv[argv.index("--work") + 1] if "--work" in argv else os.path.join(os.path.expanduser("~"), "srwmd-work")
+        work = argv[argv.index("--work") + 1] if "--work" in argv else _workdir.WORK
         pos = [a for i, a in enumerate(argv[2:], 2) if not a.startswith("--") and argv[i - 1] != "--work"]
         wroot = pos[0] if pos else os.path.join(REPO, "worksheets")
         if argv[1] == "check":

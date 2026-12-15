@@ -551,42 +551,42 @@
   {
    "id": 6,
    "pool": "B",
-   "en": "1. Defeat all enemies except Endlich Geist, Skull Knight, and Debudedabide.",
+   "en": "1. Сбить всех, кроме Эндлих Гайст, Рыцаря-черепа и Дебудедабиде.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Defeat all enemies except Endlich Geist, Skull Knight, and Debudedabide."
   },
   {
    "id": 7,
    "pool": "B",
-   "en": "1. Ally ship downed.",
+   "en": "1. Сбит наш носитель.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Ally ship downed."
   },
   {
    "id": 8,
    "pool": "B",
-   "en": "2. Touya or Kota is defeated.",
+   "en": "2. Потеря Тои или Коты.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Touya or Kota is defeated."
   },
   {
    "id": 9,
    "pool": "B",
-   "en": "3. Endlich Geist is defeated.",
+   "en": "3. Сбит Эндлих Гайст.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "3. Endlich Geist is defeated."
   },
   {
    "id": 10,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   },
   {
    "id": 11,
@@ -864,26 +864,26 @@
   {
    "id": 50,
    "pool": "B",
-   "en": "1. Defeat XN-L.",
+   "en": "1. Сбить XN-L.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Defeat XN-L."
   },
   {
    "id": 51,
    "pool": "B",
-   "en": "1. Ally ship downed.",
+   "en": "1. Сбит наш носитель.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Ally ship downed."
   },
   {
    "id": 52,
    "pool": "B",
-   "en": "2. Touya or Kota is defeated.",
+   "en": "2. Потеря Тои или Коты.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "2. Touya or Kota is defeated."
   },
   {
    "id": 53,
@@ -916,16 +916,16 @@
   {
    "id": 57,
    "pool": "B",
-   "en": "",
+   "en": "Восст. EN",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 58,
    "pool": "B",
-   "en": "",
+   "en": "Мораль+",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 59,
@@ -944,16 +944,16 @@
   {
    "id": 61,
    "pool": "B",
-   "en": "",
+   "en": "Восст. EN",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 62,
    "pool": "B",
-   "en": "",
+   "en": "Мораль+",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 63,
@@ -972,16 +972,16 @@
   {
    "id": 65,
    "pool": "B",
-   "en": "",
+   "en": "Восст. EN",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 66,
    "pool": "B",
-   "en": "",
+   "en": "Мораль+",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 67,

@@ -25,30 +25,30 @@
   {
    "x": 5,
    "y": 6,
-   "text": "● {o|MAP Weapons} {i:map} damage every unit in their attack area. Even if the attacker is a Twin Unit, only 1 machine attacks.",
+   "text": "● {o|MAP-оружие} {i:map} наносит урон всем отрядам в области атаки. Даже у пары атакует только 1 машина.",
    "h": 72
   },
   {
    "x": 5,
    "y": 88,
-   "text": "● MAP Weapon attacks can't be met with a Counterattack, Support Attack (Attack Again) or Support Defense.",
+   "text": "● На атаку MAP-оружием нельзя ответить контратакой, Поддержкой атакой (Второй атакой) или Прикрытием.",
    "h": 50
   },
   {
    "x": 5,
    "y": 150,
-   "text": "● There are 3 types: {o|\"Around Self\"} (the weapon's range is the area), {o|\"Directional\"} (choose 1 of 4 directions around the machine) and {o|\"Target Point\"} (choose the area anywhere in range).",
+   "text": "● Есть 3 типа: {o|«Вокруг себя»} (область — дальность оружия), {o|«По направлению»} (одно из 4 направлений от машины) и {o|«В точку»} (область выбирается в пределах дальности).",
    "h": 75
   },
   {
    "x": 45,
    "y": 241,
-   "text": "{y|Notes on MAP Weapons}"
+   "text": "{y|Особенности MAP-оружия}"
   },
   {
    "x": 45,
    "y": 273,
-   "text": "MAP Weapons hit every unit in the area, friend or foe. Exception: if Friend/Foe ID is {o|\"On\"}, only enemy units are hit.",
+   "text": "MAP-оружие бьёт по всем отрядам в области — и врагам, и союзникам. Исключение: при режиме «Свой/чужой» {o|«Вкл.»} урон получают только враги.",
    "h": 50
   }
  ]

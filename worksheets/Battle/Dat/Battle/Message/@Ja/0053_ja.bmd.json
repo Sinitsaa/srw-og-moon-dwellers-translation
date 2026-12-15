@@ -15,7 +15,7 @@
    "speakers": [
     53
    ],
-   "en": "The name's Michiru Hanaten!",
+   "en": "Я — Мичиру Ханатен!",
    "refs": [
     {
      "line": 0,
@@ -38,7 +38,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "The name's Michiru Hanaten!"
   },
   {
    "id": 1,
@@ -47,7 +47,7 @@
    "speakers": [
     53
    ],
-   "en": "Feast yer eyes on the G-Bankaran's power!",
+   "en": "Сейчас покажу мощь G-Банкарана!",
    "refs": [
     {
      "line": 1,
@@ -106,7 +106,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Feast yer eyes on the G-Bankaran's power!"
   },
   {
    "id": 2,
@@ -115,7 +115,7 @@
    "speakers": [
     53
    ],
-   "en": "Oi! Glad ya made it, punk!",
+   "en": "О! Добро пожаловать, гад!",
    "refs": [
     {
      "line": 2,
@@ -156,7 +156,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Oi! Glad ya made it, punk!"
   },
   {
    "id": 3,
@@ -165,7 +165,7 @@
    "speakers": [
     53
    ],
-   "en": "Brace yerself!",
+   "en": "Готовься!",
    "refs": [
     {
      "line": 3,
@@ -278,7 +278,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Brace yerself!"
   },
   {
    "id": 4,
@@ -287,7 +287,7 @@
    "speakers": [
     53
    ],
-   "en": "In a brawl, ya strike first!",
+   "en": "В драке кто первый врезал — тот и победил!",
    "refs": [
     {
      "line": 4,
@@ -346,7 +346,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "In a brawl, ya strike first!"
   },
   {
    "id": 5,
@@ -355,7 +355,7 @@
    "speakers": [
     53
    ],
-   "en": "Here we go, G-Bankaran!",
+   "en": "Вперёд, G-Банкаран!",
    "refs": [
     {
      "line": 5,
@@ -414,7 +414,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Here we go, G-Bankaran!"
   },
   {
    "id": 6,
@@ -423,7 +423,7 @@
    "speakers": [
     53
    ],
-   "en": "Right, let's go in swingin'!",
+   "en": "Ну что, попёрли!",
    "refs": [
     {
      "line": 6,
@@ -518,7 +518,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Right, let's go in swingin'!"
   },
   {
    "id": 7,
@@ -527,7 +527,7 @@
    "speakers": [
     53
    ],
-   "en": "I'm gonna tear right through ya!",
+   "en": "Сейчас как вмажу!",
    "refs": [
     {
      "line": 7,
@@ -622,7 +622,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'm gonna tear right through ya!"
   },
   {
    "id": 8,
@@ -631,7 +631,7 @@
    "speakers": [
     53
    ],
-   "en": "Leave it to me an' the G-Bankaran!",
+   "en": "Предоставьте это мне и G-Банкарану!",
    "refs": [
     {
      "line": 8,
@@ -672,7 +672,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Leave it to me an' the G-Bankaran!"
   },
   {
    "id": 9,
@@ -681,7 +681,7 @@
    "speakers": [
     53
    ],
-   "en": "The G-Bankaran has arrived!",
+   "en": "G-Банкаран прибыл!",
    "refs": [
     {
      "line": 9,
@@ -704,7 +704,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The G-Bankaran has arrived!"
   },
   {
    "id": 10,
@@ -713,7 +713,7 @@
    "speakers": [
     53
    ],
-   "en": "The G-Bankaran'll take ya on!",
+   "en": "G-Банкаран с тобой разберётся!",
    "refs": [
     {
      "line": 10,
@@ -736,7 +736,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "The G-Bankaran'll take ya on!"
   },
   {
    "id": 11,
@@ -745,7 +745,7 @@
    "speakers": [
     53
    ],
-   "en": "Keep mouthin' off an' I'll pound ya!",
+   "en": "Будешь борзеть — отлуплю!",
    "refs": [
     {
      "line": 11,
@@ -768,7 +768,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Keep mouthin' off an' I'll pound ya!"
   },
   {
    "id": 12,
@@ -777,7 +777,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll beat some Vigor into ya with my fists!",
+   "en": "Кулаками тебе мозги вправлю!",
    "refs": [
     {
      "line": 12,
@@ -800,7 +800,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll beat some Vigor into ya with my fists!"
   },
   {
    "id": 13,
@@ -809,7 +809,7 @@
    "speakers": [
     53
    ],
-   "en": "Quit showin' off, Jua-Mu!",
+   "en": "Не выпендривайся, Джуа-Му!",
    "refs": [
     {
      "line": 13,
@@ -850,7 +850,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Quit showin' off, Jua-Mu!"
   },
   {
    "id": 14,
@@ -859,7 +859,7 @@
    "speakers": [
     53
    ],
-   "en": "A real man's pride speaks through his fists!",
+   "en": "За мужскую гордость говорят кулаки!",
    "refs": [
     {
      "line": 14,
@@ -900,7 +900,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A real man's pride speaks through his fists!"
   },
   {
    "id": 15,
@@ -909,7 +909,7 @@
    "speakers": [
     53
    ],
-   "en": "A Raftclans? What's that to me?!",
+   "en": "Подумаешь, Рафтклэнс!",
    "refs": [
     {
      "line": 17,
@@ -950,7 +950,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "A Raftclans? What's that to me?!"
   },
   {
    "id": 16,
@@ -959,7 +959,7 @@
    "speakers": [
     53
    ],
-   "en": "I can see right through yer black heart, Karo-Ran!",
+   "en": "Все твои гнилые помыслы видны, Каро-Ран!",
    "refs": [
     {
      "line": 18,
@@ -982,7 +982,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I can see right through yer black heart, Karo-Ran!"
   },
   {
    "id": 17,
@@ -991,7 +991,7 @@
    "speakers": [
     53
    ],
-   "en": "Ya don't look like ya got a shred of honor!",
+   "en": "Ни чести, ни совести у вас!",
    "refs": [
     {
      "line": 19,
@@ -1032,7 +1032,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ya don't look like ya got a shred of honor!"
   },
   {
    "id": 18,
@@ -1041,7 +1041,7 @@
    "speakers": [
     53
    ],
-   "en": "Don't get cocky, ya spoiled rich brat!",
+   "en": "Не борзей, богатенький сынок!",
    "refs": [
     {
      "line": 21,
@@ -1064,7 +1064,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't get cocky, ya spoiled rich brat!"
   },
   {
    "id": 19,
@@ -1073,7 +1073,7 @@
    "speakers": [
     53
    ],
-   "en": "Yer game of emperor's over! Gu-Landon!",
+   "en": "Доигрался в императора, Гу-Ландон!",
    "refs": [
     {
      "line": 22,
@@ -1096,7 +1096,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Yer game of emperor's over! Gu-Landon!"
   },
   {
    "id": 20,
@@ -1105,7 +1105,7 @@
    "speakers": [
     53
    ],
-   "en": "You the boss? I'm takin' ya down!",
+   "en": "Ты у них главный? Тебя и отделаю!",
    "refs": [
     {
      "line": 23,
@@ -1146,7 +1146,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You the boss? I'm takin' ya down!"
   },
   {
    "id": 21,
@@ -1155,7 +1155,7 @@
    "speakers": [
     53
    ],
-   "en": "I'm comin' for the top dog's head!",
+   "en": "Сейчас башку главарю снесу!",
    "refs": [
     {
      "line": 24,
@@ -1196,7 +1196,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'm comin' for the top dog's head!"
   },
   {
    "id": 22,
@@ -1205,7 +1205,7 @@
    "speakers": [
     53
    ],
-   "en": "I can't make heads or tails/　of what you're sayin'!",
+   "en": "Не пойму ни черта из твоей болтовни!",
    "refs": [
     {
      "line": 25,
@@ -1264,7 +1264,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I can't make heads or tails/　of what you're sayin'!"
   },
   {
    "id": 23,
@@ -1273,7 +1273,7 @@
    "speakers": [
     53
    ],
-   "en": "You? Rule the world? Get real, moron!",
+   "en": "Ты — и миром править? Размечтался, балбес!",
    "refs": [
     {
      "line": 26,
@@ -1332,7 +1332,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You? Rule the world? Get real, moron!"
   },
   {
    "id": 24,
@@ -1341,7 +1341,7 @@
    "speakers": [
     53
    ],
-   "en": "What kinda garbage are ya spoutin'!?",
+   "en": "Чего ты тут заливаешь?!",
    "refs": [
     {
      "line": 27,
@@ -1400,7 +1400,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "What kinda garbage are ya spoutin'!?"
   },
   {
    "id": 25,
@@ -1409,7 +1409,7 @@
    "speakers": [
     53
    ],
-   "en": "Vort! In a test of strength, I ain't losin'!",
+   "en": "Ворт! В силе я тебе не уступлю!",
    "refs": [
     {
      "line": 28,
@@ -1450,7 +1450,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Vort! In a test of strength, I ain't losin'!"
   },
   {
    "id": 26,
@@ -1459,7 +1459,7 @@
    "speakers": [
     53
    ],
-   "en": "Can't pick a fight if yer scared of bleedin'!",
+   "en": "Крови бояться — в драку не соваться!",
    "refs": [
     {
      "line": 30,
@@ -1482,7 +1482,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Can't pick a fight if yer scared of bleedin'!"
   },
   {
    "id": 27,
@@ -1491,7 +1491,7 @@
    "speakers": [
     53
    ],
-   "en": "Reggiane! I'll suck yer blood instead!",
+   "en": "Реджиане! Сам твоей кровушки попью!",
    "refs": [
     {
      "line": 31,
@@ -1514,7 +1514,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Reggiane! I'll suck yer blood instead!"
   },
   {
    "id": 28,
@@ -1523,7 +1523,7 @@
    "speakers": [
     53
    ],
-   "en": "Yer reign ends here! Moron!!",
+   "en": "Здесь твоей власти конец, придурок!",
    "refs": [
     {
      "line": 32,
@@ -1546,7 +1546,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Yer reign ends here! Moron!!"
   },
   {
    "id": 29,
@@ -1555,7 +1555,7 @@
    "speakers": [
     53
    ],
-   "en": "Clown idiot! Quit showin' off on my home turf!",
+   "en": "Клоун недоделанный! Не выпендривайся у меня дома!",
    "refs": [
     {
      "line": 38,
@@ -1578,7 +1578,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Clown idiot! Quit showin' off on my home turf!"
   },
   {
    "id": 30,
@@ -1587,7 +1587,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll crack that thick skull of yers!",
+   "en": "Расколю твою каменную башку!",
    "refs": [
     {
      "line": 39,
@@ -1610,7 +1610,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll crack that thick skull of yers!"
   },
   {
    "id": 31,
@@ -1619,7 +1619,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll flatten ya an' stand ya next to the Kuidaore doll!",
+   "en": "Отлуплю и поставлю рядом с куклой Куйдаорэ!",
    "refs": [
     {
      "line": 40,
@@ -1642,7 +1642,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll flatten ya an' stand ya next to the Kuidaore doll!"
   },
   {
    "id": 32,
@@ -1651,7 +1651,7 @@
    "speakers": [
     53
    ],
-   "en": "Yer headed for the circus, that's settled!",
+   "en": "Тебе прямая дорога в цирк!",
    "refs": [
     {
      "line": 41,
@@ -1674,7 +1674,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Yer headed for the circus, that's settled!"
   },
   {
    "id": 33,
@@ -1683,7 +1683,7 @@
    "speakers": [
     53
    ],
-   "en": "You're one weird dude, seriously!",
+   "en": "Ну и чудик же ты!",
    "refs": [
     {
      "line": 42,
@@ -1706,7 +1706,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You're one weird dude, seriously!"
   },
   {
    "id": 34,
@@ -1715,7 +1715,7 @@
    "speakers": [
     53
    ],
-   "en": "One on one, Chestnut!",
+   "en": "Один на один, Кисель!",
    "refs": [
     {
      "line": 43,
@@ -1738,7 +1738,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "One on one, Chestnut!"
   },
   {
    "id": 35,
@@ -1747,7 +1747,7 @@
    "speakers": [
     53
    ],
-   "en": "Get lost, Chestnut!",
+   "en": "Вали отсюда, Кисель!",
    "refs": [
     {
      "line": 44,
@@ -1770,7 +1770,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Get lost, Chestnut!"
   },
   {
    "id": 36,
@@ -1779,7 +1779,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll smash ya an' sell ya to a jeweler!",
+   "en": "Расколю и ювелиру продам!",
    "refs": [
     {
      "line": 45,
@@ -1802,7 +1802,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll smash ya an' sell ya to a jeweler!"
   },
   {
    "id": 37,
@@ -1811,7 +1811,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll rip those wings right off!",
+   "en": "Выдеру тебе эти крылья!",
    "refs": [
     {
      "line": 46,
@@ -1834,7 +1834,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll rip those wings right off!"
   },
   {
    "id": 38,
@@ -1843,7 +1843,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll rattle more'n yer back teeth, I'll rattle all of ya!",
+   "en": "Не только зубы — все кости у тебя задребезжат!",
    "refs": [
     {
      "line": 47,
@@ -1866,7 +1866,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll rattle more'n yer back teeth, I'll rattle all of ya!"
   },
   {
    "id": 39,
@@ -1875,7 +1875,7 @@
    "speakers": [
     53
    ],
-   "en": "Don't think ya'll get off with broken bones, punk!",
+   "en": "Думаешь, переломами отделаешься, гад?!",
    "refs": [
     {
      "line": 48,
@@ -1898,7 +1898,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't think ya'll get off with broken bones, punk!"
   },
   {
    "id": 40,
@@ -1907,7 +1907,7 @@
    "speakers": [
     53
    ],
-   "en": "Skeletons go straight to the graveyard!",
+   "en": "Скелетам — прямая дорога на кладбище!",
    "refs": [
     {
      "line": 49,
@@ -1930,7 +1930,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Skeletons go straight to the graveyard!"
   },
   {
    "id": 41,
@@ -1939,7 +1939,7 @@
    "speakers": [
     53
    ],
-   "en": "Strongest in yer army? So what?!/　I'm the head boss of the/　Kansai Todoroki Student Alliance!",
+   "en": "Сильнейший в армии? Подумаешь! Я вожак/　Кансайского школьного союза «Гром»!",
    "refs": [
     {
      "line": 50,
@@ -1962,7 +1962,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Strongest in yer army? So what?!/　I'm the head boss of the/　Kansai Todoroki Student Alliance!"
   },
   {
    "id": 42,
@@ -1971,7 +1971,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll sink yer Kashin warship in Dotonbori!",
+   "en": "Потоплю твой божественный корабль в Дотонбори!",
    "refs": [
     {
      "line": 51,
@@ -2012,7 +2012,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll sink yer Kashin warship in Dotonbori!"
   },
   {
    "id": 43,
@@ -2021,7 +2021,7 @@
    "speakers": [
     53
    ],
-   "en": "I'm sick an' tired of aliens!",
+   "en": "Как же достали эти инопланетяне!",
    "refs": [
     {
      "line": 56,
@@ -2044,7 +2044,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'm sick an' tired of aliens!"
   },
   {
    "id": 44,
@@ -2053,7 +2053,7 @@
    "speakers": [
     53
    ],
-   "en": "You punks never learn, do ya!",
+   "en": "Вас ничто не учит!",
    "refs": [
     {
      "line": 57,
@@ -2076,7 +2076,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You punks never learn, do ya!"
   },
   {
    "id": 45,
@@ -2085,7 +2085,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll gift-wrap ya an' ship ya back to the edge of space!",
+   "en": "Перевяжу ленточкой и отправлю обратно на край/　космоса!",
    "refs": [
     {
      "line": 58,
@@ -2108,7 +2108,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll gift-wrap ya an' ship ya back to the edge of space!"
   },
   {
    "id": 46,
@@ -2117,7 +2117,7 @@
    "speakers": [
     53
    ],
-   "en": "Like I'd get scared of some alien!",
+   "en": "Нашёл кого пугать инопланетянами!",
    "refs": [
     {
      "line": 59,
@@ -2140,7 +2140,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Like I'd get scared of some alien!"
   },
   {
    "id": 47,
@@ -2149,7 +2149,7 @@
    "speakers": [
     53
    ],
-   "en": "Look down on Earthlings and ya get burned!",
+   "en": "Будешь презирать землян — обожжёшься!",
    "refs": [
     {
      "line": 60,
@@ -2172,7 +2172,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Look down on Earthlings and ya get burned!"
   },
   {
    "id": 48,
@@ -2181,7 +2181,7 @@
    "speakers": [
     53
    ],
-   "en": "Get ready, Golaikunru!",
+   "en": "Готовься, Голайкунру!",
    "refs": [
     {
      "line": 61,
@@ -2204,7 +2204,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Get ready, Golaikunru!"
   },
   {
    "id": 49,
@@ -2213,7 +2213,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll wreck yer whole business!",
+   "en": "Весь ваш бизнес разнесу!",
    "refs": [
     {
      "line": 62,
@@ -2236,7 +2236,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll wreck yer whole business!"
   },
   {
    "id": 50,
@@ -2245,7 +2245,7 @@
    "speakers": [
     53
    ],
-   "en": "Stickin' a weird chimney on yerself!",
+   "en": "Прицепил себе дурацкую трубу!",
    "refs": [
     {
      "line": 63,
@@ -2268,7 +2268,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Stickin' a weird chimney on yerself!"
   },
   {
    "id": 51,
@@ -2277,7 +2277,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll kick that walnut of yers!",
+   "en": "Пну твой грецкий орех!",
    "refs": [
     {
      "line": 64,
@@ -2300,7 +2300,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll kick that walnut of yers!"
   },
   {
    "id": 52,
@@ -2309,7 +2309,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll snap that horn right off!",
+   "en": "Обломаю тебе этот рог!",
    "refs": [
     {
      "line": 65,
@@ -2332,7 +2332,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll snap that horn right off!"
   },
   {
    "id": 53,
@@ -2341,7 +2341,7 @@
    "speakers": [
     53
    ],
-   "en": "Quit flittin' around! It's annoyin'!",
+   "en": "Не мельтеши! Раздражаешь!",
    "refs": [
     {
      "line": 67,
@@ -2382,7 +2382,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Quit flittin' around! It's annoyin'!"
   },
   {
    "id": 54,
@@ -2391,7 +2391,7 @@
    "speakers": [
     53
    ],
-   "en": "Ya think I'm scared of a scythe like that?!",
+   "en": "Думаешь, меня такой косой напугаешь?!",
    "refs": [
     {
      "line": 69,
@@ -2414,7 +2414,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ya think I'm scared of a scythe like that?!"
   },
   {
    "id": 55,
@@ -2423,7 +2423,7 @@
    "speakers": [
     53
    ],
-   "en": "A test of strength? Bring it on!",
+   "en": "Силой помериться? Только рад!",
    "refs": [
     {
      "line": 70,
@@ -2464,7 +2464,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "A test of strength? Bring it on!"
   },
   {
    "id": 56,
@@ -2473,7 +2473,7 @@
    "speakers": [
     53
    ],
-   "en": "I ain't lettin' you punks have yer way with Kita!",
+   "en": "Не дам вам хозяйничать в Ките!",
    "refs": [
     {
      "line": 71,
@@ -2496,7 +2496,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I ain't lettin' you punks have yer way with Kita!"
   },
   {
    "id": 57,
@@ -2505,7 +2505,7 @@
    "speakers": [
     53
    ],
-   "en": "What a creepy mug!",
+   "en": "Ну и рожа мерзкая!",
    "refs": [
     {
      "line": 72,
@@ -2528,7 +2528,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What a creepy mug!"
   },
   {
    "id": 58,
@@ -2537,7 +2537,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll take out these Lamaris in no time!",
+   "en": "Ламарисов я мигом отделаю!",
    "refs": [
     {
      "line": 73,
@@ -2560,7 +2560,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll take out these Lamaris in no time!"
   },
   {
    "id": 59,
@@ -2569,7 +2569,7 @@
    "speakers": [
     53
    ],
-   "en": "Lamaris, get lost already!",
+   "en": "Ламарисы, проваливайте уже!",
    "refs": [
     {
      "line": 74,
@@ -2592,7 +2592,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Lamaris, get lost already!"
   },
   {
    "id": 60,
@@ -2601,7 +2601,7 @@
    "speakers": [
     53
    ],
-   "en": "Lamaris are a pain, dammit!",
+   "en": "Достали вы, ламарисы треклятые!",
    "refs": [
     {
      "line": 75,
@@ -2624,7 +2624,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Lamaris are a pain, dammit!"
   },
   {
    "id": 61,
@@ -2633,7 +2633,7 @@
    "speakers": [
     53
    ],
-   "en": "So the small fry Combine, so what?!",
+   "en": "Подумаешь, мелюзга объединилась!",
    "refs": [
     {
      "line": 76,
@@ -2656,7 +2656,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "So the small fry Combine, so what?!"
   },
   {
    "id": 62,
@@ -2665,7 +2665,7 @@
    "speakers": [
     53
    ],
-   "en": "What a disgustin' monster!",
+   "en": "Ну и мерзкое чудовище!",
    "refs": [
     {
      "line": 77,
@@ -2688,7 +2688,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What a disgustin' monster!"
   },
   {
    "id": 63,
@@ -2697,7 +2697,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll take out whatever that clown idiot left behind!",
+   "en": "Разберусь с подарочком того клоуна!",
    "refs": [
     {
      "line": 78,
@@ -2720,7 +2720,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'll take out whatever that clown idiot left behind!"
   },
   {
    "id": 64,
@@ -2729,7 +2729,7 @@
    "speakers": [
     53
    ],
-   "en": "Ida or Umeda or whatever, I'll beat ya down!",
+   "en": "Ида ты или Умеда, а по морде получишь!",
    "refs": [
     {
      "line": 79,
@@ -2752,7 +2752,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ida or Umeda or whatever, I'll beat ya down!"
   },
   {
    "id": 65,
@@ -2761,7 +2761,7 @@
    "speakers": [
     53
    ],
-   "en": "What the? What a weird bunch!",
+   "en": "Ну и странная же компания!",
    "refs": [
     {
      "line": 81,
@@ -2784,7 +2784,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "What the? What a weird bunch!"
   },
   {
    "id": 66,
@@ -2793,7 +2793,7 @@
    "speakers": [
     53
    ],
-   "en": "So they're monsters. Big deal!",
+   "en": "Чудовища? И что с того?!",
    "refs": [
     {
      "line": 82,
@@ -2816,7 +2816,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "So they're monsters. Big deal!"
   },
   {
    "id": 67,
@@ -2825,7 +2825,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll toss the whole lot of 'em out!",
+   "en": "Всю вашу шайку вышвырну!",
    "refs": [
     {
      "line": 83,
@@ -2848,7 +2848,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll toss the whole lot of 'em out!"
   },
   {
    "id": 68,
@@ -2857,7 +2857,7 @@
    "speakers": [
     53
    ],
-   "en": "Get outta my way!",
+   "en": "А ну с дороги!",
    "refs": [
     {
      "line": 84,
@@ -2880,7 +2880,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Get outta my way!"
   },
   {
    "id": 69,
@@ -2889,7 +2889,7 @@
    "speakers": [
     53
    ],
-   "en": "Quit fussin'!",
+   "en": "Хватит бузить!",
    "refs": [
     {
      "line": 85,
@@ -2912,7 +2912,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Quit fussin'!"
   },
   {
    "id": 70,
@@ -2921,7 +2921,7 @@
    "speakers": [
     53
    ],
-   "en": "Who d'ya think you are, punk!?",
+   "en": "Чего выёживаешься, гад?!",
    "refs": [
     {
      "line": 86,
@@ -2944,7 +2944,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Who d'ya think you are, punk!?"
   },
   {
    "id": 71,
@@ -2953,7 +2953,7 @@
    "speakers": [
     53
    ],
-   "en": "Don't get cocky, ya moron!",
+   "en": "Не выпендривайся, балбес!",
    "refs": [
     {
      "line": 87,
@@ -2976,7 +2976,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Don't get cocky, ya moron!"
   },
   {
    "id": 72,
@@ -2985,7 +2985,7 @@
    "speakers": [
     53
    ],
-   "en": "I'm payin' ya back in full!",
+   "en": "Верну должок сполна!",
    "refs": [
     {
      "line": 88,
@@ -3008,7 +3008,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'm payin' ya back in full!"
   },
   {
    "id": 73,
@@ -3017,7 +3017,7 @@
    "speakers": [
     53
    ],
-   "en": "Right then, here I come!",
+   "en": "Ну что, я иду!",
    "refs": [
     {
      "line": 89,
@@ -3040,7 +3040,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Right then, here I come!"
   },
   {
    "id": 74,
@@ -3049,7 +3049,7 @@
    "speakers": [
     53
    ],
-   "en": "Ya want a fight, ya got one!",
+   "en": "Нарываешься на драку — получишь!",
    "refs": [
     {
      "line": 90,
@@ -3072,7 +3072,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ya want a fight, ya got one!"
   },
   {
    "id": 75,
@@ -3081,7 +3081,7 @@
    "speakers": [
     53
    ],
-   "en": "Payback, right now!",
+   "en": "Сдача без промедления!",
    "refs": [
     {
      "line": 91,
@@ -3104,7 +3104,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Payback, right now!"
   },
   {
    "id": 76,
@@ -3113,7 +3113,7 @@
    "speakers": [
     53
    ],
-   "en": "Hold it right there, punk!",
+   "en": "А ну стой, гад!",
    "refs": [
     {
      "line": 92,
@@ -3136,7 +3136,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Hold it right there, punk!"
   },
   {
    "id": 77,
@@ -3145,7 +3145,7 @@
    "speakers": [
     53
    ],
-   "en": "N-No good! This is it!!",
+   "en": "Н-не-е! Вот и всё!",
    "refs": [
     {
      "line": 93,
@@ -3168,7 +3168,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "N-No good! This is it!!"
   },
   {
    "id": 78,
@@ -3177,7 +3177,7 @@
    "speakers": [
     53
    ],
-   "en": "Wh-What the hell?!",
+   "en": "Д-да как так?!",
    "refs": [
     {
      "line": 94,
@@ -3200,7 +3200,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Wh-What the hell?!"
   },
   {
    "id": 79,
@@ -3209,7 +3209,7 @@
    "speakers": [
     53
    ],
-   "en": "N-No way, that's nuts!!",
+   "en": "Да н-ну, не может быть!",
    "refs": [
     {
      "line": 95,
@@ -3232,7 +3232,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "N-No way, that's nuts!!"
   },
   {
    "id": 80,
@@ -3241,7 +3241,7 @@
    "speakers": [
     53
    ],
-   "en": "Wh-Why you! Knock it off already!",
+   "en": "А-ах ты! Хватит уже!",
    "refs": [
     {
      "line": 96,
@@ -3264,7 +3264,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Wh-Why you! Knock it off already!"
   },
   {
    "id": 81,
@@ -3273,7 +3273,7 @@
    "speakers": [
     53
    ],
-   "en": "Th-This is a total mess now!!",
+   "en": "Т-теперь совсем дело дрянь!",
    "refs": [
     {
      "line": 97,
@@ -3296,7 +3296,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Th-This is a total mess now!!"
   },
   {
    "id": 82,
@@ -3305,7 +3305,7 @@
    "speakers": [
     53
    ],
-   "en": "Ngh! That's just brutal!!",
+   "en": "Кх! Жёстко ты!",
    "refs": [
     {
      "line": 98,
@@ -3328,7 +3328,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ngh! That's just brutal!!"
   },
   {
    "id": 83,
@@ -3337,7 +3337,7 @@
    "speakers": [
     53
    ],
-   "en": "Pullin' cheap tricks like that,/　I swear!",
+   "en": "Ну и грязные приёмчики, честное слово!",
    "refs": [
     {
      "line": 99,
@@ -3360,7 +3360,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Pullin' cheap tricks like that,/　I swear!"
   },
   {
    "id": 84,
@@ -3369,7 +3369,7 @@
    "speakers": [
     53
    ],
-   "en": "Like I'm gonna get wiped out in one go!",
+   "en": "Не дам разнести себя одним махом!",
    "refs": [
     {
      "line": 100,
@@ -3392,7 +3392,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Like I'm gonna get wiped out in one go!"
   },
   {
    "id": 85,
@@ -3401,7 +3401,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll show ya some Kansai Guts!!",
+   "en": "Покажу кансайское упорство!",
    "refs": [
     {
      "line": 101,
@@ -3424,7 +3424,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll show ya some Kansai Guts!!"
   },
   {
    "id": 86,
@@ -3433,7 +3433,7 @@
    "speakers": [
     53
    ],
-   "en": "It starts now!/　The real fight starts here!!",
+   "en": "Теперь! Теперь-то и начинается настоящий бой!",
    "refs": [
     {
      "line": 102,
@@ -3456,7 +3456,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "It starts now!/　The real fight starts here!!"
   },
   {
    "id": 87,
@@ -3465,7 +3465,7 @@
    "speakers": [
     53
    ],
-   "en": "Ngh! I ain't dyin'.../　not while Shoko's around!!",
+   "en": "Кх! Я не умру... Пока рядом Шоко!",
    "refs": [
     {
      "line": 103,
@@ -3488,7 +3488,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ngh! I ain't dyin'.../　not while Shoko's around!!"
   },
   {
    "id": 88,
@@ -3497,7 +3497,7 @@
    "speakers": [
     53
    ],
-   "en": "B-Bring it on!/　I'll show ya the G-Bankaran's Potential!",
+   "en": "Н-ну давай! Покажу скрытую силу G-Банкарана!",
    "refs": [
     {
      "line": 104,
@@ -3520,7 +3520,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "B-Bring it on!/　I'll show ya the G-Bankaran's Potential!"
   },
   {
    "id": 89,
@@ -3529,7 +3529,7 @@
    "speakers": [
     53
    ],
-   "en": "Sh-Shoko... Give me strength!!",
+   "en": "Ш-Шоко... Дай мне сил!",
    "refs": [
     {
      "line": 105,
@@ -3552,7 +3552,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Sh-Shoko... Give me strength!!"
   },
   {
    "id": 90,
@@ -3561,7 +3561,7 @@
    "speakers": [
     53
    ],
-   "en": "Ya got me, Jua-Mu!",
+   "en": "Задал же ты мне, Джуа-Му!",
    "refs": [
     {
      "line": 106,
@@ -3638,7 +3638,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ya got me, Jua-Mu!"
   },
   {
    "id": 91,
@@ -3647,7 +3647,7 @@
    "speakers": [
     53
    ],
-   "en": "What d'ya think yer doin', So-Des?!",
+   "en": "Что творишь, Со-Дес?!",
    "refs": [
     {
      "line": 108,
@@ -3688,7 +3688,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What d'ya think yer doin', So-Des?!"
   },
   {
    "id": 92,
@@ -3697,7 +3697,7 @@
    "speakers": [
     53
    ],
-   "en": "Tch, Al-Van/　landed a good one on me!",
+   "en": "Чёрт, хорошо мне Ал-Ван приложил!",
    "refs": [
     {
      "line": 109,
@@ -3738,7 +3738,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Tch, Al-Van/　landed a good one on me!"
   },
   {
    "id": 93,
@@ -3747,7 +3747,7 @@
    "speakers": [
     53
    ],
-   "en": "You witch! Don't mess with me!",
+   "en": "Ах ты стерва! Не зарывайся!",
    "refs": [
     {
      "line": 110,
@@ -3860,7 +3860,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You witch! Don't mess with me!"
   },
   {
    "id": 94,
@@ -3869,7 +3869,7 @@
    "speakers": [
     53
    ],
-   "en": "Are ya gonna fight or not?!/　Make up yer mind!",
+   "en": "Ты драться будешь или нет? Определись уже!",
    "refs": [
     {
      "line": 112,
@@ -3946,7 +3946,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Are ya gonna fight or not?!/　Make up yer mind!"
   },
   {
    "id": 95,
@@ -3955,7 +3955,7 @@
    "speakers": [
     53
    ],
-   "en": "C-Cut it out, you black creep!",
+   "en": "Х-хватит уже, чёрный!",
    "refs": [
     {
      "line": 115,
@@ -3978,7 +3978,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "C-Cut it out, you black creep!"
   },
   {
    "id": 96,
@@ -3987,7 +3987,7 @@
    "speakers": [
     53
    ],
-   "en": "Caught it, Karo-Ran!!",
+   "en": "Выдержал, Каро-Ран!",
    "refs": [
     {
      "line": 116,
@@ -4028,7 +4028,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Caught it, Karo-Ran!!"
   },
   {
    "id": 97,
@@ -4037,7 +4037,7 @@
    "speakers": [
     53
    ],
-   "en": "Nngh... I ain't lettin' you take the top spot!",
+   "en": "Нгх... Не дам тебе стать главным!",
    "refs": [
     {
      "line": 117,
@@ -4078,7 +4078,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Nngh... I ain't lettin' you take the top spot!"
   },
   {
    "id": 98,
@@ -4087,7 +4087,7 @@
    "speakers": [
     53
    ],
-   "en": "If I take any more/　of that weird crap,/　I'm done for!",
+   "en": "Ещё получу этой непонятной дрянью — и всё, крышка!",
    "refs": [
     {
      "line": 118,
@@ -4146,7 +4146,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "If I take any more/　of that weird crap,/　I'm done for!"
   },
   {
    "id": 99,
@@ -4155,7 +4155,7 @@
    "speakers": [
     53
    ],
-   "en": "Th-This big showdown.../　is gettin' good now...!",
+   "en": "Э-эта решающая схватка... Становится всё/　интереснее!..",
    "refs": [
     {
      "line": 119,
@@ -4214,7 +4214,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Th-This big showdown.../　is gettin' good now...!"
   },
   {
    "id": 100,
@@ -4223,7 +4223,7 @@
    "speakers": [
     53
    ],
-   "en": "Tch! Not bad, Vort!",
+   "en": "Чёрт! Неплохо, Ворт!",
    "refs": [
     {
      "line": 120,
@@ -4300,7 +4300,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Tch! Not bad, Vort!"
   },
   {
    "id": 101,
@@ -4309,7 +4309,7 @@
    "speakers": [
     53
    ],
-   "en": "That idiot's bottomless!",
+   "en": "У этого балбеса сил без конца, что ли?!",
    "refs": [
     {
      "line": 122,
@@ -4350,7 +4350,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "That idiot's bottomless!"
   },
   {
    "id": 102,
@@ -4359,7 +4359,7 @@
    "speakers": [
     53
    ],
-   "en": "Th-That thing looks tough AND hits tough!!",
+   "en": "З-здоровенный на вид и бьёт здорово!",
    "refs": [
     {
      "line": 124,
@@ -4400,7 +4400,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Th-That thing looks tough AND hits tough!!"
   },
   {
    "id": 103,
@@ -4409,7 +4409,7 @@
    "speakers": [
     53
    ],
-   "en": "I ain't payin' for yer act!",
+   "en": "За твои фокусы я платить не стану!",
    "refs": [
     {
      "line": 126,
@@ -4450,7 +4450,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I ain't payin' for yer act!"
   },
   {
    "id": 104,
@@ -4459,7 +4459,7 @@
    "speakers": [
     53
    ],
-   "en": "Damn Chestnut, makin' a fool of me!",
+   "en": "Кисель проклятый, издеваешься?!",
    "refs": [
     {
      "line": 127,
@@ -4500,7 +4500,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Damn Chestnut, makin' a fool of me!"
   },
   {
    "id": 105,
@@ -4509,7 +4509,7 @@
    "speakers": [
     53
    ],
-   "en": "Just bones, an' what strength!",
+   "en": "Одни кости, а силища какая!",
    "refs": [
     {
      "line": 128,
@@ -4550,7 +4550,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Just bones, an' what strength!"
   },
   {
    "id": 106,
@@ -4559,7 +4559,7 @@
    "speakers": [
     53
    ],
-   "en": "Damn XN-L, that's nasty!",
+   "en": "Проклятый XN-L, жестоко ты!",
    "refs": [
     {
      "line": 129,
@@ -4600,7 +4600,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Damn XN-L, that's nasty!"
   },
   {
    "id": 107,
@@ -4609,7 +4609,7 @@
    "speakers": [
     53
    ],
-   "en": "I-Is this what they call the mysteries of space?!",
+   "en": "Э-это и есть тайны космоса?!",
    "refs": [
     {
      "line": 133,
@@ -4632,7 +4632,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I-Is this what they call the mysteries of space?!"
   },
   {
    "id": 108,
@@ -4641,7 +4641,7 @@
    "speakers": [
     53
    ],
-   "en": "Golaikunru! Just you wait!",
+   "en": "Голайкунру! Я вам ещё покажу!",
    "refs": [
     {
      "line": 134,
@@ -4790,7 +4790,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Golaikunru! Just you wait!"
   },
   {
    "id": 109,
@@ -4799,7 +4799,7 @@
    "speakers": [
     53
    ],
-   "en": "If a thorn's stuck in ya, just pull it out.",
+   "en": "Занозу можно просто выдернуть.",
    "refs": [
     {
      "line": 138,
@@ -4840,7 +4840,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "If a thorn's stuck in ya, just pull it out."
   },
   {
    "id": 110,
@@ -4849,7 +4849,7 @@
    "speakers": [
     53
    ],
-   "en": "It ain't just the looks that're tough...!",
+   "en": "Он не только с виду здоровенный!..",
    "refs": [
     {
      "line": 139,
@@ -4890,7 +4890,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "It ain't just the looks that're tough...!"
   },
   {
    "id": 111,
@@ -4899,7 +4899,7 @@
    "speakers": [
     53
    ],
-   "en": "Did that idiot go Training across the Sanzu River?!",
+   "en": "Этот балбес на том свете тренировался, что ли?!",
    "refs": [
     {
      "line": 140,
@@ -4940,7 +4940,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Did that idiot go Training across the Sanzu River?!"
   },
   {
    "id": 112,
@@ -4949,7 +4949,7 @@
    "speakers": [
     53
    ],
-   "en": "If a monster takes me out,/　I'll never rest in peace!!",
+   "en": "Если меня чудовище прикончит, я же не упокоюсь!",
    "refs": [
     {
      "line": 141,
@@ -4972,7 +4972,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "If a monster takes me out,/　I'll never rest in peace!!"
   },
   {
    "id": 113,
@@ -4981,7 +4981,7 @@
    "speakers": [
     53
    ],
-   "en": "What the hell, ya moron!",
+   "en": "Что творишь, придурок?!",
    "refs": [
     {
      "line": 142,
@@ -5004,7 +5004,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "What the hell, ya moron!"
   },
   {
    "id": 114,
@@ -5013,7 +5013,7 @@
    "speakers": [
     53
    ],
-   "en": "You got me! I won't forget this!",
+   "en": "Удружил! Я тебе припомню!",
    "refs": [
     {
      "line": 143,
@@ -5036,7 +5036,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You got me! I won't forget this!"
   },
   {
    "id": 115,
@@ -5045,7 +5045,7 @@
    "speakers": [
     53
    ],
-   "en": "Whoa there,/　that one really landed...!",
+   "en": "Ого, неплохо мне прилетело!..",
    "refs": [
     {
      "line": 144,
@@ -5068,7 +5068,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Whoa there,/　that one really landed...!"
   },
   {
    "id": 116,
@@ -5077,7 +5077,7 @@
    "speakers": [
     53
    ],
-   "en": "Heh, that woke me right up!",
+   "en": "Хех, теперь я точно проснулся!",
    "refs": [
     {
      "line": 145,
@@ -5100,7 +5100,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Heh, that woke me right up!"
   },
   {
    "id": 117,
@@ -5109,7 +5109,7 @@
    "speakers": [
     53
    ],
-   "en": "Not bad, punk!",
+   "en": "А ты неплох, гад!",
    "refs": [
     {
      "line": 146,
@@ -5132,7 +5132,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Not bad, punk!"
   },
   {
    "id": 118,
@@ -5141,7 +5141,7 @@
    "speakers": [
     53
    ],
-   "en": "That black one got me good!",
+   "en": "Хорошо меня этот чёрный подловил!",
    "refs": [
     {
      "line": 156,
@@ -5164,7 +5164,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That black one got me good!"
   },
   {
    "id": 119,
@@ -5173,7 +5173,7 @@
    "speakers": [
     53
    ],
-   "en": "Hmph,/　guess you earned bein' the boss.",
+   "en": "Хм, не зря ты у них главный.",
    "refs": [
     {
      "line": 159,
@@ -5196,7 +5196,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hmph,/　guess you earned bein' the boss."
   },
   {
    "id": 120,
@@ -5205,7 +5205,7 @@
    "speakers": [
     53
    ],
-   "en": "Dammit, what is that?!/　That crazy attack!",
+   "en": "Проклятье! Что это за непонятные атаки?!",
    "refs": [
     {
      "line": 160,
@@ -5264,7 +5264,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Dammit, what is that?!/　That crazy attack!"
   },
   {
    "id": 121,
@@ -5273,7 +5273,7 @@
    "speakers": [
     53
    ],
-   "en": "Th-The looks, the attacks... it's nuts!",
+   "en": "Н-ни облик, ни атаки — ничего не пойму!",
    "refs": [
     {
      "line": 161,
@@ -5332,7 +5332,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Th-The looks, the attacks... it's nuts!"
   },
   {
    "id": 122,
@@ -5341,7 +5341,7 @@
    "speakers": [
     53
    ],
-   "en": "Tch,/　guess bein' huge ain't just for show!",
+   "en": "Кх, не зря такой здоровенный!",
    "refs": [
     {
      "line": 166,
@@ -5382,7 +5382,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Tch,/　guess bein' huge ain't just for show!"
   },
   {
    "id": 123,
@@ -5391,7 +5391,7 @@
    "speakers": [
     53
    ],
-   "en": "Like I'd lose to some alien!",
+   "en": "Не собираюсь проигрывать какому-то инопланетянину!",
    "refs": [
     {
      "line": 175,
@@ -5414,7 +5414,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Like I'd lose to some alien!"
   },
   {
    "id": 124,
@@ -5423,7 +5423,7 @@
    "speakers": [
     53
    ],
-   "en": "Don't get cocky, alien!",
+   "en": "Не зарывайся, инопланетянин!",
    "refs": [
     {
      "line": 176,
@@ -5446,7 +5446,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Don't get cocky, alien!"
   },
   {
    "id": 125,
@@ -5455,7 +5455,7 @@
    "speakers": [
     53
    ],
-   "en": "Dammit, movin' all weird like that!",
+   "en": "Чёрт, ну и дурацкие движения!",
    "refs": [
     {
      "line": 184,
@@ -5478,7 +5478,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Dammit, movin' all weird like that!"
   },
   {
    "id": 126,
@@ -5487,7 +5487,7 @@
    "speakers": [
     53
    ],
-   "en": "What's with how that thing moves?!",
+   "en": "Да что с его движениями?!",
    "refs": [
     {
      "line": 185,
@@ -5510,7 +5510,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "What's with how that thing moves?!"
   },
   {
    "id": 127,
@@ -5519,7 +5519,7 @@
    "speakers": [
     53
    ],
-   "en": "You're creepin' me out!",
+   "en": "Мерзкий же ты!",
    "refs": [
     {
      "line": 186,
@@ -5542,7 +5542,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You're creepin' me out!"
   },
   {
    "id": 128,
@@ -5551,7 +5551,7 @@
    "speakers": [
     53
    ],
-   "en": "Urgh! A monster got me good!",
+   "en": "Угх! Чудовище меня подловило!",
    "refs": [
     {
      "line": 187,
@@ -5574,7 +5574,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Urgh! A monster got me good!"
   },
   {
    "id": 129,
@@ -5583,7 +5583,7 @@
    "speakers": [
     53
    ],
-   "en": "That didn't even tickle.",
+   "en": "Мне такое до лампочки.",
    "refs": [
     {
      "line": 188,
@@ -5624,7 +5624,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That didn't even tickle."
   },
   {
    "id": 130,
@@ -5633,7 +5633,7 @@
    "speakers": [
     53
    ],
-   "en": "What a weak-ass attack!",
+   "en": "Слабовато бьёшь!",
    "refs": [
     {
      "line": 189,
@@ -5674,7 +5674,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "What a weak-ass attack!"
   },
   {
    "id": 131,
@@ -5683,7 +5683,7 @@
    "speakers": [
     53
    ],
-   "en": "What, that's all ya got?",
+   "en": "Чего, уже всё?",
    "refs": [
     {
      "line": 190,
@@ -5724,7 +5724,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "What, that's all ya got?"
   },
   {
    "id": 132,
@@ -5733,7 +5733,7 @@
    "speakers": [
     53
    ],
-   "en": "Whoa, what d'ya think yer doin'?!",
+   "en": "Эй-эй, чего творишь-то?!",
    "refs": [
     {
      "line": 191,
@@ -5756,7 +5756,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Whoa, what d'ya think yer doin'?!"
   },
   {
    "id": 133,
@@ -5765,7 +5765,7 @@
    "speakers": [
     53
    ],
-   "en": "That ain't enough to stop the G-Bankaran!",
+   "en": "Этим G-Банкаран не возьмёшь!",
    "refs": [
     {
      "line": 192,
@@ -5788,7 +5788,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That ain't enough to stop the G-Bankaran!"
   },
   {
    "id": 134,
@@ -5797,7 +5797,7 @@
    "speakers": [
     53
    ],
-   "en": "Hah, quit with the cheap tricks!",
+   "en": "Ха! Хватит дешёвых трюков!",
    "refs": [
     {
      "line": 193,
@@ -5838,7 +5838,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hah, quit with the cheap tricks!"
   },
   {
    "id": 135,
@@ -5847,7 +5847,7 @@
    "speakers": [
     53
    ],
-   "en": "Well, not bad, I guess.",
+   "en": "Ну, более-менее.",
    "refs": [
     {
      "line": 194,
@@ -5888,7 +5888,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Well, not bad, I guess."
   },
   {
    "id": 136,
@@ -5897,7 +5897,7 @@
    "speakers": [
     53
    ],
-   "en": "Heh, that tickles.",
+   "en": "Чего, щекотно же.",
    "refs": [
     {
      "line": 195,
@@ -5920,7 +5920,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Heh, that tickles."
   },
   {
    "id": 137,
@@ -5929,7 +5929,7 @@
    "speakers": [
     53
    ],
-   "en": "Ya got the guts, at least, Jua-Mu!",
+   "en": "Зато гонору у тебя на троих, Джуа-Му!",
    "refs": [
     {
      "line": 196,
@@ -5970,7 +5970,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ya got the guts, at least, Jua-Mu!"
   },
   {
    "id": 138,
@@ -5979,7 +5979,7 @@
    "speakers": [
     53
    ],
-   "en": "Are ya a wimp?! So-Des!",
+   "en": "Ты что, слабак, Со-Дес?!",
    "refs": [
     {
      "line": 198,
@@ -6002,7 +6002,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Are ya a wimp?! So-Des!"
   },
   {
    "id": 139,
@@ -6011,7 +6011,7 @@
    "speakers": [
     53
    ],
-   "en": "Al-Van!/　Ya can't beat the G-Bankaran!",
+   "en": "Ал-Ван! Тебе G-Банкаран не одолеть!",
    "refs": [
     {
      "line": 199,
@@ -6034,7 +6034,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Al-Van!/　Ya can't beat the G-Bankaran!"
   },
   {
    "id": 140,
@@ -6043,7 +6043,7 @@
    "speakers": [
     53
    ],
-   "en": "Well, you're a woman, so I'll go easy on ya.",
+   "en": "Ну, ты всё-таки женщина, так что спущу с рук.",
    "refs": [
     {
      "line": 200,
@@ -6102,7 +6102,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Well, you're a woman, so I'll go easy on ya."
   },
   {
    "id": 141,
@@ -6111,7 +6111,7 @@
    "speakers": [
     53
    ],
-   "en": "Tch! That black one's fast!",
+   "en": "Чёрт! Быстрый этот чёрный!",
    "refs": [
     {
      "line": 201,
@@ -6134,7 +6134,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Tch! That black one's fast!"
   },
   {
    "id": 142,
@@ -6143,7 +6143,7 @@
    "speakers": [
     53
    ],
-   "en": "What a lousy move, Karo-Ran!",
+   "en": "Дешёвый приём, Каро-Ран!",
    "refs": [
     {
      "line": 202,
@@ -6166,7 +6166,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "What a lousy move, Karo-Ran!"
   },
   {
    "id": 143,
@@ -6175,7 +6175,7 @@
    "speakers": [
     53
    ],
-   "en": "Yer punches got no heart!/　Ya think people'll follow that?!",
+   "en": "В твоём ударе души нет! За таким разве пойдут люди?!",
    "refs": [
     {
      "line": 203,
@@ -6198,7 +6198,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Yer punches got no heart!/　Ya think people'll follow that?!"
   },
   {
    "id": 144,
@@ -6207,7 +6207,7 @@
    "speakers": [
     53
    ],
-   "en": "How d'ya lead anybody like that?",
+   "en": "И как ты с таким умением главарём стал?",
    "refs": [
     {
      "line": 204,
@@ -6230,7 +6230,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "How d'ya lead anybody like that?"
   },
   {
    "id": 145,
@@ -6239,7 +6239,7 @@
    "speakers": [
     53
    ],
-   "en": "All that yappin' is why/　ya can't close the deal!",
+   "en": "Слишком много болтаешь — вот и не доводишь до/　конца!",
    "refs": [
     {
      "line": 205,
@@ -6298,7 +6298,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "All that yappin' is why/　ya can't close the deal!"
   },
   {
    "id": 146,
@@ -6307,7 +6307,7 @@
    "speakers": [
     53
    ],
-   "en": "Ain't got time for a scythe!",
+   "en": "Некогда мне с косой возиться!",
    "refs": [
     {
      "line": 206,
@@ -6348,7 +6348,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Ain't got time for a scythe!"
   },
   {
    "id": 147,
@@ -6357,7 +6357,7 @@
    "speakers": [
     53
    ],
-   "en": "Huh? Weren't ya gonna suck my blood?",
+   "en": "Что? Разве ты не собиралась пить мою кровь?",
    "refs": [
     {
      "line": 208,
@@ -6380,7 +6380,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Huh? Weren't ya gonna suck my blood?"
   },
   {
    "id": 148,
@@ -6389,7 +6389,7 @@
    "speakers": [
     53
    ],
-   "en": "So that's all the Cross Gate's power amounts to?!",
+   "en": "Так вот и вся сила Крестовых Врат?!",
    "refs": [
     {
      "line": 210,
@@ -6412,7 +6412,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "So that's all the Cross Gate's power amounts to?!"
   },
   {
    "id": 149,
@@ -6421,7 +6421,7 @@
    "speakers": [
     53
    ],
-   "en": "What, all bark and no bite.",
+   "en": "Пшик один, а не сила.",
    "refs": [
     {
      "line": 211,
@@ -6462,7 +6462,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "What, all bark and no bite."
   },
   {
    "id": 150,
@@ -6471,7 +6471,7 @@
    "speakers": [
     53
    ],
-   "en": "Outta magic tricks already?!",
+   "en": "Фокусы уже кончились?!",
    "refs": [
     {
      "line": 214,
@@ -6494,7 +6494,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Outta magic tricks already?!"
   },
   {
    "id": 151,
@@ -6503,7 +6503,7 @@
    "speakers": [
     53
    ],
-   "en": "Is that freaky body of yours just papier-mache?!",
+   "en": "Твоё чудное тело — пустой муляж?!",
    "refs": [
     {
      "line": 215,
@@ -6526,7 +6526,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Is that freaky body of yours just papier-mache?!"
   },
   {
    "id": 152,
@@ -6535,7 +6535,7 @@
    "speakers": [
     53
    ],
-   "en": "Well, ya are a skeleton. No wonder it's light.",
+   "en": "Ну, ты же скелет. Удары лёгкие.",
    "refs": [
     {
      "line": 216,
@@ -6558,7 +6558,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Well, ya are a skeleton. No wonder it's light."
   },
   {
    "id": 153,
@@ -6567,7 +6567,7 @@
    "speakers": [
     53
    ],
-   "en": "XN-L! That ain't gonna be enough to take my life!",
+   "en": "XN-L! Этим ты меня не прикончишь!",
    "refs": [
     {
      "line": 217,
@@ -6590,7 +6590,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "XN-L! That ain't gonna be enough to take my life!"
   },
   {
    "id": 154,
@@ -6599,7 +6599,7 @@
    "speakers": [
     53
    ],
-   "en": "Can't ya see it's pointless, spaceman?!",
+   "en": "Не понимаешь, что бесполезно, инопланетянин?!",
    "refs": [
     {
      "line": 220,
@@ -6694,7 +6694,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Can't ya see it's pointless, spaceman?!"
   },
   {
    "id": 155,
@@ -6703,7 +6703,7 @@
    "speakers": [
     53
    ],
-   "en": "Aliens? They're nothin'!",
+   "en": "Инопланетяне мне до лампочки.",
    "refs": [
     {
      "line": 221,
@@ -6726,7 +6726,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Aliens? They're nothin'!"
   },
   {
    "id": 156,
@@ -6735,7 +6735,7 @@
    "speakers": [
     53
    ],
-   "en": "Call it a handicap, alien!",
+   "en": "Считай, фору дал, инопланетянин!",
    "refs": [
     {
      "line": 222,
@@ -6758,7 +6758,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Call it a handicap, alien!"
   },
   {
    "id": 157,
@@ -6767,7 +6767,7 @@
    "speakers": [
     53
    ],
-   "en": "Hmph, what soft little thorns!",
+   "en": "Хм, мягковатые шипы!",
    "refs": [
     {
      "line": 227,
@@ -6790,7 +6790,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Hmph, what soft little thorns!"
   },
   {
    "id": 158,
@@ -6799,7 +6799,7 @@
    "speakers": [
     53
    ],
-   "en": "Weird trick, but it ain't workin'.",
+   "en": "Чудной приём, да не действует.",
    "refs": [
     {
      "line": 228,
@@ -6822,7 +6822,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Weird trick, but it ain't workin'."
   },
   {
    "id": 159,
@@ -6831,7 +6831,7 @@
    "speakers": [
     53
    ],
-   "en": "What a wimpy monster.",
+   "en": "Слабенькое ты чудовище.",
    "refs": [
     {
      "line": 229,
@@ -6854,7 +6854,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "What a wimpy monster."
   },
   {
    "id": 160,
@@ -6863,7 +6863,7 @@
    "speakers": [
     53
    ],
-   "en": "Hmph, funny attack ya got there!",
+   "en": "Хм, забавные у тебя атаки!",
    "refs": [
     {
      "line": 230,
@@ -6886,7 +6886,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hmph, funny attack ya got there!"
   },
   {
    "id": 161,
@@ -6895,7 +6895,7 @@
    "speakers": [
     53
    ],
-   "en": "Like that'd hit me!",
+   "en": "Будто попадёшь!",
    "refs": [
     {
      "line": 231,
@@ -6936,7 +6936,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Like that'd hit me!"
   },
   {
    "id": 162,
@@ -6945,7 +6945,7 @@
    "speakers": [
     53
    ],
-   "en": "Where ya lookin'?!",
+   "en": "Куда смотришь?!",
    "refs": [
     {
      "line": 232,
@@ -6986,7 +6986,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Where ya lookin'?!"
   },
   {
    "id": 163,
@@ -6995,7 +6995,7 @@
    "speakers": [
     53
    ],
-   "en": "Wimp! Go back and try again!",
+   "en": "Слабак! Потренируйся и приходи!",
    "refs": [
     {
      "line": 233,
@@ -7054,7 +7054,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Wimp! Go back and try again!"
   },
   {
    "id": 164,
@@ -7063,7 +7063,7 @@
    "speakers": [
     53
    ],
-   "en": "Idiot! Moron!",
+   "en": "Балбес! Дубина!",
    "refs": [
     {
      "line": 234,
@@ -7140,7 +7140,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Idiot! Moron!"
   },
   {
    "id": 165,
@@ -7149,7 +7149,7 @@
    "speakers": [
     53
    ],
-   "en": "You gutless wonder!",
+   "en": "Ах ты тряпка!",
    "refs": [
     {
      "line": 235,
@@ -7208,7 +7208,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You gutless wonder!"
   },
   {
    "id": 166,
@@ -7217,7 +7217,7 @@
    "speakers": [
     53
    ],
-   "en": "Rushin' won't get ya anywhere!",
+   "en": "Спешкой делу не поможешь!",
    "refs": [
     {
      "line": 236,
@@ -7258,7 +7258,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Rushin' won't get ya anywhere!"
   },
   {
    "id": 167,
@@ -7267,7 +7267,7 @@
    "speakers": [
     53
    ],
-   "en": "Like I'd let a spaceman beat me!",
+   "en": "Не дам инопланетянину себя одолеть!",
    "refs": [
     {
      "line": 237,
@@ -7488,7 +7488,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Like I'd let a spaceman beat me!"
   },
   {
    "id": 168,
@@ -7497,7 +7497,7 @@
    "speakers": [
     53
    ],
-   "en": "Fancy toys don't mean squat if ya can't hit!",
+   "en": "Толку от крутых игрушек, если не попадаешь!",
    "refs": [
     {
      "line": 243,
@@ -7610,7 +7610,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Fancy toys don't mean squat if ya can't hit!"
   },
   {
    "id": 169,
@@ -7619,7 +7619,7 @@
    "speakers": [
     53
    ],
-   "en": "Don't underestimate Earthlings, ya moron!",
+   "en": "Не недооценивай землян, придурок!",
    "refs": [
     {
      "line": 246,
@@ -7768,7 +7768,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Don't underestimate Earthlings, ya moron!"
   },
   {
    "id": 170,
@@ -7777,7 +7777,7 @@
    "speakers": [
     53
    ],
-   "en": "As if you could ever make it to the top!",
+   "en": "Не видать тебе главного места!",
    "refs": [
     {
      "line": 250,
@@ -7818,7 +7818,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "As if you could ever make it to the top!"
   },
   {
    "id": 171,
@@ -7827,7 +7827,7 @@
    "speakers": [
     53
    ],
-   "en": "Save that stuff for the circus, would ya!",
+   "en": "Такие номера в цирке показывай!",
    "refs": [
     {
      "line": 251,
@@ -7868,7 +7868,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Save that stuff for the circus, would ya!"
   },
   {
    "id": 172,
@@ -7877,7 +7877,7 @@
    "speakers": [
     53
    ],
-   "en": "You must be blind!",
+   "en": "У тебя глаза — дыры пустые!",
    "refs": [
     {
      "line": 252,
@@ -7918,7 +7918,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "You must be blind!"
   },
   {
    "id": 173,
@@ -7927,7 +7927,7 @@
    "speakers": [
     53
    ],
-   "en": "Is your size the only big thing about ya, XN-L?!",
+   "en": "XN-L, у тебя только туша большая?!",
    "refs": [
     {
      "line": 253,
@@ -7968,7 +7968,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Is your size the only big thing about ya, XN-L?!"
   },
   {
    "id": 174,
@@ -7977,7 +7977,7 @@
    "speakers": [
     53
    ],
-   "en": "That's what ya get for showin' off!",
+   "en": "Вот что бывает, когда выпендриваешься!",
    "refs": [
     {
      "line": 254,
@@ -8054,7 +8054,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That's what ya get for showin' off!"
   },
   {
    "id": 175,
@@ -8063,7 +8063,7 @@
    "speakers": [
     53
    ],
-   "en": "Tch, I screwed up!",
+   "en": "Чёрт, оплошал!",
    "refs": [
     {
      "line": 290,
@@ -8122,7 +8122,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Tch, I screwed up!"
   },
   {
    "id": 176,
@@ -8131,7 +8131,7 @@
    "speakers": [
     53
    ],
-   "en": "All right! My turn!",
+   "en": "Отлично! Мой выход!",
    "refs": [
     {
      "line": 293,
@@ -8154,7 +8154,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "All right! My turn!"
   },
   {
    "id": 177,
@@ -8163,7 +8163,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll hit 'em from this side too!",
+   "en": "И отсюда вмажу!",
    "refs": [
     {
      "line": 294,
@@ -8186,7 +8186,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll hit 'em from this side too!"
   },
   {
    "id": 178,
@@ -8195,7 +8195,7 @@
    "speakers": [
     53
    ],
-   "en": "Don't forget about me!",
+   "en": "Я тоже здесь!",
    "refs": [
     {
      "line": 295,
@@ -8218,7 +8218,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Don't forget about me!"
   },
   {
    "id": 179,
@@ -8227,7 +8227,7 @@
    "speakers": [
     53
    ],
-   "en": "Chargin' in, G-Bankaran!",
+   "en": "На таран, G-Банкаран!",
    "refs": [
     {
      "line": 296,
@@ -8250,7 +8250,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Chargin' in, G-Bankaran!"
   },
   {
    "id": 180,
@@ -8259,7 +8259,7 @@
    "speakers": [
     53
    ],
-   "en": "This one's on the house!",
+   "en": "Это подарок от заведения!",
    "refs": [
     {
      "line": 297,
@@ -8282,7 +8282,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "This one's on the house!"
   },
   {
    "id": 181,
@@ -8291,7 +8291,7 @@
    "speakers": [
     53
    ],
-   "en": "Shoko, lemme give ya a hand!",
+   "en": "Шоко, я помогу!",
    "refs": [
     {
      "line": 298,
@@ -8314,7 +8314,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Shoko, lemme give ya a hand!"
   },
   {
    "id": 182,
@@ -8323,7 +8323,7 @@
    "speakers": [
     53
    ],
-   "en": "I've got your back,/　Shoko!",
+   "en": "У тебя за спиной я, Шоко!",
    "refs": [
     {
      "line": 299,
@@ -8346,7 +8346,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I've got your back,/　Shoko!"
   },
   {
    "id": 183,
@@ -8355,7 +8355,7 @@
    "speakers": [
     53
    ],
-   "en": "Kota! You owe me one!",
+   "en": "Кота! Будешь должен!",
    "refs": [
     {
      "line": 300,
@@ -8378,7 +8378,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kota! You owe me one!"
   },
   {
    "id": 184,
@@ -8387,7 +8387,7 @@
    "speakers": [
     53
    ],
-   "en": "Fine, I'll help ya out!",
+   "en": "Ладно уж, помогу!",
    "refs": [
     {
      "line": 301,
@@ -8410,7 +8410,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Fine, I'll help ya out!"
   },
   {
    "id": 185,
@@ -8419,7 +8419,7 @@
    "speakers": [
     53
    ],
-   "en": "Boss lady, I'm lendin' a hand!",
+   "en": "Сеструха, помогу!",
    "refs": [
     {
      "line": 302,
@@ -8442,7 +8442,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Boss lady, I'm lendin' a hand!"
   },
   {
    "id": 186,
@@ -8451,7 +8451,7 @@
    "speakers": [
     53
    ],
-   "en": "Never thought I'd end up lendin' YOU a hand!",
+   "en": "Никогда бы не подумал, что стану тебе помогать!",
    "refs": [
     {
      "line": 303,
@@ -8474,7 +8474,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Never thought I'd end up lendin' YOU a hand!"
   },
   {
    "id": 187,
@@ -8483,7 +8483,7 @@
    "speakers": [
     53
    ],
-   "en": "Not on my watch!",
+   "en": "Не позволю!",
    "refs": [
     {
      "line": 304,
@@ -8632,7 +8632,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Not on my watch!"
   },
   {
    "id": 188,
@@ -8641,7 +8641,7 @@
    "speakers": [
     53
    ],
-   "en": "Comin' through!",
+   "en": "Уж извини, вмешаюсь!",
    "refs": [
     {
      "line": 305,
@@ -8790,7 +8790,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Comin' through!"
   },
   {
    "id": 189,
@@ -8799,7 +8799,7 @@
    "speakers": [
     53
    ],
-   "en": "I can take a beatin'!",
+   "en": "Удары я держать умею!",
    "refs": [
     {
      "line": 306,
@@ -8948,7 +8948,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I can take a beatin'!"
   },
   {
    "id": 190,
@@ -8957,7 +8957,7 @@
    "speakers": [
     53
    ],
-   "en": "Leave this to me!",
+   "en": "Оставь это мне!",
    "refs": [
     {
      "line": 307,
@@ -8980,7 +8980,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Leave this to me!"
   },
   {
    "id": 191,
@@ -8989,7 +8989,7 @@
    "speakers": [
     53
    ],
-   "en": "It ain't gonna go that easy!",
+   "en": "Ну уж нет, не выйдет!",
    "refs": [
     {
      "line": 308,
@@ -9138,7 +9138,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "It ain't gonna go that easy!"
   },
   {
    "id": 192,
@@ -9147,7 +9147,7 @@
    "speakers": [
     53
    ],
-   "en": "Keep your hands off my pals!",
+   "en": "Не трогай моих друзей!",
    "refs": [
     {
      "line": 309,
@@ -9170,7 +9170,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Keep your hands off my pals!"
   },
   {
    "id": 193,
@@ -9179,7 +9179,7 @@
    "speakers": [
     53
    ],
-   "en": "Shoko, look out!",
+   "en": "Шоко, опасно!",
    "refs": [
     {
      "line": 310,
@@ -9202,7 +9202,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Shoko, look out!"
   },
   {
    "id": 194,
@@ -9211,7 +9211,7 @@
    "speakers": [
     53
    ],
-   "en": "For Shoko, I'll...!",
+   "en": "Ради Шоко я!..",
    "refs": [
     {
      "line": 311,
@@ -9234,7 +9234,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "For Shoko, I'll...!"
   },
   {
    "id": 195,
@@ -9243,7 +9243,7 @@
    "speakers": [
     53
    ],
-   "en": "This ain't for you,/　it's for Shoko!",
+   "en": "Это ради Шоко, а не ради тебя!",
    "refs": [
     {
      "line": 312,
@@ -9266,7 +9266,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "This ain't for you,/　it's for Shoko!"
   },
   {
    "id": 196,
@@ -9275,7 +9275,7 @@
    "speakers": [
     53
    ],
-   "en": "If somethin' happens to you,/　Shoko's gonna be sad!",
+   "en": "Если с тобой что случится, Шоко расстроится!",
    "refs": [
     {
      "line": 313,
@@ -9298,7 +9298,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "If somethin' happens to you,/　Shoko's gonna be sad!"
   },
   {
    "id": 197,
@@ -9307,7 +9307,7 @@
    "speakers": [
     53
    ],
-   "en": "Boss lady, I'll handle this!",
+   "en": "Сеструха, я разберусь!",
    "refs": [
     {
      "line": 314,
@@ -9330,7 +9330,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Boss lady, I'll handle this!"
   },
   {
    "id": 198,
@@ -9339,7 +9339,7 @@
    "speakers": [
     53
    ],
-   "en": "I'm savin' ya, so ya better be grateful till ya die!",
+   "en": "Выручаю тебя, так что будь благодарен до гроба!",
    "refs": [
     {
      "line": 315,
@@ -9362,7 +9362,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "I'm savin' ya, so ya better be grateful till ya die!"
   },
   {
    "id": 199,
@@ -9371,7 +9371,7 @@
    "speakers": [
     53
    ],
-   "en": "Here's another one!",
+   "en": "Ещё раз врежу!",
    "refs": [
     {
      "line": 351,
@@ -9394,7 +9394,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Here's another one!"
   },
   {
    "id": 200,
@@ -9403,7 +9403,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll smack ya, punk!",
+   "en": "Сейчас всыплю, гад!",
    "refs": [
     {
      "line": 352,
@@ -9426,7 +9426,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll smack ya, punk!"
   },
   {
    "id": 201,
@@ -9435,7 +9435,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll pound ya one more time!",
+   "en": "Ещё разок поколочу!",
    "refs": [
     {
      "line": 353,
@@ -9458,7 +9458,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll pound ya one more time!"
   },
   {
    "id": 202,
@@ -9467,7 +9467,7 @@
    "speakers": [
     53
    ],
-   "en": "Whatcha lookin' at, punk?!",
+   "en": "Чего уставился, гад?!",
    "refs": [
     {
      "line": 368,
@@ -9490,7 +9490,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Whatcha lookin' at, punk?!"
   },
   {
    "id": 203,
@@ -9499,7 +9499,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll stare ya down!",
+   "en": "Сейчас взглядом прожгу!",
    "refs": [
     {
      "line": 369,
@@ -9522,7 +9522,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll stare ya down!"
   },
   {
    "id": 204,
@@ -9531,7 +9531,7 @@
    "speakers": [
     53
    ],
-   "en": "I ain't good at aimin'!",
+   "en": "Целиться я не мастер!",
    "refs": [
     {
      "line": 370,
@@ -9554,7 +9554,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I ain't good at aimin'!"
   },
   {
    "id": 205,
@@ -9563,7 +9563,7 @@
    "speakers": [
     53
    ],
-   "en": "Take this kick!",
+   "en": "Сейчас пну!",
    "refs": [
     {
      "line": 371,
@@ -9586,7 +9586,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take this kick!"
   },
   {
    "id": 206,
@@ -9595,7 +9595,7 @@
    "speakers": [
     53
    ],
-   "en": "Kick first!",
+   "en": "Для начала — пинок!",
    "refs": [
     {
      "line": 372,
@@ -9618,7 +9618,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Kick first!"
   },
   {
    "id": 207,
@@ -9627,7 +9627,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll pound ya!",
+   "en": "Сейчас врежу!",
    "refs": [
     {
      "line": 373,
@@ -9650,7 +9650,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll pound ya!"
   },
   {
    "id": 208,
@@ -9659,7 +9659,7 @@
    "speakers": [
     53
    ],
-   "en": "Ora-ora-ora-ora-oraaaah!!",
+   "en": "Ура-ура-ура-ура-ура-а-а!!!",
    "refs": [
     {
      "line": 374,
@@ -9682,7 +9682,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ora-ora-ora-ora-oraaaah!!"
   },
   {
    "id": 209,
@@ -9691,7 +9691,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll finish ya!!",
+   "en": "Сейчас прикончу!",
    "refs": [
     {
      "line": 375,
@@ -9714,7 +9714,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll finish ya!!"
   },
   {
    "id": 210,
@@ -9723,7 +9723,7 @@
    "speakers": [
     53
    ],
-   "en": "Next, my iron fist!",
+   "en": "Теперь — железный кулак!",
    "refs": [
     {
      "line": 376,
@@ -9746,7 +9746,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Next, my iron fist!"
   },
   {
    "id": 211,
@@ -9755,7 +9755,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll pound ya till ya drop dead!!",
+   "en": "До смерти тебя отлуплю!",
    "refs": [
     {
      "line": 377,
@@ -9778,7 +9778,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll pound ya till ya drop dead!!"
   },
   {
    "id": 212,
@@ -9787,7 +9787,7 @@
    "speakers": [
     53
    ],
-   "en": "Off ya go!!",
+   "en": "А ну лети-и!",
    "refs": [
     {
      "line": 378,
@@ -9810,7 +9810,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Off ya go!!"
   },
   {
    "id": 213,
@@ -9819,7 +9819,7 @@
    "speakers": [
     53
    ],
-   "en": "Aw, crap!",
+   "en": "Не годится!",
    "refs": [
     {
      "line": 379,
@@ -9932,7 +9932,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Aw, crap!"
   },
   {
    "id": 214,
@@ -9941,7 +9941,7 @@
    "speakers": [
     53
    ],
-   "en": "Here I come!!",
+   "en": "Ну, я иду!",
    "refs": [
     {
      "line": 381,
@@ -9964,7 +9964,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Here I come!!"
   },
   {
    "id": 215,
@@ -9973,7 +9973,7 @@
    "speakers": [
     53
    ],
-   "en": "Nnngraaah!!",
+   "en": "Нуоооо!",
    "refs": [
     {
      "line": 382,
@@ -9996,7 +9996,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Nnngraaah!!"
   },
   {
    "id": 216,
@@ -10005,7 +10005,7 @@
    "speakers": [
     53
    ],
-   "en": "Yer a pushover!",
+   "en": "Тебя одним ударом уложу!",
    "refs": [
     {
      "line": 383,
@@ -10028,7 +10028,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Yer a pushover!"
   },
   {
    "id": 217,
@@ -10037,7 +10037,7 @@
    "speakers": [
     53
    ],
-   "en": "Stay right there!",
+   "en": "Стой где стоишь!",
    "refs": [
     {
      "line": 384,
@@ -10060,7 +10060,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Stay right there!"
   },
   {
    "id": 218,
@@ -10069,7 +10069,7 @@
    "speakers": [
     53
    ],
-   "en": "Hraah!",
+   "en": "Ора!",
    "refs": [
     {
      "line": 385,
@@ -10092,7 +10092,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hraah!"
   },
   {
    "id": 219,
@@ -10101,7 +10101,7 @@
    "speakers": [
     53
    ],
-   "en": "Wooraah!",
+   "en": "Уо-ра-а!",
    "refs": [
     {
      "line": 386,
@@ -10124,7 +10124,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Wooraah!"
   },
   {
    "id": 220,
@@ -10133,7 +10133,7 @@
    "speakers": [
     53
    ],
-   "en": "Too late to cry and beg now!!",
+   "en": "Поздно плакать и прощения просить!",
    "refs": [
     {
      "line": 387,
@@ -10156,7 +10156,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Too late to cry and beg now!!"
   },
   {
    "id": 221,
@@ -10165,7 +10165,7 @@
    "speakers": [
     53
    ],
-   "en": "Doryaaah!!",
+   "en": "До-о-рья-а!!!",
    "refs": [
     {
      "line": 388,
@@ -10188,7 +10188,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Doryaaah!!"
   },
   {
    "id": 222,
@@ -10197,7 +10197,7 @@
    "speakers": [
     53
    ],
-   "en": "Go meet yer maker!!",
+   "en": "Отправляйся на тот све-е-ет!!!",
    "refs": [
     {
      "line": 389,
@@ -10220,7 +10220,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Go meet yer maker!!"
   },
   {
    "id": 223,
@@ -10229,7 +10229,7 @@
    "speakers": [
     53
    ],
-   "en": "Move and...!",
+   "en": "Шевельнёшься!..",
    "refs": [
     {
      "line": 390,
@@ -10252,7 +10252,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Move and...!"
   },
   {
    "id": 224,
@@ -10261,7 +10261,7 @@
    "speakers": [
     53
    ],
-   "en": "I'll blow ya away!!",
+   "en": "Вышибу дух!",
    "refs": [
     {
      "line": 391,
@@ -10284,7 +10284,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'll blow ya away!!"
   },
   {
    "id": 225,
@@ -10293,7 +10293,7 @@
    "speakers": [
     53
    ],
-   "en": "I told ya not to move,/　ya moron!!",
+   "en": "Сказано — не двигайся, придурок!",
    "refs": [
     {
      "line": 392,
@@ -10316,7 +10316,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I told ya not to move,/　ya moron!!"
   },
   {
    "id": 226,
@@ -10325,7 +10325,7 @@
    "speakers": [
     53
    ],
-   "en": "Heave-ho!",
+   "en": "До-сэй!",
    "refs": [
     {
      "line": 393,
@@ -10348,7 +10348,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Heave-ho!"
   },
   {
    "id": 227,
@@ -10357,7 +10357,7 @@
    "speakers": [
     53
    ],
-   "en": "Take thiiis!!",
+   "en": "Сейчас вре-е-ежу!!!",
    "refs": [
     {
      "line": 394,
@@ -10380,7 +10380,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Take thiiis!!"
   },
   {
    "id": 228,
@@ -10389,7 +10389,7 @@
    "speakers": [
     53
    ],
-   "en": "What the heck?!",
+   "en": "Да что ж такое?!",
    "refs": [
     {
      "line": 395,
@@ -10430,7 +10430,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "What the heck?!"
   },
   {
    "id": 229,
@@ -10439,7 +10439,7 @@
    "speakers": [
     53
    ],
-   "en": "You lot! Ready to cross the River Styx?!",
+   "en": "А ну, к переправе через реку смерти!..",
    "refs": [
     {
      "line": 397,
@@ -10480,7 +10480,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "You lot! Ready to cross the River Styx?!"
   },
   {
    "id": 230,
@@ -10489,7 +10489,7 @@
    "speakers": [
     53
    ],
-   "en": "Ya better be!!",
+   "en": "Все готовы-ы-ы?!",
    "refs": [
     {
      "line": 398,
@@ -10530,7 +10530,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ya better be!!"
   },
   {
    "id": 231,
@@ -10539,7 +10539,7 @@
    "speakers": [
     53
    ],
-   "en": "I'd stake my life on the woman I love!",
+   "en": "Жизнь отдать за любимую женщину!",
    "refs": [
     {
      "line": 401,
@@ -10580,7 +10580,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "I'd stake my life on the woman I love!"
   },
   {
    "id": 232,
@@ -10589,7 +10589,7 @@
    "speakers": [
     53
    ],
-   "en": "That's what bein' a man's all about!",
+   "en": "Вот настоящий мужской дух!",
    "refs": [
     {
      "line": 402,
@@ -10630,7 +10630,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That's what bein' a man's all about!"
   },
   {
    "id": 233,
@@ -10639,7 +10639,7 @@
    "speakers": [
     53
    ],
-   "en": "Hraaah!!",
+   "en": "Ора-а!!!",
    "refs": [
     {
      "line": 405,
@@ -10680,7 +10680,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hraaah!!"
   },
   {
    "id": 234,
@@ -10689,7 +10689,7 @@
    "speakers": [
     53
    ],
-   "en": "Uuuuraa!",
+   "en": "У-у-ура!",
    "refs": [
     {
      "line": 406,
@@ -10730,7 +10730,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Uuuuraa!"
   },
   {
    "id": 235,
@@ -10739,7 +10739,7 @@
    "speakers": [
     53
    ],
-   "en": "Smack! Smack! Smaaack!!",
+   "en": "Бить! Бить! Би-и-ить!",
    "refs": [
     {
      "line": 407,
@@ -10780,7 +10780,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Smack! Smack! Smaaack!!"
   },
   {
    "id": 236,
@@ -10789,7 +10789,7 @@
    "speakers": [
     53
    ],
-   "en": "Smack, smack, smack/　till ya go down!!",
+   "en": "Бить, бить, бить — и сбить с ног!",
    "refs": [
     {
      "line": 408,
@@ -10830,7 +10830,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Smack, smack, smack/　till ya go down!!"
   },
   {
    "id": 237,
@@ -10839,7 +10839,7 @@
    "speakers": [
     53
    ],
-   "en": "Get lost, ya moron!!",
+   "en": "Проваливай, придуро-о-ок!!!",
    "refs": [
     {
      "line": 409,
@@ -10880,7 +10880,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Get lost, ya moron!!"
   },
   {
    "id": 238,
@@ -10889,7 +10889,7 @@
    "speakers": [
     53
    ],
-   "en": "Shoko, did ya see me out there?",
+   "en": "Шоко, надеюсь, ты смотрела?",
    "refs": [
     {
      "line": 410,
@@ -10912,7 +10912,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Shoko, did ya see me out there?"
   },
   {
    "id": 239,
@@ -10921,7 +10921,7 @@
    "speakers": [
     53
    ],
-   "en": "Now, let's go grab some grilled squid.",
+   "en": "Ну что, пойдём жареного кальмара поедим?",
    "refs": [
     {
      "line": 416,
@@ -10944,7 +10944,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Now, let's go grab some grilled squid."
   },
   {
    "id": 240,
@@ -10953,7 +10953,7 @@
    "speakers": [
     53
    ],
-   "en": "Here I go!!",
+   "en": "Вперёд!",
    "refs": [
     {
      "line": 417,
@@ -10994,7 +10994,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Here I go!!"
   },
   {
    "id": 241,
@@ -11003,7 +11003,7 @@
    "speakers": [
     53
    ],
-   "en": "Finishin' moooove!!",
+   "en": "Коронный приё-ё-ём!!!",
    "refs": [
     {
      "line": 418,
@@ -11044,7 +11044,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Finishin' moooove!!"
   },
   {
    "id": 242,
@@ -11053,7 +11053,7 @@
    "speakers": [
     53
    ],
-   "en": "8710 Dragon and Tiger Barrage!!",
+   "en": "8710: Дракон и Тигр!",
    "refs": [
     {
      "line": 419,
@@ -11094,7 +11094,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "8710 Dragon and Tiger Barrage!!"
   },
   {
    "id": 243,
@@ -11103,7 +11103,7 @@
    "speakers": [
     53
    ],
-   "en": "Ora-ora-ora-ora-oraaah!!",
+   "en": "Ора-ора-ора-ора-ора!",
    "refs": [
     {
      "line": 420,
@@ -11144,7 +11144,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Ora-ora-ora-ora-oraaah!!"
   },
   {
    "id": 244,
@@ -11153,7 +11153,7 @@
    "speakers": [
     53
    ],
-   "en": "Hraah! Get lost!!",
+   "en": "Уо-ра! Сги-и-инь!!!",
    "refs": [
     {
      "line": 421,
@@ -11194,7 +11194,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Hraah! Get lost!!"
   },
   {
    "id": 245,
@@ -11203,7 +11203,7 @@
    "speakers": [
     53
    ],
-   "en": "That's the pennant for the Titans!",
+   "en": "Теперь «Титаны» точно станут чемпионами.",
    "refs": [
     {
      "line": 422,
@@ -11226,7 +11226,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "That's the pennant for the Titans!"
   },
   {
    "id": 246,
@@ -11235,7 +11235,7 @@
    "speakers": [
     53
    ],
-   "en": "Now, let's go grab some tea.",
+   "en": "Ну что, пойдём чайку попьём?",
    "refs": [
     {
      "line": 428,
@@ -11258,7 +11258,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "Now, let's go grab some tea."
   },
   {
    "id": 247,
@@ -11267,7 +11267,7 @@
    "speakers": [
     53
    ],
-   "en": "What're you lookin' at, huh?!",
+   "en": "Чего уставился, гад?!",
    "refs": [
     {
      "line": 430,
@@ -11344,7 +11344,7 @@
    ],
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "What're you lookin' at, huh?!"
   }
  ]
 }

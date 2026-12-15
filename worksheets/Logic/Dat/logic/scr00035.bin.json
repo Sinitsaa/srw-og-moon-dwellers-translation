@@ -558,34 +558,33 @@
   {
    "id": 7,
    "pool": "B",
-   "en": "1. Defeat all enemies except Raftclans Fauneia.",
+   "en": "1. Сбить всех врагов, кроме Рафтклэнс Фаунея.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Defeat all enemies except Raftclans Fauneia."
   },
   {
    "id": 8,
    "pool": "B",
-   "en": "1. Ally ship downed.",
+   "en": "1. Сбит наш носитель.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Ally ship downed."
   },
   {
    "id": 9,
    "pool": "B",
-   "en": "2. Raul or Fiona is defeated.",
+   "en": "2. Потеря Рауля или Фионы.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Raul or Fiona is defeated."
   },
   {
    "id": 10,
    "pool": "B",
    "en": "- ???",
    "kind": "text",
-   "keep": false,
-   "en_src": "tm"
+   "keep": false
   },
   {
    "id": 11,
@@ -618,34 +617,34 @@
   {
    "id": 15,
    "pool": "B",
-   "en": "1. Reduce Raftclans Fauneia's HP to #0 or less.",
+   "en": "1. Снизить HP Рафтклэнс Фаунея до #0 или ниже.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "1. Reduce Raftclans Fauneia's HP to #0 or less."
   },
   {
    "id": 16,
    "pool": "B",
-   "en": "1. Ally ship downed.",
+   "en": "1. Сбит наш носитель.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Ally ship downed."
   },
   {
    "id": 17,
    "pool": "B",
-   "en": "2. Raul, Fiona, or Touya is defeated.",
+   "en": "2. Потеря Рауля, Фионы или Тои.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Raul, Fiona, or Touya is defeated."
   },
   {
    "id": 18,
    "pool": "B",
-   "en": "- Cut Coustwell Brachium to #1 HP or less, then win in the same turn.",
+   "en": "- Снизить HP Кустуэлл Брахиум до #1 или ниже и победить в тот же ход.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Cut Coustwell Brachium to #1 HP or less, then win in the same turn."
   },
   {
    "id": 19,
@@ -811,10 +810,10 @@
   {
    "id": 42,
    "pool": "B",
-   "en": "Obtained unit: Coustwell Brachium.",
+   "en": "Получена машина: Кустуэлл Брахиум.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "Obtained unit: Coustwell Brachium."
   },
   {
    "id": 43,
@@ -889,10 +888,10 @@
   {
    "id": 53,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }

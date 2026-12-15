@@ -43,23 +43,23 @@
   {
    "x": 5,
    "y": 6,
-   "text": "● An {o|ALL Attack} uses an ALL Attack Weapon {i:all}. When a Twin Unit makes an ALL Attack and the sub machine can also use an ALL Attack Weapon, both machines attack with them.",
+   "text": "● {o|Атака по всем} выполняется оружием атаки по всем {i:all}. Если пара атакует по всем и у дополнительной машины тоже есть такое оружие, атакуют обе машины.",
    "h": 72
   },
   {
    "x": 5,
    "y": 174,
-   "text": "● ALL Attacks can't be met with a Support Attack (Attack Again) or Support Defense."
+   "text": "● На атаку по всем нельзя ответить Поддержкой атакой (Второй атакой) или Прикрытием."
   },
   {
    "x": 45,
    "y": 210,
-   "text": "{y|Special ALL Attack}"
+   "text": "{y|Особая атака по всем}"
   },
   {
    "x": 45,
    "y": 242,
-   "text": "ALL Attack Weapons whose class shows {i:w} can also hit a unit adjacent to the target at the same time: a {o|Double Attack}.",
+   "text": "Оружие атаки по всем с меткой {i:w} в категории может одновременно задеть и отряд рядом с целью — это {o|Двойная атака}.",
    "w": 525,
    "h": 100
   }

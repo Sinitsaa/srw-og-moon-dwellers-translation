@@ -25,21 +25,21 @@
   {
    "x": 5,
    "y": 6,
-   "text": "● {o|Twin Spirit Commands} are Spirit Commands that only the main pilots can use, when the unit is a Twin Unit of 2 machines.",
+   "text": "● {o|Команды духа пары} могут применять только основные пилоты, когда отряд — пара из 2 машин.",
    "w": 495,
    "h": 100
   },
   {
    "x": 5,
    "y": 116,
-   "text": "● Twin Spirit Commands are used with the {o|\"Spirit\"} unit command, and are marked {i:twin}.",
+   "text": "● Они применяются командой отряда {o|«Дух»} и отмечены {i:twin}.",
    "w": 495,
    "h": 100
   },
   {
    "x": 5,
    "y": 268,
-   "text": "● Like Spirit Commands they cost SP (Spirit Points), but a Twin Spirit Command needs SP from both main pilots of the Twin Unit. Each pilot holds 1 of the 42 Twin Spirit Commands. The SP cost of the same command differs by pilot.",
+   "text": "● Как и команды духа, они расходуют SP (очки духа), но SP тратят оба основных пилота пары. У каждого пилота 1 из 42 команд духа пары. Расход SP одной и той же команды у пилотов разный.",
    "h": 120
   }
  ]

@@ -572,34 +572,34 @@
   {
    "id": 9,
    "pool": "B",
-   "en": "1. Defeat foes.",
+   "en": "1. Уничтожить всех врагов.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Defeat foes."
   },
   {
    "id": 10,
    "pool": "B",
-   "en": "1. Hiryu Custom sunk.",
+   "en": "1. Потеря «Хирю Кай».",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "1. Hiryu Custom sunk."
   },
   {
    "id": 11,
    "pool": "B",
-   "en": "2. Touya or Calvina is shot down.",
+   "en": "2. Потеря Тои или Кальвины.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "2. Touya or Calvina is shot down."
   },
   {
    "id": 12,
    "pool": "B",
-   "en": "- Reduce the Volrent to #1 HP or less within #0 turns.",
+   "en": "- К концу хода #0 HP Вольрента — не выше #1.",
    "kind": "text",
    "keep": false,
-   "en_src": "ai"
+   "en_orig": "- Reduce the Volrent to #1 HP or less within #0 turns."
   },
   {
    "id": 13,
@@ -744,9 +744,9 @@
   {
    "id": 33,
    "pool": "B",
-   "en": "",
+   "en": "Мораль-",
    "kind": "logo-label",
-   "keep": true
+   "keep": false
   },
   {
    "id": 34,
@@ -849,18 +849,18 @@
   {
    "id": 48,
    "pool": "B",
-   "en": "- SR Point already earned.",
+   "en": "- Очко SR уже получено.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- SR Point already earned."
   },
   {
    "id": 49,
    "pool": "B",
-   "en": "- None.",
+   "en": "- Нет.",
    "kind": "text",
    "keep": false,
-   "en_src": "tm"
+   "en_orig": "- None."
   }
  ]
 }
